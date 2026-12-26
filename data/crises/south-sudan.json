@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-26T10:25:10.312Z",
+  "generatedAt": "2026-12-26T16:55:52.966Z",
   "countries": [
     {
       "fips": "OD",
@@ -18,19 +18,19 @@
     7.78
   ],
   "bbox": [
-    27.66,
+    28.4,
     4.85,
     33.22,
     9.22
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 7,
+    "last24h": 2,
+    "last7d": 9,
     "prev7d": 13,
-    "last30d": 29,
-    "change7dPct": -46.2,
+    "last30d": 31,
+    "change7dPct": -30.8,
     "reported7d": 0,
-    "outlets30d": 11,
+    "outlets30d": 12,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
@@ -153,14 +153,16 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0
+        "count": 2
       }
     ],
     "categories7d": {
+      "aerial_strike": 2,
       "armed_clash": 6,
       "violent_unrest": 1
     },
     "categories30d": {
+      "aerial_strike": 2,
       "armed_clash": 24,
       "violent_unrest": 1,
       "mass_violence": 1,
@@ -172,7 +174,7 @@
         "name": "Juba, South Sudan",
         "lat": 4.84597,
         "lon": 31.6012,
-        "count": 7
+        "count": 8
       },
       {
         "name": "Warrap, South Sudan",
@@ -199,6 +201,12 @@
         "count": 2
       },
       {
+        "name": "Alabek, South Sudan",
+        "lat": 8.5139,
+        "lon": 28.9243,
+        "count": 1
+      },
+      {
         "name": "Warrap State, South Sudan",
         "lat": 8,
         "lon": 28.85,
@@ -209,20 +217,97 @@
         "lat": 7.78775,
         "lon": 33.005,
         "count": 1
-      },
-      {
-        "name": "Machar, South Sudan",
-        "lat": 6.79223,
-        "lon": 30.6884,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "7 armed incidents reported in the past seven days, 46% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
-    "nb": "7 væpnede hendelser meldt de siste sju dagene, 46 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
+    "en": "9 armed incidents reported in the past seven days, 31% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
+    "nb": "9 væpnede hendelser meldt de siste sju dagene, 31 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
   },
-  "summary": null,
+  "summary": {
+    "en": "Famine is projected in three South Sudanese areas and a broader threat looms over parts of the country, while a helicopter crashed while evacuating wounded in Warrap State. The Sudanese army repelled a cross-border RSF attack from Ethiopia, and election campaigning began with the NEC set to publish a provisional presidential candidate list. Kiir called for peace, forgiveness and unity in a Christmas message, and the Jonglei governor urged peaceful elections and unhindered humanitarian access. The UCDP recorded 2 battle-related deaths in 2024, according to UCDP.",
+    "nb": null,
+    "model": "groq/openai/gpt-oss-120b",
+    "writtenAt": "2026-12-26T16:55:52.966Z",
+    "sources": [
+      {
+        "title": "Famine projected in three areas of South Sudan by March",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+        "publisher": "UN News"
+      },
+      {
+        "title": "Stampede at Nigeria Christmas charity event kills 19",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MzRzd5aEthYTRQMnlBQTFoU0FDLWQxdG1zRDdkeVJSelF2eVI1U2tZOHJyUVRVQl9tMVBKNnNGc0l0RDFpdUlWekFOS3NkbjZRSXFKbnNHVjdMbVJuNjBHRFVCbFc1dnk3YWJDVWxUZWo0S2stT0J2YThwZEhrcnZwWHZoSWUxblNuei1xUnZGSlpKcHZnaGNB0gGfAUFVX3lxTE9FZTBLcDRfczRtbDNfSXVEMnY3eFRwWi13bFcyRHlQb1cydXJSQms3SEhfckhCR2ZtOHIyYmJ1WllTWC1vTVVickpnMkRfM1VuY09ZVmhjT0ZoX095bGliZlJIaW1XLXlwVUowZTBFOExMRFluaDRDcGxTYjNwUTU4WjFVd0NGeUlRMW9WYy1ZTXZvSk91WjdlYXItWHZIdw?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "‘Education Is Better Than Eating’",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHBzSElUeHYtY2MwY0tDdV92X0EtUWo5NExOOF9tZm1KZlJ0TDcwSGpJLWJLOEhHNFlTYTVpR2ZyaDdIOUZxSDIwR3RiSDMxX19obllsLTZSdDN1bnZ4QnhkV3JjZ0hSQ1NBVFAxa2lUMVhuUGZ3VWR2c3NCbUFTdGo0MA?oc=5",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "SSPDF confirms helicopter crash while evacuating wounded in Warrap State",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXJBNVFQa3FRbmJGeVdIZGQwYVFwcHdlQk0yOTNRNzVManZmYXk5RHRxdmV6VmI2bGd0V3VvdjhUTlFWV0pBZDR1YjB2amI5b0RxVWdDMzdQMmRFRU5FRWF3V2VTY2o3RjZ6cGhFc1ZmUFg1RkhreG1VUzg2MnZQZU5IS1lxR0dGekdxR3BOT2JqcFRCRTZXekl30gGfAUFVX3lxTFA1ZDY0dkRWS0ZiRTZCREl5V295ajBQSGh2Zm1FWFozN0lwQ1hmU3B4REl4X2pQOTdtcmRXZjY3aUZObk9XejgxOUJFb09kTjBPTU1RU25Bc1FKZ25nTXFhS19JempBNFA5RnRMTmNlTEZRYkJjSkpySlhYcmt2VEFQTHgwZmxJSUxtbjVkS2lzUUY4V3plMDh4ZUZDMGQzUQ?oc=5",
+        "publisher": "Eye Radio"
+      },
+      {
+        "title": "AIC Bishop Mogga warns S. Sudan is raising a generation exposed to violence and inadequate guidance",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmJPYkhFSVZuYXZscW43TDZaQ052Yml4RS1RQ1BEbnNnOG83WE1yRTJ3M1Q4Rk9nV2JXUjRxXzdqZnRKUTY0TzZ3cVFOMkVNV3JKU1NyYWNJaE9ybDNvZk8xdnhETWFmSEFkcVg0bmJqTmFqc25QZFBlbkFnY283NVF5QzI1MTJ1ZlJKUlBCY3lzWFplSjhFSmwteUFEVmh2TFZSeUN2T3BNcHU1c0huamF5NHZoejRDLWZ1cdIBwgFBVV95cUxQa1NlNFhZdFJKM1l3enJtR2x4T1FoRXo2MnAwOWRSTkdUbTZkS09VbTBtZGhNRnZydm9KeFpncmxmSmxZVVVpTEJvSGpWVkJZWnZ3c1h1VGY0SjNsWnFFYWtJZ2VsVUxrOE5tSzdGNlMwU2xNX19kLUZJQm50WmJxT0dJM2dxUm5ETUJmS0Z3Q0hGNTlORDBvd0R0Tnc5T283cDhVOU5jSFdDemQtWE9mRWE5SlRZWG10MDVPLUVEX0dmUQ?oc=5",
+        "publisher": "Eye Radio"
+      },
+      {
+        "title": "NEC to publish provisional list of presidential candidates as election campaign begins",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGNtTjNfamtYc0RwWFlFeEszRGNkdjQwaW5leFVacC1wdDg1U3lldmhQTXJ4dmNfV1VBOFBydHJyZWFnazJLenFfMDU5ZVlHeUlqR3Z4cXZkaThxTUJ6UTg3VWI1WnAxZUdZdm8tQ2NyOF9rZlh5TzJsOG40ancwWGp4UDVtZWVRX21FTVdZTTA5YllVUERTWXBKUmZFWlhrMTMyZGJaSEtyTFdD0gGyAUFVX3lxTE04V2F3akZ5dkFobW1QdUxlTFZOQ2p5RkUtQldQLUZ1bGV5bzZVclU4cGVCZEdqUEw2TC1tMGIzeEtKWWpaOURjanIwUl9vVHk1QzlRbEV4d2hoRXNVMEhoVnVDdkR4bE43eC1yZFNrcG5Ed1RkeDNtRmwydXVuRi02OWY3bVA2RURpSGhkRWtiZ2hkMGdtOWRFVXV5NnI5N29XLUg5a3RzeGZqMm9JYzdYYnc?oc=5",
+        "publisher": "Eye Radio"
+      },
+      {
+        "title": "Sudan repels RSF cross-border attack from Ethiopia, military says",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUROZHVCSTQ4ZVR6blZDVWdidGE0VVdPMmR1M3JhMFR6QnFQdnVwM3FCYl93Y0E4OWFpMnZMRTUtYjlZUjB1S2RlcEhPUDNtTjlDcFBUdXVzZldJLUhmQnZaTHB0MTh4bXFwQkhEWlptX3lwZmNJZG1CbG1qbTRFV0t5b3FLODNrMWVHTkxqV0t6N2dDNkU2QndyTkUtZWNXYWs1ZEVQdEtNdEZzamVlTA?oc=5",
+        "publisher": "Cyprus Mail"
+      },
+      {
+        "title": "Juba Dal leader found dead in Ctg hotel room, one detained",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0FVd1d4cDZ3cmR4VDhsZFVkMURFSW95cno4QzVmRXpYRG9Fdmx6b2l5STZZTk9BQUdRbjZlMGxxUWxZeEVtSktBWVZmRUZaYVFWWlJVQUhTWWEwWXQxMEt0LW1iaExnVTlpbTQ3cHlvd21rSlBRZUg2YkFMYUJMT0dYNE9ubTdCSGJ0STJBcWFfRlFtODFLSHhrOWw5NlZjUWVrQmg2UQ?oc=5",
+        "publisher": "New Age BD"
+      },
+      {
+        "title": "Threat of famine looms over parts of South Sudan",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YVkRQWWk3VnBRVjZGZjEzSGFFaUZZWkRpaTA3OE5KTWpKa1Z2dWtBVnl3bWNtcFdXSmVGc1Y0MHp3YTRxRWVha0ttRVNpUjlMZmRNOEVaUnFnb2w1bHVrdjAtcDk0dEpUNkZsRDZuaTV5Mzd6RTBIb0RYWnVDTm8?oc=5",
+        "publisher": "PressReader"
+      },
+      {
+        "title": "Jonglei Governor calls for peaceful elections, unhindered humanitarian access in Christmas message",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUNrcXQ1b3FpNGR1c3U4bFo0Y0lYU1lvYmwtV25EcVc4Z0JSUEY4bE1NdVdpYXRiQXRNQ0VfM2xxVktNUEdDWjhCeHg5THZ2Uk9CRGVPM3ZkSnFpT21nNVpJTkVfTXNhNWphS0VxLWpSb0RkZG1iVnFrN1NldGJxUnZQd21NRUk2Y2txNUxhcGt3R1hub3VuNGNweWNKb29GeTZnYUtPU3E2R0ZDM0dNOWo5eVhZdV9nNHI40gHAAUFVX3lxTFBOVHZORU9sZkQzeFhRcjlfS0pYcTVGLTFZUVhxNjVaS0lUdEdpMGk2U1VNMTN0azYyaXMxN0lWZ3BySEpUWkV5b1VKSVRWNGpEUkQwWEplcjJyZjdSRFB0c1kwZE8yaTYtMm9HMU5WMDQ0YmdZRVRXU2hqYWlEa3VUSlNhU0h1M1NZZ0ItemxrQ01DQUN0aExkV1JiM3ZxZzhiU2RnS01STWllMGZXTmVkX1M1S25vY2JsWlE3N1RoQg?oc=5",
+        "publisher": "Eye Radio"
+      },
+      {
+        "title": "Eight Juba traffic police officers jailed and dismissed over festive-season misconduct",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORm1jUG1qc01McDJiYWRoMWh4SXVtZlpNcDE1NkZGMnF1QWFTYWV3YngyVWpqUnRwdmNELWZJS2JldmF4TmtJX3RTblRRRFhmaVFGMnVPSVFyMWNtaEFzdFJBVTVFNFlMVnRhUEJ0UUxfUzFxc2Jlc0xrQndPTjNOdEhIcDI5bDFRX3F2TUVtbENRWjVtN1k3RDR6ZUJSeS1tVi1uTkRDRDlvSEJp0gGyAUFVX3lxTE56NWN5TVhUdHJtM2pxYm1uSjVPdkpQS1ROSmtQeFB0M1JJSmVUSFNQZm5kUnFNV2l3RzZYTVZJLVJzTHlNRnRDUHN3QVY3MWNWNVEtc2VIeFExbWdYbVNFSkJvVlNFNGM2c20xQ0c4aWY5b1dCQ0VmcFo4dUdZQU5SZmZlVXZjU182eGtRdXJQcm9KTENvOWVFNnpCT01QbGNONUtyc20zdEN5MlJCNFhya3c?oc=5",
+        "publisher": "Eye Radio"
+      },
+      {
+        "title": "Nigerian troops repel attack on military base, kill 14 in airstrike",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zdm5Pa0pjWXlmM29FVkVkLURib0RUeFg4aGZwd3Z1UnVJcElWZmgyUWZtVTVqZE5CZnVZ?oc=5",
+        "publisher": "Howl.link"
+      },
+      {
+        "title": "Kiir calls for peace, forgiveness and unity in Christmas message",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWM2V2RLNXFzWG5nZ216WnJtcVR4OUdrb1J1QjR4U0FzUE1zem5XVnk2bVRjdFlyYzZTYzFYaUFDOC1EOHNDOHVRNVRyR1VKWjZEVFVFbS1xaURldlZFOVRBdEpodkt5VjRwR3RGLVhtaEJ2WVlzYXhzbzlKdUFtQlhTd0VLbkRNdDhqb1930gGTAUFVX3lxTE5fTDRnRmQ2cFUwY1BQZUxOT0lJYUdSNTRMVXVMVFVBb01xNDVmTVZPallEaGVPZkhDNVY4N0hsZUQtaktSU2NDbS1LWGtlanBTQ1N3YkpDWkdQYzF4SGdXT2k5bnBEampsQnlIMnUtU2NvUE9ILWk1dGhrT1BqRU1DUW1wNndTakhuNXQxWmpveXR2NA?oc=5",
+        "publisher": "Eye Radio"
+      },
+      {
+        "title": "4 BCL, Juba League leaders arrested from ex-AL MP’s flat in Dhaka",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yTm8xLURfSEpBUTZvMHFFZ3N6bVdCTVFJRUdIMU54bzl5dXoydFN5d3ZpQngxQ3BTMjlyZ3FvcUZHdnI4aDQxX1dMNHdoOVJqbnNYRmdfNnpKV2ZpR0E?oc=5",
+        "publisher": "Jagonews24"
+      },
+      {
+        "title": "Haiti Faces Mass Displacement as Gang Violence Fuels Security Crisis",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xSlpramlGcm5BQWhjWW1jUHdIMjhPZDM4OUxybkY5ZFJlZGxlR0FEMUFGVHNxMDdiQUVpdlZVUUQwRF9UN3htWWV4cVI1ZzVXSE5iQ29kQ1dpVXhUWVhqQW81OHpoZWVkbDRlMHJsRUpDZF9nZWZUaUhrNA?oc=5",
+        "publisher": "BeritaJejaring.co.id"
+      }
+    ],
+    "promptVersion": 6
+  },
   "nearestRoute": {
     "id": "bab-el-mandeb",
     "distanceKm": 1481
@@ -243,7 +328,7 @@
     "title": "South Sudanese Civil War",
     "extract": "The South Sudanese Civil War was a multi-sided civil war in South Sudan fought from 2013 to 2018 between government and opposition forces. The civil war caused rampant human rights abuses, including forced displacement, ethnic massacres, and killings of journalists by various parties. Since the war's end, South Sudan has been governed by a coalition formed by leaders of the former warring factions, Salva Kiir and Riek Machar. The country continues to recover from the war while experiencing ongoing and systemic ethnic violence.",
     "url": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War",
-    "retrievedAt": "2026-12-25T10:54:30.202Z"
+    "retrievedAt": "2026-12-26T16:55:52.966Z"
   },
   "indicators": [
     {
@@ -1037,6 +1122,42 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Juba, South Sudan",
+      "lat": 4.84597,
+      "lon": 31.6012,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_85e9cee18d6e6258",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://kenya-today.com/report-south-sudan-military-helicopter-explosion-kills-15-during-christmas-evacuation-48016/",
+          "publisher": "kenya-today.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Alabek, South Sudan",
+      "lat": 8.5139,
+      "lon": 28.9243,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_92570a73885228c4",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://kenya-today.com/report-south-sudan-military-helicopter-explosion-kills-15-during-christmas-evacuation-48016/",
+          "publisher": "kenya-today.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-24T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Warrap State, South Sudan",
@@ -1167,7 +1288,7 @@
       ]
     }
   ],
-  "sourceCount": 81,
+  "sourceCount": 82,
   "outlets": [
     {
       "name": "Eye Radio",
@@ -1204,6 +1325,10 @@
     {
       "name": "Africa.com",
       "count": 3
+    },
+    {
+      "name": "kenya-today.com",
+      "count": 2
     },
     {
       "name": "newindianexpress.com",

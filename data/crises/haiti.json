@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-26T10:25:10.312Z",
+  "generatedAt": "2026-12-26T16:55:52.966Z",
   "countries": [
     {
       "fips": "HA",
@@ -24,13 +24,13 @@
     20.54
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 2,
+    "last24h": 1,
+    "last7d": 3,
     "prev7d": 6,
-    "last30d": 18,
-    "change7dPct": -66.7,
+    "last30d": 19,
+    "change7dPct": -50,
     "reported7d": 0,
-    "outlets30d": 18,
+    "outlets30d": 19,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
@@ -153,15 +153,15 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_clash": 1,
+      "armed_clash": 2,
       "armed_assault": 1
     },
     "categories30d": {
-      "armed_clash": 11,
+      "armed_clash": 12,
       "armed_assault": 6,
       "siege_blockade": 1
     },
@@ -170,7 +170,7 @@
         "name": "Port-Au-Prince, Haiti",
         "lat": 18.5392,
         "lon": -72.335,
-        "count": 15
+        "count": 16
       },
       {
         "name": "Tabarre, Haiti",
@@ -193,8 +193,8 @@
     ]
   },
   "status": {
-    "en": "2 armed incidents reported in the past seven days, 67% fewer than the week before, most of them in Port-Au-Prince, Tabarre and Grandanse.",
-    "nb": "2 væpnede hendelser meldt de siste sju dagene, 67 prosent færre enn uken før, flest i Port-Au-Prince, Tabarre og Grandanse."
+    "en": "3 armed incidents reported in the past seven days, 50% fewer than the week before, most of them in Port-Au-Prince, Tabarre and Grandanse.",
+    "nb": "3 væpnede hendelser meldt de siste sju dagene, 50 prosent færre enn uken før, flest i Port-Au-Prince, Tabarre og Grandanse."
   },
   "summary": null,
   "nearestRoute": {
@@ -217,7 +217,7 @@
     "title": "Haitian conflict",
     "extract": "Since 2020, Haiti's capital Port-au-Prince has been the site of an ongoing armed conflict between rival gangs and the state. The government of Haiti and national security forces have struggled to maintain their control of Port-au-Prince amid this conflict, with gangs speculated to control up to 90% of the city by 2023. In response to the escalating fighting, an armed vigilante movement, known as bwa kale, also emerged, with the purpose of fighting the gangs. On 2 October 2023, United Nations Security Council Resolution 2699 was approved, authorizing a Kenya-led \"multinational security support mission\" to Haiti. Until 2024, the war was between two major groups and their allies: the Revolutionary Forces of the G9 Family and Allies and the G-Pèp. However, in February 2024, the two rival groups united in a coalition known as Viv Ansanm, formed to oppose the government and the UN mission.",
     "url": "https://en.wikipedia.org/wiki/Haitian_conflict",
-    "retrievedAt": "2026-12-25T10:54:30.202Z"
+    "retrievedAt": "2026-12-26T16:55:52.966Z"
   },
   "indicators": [
     {
@@ -1156,6 +1156,24 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Port-Au-Prince, Haiti",
+      "lat": 18.5392,
+      "lon": -72.335,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_9ba8951ec4367cbd",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.washingtonexaminer.com/news/world/4840354/el-salvador-haiti-deployment-transforms-fight-gangs/",
+          "publisher": "washingtonexaminer.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-24T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Port-Au-Prince, Haiti",
@@ -1192,7 +1210,7 @@
       ]
     }
   ],
-  "sourceCount": 81,
+  "sourceCount": 82,
   "outlets": [
     {
       "name": "Juno7",
@@ -1249,6 +1267,10 @@
     {
       "name": "Latin Times",
       "count": 2
+    },
+    {
+      "name": "washingtonexaminer.com",
+      "count": 1
     },
     {
       "name": "bignewsnetwork.com",

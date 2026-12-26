@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-26T10:25:10.312Z",
+  "generatedAt": "2026-12-26T16:55:52.966Z",
   "countries": [
     {
       "fips": "SU",
@@ -24,11 +24,11 @@
     15.64
   ],
   "stats": {
-    "last24h": 1,
-    "last7d": 31,
+    "last24h": 2,
+    "last7d": 32,
     "prev7d": 17,
-    "last30d": 81,
-    "change7dPct": 82.4,
+    "last30d": 82,
+    "change7dPct": 88.2,
     "reported7d": 2,
     "outlets30d": 37,
     "corroborated7d": 2,
@@ -153,32 +153,32 @@
       },
       {
         "date": "2026-12-26",
-        "count": 1
+        "count": 2
       }
     ],
     "categories7d": {
-      "armed_clash": 23,
+      "armed_clash": 24,
       "armed_assault": 7,
       "violent_unrest": 1
     },
     "categories30d": {
-      "armed_clash": 63,
+      "armed_clash": 64,
       "armed_assault": 14,
       "violent_unrest": 2,
       "aerial_strike": 2
     },
     "hotspots": [
       {
+        "name": "Darfur, Sudan",
+        "lat": 13.5,
+        "lon": 23.5,
+        "count": 9
+      },
+      {
         "name": "Kordofan, Sudan",
         "lat": 13.0833,
         "lon": 30.35,
         "count": 9
-      },
-      {
-        "name": "Darfur, Sudan",
-        "lat": 13.5,
-        "lon": 23.5,
-        "count": 8
       },
       {
         "name": "Khartoum, Sudan",
@@ -219,8 +219,8 @@
     ]
   },
   "status": {
-    "en": "31 armed incidents reported in the past seven days, 82% more than the week before, most of them in Kordofan, Darfur and Khartoum.",
-    "nb": "31 væpnede hendelser meldt de siste sju dagene, 82 prosent flere enn uken før, flest i Kordofan, Darfur og Khartoum."
+    "en": "32 armed incidents reported in the past seven days, 88% more than the week before, most of them in Darfur, Kordofan and Khartoum.",
+    "nb": "32 væpnede hendelser meldt de siste sju dagene, 88 prosent flere enn uken før, flest i Darfur, Kordofan og Khartoum."
   },
   "summary": {
     "en": "The Rapid Support Forces have crossed from Ethiopia into Sudan, prompting the Sudanese Armed Forces to repel attacks that include drone strikes on sites such as the Blue Nile youth centre and El Gedaref. The SAF describes the RSF incursions as Ethiopian aggression and a declaration of war, while both sides claim victories in border clashes. The United Nations reports that 380,000 people are now displaced by the escalation. Ethiopia’s prime minister has warned the RSF to stay away from the border. There were 4,680 battle-related deaths in 2024, according to UCDP.",
@@ -294,7 +294,7 @@
     "titleNb": "Krigen i Sudan (fra 2023)",
     "extractNb": "Konflikten i Sudan 2023 er en pågående væpnet konflikt mellom rivaliserende fraksjoner i Sudans regjering som brøt ut den 15. april 2023 over hele landet. Konflikten er hovedsakelig i hovedstaden Khartoum og i Darfurregionen.",
     "urlNb": "https://no.wikipedia.org/wiki/Krigen_i_Sudan_(fra_2023)",
-    "retrievedAt": "2026-12-25T10:54:30.202Z"
+    "retrievedAt": "2026-12-26T16:55:52.966Z"
   },
   "indicators": [
     {
@@ -534,7 +534,8 @@
   "headlines": [
     {
       "storyId": "story_dc260f6d60f3aad3",
-      "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "edition": "2026-12-26",
+      "headline": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
       "publisher": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
       "lastSeenAt": "2026-12-26T09:48:32.000Z",
@@ -544,7 +545,7 @@
       ],
       "articles": [
         {
-          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
           "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-26T07:55:15.000Z"
@@ -808,6 +809,14 @@
       "domain": "middle-east-online.com",
       "publishedAt": "2026-12-26T07:59:06.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-26T07:55:15.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
       "title": "UN Security Council to hold emergency meeting Monday on Sudan-Ethiopia tensions",
@@ -1176,14 +1185,6 @@
       "domain": "middleeasteye.net",
       "publishedAt": "2026-12-25T13:26:00.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Ethiopia Tells Sudan’s RSF Fighters to Stay Clear of Its Border",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlNBeTdfa0l4U0RTN0hOMlRwQjZwcFhybmJHWFJRWlViN0JpYnJNRGFMWTRaT1pYcnA4aXJQUjBfUmJnX1pKcExjbHBCQlNKZE9TQ2tPTUlqUWRkUUFUT3pwRFlCclFDblVYaDlfTE9UZHdBcVE5UExESUpwM1BUclRMdVluYzVtLWdVVU5WcmJlRkVmSzF0WDJZSTRZYlRMYkdR?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-25T13:07:02.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1282,23 +1283,16 @@
     {
       "author": "Al Jazeera English",
       "handle": "aljazeera.com",
+      "text": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5kvqcmtb325",
+      "postedAt": "2026-12-26T10:30:05.245Z"
+    },
+    {
+      "author": "Al Jazeera English",
+      "handle": "aljazeera.com",
       "text": "Sudan’s foreign minister calls for immediate international intervention to prevent further escalation.",
       "url": "https://bsky.app/profile/aljazeera.com/post/3n5kozpxn6o2m",
       "postedAt": "2026-12-26T08:30:05.013Z"
-    },
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory reut.rs/4ahvACV",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5knn27slr2f",
-      "postedAt": "2026-12-26T08:05:05.000Z"
-    },
-    {
-      "author": "The Washington Post",
-      "handle": "washingtonpost.com",
-      "text": "In Pope Leo XIV’s Christmas address, he pointed out civilian deaths in Ukraine, insufficient aid in Gaza and war and hunger in Sudan, as well as homelessness, loneliness and “the coldness of so many human relationships, in which selfishness and aggression prevail.”  https://wapo.st/4jY1Ocd",
-      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5jxkmx4nf2r",
-      "postedAt": "2026-12-26T01:30:02.624Z"
     }
   ],
   "incidents": [
@@ -1317,6 +1311,24 @@
         {
           "url": "https://kenya-today.com/report-sudans-army-and-rsf-both-claim-victory-after-friday-clashes-near-ethiopian-border-47860/",
           "publisher": "kenya-today.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Darfur, Sudan",
+      "lat": 13.5,
+      "lon": 23.5,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_81e21394a26e8df4",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
+          "publisher": "freemalaysiatoday.com"
         }
       ]
     },
@@ -1917,7 +1929,7 @@
       ]
     }
   ],
-  "sourceCount": 133,
+  "sourceCount": 132,
   "outlets": [
     {
       "name": "riotimesonline.com",
@@ -1929,7 +1941,7 @@
     },
     {
       "name": "Al Jazeera",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Anadolu Ajansı",
@@ -1957,6 +1969,10 @@
     },
     {
       "name": "kenya-today.com",
+      "count": 3
+    },
+    {
+      "name": "freemalaysiatoday.com",
       "count": 3
     },
     {
@@ -1992,10 +2008,6 @@
       "count": 3
     },
     {
-      "name": "The Defense Post",
-      "count": 3
-    },
-    {
       "name": "pakistantoday.com.pk",
       "count": 2
     },
@@ -2016,10 +2028,6 @@
       "count": 2
     },
     {
-      "name": "freemalaysiatoday.com",
-      "count": 2
-    },
-    {
       "name": "Arise News",
       "count": 2
     },
@@ -2029,6 +2037,10 @@
     },
     {
       "name": "Latest news from Azerbaijan",
+      "count": 2
+    },
+    {
+      "name": "The Defense Post",
       "count": 2
     },
     {

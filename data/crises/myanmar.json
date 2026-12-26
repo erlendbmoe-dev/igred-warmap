@@ -6,7 +6,7 @@
   "region": "Asia",
   "regionNb": "Asia",
   "auto": false,
-  "generatedAt": "2026-12-26T10:25:10.312Z",
+  "generatedAt": "2026-12-26T16:55:52.966Z",
   "countries": [
     {
       "fips": "BM",
@@ -18,17 +18,17 @@
     21.42
   ],
   "bbox": [
-    93.08,
+    92.9,
     15.77,
-    99.08,
+    97.75,
     24.18
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 11,
+    "last24h": 3,
+    "last7d": 14,
     "prev7d": 5,
-    "last30d": 25,
-    "change7dPct": 120,
+    "last30d": 28,
+    "change7dPct": 180,
     "reported7d": 0,
     "outlets30d": 9,
     "corroborated7d": 0,
@@ -153,18 +153,18 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0
+        "count": 3
       }
     ],
     "categories7d": {
-      "armed_clash": 7,
-      "armed_assault": 1,
-      "aerial_strike": 3
+      "aerial_strike": 4,
+      "armed_clash": 9,
+      "armed_assault": 1
     },
     "categories30d": {
-      "armed_clash": 15,
-      "armed_assault": 5,
-      "aerial_strike": 5
+      "aerial_strike": 6,
+      "armed_clash": 17,
+      "armed_assault": 5
     },
     "hotspots": [
       {
@@ -172,6 +172,12 @@
         "lat": 22,
         "lon": 96.0833,
         "count": 6
+      },
+      {
+        "name": "Rakhine State, Myanmar",
+        "lat": 19,
+        "lon": 94.25,
+        "count": 2
       },
       {
         "name": "Naypyidaw, Myanmar",
@@ -204,24 +210,101 @@
         "count": 2
       },
       {
-        "name": "Chin State, Myanmar",
-        "lat": 22,
-        "lon": 93.5,
-        "count": 1
-      },
-      {
-        "name": "Kachin, Myanmar",
-        "lat": 26,
-        "lon": 97.5,
+        "name": "Maungdaw, Myanmar",
+        "lat": 20.8167,
+        "lon": 92.3667,
         "count": 1
       }
     ]
   },
   "status": {
-    "en": "11 armed incidents reported in the past seven days, 120% more than the week before, most of them in Mandalay, Naypyidaw and Ngazun.",
-    "nb": "11 væpnede hendelser meldt de siste sju dagene, 120 prosent flere enn uken før, flest i Mandalay, Naypyidaw og Ngazun."
+    "en": "14 armed incidents reported in the past seven days, 180% more than the week before, most of them in Mandalay, Rakhine State and Naypyidaw.",
+    "nb": "14 væpnede hendelser meldt de siste sju dagene, 180 prosent flere enn uken før, flest i Mandalay, Rakhine State og Naypyidaw."
   },
-  "summary": null,
+  "summary": {
+    "en": "The junta announced a two-day pause of offensives over Christmas, while air strikes continue against rebel groups. Min Aung Hlaing travelled to China for a regional summit in Guilin ahead of a planned peace conference, linking Myanmar’s military leadership directly with Chinese diplomatic engagement. A Chinese AI platform is being extended to support the junta, indicating deeper technological cooperation. The conflict reached a grim milestone in 2026 as battle-related deaths rose to 2,332 in 2024, according to UCDP.",
+    "nb": "Juntaen kunngjorde en to-dagers pause i offensiver over julen, mens luftangrepene fortsetter mot opprørsgruppene. Min Aung Hlaing reiste til Kina for et regionalt toppmøte i Guilin i forkant av en planlagt fredskonferanse, og knyttet Myanmars militære ledelse direkte til kinesisk diplomatisk engasjement. En kinesisk AI-plattform blir utvidet for å støtte juntaen, noe som indikerer dypere teknologisk samarbeid. Konflikten nådde et dystert milepæl i 2026 da kamprelaterte dødsfall steg til 2 332 i 2024, ifølge UCDP.",
+    "model": "groq/openai/gpt-oss-120b",
+    "writtenAt": "2026-12-26T16:55:52.966Z",
+    "sources": [
+      {
+        "title": "Myanmar’s Civil War Passed a Grim Milestone in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUTQ5TFFaRVdFN2hvYVpZMTM4VFN1RXRCY0VRSGJ5YkNhM2tjSnFyOFowVnk5emxSWUhDbVdLR01MTHdxMDc4WDlodHh5R0VpTk5RbzNLVEVBRWc4SExKbklURmRoZVQyRElscUV6eHNueC1BSWpIU1MyclNjdktDZkZweWpFMkFmRmxIdmxuQUM4UUVBRWE4OVBRbzk5Q1NDZXFLa1phUm41YXA3TmkwdzZhWDZsRzZidUVTM2xyOXNadEU?oc=5",
+        "publisher": "Bloomberg.com"
+      },
+      {
+        "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbDRHdlBqVDZRY1B2eEd2STlQSzJsWUtPdE5GMW5IcE1pSm4xVGQwYUhZNUVsSm9jOFJHdWRLYm5zU29MeTE5d0o3LTkxWFc0ZDg1ZG1XcDM0ZDRMeGRFeHVqTlRzTkRTeFMzSWdVVXljUHEtMllNSDVHZ3RNaTFZMjZMX2UwekNCUmNsQkd3SzlUdk5fTkFxbjZXZmFiRXFXTHlLODdDSDU3V1h00gGyAUFVX3lxTE5nZGhWbmNyc2VFdkJOR2NQZDdBdDNrdzR2bkFaWmtVeFh0MWQwRUFwV3lCd255YW0wVy1qaEN6S3kxX1RYOVNsS3Z3LUtadFpKcG1UY0ZLVm51S1FLSjhJQjYxclZKUHVsZjRUYVZENmswUDZueWtGZVVXUmp2TVRYMVc3U3MtT2ZnUF9acVdDb0cxZ2RCamZ3aThaU0hmaUxMbzlVc1FNaVdkdW94emxuYmc?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Watch List 5/2027: Myanmar Regime Impunity and Resistance Debility",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNakhXT2lER1RNb3BCUG5DbTdIUUFEazFVY3QtZlZaeklLbWN2TXRtckYxc3ZFQ2tna3ZZVDVnMG1KYlZzV1BPRmZlQXFURmRUTzRoNW12cnkyV0JKZ3pwbjhoV21VT3M0ZVp3YVJ1YURNUU9tenhlWk0xd2NBMFVQcG53VWJyZU5YWGhHbF8wMUY5eHMxSEI0T3VwVkc1allMaW84?oc=5",
+        "publisher": "Security Risks Asia"
+      },
+      {
+        "title": "ASEAN’s Resolve Tested by its Myanmar Policy; Can Organization Maintain a United Front?",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVhyZE50UnBuTlgxd3pvX0hNMjJUeVVpbzM5ejdETnpvcHh5X1BXenRKMDlURlVncGpkZFcyLTZzRDJudF9WZzRFQ0JBMmVRMkFBMVFzOFhWUUx4Rk9RcFg2bHVSYTZvQWVIY0txd0pNNFUwRTR5TUhLQmk2VV93R1Bmbw?oc=5",
+        "publisher": "The Japan News"
+      },
+      {
+        "title": "Myanmar’s Military-Backed Leader Heads To China As Government Prepares Peace Conference",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRV9HcjFfSkxld0E0VnJZTzI0aFZTVWZ6ODRsaFlYR0g4eHo3QnVxX2xtMnZITHVKaFV0eXQxRTNEa0ZJYXROYV9HMmctM1dIeXFrNlNEUEJRcXdhZkh5SVl1T2hUbF9paWtGeWowNWdXYWhhU0MzSE82UGhiV3RMQlVycFpHS21wLUI1YjBIbW80TW8zc3B3aEhzTG1hSngwUzFuN1dWZ1JJMV9B?oc=5",
+        "publisher": "Arise News"
+      },
+      {
+        "title": "Myanmar’s military-backed leader to visit China ahead of peace conference",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEgtV0ROZ0JoR2NXcGlaNzl6Vi1LaHdhSVRZRkRQeFBsYlRHaVlrU3BBRmZDVDFKT0tPUG5wZjhINkRDeG1LZy1NQURucTFLZ1VlNzhSZ285ZWZ3bWdTNDBwd1puRnpsXzlpNndBNEliQWRXNEF2SU1rNlRpUUpQWTE5MkV4QW5WN1NfbTl1SmJDd1BQVkln?oc=5",
+        "publisher": "Antigua News"
+      },
+      {
+        "title": "Myanmar leader Min Aung Hlaing to visit China from tomorrow for regional summit in Guilin",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUENISy1JY20yaHI5Z1k4MkVWdXlRb2lTelJVUVFXNjdwNzFPTW1KWnZCakhCRk9YRGx2cEhsak1jTmtPczJCNTVMNE5ET2RrOWVsQVJ4aDRfcnlXNTk5bVhwRFR0bVgzb3c1dWJ5NlhJY3g0MTZ1Z2xLTW5TR2VGR05MWFFEWjNRM3FVNVRqdmt2ejB0alBkN2V1c1ViUUhvMnZGRnNZR1RmSzktUVUwSEdR?oc=5",
+        "publisher": "联合早报"
+      },
+      {
+        "title": "Myanmar president to visit China for regional summit ahead of peace conference",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZcTNoOVUzekcwOF96ZWUtMzlMaGFGWS03R1gyRk9ORkFzWFdpU2ZIVWJadmJfTU9YV3JvSDE3VHFwT2tyc0ZxSGRmUW1iUE9NVVJFVWI1UDJ4b0VpSnNDcE51ZGw?oc=5",
+        "publisher": "New Age BD"
+      },
+      {
+        "title": "Myanmar Leader Min Aung Hlaing to Visit China for Mekong Summit",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNXzVzMGw5UU5jSTFnV0dWcEM3RURDU0FoM0xxR3RsTDhYOWdMZ2k5M2dDeGtjbTR0OWJzcGVDU29XNDRiV3Q1cGhLRnZib1A2ckM5TXBrajl1R0kxSF8xTkN4SzllUGZ2YlFJX3pWN3BydldlZWRQMTFmU0tReWxFQVR1aUtCSXByNmxMWlRvU00tRk1VNUpnSUU4MUZ4cDVoclJIdFl6b0p1YkVtQlA0ZlRoZGhSMFRDWEo5My1kc1o2dUE?oc=5",
+        "publisher": "ClashReport"
+      },
+      {
+        "title": "Myanmar military’s two-day Christmas pause reaches scheduled end",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNclRRS1VQRDlFSnNuNWdmT2R1a0dYTk9nLVZ2azZ5UC1oRWRsbkRkX0tHM2t1enZtT05WN2JLZ2wzTDM4RTJiVl9fenprTjBnUnUtTk1iQ2lqbi1yRVZmdFgtNEpqV2NNRWUzYUFnM3BpbXF6czEyWEZIWGZMamljQnZKNElVUXZ5OXVHbWhjZ3RtY2s?oc=5",
+        "publisher": "Goa Chronicle"
+      },
+      {
+        "title": "Mahamid: Rein In Niger Junta",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFQi1TNVhGaWpoTEdUWWtyc25QdHZONnNDMzRNMmt3NVlXYndwenROZjdMcTdxTDBrZ195VVNDcmVlZ2p4OG8wUXBvamdINnBwUGxqTFJWb1VVRXBIRnhN?oc=5",
+        "publisher": "LEADERSHIP Newspapers"
+      },
+      {
+        "title": "Myanmar leader to visit China ahead of peace conference",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX0d2bVFjdmtLRTk4bDNLVmhtMTdvSm5UclZVdjR0aDZyeUJXWmk5TWpWdTA4aFdhQjNlcDFodWdYZ3dvaml2Q2Q3Mi1SQk85SzJfakZNYm9xNmd1cGM2QnJVN0paWjBIcC1Eb0FIeDQxWl8wejZ6ZU1YdndOelNseGJCZVlHSUdXRmFGMEluQTJ4UzQ1a0tENnR2dVlQZw?oc=5",
+        "publisher": "Bangkok Post"
+      },
+      {
+        "title": "Myanmar's President Min Aung Hlaing to visit China for regional summit ahead of peace conference",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0dxNXVocUg1aklvbVliMzJJb1l4THROMFJ1TVFNTmtiT1I3RWtWR1Z0cG5ELXZsYm9kci1iOHlTVWRQWUpucDVoSmpaZkwxb3VIaTBpQVZDdmZ6ZnpIS2FHdWFwclk1cEdFNlJYd3NfSE50b0JTTmIwVjYzcU9ZWXFVLXNoMG1FV2NoMnZiY0tVeHZ5WWFYc1dud25lUjVHSW8wMTBSVkg4dW1TWUxrTDFQckZhN2hkWU9EUDJB?oc=5",
+        "publisher": "Goa Chronicle"
+      },
+      {
+        "title": "China, Myanmar, Thailand police arrest 478 telecom fraud suspects",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtejJHMTNLc3duN1hWSXZLdUowLWRPc2VlSFFGd29FcEUySEM4YVhwWWhHT0tqNlJ5U0h3ZHZROE5CVlRfU3ZuQ0s4N3Q2dnB0SnNjb3VnNDg?oc=5",
+        "publisher": "chinadailyhk"
+      },
+      {
+        "title": "Another Chinese Platform for Myanmar’s Dictator, Joining Beijing’s AI Initiative, and More",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjRSMm12VEdSaDFHWURlUEZ5OXBNaWphVVQ5NDJGUGRiU3RaN2E5OFdyVm9NRW1WSGl1cmtjdk5DRXlkNzRKUU9lWVdJaC1nNDNwV0tBMVlIMGdDZlFCMGY0SjFZMHB6M1NpeTlmNVFqam5TZkpjSnUyV0tWdXQzWU9ZRDRZSmVuZmlGWU1uYWZ5MXRkLVpYZjRZRzNPMTd4MTBlWFA4Yk0xaEZ6SHFoUGxWWmdmS1lPS3JTbVNRMFM1elRXUmpXM3NtSWNxWmRXOHp3?oc=5",
+        "publisher": "The Irrawaddy"
+      }
+    ],
+    "promptVersion": 6
+  },
   "nearestRoute": null,
   "ucdpFatalities": {
     "battle": {
@@ -237,12 +320,12 @@
   },
   "background": {
     "title": "Myanmar civil war (2021–present)",
-    "extract": "The Myanmar civil war began following the military coup on 1 February 2021. The seizure of power triggered mass anti-coup demonstrations and a violent crackdown by the Tatmadaw, which significantly escalated the country's longstanding insurgencies.",
+    "extract": "The Myanmar civil war began following the military coup on 1 February 2021. The forceful seizure of power by the military against the elected civilian government triggered mass anti-coup demonstrations and a violent crackdown by the Tatmadaw, which significantly escalated the country's longstanding insurgencies.",
     "url": "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present)",
     "titleNb": "Borgerkrigen i Myanmar fra 2021",
     "extractNb": "Borgerkrigen i Myanmar 2021 er en pågående borgerkrig som startet i 2021 i Myanmar. Krigen eskalerte betraktelig etter Militærkuppet i Myanmar 2021 og det påfølgende voldelige nedslaget mot antikupp-demonstranter. Den nasjonale enhetsregjeringen National Unity Government i eksil, samt og store etniske væpnede organisasjoner, avviste grunnloven fra 2008 og gikk i stedet heller inn for en demokratisk føderal stat. Regjeringen og andre motstandere av diktaturet er i krig med State Administration Council (SAC). Under jordskjelvet i Myanmar 2025 gjennomførte diktaturet samtidig mange flyangrep på befolkningen i katastrofeområdene og gjorde systematisk om katastrofehjelp til politisk verktøy, På den annen side forberedte, ifølge Shan Herald Agency for News, de etniske væpnede gruppene seg på å angripe og gjenerobre disse områdene.",
     "urlNb": "https://no.wikipedia.org/wiki/Borgerkrigen_i_Myanmar_fra_2021",
-    "retrievedAt": "2026-12-25T10:54:30.202Z"
+    "retrievedAt": "2026-12-26T16:55:52.966Z"
   },
   "indicators": [
     {
@@ -1087,6 +1170,60 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Maungdaw, Myanmar",
+      "lat": 20.8167,
+      "lon": 92.3667,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_bf9de14af705866b",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+          "publisher": "bnionline.net"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Rakhine State, Myanmar",
+      "lat": 19,
+      "lon": 94.25,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_842b5acf20c9adbe",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+          "publisher": "bnionline.net"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Sittwe, Myanmar",
+      "lat": 20.15,
+      "lon": 92.9,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_1db8696383462ec2",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+          "publisher": "bnionline.net"
+        }
+      ]
+    },
+    {
       "at": "2026-12-24T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Naypyidaw, Myanmar",
@@ -1285,11 +1422,11 @@
       ]
     }
   ],
-  "sourceCount": 73,
+  "sourceCount": 74,
   "outlets": [
     {
       "name": "bnionline.net",
-      "count": 11
+      "count": 14
     },
     {
       "name": "The Irrawaddy",

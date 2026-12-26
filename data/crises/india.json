@@ -6,7 +6,7 @@
   "region": "Asia",
   "regionNb": "Asia",
   "auto": false,
-  "generatedAt": "2026-12-26T10:25:10.312Z",
+  "generatedAt": "2026-12-26T16:55:52.966Z",
   "countries": [
     {
       "fips": "IN",
@@ -15,7 +15,7 @@
   ],
   "center": [
     77.5,
-    23.68
+    23.62
   ],
   "bbox": [
     72.83,
@@ -24,13 +24,13 @@
     31.63
   ],
   "stats": {
-    "last24h": 26,
-    "last7d": 212,
+    "last24h": 41,
+    "last7d": 227,
     "prev7d": 238,
-    "last30d": 750,
-    "change7dPct": -10.9,
-    "reported7d": 33,
-    "outlets30d": 139,
+    "last30d": 765,
+    "change7dPct": -4.6,
+    "reported7d": 36,
+    "outlets30d": 141,
     "corroborated7d": 19,
     "score": 76,
     "level": 5,
@@ -153,23 +153,23 @@
       },
       {
         "date": "2026-12-26",
-        "count": 25
+        "count": 40
       }
     ],
     "categories7d": {
-      "armed_clash": 142,
+      "armed_clash": 150,
       "siege_blockade": 10,
-      "armed_assault": 55,
+      "armed_assault": 61,
+      "violent_unrest": 2,
       "violent_repression": 3,
-      "violent_unrest": 1,
       "aerial_strike": 1
     },
     "categories30d": {
-      "armed_clash": 493,
+      "armed_clash": 501,
       "siege_blockade": 27,
-      "armed_assault": 197,
+      "armed_assault": 203,
+      "violent_unrest": 17,
       "violent_repression": 14,
-      "violent_unrest": 16,
       "aerial_strike": 3
     },
     "hotspots": [
@@ -177,7 +177,7 @@
         "name": "Delhi, India",
         "lat": 28.6667,
         "lon": 77.2167,
-        "count": 37
+        "count": 36
       },
       {
         "name": "Mumbai, India",
@@ -189,19 +189,19 @@
         "name": "Bengaluru, India",
         "lat": 12.9833,
         "lon": 77.5833,
-        "count": 22
+        "count": 24
+      },
+      {
+        "name": "New Delhi, India",
+        "lat": 28.6,
+        "lon": 77.2,
+        "count": 20
       },
       {
         "name": "Tamil Nadu, India",
         "lat": 11,
         "lon": 78,
         "count": 20
-      },
-      {
-        "name": "New Delhi, India",
-        "lat": 28.6,
-        "lon": 77.2,
-        "count": 19
       },
       {
         "name": "Uttar Pradesh, India",
@@ -224,23 +224,38 @@
     ]
   },
   "status": {
-    "en": "212 armed incidents reported in the past seven days, most of them in Delhi, Mumbai and Bengaluru.",
-    "nb": "212 væpnede hendelser meldt de siste sju dagene, flest i Delhi, Mumbai og Bengaluru."
+    "en": "227 armed incidents reported in the past seven days, most of them in Delhi, Mumbai and Bengaluru.",
+    "nb": "227 væpnede hendelser meldt de siste sju dagene, flest i Delhi, Mumbai og Bengaluru."
   },
   "summary": {
-    "en": "Heavy snowfall in Indian-administered Kashmir triggered an avalanche and a falling boulder that killed seven people and left a seven-year-old girl missing, prompting flight cancellations from Srinagar and suspension of the Vaishno Devi pilgrimage. Police and the chief minister expressed grief and increased tourist security on the Jammu-Srinagar highway. In Manipur, a Kuki man was killed in an ambush and a Kuki-Zo civilian was killed on the India-Myanmar border, leading police to issue warnings after KCP factions surrendered militants and firearms. The conflict still produced 437 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Kraftig snøfall i den indisk-administrerte Kashmir utløste et snøskred og en stein som falt og drepte syv personer og etterlot en sju år gammel jente savnet, noe som førte til kansellering av fly fra Srinagar og suspensjon av Vaishno Devi-pilegrimsreisen. Politiet og statsministeren uttrykte sorg og økt sikkerhet for turister på Jammu-Srinagar-motorveien. I Manipur ble en Kuki-mann drept i et bakholdsangrep og en Kuki-Zo-sivilist drept på grensen mot Myanmar, noe som fikk politiet til å gi advarsler etter at KCP-fraksjoner overga seg med militante og skytevåpen. Konflikten førte fortsatt til 437 dødsfall i kamper i 2024, ifølge UCDP.",
+    "en": "An avalanche and a falling boulder in Indian-administered Kashmir killed seven people and left a seven-year-old girl missing, prompting flight cancellations from Srinagar and a suspension of the Vaishno Devi pilgrimage. Police and the chief minister expressed grief and announced increased security on the Jammu-Srinagar highway. The conflict still produced 437 battle-related deaths in 2024, according to UCDP. This natural disaster adds a lethal hazard to the region’s ongoing security challenges.",
+    "nb": "En snøskred og en steinras i den indisk-administrerte Kashmir drepte syv personer og etterlot en syv år gammel jente savnet, noe som førte til kansellering av fly fra Srinagar og en suspensjon av Vaishno Devi-pilegrimsreisen. Politiet og statsministeren uttrykte sorg og kunngjorde økt sikkerhet på Jammu-Srinagar-motorveien. Konflikten førte fortsatt til 437 dødsfall i kamp i 2024, ifølge UCDP. Denne naturkatastrofen legger til en dødelig fare til regionens pågående sikkerhetsutfordringer.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-26T10:25:10.312Z",
+    "writtenAt": "2026-12-26T16:55:52.966Z",
     "sources": [
-      {
-        "title": "Ex-PM Hasina plans to enter Bangladesh",
-        "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-        "publisher": "France 24"
-      },
       {
         "title": "Ex PM Hasina to return to Bangladesh on Monday",
         "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+        "publisher": "France 24"
+      },
+      {
+        "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News"
+      },
+      {
+        "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+        "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+        "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
         "publisher": "France 24"
       },
       {
@@ -252,61 +267,6 @@
         "title": "At least three killed, seven-year-old girl missing after avalanche hits village in Jammu Kashmir’s Bandipora",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM0liai1GaWhfVmNNX0I5czNfUGtwS2JqWUh6cURQTmwzTkplZDJpSllmNW5QNExUMkNTLWItbkl6TEdTTGZpeDNHOXprYWtCMU92d2VsVnA1ZUpTZHpWV1hfYzVkUmRCMV9laThKazdINXE0eC1INV9RcVhWd1VybUdwV3B0VWlQMVdrUnpMWUF4NUZTWF9XUEtFa29nVGthRHJMZmJBbWZWcV9lQWhtaThEbVo1cDlmWXRCcFNwLVBPMjJFa3RRSGQxZ0NSWkFhVHVTeUFBems4ZGRNZEsxX0o5djdweUtncXd5ZkhsTUl2TEtPY3VFNnpnR19meWN4VEE?oc=5",
         "publisher": "The Hindu"
-      },
-      {
-        "title": "Heavy snowfall kills 7 in separate incidents in Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnJzWi1WTEJQSHJXZWZlQzFlRUNjbGVVYzlrS1VtdXlKOXJMQ3FBZS04djRCb2RYQzk3QlBCNW91QnFmRHJNcGxkYjM0Vi1tbDhQeFdfSjQwR3Q1T1NrOE9xbWx1YTYyRmpjdmpZWVc3dVpFSUpaVXMwRjdTY0FhTXpfbnpfbmdadUM0NGtPMjhGVXYzZzlKMzFXZHlxbjA?oc=5",
-        "publisher": "The Report"
-      },
-      {
-        "title": "Heavy snowfall and avalanche kill 7 in Indian-administered Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUTQ3NkZlSXk0YXJPMTZIeWJxdUJCN3BtV1hYLUhiNnBvdFF6Q0c5NHRUVk1KamE2WUJuTmNaVVBCdW8teDBfWGJXNnEyNWIzZnRNQS13OXN5amdUcUZuVVFnWjVCeVYxWTZodVRUaXFpMzlCdFVwcUNYVGZfTmppSDg1SVBZQ0VEQjNRX25GS1o?oc=5",
-        "publisher": "Latest news from Azerbaijan"
-      },
-      {
-        "title": "Seven killed in Bandipora avalanche, Banihal boulder strike; CM, LG express grief",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUZ4cm9MVTJyS0MxV2NwNU95dy1FMVkwUk9Fa2xkbFhKVjU0QjlZOXFGYWltWjU1Q0UtMjZTb0hGNUZtNXRUN09ycVpzNHRvdGlqakZHb0Z6aXlZcW9RMHdUVXFBWDVpWHpfelhZWkxHZGExRW96a0xhUW5odkZQQ0xrWExacF9KaUs2c1FEOXpVR3NYNS1CamxKT0RkaC1aNW1FQnZB?oc=5",
-        "publisher": "Kashmir Independent Media Service"
-      },
-      {
-        "title": "Heavy snowfall, avalanche kill 7 in Indian Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOS1zbDFuQkJrdk9UVDZzdFliRFZzOFBxLVk1T1cwQ29LSmRhWmJybWRWRG82MDJLYmVXVWEwOUotNVhNUDBFR2VDSkFOTFl5RXo0Z21iTXhqTURLY1E3MXZjMDYzZW1RUGN3OUhWTUtyOEVMU0FmS2pjR25FaTJQVWFyQWsxeGpFeE01SjE4cy1vWGxfdGZObTBoWXRPdw?oc=5",
-        "publisher": "New Age BD"
-      },
-      {
-        "title": "Avalanche kills 7 in India's Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckhqRmlIVnJXNm9jMmFEdlNMY3FVUjV6RDNZclhjb0lKeEJlMG4tekU0Wnc1MWpjZWE3OUVJVndXNFZhWm92Nm42bzJ3WFlKTzBjU1d6VkZ6ZUhlRjljR0VVZXFncWZWdUhLYWlpeU9XbF9CUWFGN21wUTBnaVA5akNFQ3liU1Bo?oc=5",
-        "publisher": "Breakingthenews.net"
-      },
-      {
-        "title": "Kashmir snowfall: All Srinagar flights cancelled for second day, Vaishno Devi Yatra suspended",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLWpiUHh2M2o0dklxOGdmUkNldFF5NDlSNEdYVVFDSFVLZkdld0p0RXZxOXpwdzZ5RGpmNjQ3N0ttWk5xOW02Y29FOUJXOTNJcWw4Yk5WcjZYQlU2NUZkTlV4VU95VGowTV9FUFVyLS1PUld3MGlLM3BERzE0dWI5U2NJVl9aeUtxMmtZRC1sNW1BNWVSVGZmZER3RnY2TlRTRjFxRmYtSmJrSjhKTXY4enlMTG1VZUNRMF9XLUpudE9kd0h3Sy04M2pHSWRJVGtGS2NTN3R4OC0xQdIB3wFBVV95cUxOX1V4b1p3dVk1aDBKZTFPbE8xcUE0TnM0WlR0WENzSUROc0NIaXh6OUUxM2tuczZSZXFDcGNGTDVrTFhfWERBaFh5blJQZVVUcFVkUnBVb1FrR3FjbGx6QWpwci0yb3l3ZHFQMUFZd1drbXJmSUFCSFlybXMzcGF3bmJMYm04NE9LSFFTMnB5bTZjYkVWdTcwME1jcUZyMUNnTC1qTktPcldRUnR4Unh3N2ExOUgzazhaOFZCSXdTdGVLYUdqQ1pWM1c3a2tFMTBrNEx0Q1NhSDRkaXNQcWpZ?oc=5",
-        "publisher": "The Statesman"
-      },
-      {
-        "title": "Kashmir Avalanche Tragedy: Seven Dead, 7-Year-Old Girl Missing",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHFteWlqa3ZjdGo4dUt1b1hEZ282YWhsRGNzTDZTTXFyUmh1ODJrcEZzaGdTQnFVTUxUbXdzRUdiRXh5UV9MOFZtZWdqYUtSaFFZa1RTNDlVRklkR1V1T2NEaXg5T3IzazdDRTRqTVlPMGRxUHRKWkh3YWI5MWRDNUJFanhGQVVhUGRaQTd1Smp4eWho?oc=5",
-        "publisher": "NorthEast India24"
-      },
-      {
-        "title": "Deadly avalanche, severe snowfall disrupt life in India-administered Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5d1Qxa09xcEJfNUhMRGl2UHBpbnBBTHpHZnlJOEJmLTQ2dFdJU0NHR0ZZOUVra09xbUVpeXZJSjVQWXdaaE1SMnBKWTFqSTQxN0NVRjFJS0w?oc=5",
-        "publisher": "TRT World"
-      },
-      {
-        "title": "Heavy snow and avalanche kill seven in Indian Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejRqT2gtTXdoMmJCdGw0TWFIVkJjZ0tMdWowMktqV1hqeklxRDFjbmFfalQtNzFSMm1UNE1veUViZGF6dEN3ZUlRY01XV2Z1d19TLXpWd0F2a1VpM0xoaVFkSExKVS1HUkNsWG9WSnhBM3Rpa3lTSXhKWXBybklvdWpYdG5Xa0VHTHVZeWJxdnMtVDExQV9ldHlzeE1OQTjSAaMBQVVfeXFMUHRXSnNVQVc1dDVjY09CODRsV2xQZUpmY1pyVzg1RjRnSGs5WE1yVFFmb21VOWNGZVE5UVRZbkRabDhEMldrWFhwcEFLWXh1ZEVXTHVYMklMbTFTOVJWU21kM3kzcFNIWUZLaHE0a0FmdEF4bndUSHBXQWRjd3BQeF9sdjdoOXlwcnI2TEEwTm1RVWJ4VEZtRFhBVS1EZXF4bUJibw?oc=5",
-        "publisher": "Kuwait Times"
-      },
-      {
-        "title": "23 Juveniles Escape From Observation Home After Breaking Bathroom Wall In Chhattisgarh",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYVhQVV9XeHJQWTV3UzdZTXNxeDBLTnoyR0c0VnhITWptU3BkSnctVTdwMHNHYXcwU0NnQjdXMGJSbWVNUkI5Wm9md3RUeVRpV1lZYkpydm1WTWJiQ1ByU3RKVGt3RUQ1N3pkSVVudmJSX2dqU1FseHNEUFM2X2htZlltN0lkYnhNdU5yekk2RTJLSk55dU8tMEs3NEdnaDlSZ0o2bWI1eG90QUQ3aWd0Y3huY2xHLVJ4ekc4RXdQamNoNXI1VUtaNmZNSEVnalEtcTgw0gHYAUFVX3lxTE1LTk0ya1hlb0U5RmF2VWZJcElNN1E2Y0lJaTNxQTVXbzh2ZXBwSGRMZS1vdXJtWGlHOWtfZTQ1UUYyOXNmT296OXdzM0FiUGtnRGNJaFhiRTk1Mm5IN1hyQm92ckRocUNfbTRJX1Y4U2hqcGZxbTBxTkZPY1h5Ml9iZFdPYlpkVlZ2T0s0OXczYnItT1MtbEJ1ckEwbWc3QXIxd2Z2TUtYVDY5Mzg0Rlo1ODhEd3lHSmdxb2xKdUhoSGVYUFI0ZWNoenVFYklITFRQajlyUURRRQ?oc=5",
-        "publisher": "ETV Bharat"
-      },
-      {
-        "title": "Avalanche, falling boulder kill 7 in Indian Kashmir after heavy snowfall, Asia News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2h4MG1IZlN4WFFDWjRvVFBQNXo1Vms5X1pwYWNZblhVRzFxMDJfTXZnY2JDRWQ2ZmpmM3ZyZEVEZHc0c1lkZHlJV3V2NmF6REdyWjRDd1dCdGNCM2Z5cHAtN1lHYUppVjFsTHdSeG90ckVSUndfa1dJUWZGeUliSm5iQkJmOHphOHVFN1ZDQVR4aFFRQzg1cmQxMnh4UQ?oc=5",
-        "publisher": "AsiaOne.com"
       }
     ],
     "promptVersion": 6
@@ -328,7 +288,7 @@
     "title": "Kashmir conflict",
     "extract": "The Kashmir conflict is a territorial conflict over the Kashmir region, primarily between India and Pakistan, and also between China and India in the northeastern portion of the region. The conflict started after the partition of India in 1947 as both India and Pakistan claimed the entirety of the former princely state of Jammu and Kashmir. It is a dispute over the region that escalated into three wars between India and Pakistan and several other armed skirmishes. India controls approximately 55% of the land area of the region that includes Jammu, the Kashmir Valley, most of Ladakh, the Siachen Glacier, and 70% of its population; Pakistan controls approximately 30% of the land area that includes Azad Kashmir and Gilgit-Baltistan; and China controls the remaining 15% of the land area that includes the Aksai Chin region, the mostly uninhabited Trans-Karakoram Tract, and part of the Demchok sector.",
     "url": "https://en.wikipedia.org/wiki/Kashmir_conflict",
-    "retrievedAt": "2026-12-25T10:54:30.202Z"
+    "retrievedAt": "2026-12-26T16:55:52.966Z"
   },
   "indicators": [
     {
@@ -512,19 +472,20 @@
   ],
   "headlines": [
     {
-      "storyId": "story_f86f3b883f88ae1c",
-      "headline": "Ex-PM Hasina plans to enter Bangladesh",
+      "storyId": "story_eb43e64370bac793",
+      "headline": "Ex PM Hasina to return to Bangladesh on Monday",
       "publisher": "France 24",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "lastSeenAt": "2026-12-26T09:36:30.000Z",
-      "articleCount": 8,
+      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+      "lastSeenAt": "2026-12-26T16:14:23.000Z",
+      "articleCount": 11,
       "outlets": [
         "The Guardian",
         "The New York Times",
         "BBC News",
-        "France 24",
         "Deutsche Welle",
-        "South China Morning Post"
+        "South China Morning Post",
+        "France 24",
+        "Al Jazeera"
       ],
       "articles": [
         {
@@ -546,12 +507,6 @@
           "publishedAt": "2026-12-25T00:22:28.000Z"
         },
         {
-          "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-          "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-25T09:42:12.000Z"
-        },
-        {
           "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
           "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
           "publisher": "Deutsche Welle",
@@ -570,15 +525,63 @@
           "publishedAt": "2026-12-25T16:42:59.000Z"
         },
         {
+          "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+          "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-26T09:27:39.000Z"
+        },
+        {
           "title": "Ex PM Hasina to return to Bangladesh on Monday",
           "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
           "publisher": "France 24",
           "publishedAt": "2026-12-26T09:36:30.000Z"
+        },
+        {
+          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-26T10:25:09.000Z"
+        },
+        {
+          "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-26T15:13:38.000Z"
+        },
+        {
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-26T16:14:23.000Z"
         }
       ]
     }
   ],
   "news": [
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-26T16:14:23.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-26T15:13:38.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-26T10:25:09.000Z",
+      "via": "feed",
+      "tier": 1
+    },
     {
       "title": "Heavy snowfall kills 7 in separate incidents in Kashmir",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnJzWi1WTEJQSHJXZWZlQzFlRUNjbGVVYzlrS1VtdXlKOXJMQ3FBZS04djRCb2RYQzk3QlBCNW91QnFmRHJNcGxkYjM0Vi1tbDhQeFdfSjQwR3Q1T1NrOE9xbWx1YTYyRmpjdmpZWVc3dVpFSUpaVXMwRjdTY0FhTXpfbnpfbmdadUM0NGtPMjhGVXYzZzlKMzFXZHlxbjA?oc=5",
@@ -622,6 +625,14 @@
         "subject": "Kashmir",
         "kind": "place"
       }
+    },
+    {
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+      "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-26T09:27:39.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
       "title": "Seven killed in Bandipora avalanche, Banihal boulder strike; CM, LG express grief",
@@ -1345,38 +1356,6 @@
         "subject": "Rahul Gandhi",
         "kind": "person"
       }
-    },
-    {
-      "title": "Lt Gen Pratik reviews security grid in Ramnagar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd215elBPY0NvR1gwUmhNOGhiMXBhRlJTcXk4eWFRUDlZMklCNlMxY0ZMVndEdEpQTW5Fb01RclBwbXY5T00zcjdtYXVENnJxWEYwZ0tBbUtpWTdtTDc0UFVvRkNmaHJqVXRMQjB3bTU3aU9TQzhhVFhVN281dHduNw?oc=5",
-      "publisher": "Brighter Kashmir",
-      "domain": "brighterkashmir.com",
-      "publishedAt": "2026-12-25T22:06:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "A Step Towards Security",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WV0hhR1gwbFJnSW1UdWZwLVBNY3NOU3lNdDNnS2hxLWh6ekg1cUdBVEZzMnpZdXRTQUN1aEgyMXNOWGpFRER6c1I1N0V0dlhOUzJRTG5PbmpvUTRCSVdicFVtNGpmcWJXTmg5aDZTME5wdw?oc=5",
-      "publisher": "thekashmirimages.com",
-      "domain": "thekashmirimages.com",
-      "publishedAt": "2026-12-25T18:38:03.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ex-PM Hasina plans to enter Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-25T16:42:59.000Z",
-      "via": "feed",
-      "tier": 1
-    },
-    {
-      "title": "One killed, another critically injured as car plunges into gorge in Darwan Budgam",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMENJRDBZS2FrSTVrcXNOM3QwdnlDOEIyN29kQzRES0FFWXdYSHNvNTNzU3k3WG1MOUcwZDlreVUyUmd1aWwybTVxTDRRbmFRX1lNaEFwakVidEZ2ZVdBOURZQ2dQeGo3UFI2MUJCTTc4TE52Uk9GbkpVeS1mZGhOQ2FDYVJxdXZVY3ZGMUNlLXFWVUlFNWRNOWJya1o3MkhyVF9VZld4M1h6VDdqSGZqaHJsa1pxd1BkczdtdVJnOThpa3RrYWU00gHMAUFVX3lxTFB6bTBBUFVRSDNPbzF1QWF4VE91aGp4Y0RyNzZ3NmxaRW1hWnpicFA1d2FVelZTU0VMYUJBb2k4NF9hb2ZGc1NveDhhcDFlNVM3Nm9ZdnBnV210Z1FRQ0YtazJTUXd1bExyVl9tTnpKVS1OVFBpUXVWc0tkMEhzWGVCWVpQcnRTSDMwYzd4eHk2RDN0MGlMcHNVY093ajVydWtDV2tKODJ3aWxJVWxqZmlLbzVQLUtjdE9DVWpfdnNNUUU3WHRwVkpzR1lacw?oc=5",
-      "publisher": "Greater Kashmir",
-      "domain": "greaterkashmir.com",
-      "publishedAt": "2026-12-25T16:21:38.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1471,22 +1450,14 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall reut.rs/4B6QUqs",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5knekkj3d2h",
-      "postedAt": "2026-12-26T08:00:21.000Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
     {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
-      "place": "Delhi, India",
-      "lat": 28.6667,
-      "lon": 77.2167,
+      "place": "New Delhi, India",
+      "lat": 28.6,
+      "lon": 77.2,
       "intensity": 3,
       "reports": 5,
       "outlets": 5,
@@ -1512,6 +1483,14 @@
         {
           "url": "https://www.dailyexcelsior.com/womens-quota-judicial-reforms-mark-2026-delimitation-to-dominate-2027-agenda/",
           "publisher": "dailyexcelsior.com"
+        },
+        {
+          "url": "https://openthemagazine.com/india/india-believes-in-peace-but-will-not-compromise-on-citizens-safety-national-integrity-rajnath-singh",
+          "publisher": "openthemagazine.com"
+        },
+        {
+          "url": "http://www.indiagazette.com/news/279526176/for-this-first-time-such-a-big-incident-has-happened-jama-masjid-shahi-imam-after-multiple-rounds-fired-at-restaurants",
+          "publisher": "indiagazette.com"
         }
       ]
     },
@@ -1554,7 +1533,7 @@
     {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
-      "place": "Madras, India",
+      "place": "Chennai, India",
       "lat": 13.0833,
       "lon": 80.2833,
       "intensity": 2,
@@ -1566,6 +1545,10 @@
         {
           "url": "https://www.newsx.com/regionals/reservation-is-not-a-kings-favour-madras-high-court-justice-questions-quota-without-data-says-social-backwardness-must-be-proved-301180/",
           "publisher": "newsx.com"
+        },
+        {
+          "url": "https://www.thenewsminute.com/tamil-nadu/three-days-after-coimbatore-techies-murder-her-severed-head-found-in-lake",
+          "publisher": "thenewsminute.com"
         }
       ]
     },
@@ -1597,11 +1580,15 @@
       "reports": 1,
       "outlets": 1,
       "id": "evt_cb6faff6df5fe143",
-      "type": "other",
+      "type": "killings",
       "sources": [
         {
           "url": "https://www.newsx.com/regionals/woman-boards-delhi-hardoi-sleeper-bus-falls-asleep-on-berth-conductor-shuts-rapes-her-mid-journey-what-happened-inside-301178/",
           "publisher": "newsx.com"
+        },
+        {
+          "url": "https://tribune.com.pk/story/2647513/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+          "publisher": "The Express Tribune"
         }
       ]
     },
@@ -1880,20 +1867,254 @@
       ]
     },
     {
-      "at": "2026-12-25T19:00:00.000Z",
+      "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
-      "place": "Imphal, India",
-      "lat": 24.8167,
-      "lon": 93.95,
+      "place": "Bhilwara, India",
+      "lat": 25.35,
+      "lon": 74.6333,
       "intensity": 2,
       "reports": 1,
       "outlets": 1,
-      "id": "evt_5e19986184e72ea6",
+      "id": "evt_bc894b06ab7c6742",
       "type": "clash",
       "sources": [
         {
-          "url": "https://www.prokerala.com/news/articles/a1853656.html",
+          "url": "https://www.prokerala.com/news/articles/a1853932.html",
           "publisher": "prokerala.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Jaipur, India",
+      "lat": 26.9167,
+      "lon": 75.8167,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_80a4311acc829f16",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.prokerala.com/news/articles/a1853932.html",
+          "publisher": "prokerala.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Udaipur, India",
+      "lat": 20.6167,
+      "lon": 83.7167,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_12f806d3e2aa7646",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://www.prokerala.com/news/articles/a1853932.html",
+          "publisher": "prokerala.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Kerala, India",
+      "lat": 10,
+      "lon": 76.5,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_12638517038d9d5d",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.thenewsminute.com/kerala/kumbh-girl-monalisas-husband-farman-arrested-by-mp-police-in-keralam",
+          "publisher": "thenewsminute.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Madhya Pradesh, India",
+      "lat": 23.5,
+      "lon": 78.5,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_4b63a420aaffbf90",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.thenewsminute.com/kerala/kumbh-girl-monalisas-husband-farman-arrested-by-mp-police-in-keralam",
+          "publisher": "thenewsminute.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Bengaluru, India",
+      "lat": 12.9833,
+      "lon": 77.5833,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_ab66bf8b3a4de1d3",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-hc-allows-prajwal-revanna-to-recall-survivor-witnesses",
+          "publisher": "thenewsminute.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Bidar, India",
+      "lat": 17.9,
+      "lon": 77.55,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_5c7ff4f09b20e84c",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/national/karnataka/five-members-of-chincholi-family-killed-in-ayodhya-accident-laid-to-rest-on-their-farmland/article71859696.ece",
+          "publisher": "The Hindu"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Karnataka, India",
+      "lat": 13.5,
+      "lon": 76,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_2ed1bd7f511f41f5",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.thehindu.com/news/national/karnataka/five-members-of-chincholi-family-killed-in-ayodhya-accident-laid-to-rest-on-their-farmland/article71859696.ece",
+          "publisher": "The Hindu"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Bengaluru, India",
+      "lat": 12.9833,
+      "lon": 77.5833,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_612a31b49427de6f",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.indiagazette.com/news/279526076/received-information-from-coimbatore-police-apprehended-accused-within-15-20-mins-goa-police-on-murder-accused",
+          "publisher": "indiagazette.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Nagpur, India",
+      "lat": 21.15,
+      "lon": 79.1,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_734007a7876bd9d7",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.educationtimes.com/learning/veer-baal-diwas-2026-what-is-the-history-behind-december-26-and-why-were-22-children-honoured-today/articleshow/137061955.cms",
+          "publisher": "educationtimes.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Jabalpur, India",
+      "lat": 23.1667,
+      "lon": 79.95,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_24325546f1436dc6",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.freepressjournal.in/bhopal/jabalpur-murder-case-man-stabbed-10-times-over-old-enmity-assailants-flee-after-attack",
+          "publisher": "freepressjournal.in"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kaliganj, India",
+      "lat": 23.7333,
+      "lon": 88.2333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_7ba2b2b654dd5fdc",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://theindianawaaz.com/truckers-protests-spread-across-west-bengal-over-rubel-sheikhs-encounter-death/",
+          "publisher": "theindianawaaz.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kalyani, India",
+      "lat": 17.8667,
+      "lon": 76.95,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_38c71b1ff95e56ae",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://theindianawaaz.com/truckers-protests-spread-across-west-bengal-over-rubel-sheikhs-encounter-death/",
+          "publisher": "theindianawaaz.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Meerut, India",
+      "lat": 28.9833,
+      "lon": 77.7,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b9348e64cf7c2312",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.pakistantoday.com.pk/2026/12/26/hindutva-activist-assaults-muslim-street-vendor-in-varanasi-forces-him-to-say-vande-mataram",
+          "publisher": "pakistantoday.com.pk"
         }
       ]
     },
@@ -1960,272 +2181,6 @@
         {
           "url": "http://www.indiagazette.com/news/279524761/chirag-paswan-writes-to-bihar-cm-over-vaishali-triple-murder-seeks-government-job-for-victim-daughter",
           "publisher": "indiagazette.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Burdwan, India",
-      "lat": 23.2406,
-      "lon": 87.8694,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_0a238e6d27d9a848",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://theshillongtimes.com/2026/12/25/survivors-say-more-than-100-trapped-inside-bengal-mine-when-blast-occurred/",
-          "publisher": "theshillongtimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Satam, India",
-      "lat": 20.9167,
-      "lon": 73.0833,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_dd21e3e4f0edfe3f",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://theshillongtimes.com/2026/12/25/mns-workers-vandalise-mumbai-bjp-chiefs-office-over-comments-against-raj-thackeray/",
-          "publisher": "theshillongtimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Churaman, India",
-      "lat": 21.1333,
-      "lon": 86.7833,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_a2dd1587b5f633a8",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "http://www.cambodiantimes.com/news/279524428/symbol-of-valor-self-respect-and-indomitable-courage-ms-sirsa-pays-tribute-to-jat-ulysses-maharaja-surajmal",
-          "publisher": "cambodiantimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Chennai, India",
-      "lat": 13.0833,
-      "lon": 80.2833,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_d48260b56be2b67e",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://newstodaynet.com/2026/12/25/another-swathi-another-murder-many-questions/",
-          "publisher": "newstodaynet.com"
-        },
-        {
-          "url": "https://www.thenewsminute.com/tamil-nadu/coimbatore-murder-60-police-personnel-deployed-to-trace-suspect-sanjay",
-          "publisher": "thenewsminute.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Nungambakkam, India",
-      "lat": 13.0606,
-      "lon": 80.2344,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_ae386ad08054f58e",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://newstodaynet.com/2026/12/25/another-swathi-another-murder-many-questions/",
-          "publisher": "newstodaynet.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Tamil Nadu, India",
-      "lat": 11,
-      "lon": 78,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_6aa4210fd50c9125",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://newstodaynet.com/2026/12/25/another-swathi-another-murder-many-questions/",
-          "publisher": "newstodaynet.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kaliganj, India",
-      "lat": 23.7333,
-      "lon": 88.2333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_909e0d7f3a373e31",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://avenuemail.in/was-nadia-encounter-a-conspiracy-family-moves-high-court/",
-          "publisher": "avenuemail.in"
-        },
-        {
-          "url": "https://www.siasat.com/accused-in-bengal-school-van-crash-shot-dead-in-police-encounter-3607698/",
-          "publisher": "siasat.com"
-        },
-        {
-          "url": "https://www.freepressjournal.in/india/truck-driver-accused-in-kaliganj-school-van-tragedy-killed-in-police-encounter-tmc-congress-question-police-action",
-          "publisher": "freepressjournal.in"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kolkata, India",
-      "lat": 22.5697,
-      "lon": 88.3697,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_4b67b374a95d81b6",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.siasat.com/accused-in-bengal-school-van-crash-shot-dead-in-police-encounter-3607698/",
-          "publisher": "siasat.com"
-        },
-        {
-          "url": "https://www.orissapost.com/police-given-free-hand-to-act-against-criminals-suvendu-on-drivers-encounter-killing/",
-          "publisher": "orissapost.com"
-        },
-        {
-          "url": "https://www.prokerala.com/news/articles/a1853656.html",
-          "publisher": "prokerala.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Dehradun, India",
-      "lat": 30.3167,
-      "lon": 78.0333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_0b2c5119cd57bb4f",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.thehindu.com/news/cities/Delhi/17-year-old-boy-found-shot-dead-inside-rented-thar-in-east-delhis-madhu-vihar/article71856009.ece",
-          "publisher": "The Hindu"
-        },
-        {
-          "url": "https://www.rediff.com/news/report/17-year-old-boy-shot-dead-in-rented-thar-in-east-delhi/20261225.htm",
-          "publisher": "rediff.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Dehradun, India",
-      "lat": 30.3167,
-      "lon": 78.0333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_8460de378ad4ccc3",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.thehindu.com/news/cities/Delhi/17-year-old-boy-found-shot-dead-inside-rented-thar-in-east-delhis-madhu-vihar/article71856009.ece",
-          "publisher": "The Hindu"
-        },
-        {
-          "url": "https://www.freepressjournal.in/india/delhi-horror-17-year-old-class-11-student-beaten-spine-broken-before-being-shot-dead",
-          "publisher": "freepressjournal.in"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Ghazipur, India",
-      "lat": 25.5833,
-      "lon": 83.5667,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_1fe76b50f7b2bbf4",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.oneindia.com/new-delhi/17-year-old-student-beaten-to-death-shot-in-forehead-at-point-blank-range-in-delhi-madhu-vihar-8299875.html",
-          "publisher": "oneindia.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Karnataka, India",
-      "lat": 13.5,
-      "lon": 76,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_be9e9c01d91a87ea",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.oneindia.com/chennai/how-vijay-became-thalapathy-the-rise-of-a-new-political-power-in-tamil-nadu-in-2026-8299811.html",
-          "publisher": "oneindia.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Singanallur, India",
-      "lat": 11,
-      "lon": 77.0167,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_84b686f5f9a2168f",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.thenewsminute.com/tamil-nadu/coimbatore-murder-60-police-personnel-deployed-to-trace-suspect-sanjay",
-          "publisher": "thenewsminute.com"
-        },
-        {
-          "url": "https://pmnewsnigeria.com/2026/12/25/full-details-murdered-ladys-boyfriend-arrested-dumped-her-head-in-lake/",
-          "publisher": "pmnewsnigeria.com"
         }
       ]
     },
@@ -2414,27 +2369,27 @@
       ]
     }
   ],
-  "sourceCount": 784,
+  "sourceCount": 797,
   "outlets": [
     {
       "name": "freepressjournal.in",
-      "count": 83
+      "count": 84
     },
     {
       "name": "prokerala.com",
-      "count": 69
+      "count": 72
     },
     {
       "name": "rediff.com",
       "count": 67
     },
     {
-      "name": "tribuneindia.com",
-      "count": 61
+      "name": "The Hindu",
+      "count": 62
     },
     {
-      "name": "The Hindu",
-      "count": 60
+      "name": "tribuneindia.com",
+      "count": 61
     },
     {
       "name": "The Times of India",
@@ -2442,7 +2397,7 @@
     },
     {
       "name": "hindustantimes.com",
-      "count": 46
+      "count": 47
     },
     {
       "name": "deccanchronicle.com",
@@ -2478,7 +2433,7 @@
     },
     {
       "name": "indiagazette.com",
-      "count": 15
+      "count": 17
     },
     {
       "name": "orissapost.com",
@@ -2511,6 +2466,10 @@
     {
       "name": "bignewsnetwork.com",
       "count": 11
+    },
+    {
+      "name": "thenewsminute.com",
+      "count": 10
     },
     {
       "name": "mid-day.com",
@@ -2546,10 +2505,6 @@
     },
     {
       "name": "theshillongtimes.com",
-      "count": 6
-    },
-    {
-      "name": "thenewsminute.com",
       "count": 6
     },
     {
@@ -2609,8 +2564,12 @@
       "count": 4
     },
     {
-      "name": "Greater Kashmir",
+      "name": "Al Jazeera",
       "count": 4
+    },
+    {
+      "name": "openthemagazine.com",
+      "count": 3
     },
     {
       "name": "gulfnews.com",
@@ -2645,6 +2604,14 @@
       "count": 3
     },
     {
+      "name": "BBC News",
+      "count": 3
+    },
+    {
+      "name": "Greater Kashmir",
+      "count": 3
+    },
+    {
       "name": "The Kashmir Images Newspaper",
       "count": 3
     },
@@ -2653,7 +2620,19 @@
       "count": 2
     },
     {
+      "name": "The Express Tribune",
+      "count": 2
+    },
+    {
       "name": "iraqsun.com",
+      "count": 2
+    },
+    {
+      "name": "theindianawaaz.com",
+      "count": 2
+    },
+    {
+      "name": "pakistantoday.com.pk",
       "count": 2
     },
     {
@@ -2709,10 +2688,6 @@
       "count": 2
     },
     {
-      "name": "openthemagazine.com",
-      "count": 2
-    },
-    {
       "name": "Arab News",
       "count": 2
     },
@@ -2741,11 +2716,11 @@
       "count": 2
     },
     {
-      "name": "theyeshivaworld.com",
+      "name": "educationtimes.com",
       "count": 1
     },
     {
-      "name": "pakistantoday.com.pk",
+      "name": "theyeshivaworld.com",
       "count": 1
     },
     {
@@ -2842,10 +2817,6 @@
     },
     {
       "name": "indiablooms.com",
-      "count": 1
-    },
-    {
-      "name": "The Express Tribune",
       "count": 1
     },
     {
@@ -2998,22 +2969,6 @@
     },
     {
       "name": "local12.com",
-      "count": 1
-    },
-    {
-      "name": "telecom.economictimes.indiatimes.com",
-      "count": 1
-    },
-    {
-      "name": "fortune.com",
-      "count": 1
-    },
-    {
-      "name": "The Report",
-      "count": 1
-    },
-    {
-      "name": "Latest news from Azerbaijan",
       "count": 1
     }
   ],
