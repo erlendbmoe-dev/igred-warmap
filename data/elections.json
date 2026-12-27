@@ -1,6 +1,6 @@
 {
  "artifactVersion": 1,
- "generatedAt": "2026-12-26T11:56:07.982Z",
+ "generatedAt": "2026-12-27T12:06:08.363Z",
  "calendar": {
   "fetchedAt": "2026-12-24T12:48:16.957Z",
   "pages": [
@@ -14,7 +14,7 @@
    }
   ]
  },
- "countsThrough": "2026-12-26",
+ "countsThrough": "2026-12-27",
  "method": {
   "weights": {
    "quality": 20,
@@ -169,206 +169,6 @@
  },
  "elections": [
   {
-   "id": "2026-10-27-isr-2026-israeli-legislative-election",
-   "date": "2026-10-27",
-   "status": "held",
-   "country": {
-    "iso2": "IL",
-    "iso3": "ISR",
-    "fips": "IS",
-    "en": "Israel",
-    "nb": "Israel"
-   },
-   "center": [
-    34.9,
-    31.5
-   ],
-   "types": [
-    "parliament"
-   ],
-   "label": "Knesset",
-   "wiki": {
-    "title": "2026 Israeli legislative election",
-    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
-   },
-   "why": null,
-   "result": {
-    "en": "The election produced the 38th government led by Gadi Eisenkot, which was formed on 10 December.",
-    "nb": "Valget ga den 38. regjeringen ledet av Gadi Eisenkot, som ble dannet 10 December."
-   },
-   "unrest": {
-    "days": 14,
-    "complete": true,
-    "after": 118,
-    "before": 164,
-    "unrest": false
-   },
-   "score": 41,
-   "level": "elevated",
-   "coverage": 85,
-   "missing": [
-    "unrest"
-   ],
-   "indicators": [
-    {
-     "id": "quality",
-     "risk": 12.7,
-     "parts": [
-      {
-       "key": "vdem",
-       "source": "V-Dem, clean elections index",
-       "url": "https://ourworldindata.org/grapher/free-and-fair-elections-index",
-       "year": "2025",
-       "raw": 0.9,
-       "unit": "index",
-       "risk": 12.7
-      },
-      {
-       "key": "pei",
-       "source": "Electoral Integrity Project (PEI), legislative election 2013-01-22",
-       "url": "https://doi.org/10.7910/DVN/EDY2V0",
-       "year": "2013",
-       "raw": 87.2,
-       "unit": "of100",
-       "risk": 12.8,
-       "meta": {
-        "office": "legislative",
-        "date": "2013-01-22"
-       }
-      }
-     ]
-    },
-    {
-     "id": "unrest",
-     "risk": null,
-     "parts": []
-    },
-    {
-     "id": "press",
-     "risk": 27,
-     "parts": [
-      {
-       "key": "fh",
-       "source": "Freedom House, Freedom in the World",
-       "url": "https://freedomhouse.org/country/scores",
-       "year": "2026",
-       "raw": 73,
-       "unit": "of100",
-       "risk": 27
-      }
-     ]
-    },
-    {
-     "id": "now",
-     "risk": 77.1,
-     "parts": [
-      {
-       "key": "events",
-       "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
-       "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 218,
-       "unit": "incidents",
-       "risk": 99.2
-      },
-      {
-       "key": "trend",
-       "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
-       "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -8,
-       "unit": "pct",
-       "risk": 44
-      }
-     ]
-    },
-    {
-     "id": "close",
-     "risk": 47.7,
-     "parts": [
-      {
-       "key": "margin",
-       "source": "Wikipedia: 2022 Israeli legislative election",
-       "url": "https://en.wikipedia.org/wiki/2022_Israeli_legislative_election",
-       "year": "2022",
-       "raw": 5.6,
-       "unit": "points",
-       "risk": 72,
-       "meta": {
-        "article": "2022 Israeli legislative election"
-       }
-      },
-      {
-       "key": "turnout",
-       "source": "Wikipedia: 2022 Israeli legislative election",
-       "url": "https://en.wikipedia.org/wiki/2022_Israeli_legislative_election",
-       "year": "2022",
-       "raw": 70.6,
-       "unit": "pct",
-       "risk": 23.4,
-       "meta": {
-        "article": "2022 Israeli legislative election"
-       }
-      }
-     ]
-    },
-    {
-     "id": "economy",
-     "risk": 26.4,
-     "parts": [
-      {
-       "key": "gdp",
-       "source": "World Bank, GDP per person (current US$)",
-       "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IL",
-       "year": "2025",
-       "raw": 60336.8,
-       "unit": "usd",
-       "risk": 0
-      },
-      {
-       "key": "debt",
-       "source": "World Bank, central government debt (share of GDP)",
-       "url": "https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS?locations=IL",
-       "year": "1999",
-       "raw": 88.3,
-       "unit": "pct",
-       "risk": 73.6
-      },
-      {
-       "key": "currency",
-       "source": "World Bank, official exchange rate against the US dollar, 2022 to 2025",
-       "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=IL",
-       "year": "2025",
-       "raw": 2.7,
-       "unit": "pct",
-       "risk": 5.5,
-       "meta": {
-        "from": "2022",
-        "to": "2025"
-       }
-      }
-     ]
-    }
-   ],
-   "background": [
-    {
-     "key": "rsf",
-     "source": "World Press Freedom Index 2026",
-     "credit": "Reporters Without Borders / RSForg",
-     "url": "https://rsf.org/en/index",
-     "licenseUrl": "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2026",
-     "year": "2026",
-     "raw": 46.46,
-     "unit": "of100"
-    }
-   ],
-   "crisis": {
-    "id": "gaza",
-    "en": "Israel, Gaza and the West Bank",
-    "nb": "Israel, Gaza og Vestbredden"
-   }
-  },
-  {
    "id": "2026-11-01-bgr-2026-bulgarian-presidential-election-r2",
    "date": "2026-11-01",
    "status": "held",
@@ -461,23 +261,23 @@
     },
     {
      "id": "now",
-     "risk": 29.8,
+     "risk": 31.1,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 4,
        "unit": "incidents",
-       "risk": 49.7
+       "risk": 51.8
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -73.3,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -66.7,
        "unit": "pct",
        "risk": 0
       }
@@ -649,14 +449,14 @@
     },
     {
      "id": "now",
-     "risk": 70.8,
+     "risk": 71.5,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 2506,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 2488,
        "unit": "incidents",
        "risk": 91.9
       },
@@ -664,10 +464,10 @@
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -13.9,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -11.9,
        "unit": "pct",
-       "risk": 39.2
+       "risk": 40.8
       }
      ]
     },
@@ -804,7 +604,7 @@
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 1,
        "unit": "incidents",
        "risk": 94
@@ -813,7 +613,7 @@
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -917,7 +717,7 @@
     "before": 20,
     "unrest": false
    },
-   "score": 37,
+   "score": 36,
    "level": "elevated",
    "coverage": 75,
    "missing": [
@@ -975,25 +775,25 @@
     },
     {
      "id": "now",
-     "risk": 83.1,
+     "risk": 82,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 41,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 40,
        "unit": "incidents",
-       "risk": 93.5
+       "risk": 93
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 28.1,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 25,
        "unit": "pct",
-       "risk": 67.4
+       "risk": 65.7
       }
      ]
     },
@@ -1146,22 +946,22 @@
     },
     {
      "id": "now",
-     "risk": 25.5,
+     "risk": 25.8,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "incidents",
-       "risk": 9.1
+       "risk": 9.6
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -1273,7 +1073,7 @@
     "before": 8,
     "unrest": true
    },
-   "score": 39,
+   "score": 36,
    "level": "elevated",
    "coverage": 60,
    "missing": [
@@ -1332,16 +1132,16 @@
     },
     {
      "id": "now",
-     "risk": 75.3,
+     "risk": 68.9,
      "parts": [
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 44.4,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 31.6,
        "unit": "pct",
-       "risk": 75.3
+       "risk": 68.9
       }
      ]
     },
@@ -1402,7 +1202,7 @@
     "before": 22,
     "unrest": false
    },
-   "score": 31,
+   "score": 32,
    "level": "low",
    "coverage": 85,
    "missing": [
@@ -1459,25 +1259,25 @@
     },
     {
      "id": "now",
-     "risk": 34.1,
+     "risk": 37.6,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 34,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 35,
        "unit": "incidents",
-       "risk": 51.8
+       "risk": 55.5
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -45.2,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -42.6,
        "unit": "pct",
-       "risk": 7.6
+       "risk": 10.8
       }
      ]
     },
@@ -1583,7 +1383,7 @@
     "before": 9,
     "unrest": false
    },
-   "score": 22,
+   "score": 23,
    "level": "low",
    "coverage": 75,
    "missing": [
@@ -1641,22 +1441,22 @@
     },
     {
      "id": "now",
-     "risk": 55.6,
+     "risk": 55.9,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 15,
        "unit": "incidents",
-       "risk": 76.8
+       "risk": 77.3
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": -31.8,
        "unit": "pct",
        "risk": 23.8
@@ -1812,22 +1612,22 @@
     },
     {
      "id": "now",
-     "risk": 78.1,
+     "risk": 77.5,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 7,
        "unit": "incidents",
-       "risk": 83.1
+       "risk": 82
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 40,
        "unit": "pct",
        "risk": 70.8
@@ -1983,7 +1783,7 @@
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": -100,
        "unit": "pct",
        "risk": 0
@@ -2069,7 +1869,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 39,
+   "score": 40,
    "level": "elevated",
    "coverage": 85,
    "missing": [
@@ -2126,25 +1926,25 @@
     },
     {
      "id": "now",
-     "risk": 36,
+     "risk": 40.8,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 4,
        "unit": "incidents",
-       "risk": 49.2
+       "risk": 50.8
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -42.9,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -33.3,
        "unit": "pct",
-       "risk": 16.1
+       "risk": 25.7
       }
      ]
     },
@@ -2251,7 +2051,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 66,
+   "score": 67,
    "level": "high",
    "coverage": 85,
    "missing": [
@@ -2308,25 +2108,25 @@
     },
     {
      "id": "now",
-     "risk": 57.6,
+     "risk": 58,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 305,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 308,
        "unit": "incidents",
-       "risk": 71.6
+       "risk": 70.6
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -16.9,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -14,
        "unit": "pct",
-       "risk": 36.7
+       "risk": 39.2
       }
      ]
     },
@@ -2493,22 +2293,22 @@
     },
     {
      "id": "now",
-     "risk": 58.6,
+     "risk": 59.2,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 2,
        "unit": "incidents",
-       "risk": 31
+       "risk": 32
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 100,
        "unit": "pct",
        "risk": 100
@@ -2626,7 +2426,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 49,
+   "score": 50,
    "level": "elevated",
    "coverage": 85,
    "missing": [
@@ -2683,25 +2483,25 @@
     },
     {
      "id": "now",
-     "risk": 67.7,
+     "risk": 73.3,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 4,
        "unit": "incidents",
-       "risk": 88.3
+       "risk": 88.8
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -20,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 0,
        "unit": "pct",
-       "risk": 36.8
+       "risk": 50
       }
      ]
     },
@@ -2873,23 +2673,23 @@
     },
     {
      "id": "now",
-     "risk": 12.3,
+     "risk": 13,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 2,
        "unit": "incidents",
-       "risk": 20.6
+       "risk": 21.6
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -66.7,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -60,
        "unit": "pct",
        "risk": 0
       }
@@ -3043,14 +2843,14 @@
     },
     {
      "id": "now",
-     "risk": 60.9,
+     "risk": 60.2,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 23,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 24,
        "unit": "incidents",
        "risk": 78.9
       },
@@ -3058,10 +2858,10 @@
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -20.7,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -22.6,
        "unit": "pct",
-       "risk": 33.9
+       "risk": 32.2
       }
      ]
     },
@@ -3228,22 +3028,22 @@
     },
     {
      "id": "now",
-     "risk": 5.5,
+     "risk": 5.8,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "incidents",
-       "risk": 9.1
+       "risk": 9.6
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": -100,
        "unit": "pct",
        "risk": 0
@@ -3361,7 +3161,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 45,
+   "score": 47,
    "level": "elevated",
    "coverage": 85,
    "missing": [
@@ -3418,25 +3218,25 @@
     },
     {
      "id": "now",
-     "risk": 21.1,
+     "risk": 27.9,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 2,
        "unit": "incidents",
-       "risk": 35.2
+       "risk": 37.8
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -60,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -50,
        "unit": "pct",
-       "risk": 0
+       "risk": 13.2
       }
      ]
     },
@@ -3584,22 +3384,22 @@
     },
     {
      "id": "now",
-     "risk": 5.5,
+     "risk": 5.8,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "incidents",
-       "risk": 9.1
+       "risk": 9.6
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": -100,
        "unit": "pct",
        "risk": 0
@@ -3744,7 +3544,7 @@
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 4,
        "unit": "incidents",
        "risk": 85.2
@@ -3753,7 +3553,7 @@
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": -66.7,
        "unit": "pct",
        "risk": 0
@@ -3862,8 +3662,8 @@
    },
    "result": null,
    "unrest": null,
-   "score": 37,
-   "level": "elevated",
+   "score": 34,
+   "level": "low",
    "coverage": 70,
    "missing": [
     "unrest",
@@ -3920,16 +3720,16 @@
     },
     {
      "id": "now",
-     "risk": 75.3,
+     "risk": 68.9,
      "parts": [
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 44.4,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 31.6,
        "unit": "pct",
-       "risk": 75.3
+       "risk": 68.9
       }
      ]
     },
@@ -3997,7 +3797,7 @@
    "why": null,
    "result": null,
    "unrest": null,
-   "score": 62,
+   "score": 61,
    "level": "high",
    "coverage": 85,
    "missing": [
@@ -4054,22 +3854,22 @@
     },
     {
      "id": "now",
-     "risk": 78.1,
+     "risk": 77.5,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 7,
        "unit": "incidents",
-       "risk": 83.1
+       "risk": 82
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 40,
        "unit": "pct",
        "risk": 70.8
@@ -4241,19 +4041,19 @@
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 54,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 53,
        "unit": "incidents",
-       "risk": 58.6
+       "risk": 58.1
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -45.5,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -44.8,
        "unit": "pct",
-       "risk": 6.9
+       "risk": 7.7
       }
      ]
     },
@@ -4416,25 +4216,25 @@
     },
     {
      "id": "now",
-     "risk": 90.1,
+     "risk": 88.1,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 21,
        "unit": "incidents",
-       "risk": 87.8
+       "risk": 88.3
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 90.9,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 75,
        "unit": "pct",
-       "risk": 93.7
+       "risk": 87.9
       }
      ]
     },
@@ -4590,22 +4390,22 @@
     },
     {
      "id": "now",
-     "risk": 63.6,
+     "risk": 63.9,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 5,
        "unit": "incidents",
-       "risk": 39.3
+       "risk": 39.8
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 150,
        "unit": "pct",
        "risk": 100
@@ -4718,8 +4518,8 @@
    },
    "result": null,
    "unrest": null,
-   "score": 35,
-   "level": "elevated",
+   "score": 34,
+   "level": "low",
    "coverage": 85,
    "missing": [
     "unrest"
@@ -4775,25 +4575,25 @@
     },
     {
      "id": "now",
-     "risk": 32.2,
+     "risk": 30.7,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 48,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 46,
        "unit": "incidents",
-       "risk": 40.9
+       "risk": 40.4
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -35.1,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -37.8,
        "unit": "pct",
-       "risk": 19.3
+       "risk": 16.3
       }
      ]
     },
@@ -4971,22 +4771,22 @@
     },
     {
      "id": "now",
-     "risk": 36.4,
+     "risk": 37,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 3,
        "unit": "incidents",
-       "risk": 27.3
+       "risk": 28.4
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -5133,22 +4933,22 @@
     },
     {
      "id": "now",
-     "risk": 25.5,
+     "risk": 25.8,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "incidents",
-       "risk": 9.1
+       "risk": 9.6
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -5315,23 +5115,23 @@
     },
     {
      "id": "now",
-     "risk": 44.5,
+     "risk": 45.2,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 18,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 19,
        "unit": "incidents",
-       "risk": 74.2
+       "risk": 75.3
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -68.4,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -64.8,
        "unit": "pct",
        "risk": 0
       }
@@ -5501,22 +5301,22 @@
     },
     {
      "id": "now",
-     "risk": 56.4,
+     "risk": 57.3,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 49,
        "unit": "incidents",
-       "risk": 60.7
+       "risk": 62.2
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -5682,22 +5482,22 @@
     },
     {
      "id": "now",
-     "risk": 31.1,
+     "risk": 31.7,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 1,
        "unit": "incidents",
-       "risk": 18.5
+       "risk": 19.5
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -5806,7 +5606,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 65,
+   "score": 66,
    "level": "high",
    "coverage": 70,
    "missing": [
@@ -5841,25 +5641,25 @@
     },
     {
      "id": "now",
-     "risk": 63.5,
+     "risk": 65.3,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 40,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 41,
        "unit": "incidents",
-       "risk": 92.4
+       "risk": 93.5
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": -34.4,
+       "year": "2026-11-28/2026-12-27",
+       "raw": -31.7,
        "unit": "pct",
-       "risk": 20.2
+       "risk": 23.1
       }
      ]
     },
@@ -5956,7 +5756,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 23,
+   "score": 24,
    "level": "low",
    "coverage": 85,
    "missing": [
@@ -6013,22 +5813,22 @@
     },
     {
      "id": "now",
-     "risk": 36.7,
+     "risk": 37.3,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 1,
        "unit": "incidents",
-       "risk": 27.9
+       "risk": 28.9
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 0,
        "unit": "pct",
        "risk": 50
@@ -6138,7 +5938,7 @@
    },
    "result": null,
    "unrest": null,
-   "score": 37,
+   "score": 38,
    "level": "elevated",
    "coverage": 85,
    "missing": [
@@ -6195,25 +5995,25 @@
     },
     {
      "id": "now",
-     "risk": 48.3,
+     "risk": 52.3,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 15,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 16,
        "unit": "incidents",
-       "risk": 37.2
+       "risk": 40.9
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
-       "raw": 25,
+       "year": "2026-11-28/2026-12-27",
+       "raw": 33.3,
        "unit": "pct",
-       "risk": 65
+       "risk": 69.4
       }
      ]
     },
@@ -6376,22 +6176,22 @@
     },
     {
      "id": "now",
-     "risk": 55.6,
+     "risk": 55.9,
      "parts": [
       {
        "key": "events",
        "source": "GDELT, as Ragusa counts it (violent protest, repression and armed violence)",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": 15,
        "unit": "incidents",
-       "risk": 76.8
+       "risk": 77.3
       },
       {
        "key": "trend",
        "source": "GDELT, as Ragusa counts it: the past 30 days against the 30 before",
        "url": "https://map.igred.org/metode/",
-       "year": "2026-11-27/2026-12-26",
+       "year": "2026-11-28/2026-12-27",
        "raw": -31.8,
        "unit": "pct",
        "risk": 23.8
