@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-26T21:00:25.117Z",
+  "generatedAt": "2026-12-27T00:58:35.317Z",
   "countries": [
     {
       "fips": "OD",
@@ -15,7 +15,7 @@
   ],
   "center": [
     30.71,
-    7.78
+    7.27
   ],
   "bbox": [
     28.4,
@@ -24,21 +24,17 @@
     9.22
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 9,
+    "last24h": 1,
+    "last7d": 10,
     "prev7d": 13,
-    "last30d": 31,
-    "change7dPct": -30.8,
+    "last30d": 29,
+    "change7dPct": -23.1,
     "reported7d": 0,
     "outlets30d": 12,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-27",
-        "count": 3
-      },
       {
         "date": "2026-11-28",
         "count": 0
@@ -154,16 +150,20 @@
       {
         "date": "2026-12-26",
         "count": 2
+      },
+      {
+        "date": "2026-12-27",
+        "count": 1
       }
     ],
     "categories7d": {
+      "armed_clash": 7,
       "aerial_strike": 2,
-      "armed_clash": 6,
       "violent_unrest": 1
     },
     "categories30d": {
+      "armed_clash": 22,
       "aerial_strike": 2,
-      "armed_clash": 24,
       "violent_unrest": 1,
       "mass_violence": 1,
       "siege_blockade": 1,
@@ -174,13 +174,13 @@
         "name": "Juba, South Sudan",
         "lat": 4.84597,
         "lon": 31.6012,
-        "count": 8
+        "count": 7
       },
       {
         "name": "Warrap, South Sudan",
         "lat": 8,
         "lon": 28.85,
-        "count": 5
+        "count": 4
       },
       {
         "name": "Jonglei, South Sudan",
@@ -201,6 +201,12 @@
         "count": 2
       },
       {
+        "name": "Tonj, South Sudan",
+        "lat": 7.27369,
+        "lon": 28.6822,
+        "count": 1
+      },
+      {
         "name": "Alabek, South Sudan",
         "lat": 8.5139,
         "lon": 28.9243,
@@ -211,18 +217,12 @@
         "lat": 8,
         "lon": 28.85,
         "count": 1
-      },
-      {
-        "name": "Akobo, South Sudan",
-        "lat": 7.78775,
-        "lon": 33.005,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "9 armed incidents reported in the past seven days, 31% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
-    "nb": "9 væpnede hendelser meldt de siste sju dagene, 31 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
+    "en": "10 armed incidents reported in the past seven days, 23% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
+    "nb": "10 væpnede hendelser meldt de siste sju dagene, 23 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
   },
   "summary": {
     "en": "Famine is projected in three South Sudanese areas and a broader threat looms over parts of the country, while a helicopter crashed while evacuating wounded in Warrap State. The Sudanese army repelled a cross-border RSF attack from Ethiopia, and election campaigning began with the NEC set to publish a provisional presidential candidate list. Kiir called for peace, forgiveness and unity in a Christmas message, and the Jonglei governor urged peaceful elections and unhindered humanitarian access. The UCDP recorded 2 battle-related deaths in 2024, according to UCDP.",
@@ -308,10 +308,7 @@
     ],
     "promptVersion": 6
   },
-  "nearestRoute": {
-    "id": "bab-el-mandeb",
-    "distanceKm": 1481
-  },
+  "nearestRoute": null,
   "ucdpFatalities": {
     "battle": {
       "total": 2,
@@ -510,6 +507,22 @@
   ],
   "news": [
     {
+      "title": "South Sudan army helicopter explodes in midair after emergency landing, killing all 15 on board",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZzIwd0N4bkx5QXFJWXdXa3N3WWduT3JMY1RSLUZUNEdfYTZCREZzbXhFQkU0OThvUTI1dDBsQ0JtMXFub1pkX2N4NzlqaXV6V1N5clcya3UxenAyUVNkd0pMUVcwZllwRm1OeEZlR0NjVWlPa3BDOWJvYnBrQ0RZZ0Q4bFBTTzhwLXZQODVXWF9yWWdwZmJQdHBkN1c4QTlhSHRHbjh3aFY1cmRvY1R1cnkwazRYSlhVOGtJcUxWLTBPMlVOTzhQZkdCaE9uZ9IBzgFBVV95cUxOZzIwd0N4bkx5QXFJWXdXa3N3WWduT3JMY1RSLUZUNEdfYTZCREZzbXhFQkU0OThvUTI1dDBsQ0JtMXFub1pkX2N4NzlqaXV6V1N5clcya3UxenAyUVNkd0pMUVcwZllwRm1OeEZlR0NjVWlPa3BDOWJvYnBrQ0RZZ0Q4bFBTTzhwLXZQODVXWF9yWWdwZmJQdHBkN1c4QTlhSHRHbjh3aFY1cmRvY1R1cnkwazRYSlhVOGtJcUxWLTBPMlVOTzhQZkdCaE9uZw?oc=5",
+      "publisher": "Social News XYZ",
+      "domain": "socialnews.xyz",
+      "publishedAt": "2026-12-26T23:41:37.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "15 People Killed in Military Helicopter Crash in South Sudan",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVlMNVh4dE1FVy03UFoxMFRBV240T0JfSlNvZUNHODk3c3ZQSXJlSWtnUGRncXY0M2R4OVVyWWRkSkhGNGF3cFBMRXZSdFpUdWVNMll3amJudnVETk50X0MyYjhfWFoyQV8xSzlZdlVha2FyMTcxaGF2UlR6TjNGNmRiUFZBbFdQcTBRVHVmVW1OcHBlbTAwcm9jTm5aZVk?oc=5",
+      "publisher": "Fana News -",
+      "domain": "fananews.com",
+      "publishedAt": "2026-12-26T23:04:45.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "15 killed in South Sudan as military helicopter carrying wounded soldiers crashes | World News",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSVF4OUxBMUhfV19pU2lGb21FZWdlQklkM2E3SjJJREduT3dvZkpOOUdwTEl4UjM5Si13aFZLaFVtZ2tYOXBHRHpEMXhWQW9VTXhYNzNkaTdDbDZTWnN6QWNMQzZSRnZVMC1vdWNoRGNCNXpsMG1WWHhFMUN1RWgxQ0FvWFlVMlZCbDJPVlRMQTR0ZFdCZ29LLUplVW91TnMtLTJmdTdwMGh2Z1l2WjhkRWc4cHdJU1h4UGticnNtYVFVNGt1aHBIdWhBU3pucG9wMVEzZUpDSTVJbjk20gHiAUFVX3lxTFB6WDJyUmM3NEQ0N0VNQlhwWDFScFVMRElKcVNGQUkwVzNzWlhoTXdxXzJRUElmRHZURFBCdU9BbDdhdHJ4ZW9OMzJlMjdPOUJ1cmNJU1pjSWNJYWlxTG5GUXdoSmlRMC1YTkM2ZlI1MnlVYTJQWkRFRk5UUGxTV1I1amhXU1hkdy0ta3pjcXYyamE4c29NSl9RLWo4cjdOSnAxVHh6aE1NQkFHeFA1cWZFMnF2QWpzRTRoLUR6TlZGRlZMM1RRaXRmT2NEU2M0RWg2MDJlREhsZnNCdmhfbzg0UEE?oc=5",
       "publisher": "Hindustan Times",
@@ -626,7 +639,7 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc01leUFfTFpZdTFXeHktRHRlaVUtZHE5b1pCbXFMWldTTjI3TFZkN3F1R1dRUFZBbzBaU29GeFpYQTE1czRTUEYzWFhpcnZDdkU4ckxNY3FxcUdPOUx2Yjh2SmpoWEhwUEh2YjRNajlvNXpkRElLUFNEd2JGRVNxcDg4UEF4UTFTdm5ZQdIBkgFBVV95cUxOWC1MUERsSThzUGdpTGxkUTlWbGJ4SWtxMk5yU2QyRTVyX0ZVOUR2Sy1VZGhFWWEzWEp6S2hSMnQ4eHJuaGRpWmpxTzZOUWRjTXdfd1RWbEFtT1A2Rm0xYmpCT1NrUnYzcDh4SEF4Wk1LZzNhdkhka0FRcjA1RmEwdURIeGRCY19KYWJnUHlFclVpQQ?oc=5",
       "publisher": "Eye Radio",
       "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T11:51:06.000Z",
+      "publishedAt": "2026-12-26T11:56:57.000Z",
       "via": "gnews"
     },
     {
@@ -638,51 +651,11 @@
       "via": "gnews"
     },
     {
-      "title": "US Embassy condemns recent attacks on aid workers",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04Q1ZHYXhtS2h2RGNKX1B3MTZxeGQtNk1kMk5fN0Fka0dadnR1a2djaERoWDh6cEYyRGRPd2xBVHhlUENPbVlqY1NpdkJmV1luUHRRa0NVeU00MTZiRVVzdmxydHdXZEVXLW9yYjl5LWVSYlVkbG5ZWEZRc9IBgAFBVV95cUxQUHhnZHJKdTRmMG9ydDhIWGFRQVcyU3Q5U2ZocUpSNFJYVWhNNUxGaUNRMUhvVHpHdWg1OWg4Mmx2VW9mOVI4TWJaeXlrck9jbUhCMlpGT1dZNjRGdkc4eVo2cHRRZFJJSFRlbEZSaXo5VGF0d2kxSFkxQWtzeGo2cA?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T09:12:42.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Jonglei official: We are unable to arrest “wild, heavily armed” raiders",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjZZaWZNTHRhcjhTWFB0enk3LU5lOUFFM1dDZ3NlNDlaa3BIaWJkSThkWjBjcHJWaVVacmlEbl9mc1FRaEVvSWlJNHlTMDNHdExrMnBJcUh3ZG5XYzhEc3JlbjJTb0dNTmZPYjBzQjVoai1xUTR5X2JIS0lVcDRMRWtYWGVTQTM3TGpKb3VVdUtod0XSAZgBQVVfeXFMUHFfdVlpeDljX29RU1hZWnZocm5LODZMbEhma2J5WklidGYyY0xlTzNOVUtfY1dIZmJ3a2stQVBjc010bC1CdkliLVRMdW9HcUJveDZad3Brc3dDbFBrN3pVSDlZdGcxRk52V1NvWE1ZQ1djVnZEN2hVM3E1N2pZX09paUVjUzdDNWNYeVRldTk5N3hRcmN0YVk?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T09:12:19.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "South Sudan military helicopter crash kills all 15 on board",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSW5EVkdWWnUyYUEyLTJBUEhDMXZ6eTg2UWU0RFhYWGJybWprX0pUcVRpbkVuR1FJc0VzcDBtYWRvNHFjVnRCdnJaOUpMSzNyTUpoc3J1cXdJdHhGZENsYkZncnNHZDJxS0xTUmJyZkktZzJoTkpmYk1XWFU4RlpjblVRLW9UVGRuX3F5aGEzWVRmMTltZWtIZ1BWUVhwWHJlUWc?oc=5",
       "publisher": "First Despatch",
       "domain": "firstdespatch.com",
       "publishedAt": "2026-12-25T18:30:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "’60 soldiers arrested over Terrain Hotel attack’",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yNjI4cmdBTF94V0ZtUGpGWFNHRFA4OGxkRThtREdaWE5SQ3pKNVZ2WHN6TURsQmt0Y0hidFdueXRublNsSUNFa3ZzS0FZQ0ZxYlpVV0tCTGU3Z3lWR0RPNDdqa0VFZUdEcFpxem5rTzfSAXZBVV95cUxQVXJaSGNOb2ZVRmJKQ3lhUF96NDVNYUh3OXRWN1IyOG9nSkVEajVHX2xzR2NYXzFFVjZVNkJpd3VfZUd0eDZjdFl3OEtGTE8wV2JmUnBTeEExV3NyMVF5bWdsaHVzOTBNcC1fVmxuTWNiT2NkcHlR?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-25T15:17:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "GBV court jailed over 100 men for sex crimes since establishment",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeE8zT24yNGJnMjhJVndXT095d1dCWUNqMVVLTExTRERQVl9LVGlCZ0JGaVpINnVZMGk0YngtdkxycFA5X2pVZlZUOW1ZNFcxaXdHa2IyNEhuTGNPYzZPSEp0Zy1JaXMyTjViX0RXSkJnN1VxTGpaOE8yZGhBX1NIR1BLQlgwN0pwbTNuN0RDd9IBlAFBVV95cUxOQkZTQWZQTHM1NWdDa2RyRTVveWxla2FvanFmS3RoVE1kUWd0Vm9KYlhDRlpEYWZsOTlNSTZsZFIyU2tmeEJaZXp1VlpqT1VxYjgwRHdwUkFHZFhoSGxMSzJXcHlJUEYyTFpHRUtIclpobWZHeWYxRFBoSmJVZUk5TVpxY2xlUVZEalRmZGVKbFAxM3dj?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-25T13:09:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "14 Killed in deadly clashes between Warrap and Lakes communities",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHBkXzdOR3hyMGxFdjdSRVlsVG4zdmkxTGVfNks1endVcVBLX3IzSjJDcTNZQnBHZXBLbEh4ZnBkM0RBWjR6MlNwRkktLUJhMTZ4TXNrcmRySkxPWGE5YkZwTEtvai1Ra1VtREw0TEgyTUhvR29ZTmlWcGJaWER6VUN4cHRZbG1uWjZIQ0xhc9IBlAFBVV95cUxOLUtzUzhmd1FxWDRsM3dVTlBsNGV1a2Q1Zm1JclktSXVJRV9kc0tpUDBhZW1FN0hJWXNZUTJLRFVWZXhaaUgweGlXelo4X2kyWXJNT2dfMFJ5Tjkyd1VuYU41T01iY0kwN1p4SUJxX3lpelpLS250ZDVfai1kTUxlcm1ZUFNvaGZvaXlQWG8wS2FjSFFa?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-25T12:57:09.000Z",
       "via": "gnews"
     },
     {
@@ -694,27 +667,11 @@
       "via": "gnews"
     },
     {
-      "title": "South Sudan government forces, allies killed, raped hundreds of civilians: UN",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUno3aGxWMm9seHpnei14YkV2VVpTVWtta2xrV2NMX2NGWWRicjUtTlpPNGlZQ3A4aVhNMUQ0NXhhdXJJdlUyX1VjVE9qTGNZOFRiRXJYZktJUldiWFdLX2RqanZUZnhUNkhFclRlcHRGd01VWTdyV0dHWU8zNFNmZmg4ckYzUThkekhlbEpVdU5hVkQ4T25WTEZWZDNLOTRlTlNtY2ZTN3Q4SEtQXzBqSXpLVQ?oc=5",
-      "publisher": "Yeni Safak English",
-      "domain": "en.yenisafak.com",
-      "publishedAt": "2026-12-25T06:22:13.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Cattle-raid clashes kill 115",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Fd2V0Nk9qOWE2SWtZblFVeDc5UHY4M3ByVDBoeTZJMXp3ajBDVUlvbTNCU2xFYXd5TUhEazVFczNYUno5TGJaRnhmbkFFMzl6NFNDZWc0VmgwYm5zaUNLUWtvSTZQNm9kRDUxUEU5Zw?oc=5",
       "publisher": "Daily Tribune",
       "domain": "tribune.net.ph",
       "publishedAt": "2026-12-24T20:05:25.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "UNICEF: 540 children separated from families amid escalating violence in Jonglei",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORFNJX2d1dldzdWJJS3pwS3ZaZWVhMW9EazRoT0xsQkpPYkZqOWViVjNVOU53ZU1lREpPbmlGMEVCUlhna0thM3ZSRGN3VjlhN0oyZU9adHVzYjRUWW8xS2dKdExTX05GNG9ROU9kMTVDVzZZSms0LURFaE5YMHV2aXJOZndYN2g5MnVWZDI0RjlaOFhmZW9Zc3VUZjdKQUJMODNF0gGoAUFVX3lxTE9mWm5MSEpuSUV0RGtQMTdhbXV5WS0yNlk0NEtjOURZaDdBdjdwcThVdWxJNXNsN05vMDgxSXNBX044WDE2WnVtMEV5WVBaM2hIZFF4Y2owMVo0LVhiUzRCNTNhRi1YN0dobWdfamNIenNLVzNFZVAwU0Y0VlZQTjBDOVFlRGZSZ2tvOVNSTklNUmw2d0FVLTdxNjh4Vk1xbGJLdVhRbmpvaw?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-24T11:23:52.000Z",
       "via": "gnews"
     },
     {
@@ -845,6 +802,24 @@
   "videos": [],
   "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Tonj, South Sudan",
+      "lat": 7.27369,
+      "lon": 28.6822,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_39fda0c88752f703",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-6-04-p-m-est/article_0fce1bd3-2813-512d-b037-232eabb36bad.html",
+          "publisher": "idahostatejournal.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "aerial_strike",
@@ -1012,22 +987,14 @@
       ]
     }
   ],
-  "sourceCount": 55,
+  "sourceCount": 48,
   "outlets": [
     {
       "name": "radiotamazuj.org",
-      "count": 9
-    },
-    {
-      "name": "Eye Radio",
       "count": 8
     },
     {
       "name": "eyeradio.org",
-      "count": 4
-    },
-    {
-      "name": "riotimesonline.com",
       "count": 4
     },
     {
@@ -1039,6 +1006,10 @@
       "count": 3
     },
     {
+      "name": "riotimesonline.com",
+      "count": 3
+    },
+    {
       "name": "kenya-today.com",
       "count": 2
     },
@@ -1047,12 +1018,16 @@
       "count": 2
     },
     {
-      "name": "okayafrica.com",
+      "name": "Eye Radio",
       "count": 2
     },
     {
       "name": "Africa.com",
       "count": 2
+    },
+    {
+      "name": "idahostatejournal.com",
+      "count": 1
     },
     {
       "name": "tert.am",
@@ -1068,6 +1043,14 @@
     },
     {
       "name": "africanews.com",
+      "count": 1
+    },
+    {
+      "name": "Social News XYZ",
+      "count": 1
+    },
+    {
+      "name": "Fana News -",
       "count": 1
     },
     {
@@ -1132,10 +1115,6 @@
     },
     {
       "name": "PressReader",
-      "count": 1
-    },
-    {
-      "name": "Yeni Safak English",
       "count": 1
     },
     {

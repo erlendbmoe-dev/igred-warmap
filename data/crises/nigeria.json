@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-26T21:00:25.117Z",
+  "generatedAt": "2026-12-27T00:58:35.317Z",
   "countries": [
     {
       "fips": "NI",
@@ -19,26 +19,22 @@
   ],
   "bbox": [
     3.4,
-    5.55,
-    13,
-    12.72
+    5.63,
+    13.16,
+    12.99
   ],
   "stats": {
-    "last24h": 21,
-    "last7d": 182,
+    "last24h": 1,
+    "last7d": 165,
     "prev7d": 146,
-    "last30d": 517,
-    "change7dPct": 24.7,
-    "reported7d": 57,
+    "last30d": 510,
+    "change7dPct": 13,
+    "reported7d": 54,
     "outlets30d": 86,
     "corroborated7d": 6,
     "score": 24,
     "level": 4,
     "daily": [
-      {
-        "date": "2026-11-27",
-        "count": 9
-      },
       {
         "date": "2026-11-28",
         "count": 18
@@ -153,19 +149,23 @@
       },
       {
         "date": "2026-12-26",
-        "count": 21
+        "count": 22
+      },
+      {
+        "date": "2026-12-27",
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_assault": 56,
-      "armed_clash": 110,
+      "armed_assault": 51,
+      "armed_clash": 99,
       "violent_unrest": 4,
-      "aerial_strike": 4,
+      "aerial_strike": 3,
       "siege_blockade": 8
     },
     "categories30d": {
-      "armed_assault": 157,
-      "armed_clash": 322,
+      "armed_assault": 155,
+      "armed_clash": 317,
       "violent_unrest": 7,
       "aerial_strike": 12,
       "siege_blockade": 13,
@@ -177,7 +177,7 @@
         "name": "Abuja, Nigeria",
         "lat": 9.08333,
         "lon": 7.53333,
-        "count": 31
+        "count": 30
       },
       {
         "name": "Plateau State, Nigeria",
@@ -224,23 +224,58 @@
     ]
   },
   "status": {
-    "en": "182 armed incidents reported in the past seven days, 25% more than the week before, most of them in Abuja, Plateau State and Lagos.",
-    "nb": "182 væpnede hendelser meldt de siste sju dagene, 25 prosent flere enn uken før, flest i Abuja, Plateau State og Lagos."
+    "en": "165 armed incidents reported in the past seven days, most of them in Abuja, Plateau State and Lagos.",
+    "nb": "165 væpnede hendelser meldt de siste sju dagene, flest i Abuja, Plateau State og Lagos."
   },
   "summary": {
-    "en": "Boko Haram fighters attacked near the Niger border, killing 56 Chadian soldiers. In Calabar, a false rumor of free rice sparked a crowd crush at a Christmas charity event that killed 19 people. Bandits continued operations in Kaduna and Zamfara, freeing captives while troops intensified offensives, and gunmen stormed a Benue hospital, killing a doctor and wounding four others. Military forces handed over 117 rescued kidnapping victims to local councils in Kaduna, and police rescued 21 kidnapped children in Zamfara. The conflict produced 1,486 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Boko Haram-krigere angrep nær Niger-grensen og drepte 56 chadiske soldater. I Calabar førte et falskt rykte om gratis ris til en menneskemengde-kollaps på et jule-veldedighetsarrangement som drepte 19 personer. Banditter fortsatte operasjoner i Kaduna og Zamfara, frigjorde fanger mens tropper intensiverte offensiver, og væpnede menn stormet et sykehus i Benue, drepte en lege og såret fire andre. Militære styrker overleverte 117 reddede kidnappingsofre til lokale råd i Kaduna, og politiet reddet 21 kidnappede barn i Zamfara. Konflikten førte til 1 486 dødsfall i kamper i 2024, ifølge UCDP.",
+    "en": "Boko Haram fighters attacked near the Niger border, killing 56 Chadian soldiers, while separate crowd crushes at Christmas charity events in northern Nigeria killed at least 20 people, with reports of up to 40 deaths in some locations. The crushes were triggered by rumors of free food and gifts, leading to multiple fatalities in a short period. Bandit activity continues in Kaduna and Zamfara, with kidnappings rescued and a hospital attack that killed a doctor and wounded four others. The conflict produced 1,486 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Boko Haram-krigere angrep nær Niger-grensen, og drepte 56 chadiske soldater, mens separate menneskemengde-kollaps ved jule-veldedighetsarrangementer i Nord-Nigeria drepte minst 20 personer, med rapporter om opptil 40 døde på enkelte steder. Kollapsene ble utløst av rykter om gratis mat og gaver, noe som førte til flere dødsfall på kort tid. Bandittaktivitet fortsetter i Kaduna og Zamfara, med kidnappings-ofre som ble reddet og et sykehusangrep som drepte en lege og såret fire andre. Konflikten førte til 1 486 dødsfall i kamp i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-26T10:25:10.312Z",
+    "writtenAt": "2026-12-27T00:58:35.317Z",
     "sources": [
       {
-        "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-        "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+        "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+        "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+        "publisher": "The Guardian"
+      },
+      {
+        "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News"
+      },
+      {
+        "title": "At least 21 people killed in crowd crush in northern Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
+        "publisher": "BBC"
+      },
+      {
+        "title": "Almost 40 people killed in crushes in Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMW5SeHRiSFlpdUhqQV9KWE9MSnJERjFlZEdoUzN0YTFIS2xxeDBpRXdBWEZzblMwbEFELXhVV0tDSWdCVFRydURLRlJoZGZHVWRvQXB6eUVHQ0c2YU1lUldoZWxjemZQQjAzQnNHWGpVMVFmaWJ2THlzR3FQYnBqVmJuRVprcjdp?oc=5",
+        "publisher": "Sky News"
+      },
+      {
+        "title": "Boko Haram attacks kill 56 in Chad",
+        "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
         "publisher": "France 24"
       },
       {
-        "title": "Chad says 56 soldiers killed in Boko Haram attack",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
+        "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
+        "publisher": "CNN"
+      },
+      {
+        "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+        "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
         "publisher": "Al Jazeera"
       },
       {
@@ -249,29 +284,24 @@
         "publisher": "BBC News"
       },
       {
-        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-        "publisher": "The Guardian"
+        "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+        "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+        "publisher": "Euronews"
       },
       {
-        "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUpDZWJBUU1ZMzdzOEM2ZmtFMDlXZDRGc19HOE9MckhQYzdZcTNzeS11bWJacXpwTlJESC1wSTRWdks2bFhFUGljaXdoalFxS3l1enFzSTV3bHNmdWRROFdGdDYyZVp1b3FFeVdIUHE3bEFzUkpoNDVORTdjTjdVdU9zT2NvS2xmUGdv?oc=5",
-        "publisher": "The New York Times"
+        "title": "Chad says 56 soldiers killed in Boko Haram attack",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+        "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+        "publisher": "France 24"
       },
       {
         "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
         "publisher": "Reuters"
-      },
-      {
-        "title": "Stampede at Nigeria Christmas charity event kills 19",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1MzRzd5aEthYTRQMnlBQTFoU0FDLWQxdG1zRDdkeVJSelF2eVI1U2tZOHJyUVRVQl9tMVBKNnNGc0l0RDFpdUlWekFOS3NkbjZRSXFKbnNHVjdMbVJuNjBHRFVCbFc1dnk3YWJDVWxUZWo0S2stT0J2YThwZEhrcnZwWHZoSWUxblNuei1xUnZGSlpKcHZnaGNB0gGfAUFVX3lxTE9FZTBLcDRfczRtbDNfSXVEMnY3eFRwWi13bFcyRHlQb1cydXJSQms3SEhfckhCR2ZtOHIyYmJ1WllTWC1vTVVickpnMkRfM1VuY09ZVmhjT0ZoX095bGliZlJIaW1XLXlwVUowZTBFOExMRFluaDRDcGxTYjNwUTU4WjFVd0NGeUlRMW9WYy1ZTXZvSk91WjdlYXItWHZIdw?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Rescue of abducted school children will be greatest Christmas gift – Borno parents",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0ZSZ1N0dTM5d1VOeGxvQ0xVS3N0VXZIWGY1UWdSMzNrd0ViXzV5eEVKUGZ4V0lrWkxJVXEyd2dMMERYejNkbmtKWmdKdG5XTmFzZmhDZXpaVzdrclZFeVpwcXp4aVoxM1prQXQ4b3FoWTN0dUVoeXRlSEVBYmtDeU13WjJHNFcyRnIwLXdlVWIzbXZ0NklORmVlaDdPR21qaWlaNzZYYUl3alctRzF6c25ONnc0dmpqRDFpMg?oc=5",
-        "publisher": "The Guardian Nigeria News"
       }
     ],
     "promptVersion": 6
@@ -675,12 +705,53 @@
   ],
   "news": [
     {
+      "title": "VP Shettima revisits Plateau attack victims, says FG to begin reconstruction",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSC1lQUJTQmtxUm55aUhZaWtJTmFKM2dsWWd0d1dTNENldmhDRWdpUFgyR1BaeTlWN0Y0dHU3RmVlYUdVVXo1VHNXZ2VGNE1XMHNRdlJXb1RKUFdQYUZVN2I0SnN4Wm5mWmtIYkxGN20wcFlGYVg1VlpURVdaT0VtMlFEMjBBN2dVQVJYZjFZa1NVXzA3WWViUTluemRzOElBcW03aDlSVVB6UUdQNWNhSGtpaGM2QmVoNGgwTU5DSmRNMmRVWnYwMmdnYlY?oc=5",
+      "publisher": "Premium Times Nigeria",
+      "domain": "premiumtimesng.com",
+      "publishedAt": "2026-12-27T00:12:22.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/960px-Himalaya_85.30820E_32.11063N.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/330px-Himalaya_85.30820E_32.11063N.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Himalaya_85.30820E_32.11063N.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "Public domain",
+        "subject": "Plateau",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-26T21:27:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Army, Police, DSS rescue four abducted girls from bandits in Kogi",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRDRoMFlDdnF3ZmNHNVdwUzEybG9VNVdKb1RmVzMtX2lHR0RYbWMwb0x0U1FaaktYRkJmQVN0WE9hVzZvUWRhUVBmemtUeWhBbjlXNjF4d3gyNUFYUEFDUXVZcENNSTUwS29CTkN1N2QzUkhBSFREYVVUcmI4YWdSM1BDdlJVZVlFTjE0eWRoZXpYTkNDNUN0QVNXaHE?oc=5",
+      "publisher": "Daily Post Nigeria",
+      "domain": "dailypost.ng",
+      "publishedAt": "2026-12-26T21:13:08.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "publishedAt": "2026-12-26T20:45:16.000Z",
       "via": "feed",
       "tier": 1
+    },
+    {
+      "title": "At least 21 people killed in crowd crush in northern Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
+      "publisher": "BBC",
+      "domain": "bbc.com",
+      "publishedAt": "2026-12-26T20:45:16.000Z",
+      "via": "gnews"
     },
     {
       "title": "Dozens killed in crowd crushes in Nigeria",
@@ -697,6 +768,14 @@
       "publishedAt": "2026-12-26T19:56:06.000Z",
       "via": "feed",
       "tier": 2
+    },
+    {
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnZMWk9GcWJodE1VSFRWMkJFbFJJSHlnTEZCbmxUN20yRld5anBRM0xEUWtTQzktM0FSaHRTTnBVbjZUVkRzLUxoQ3ZMa2tEb0V6UVNlYVJkeVVmank5RzR4aklPbzlZS3cyb085RTlRVlRtSVJjZWYxaFhVbENOWVdnNG84eTQzMkZvN2o2M2ZlTFZteHBTalhraEpTYnlvQ0tOdDNuc0d1QVF4Y1R5Nk1xcHdsc0xzNGctcHpSOVh5NEhBVG9RSWtCNXlSMkRVR2RyTVl30gHWAUFVX3lxTE16VXZENEx5RUpzTUUyY29JYkhCN2h6S1EtVlgzQl9IaWo5RXNzNDdXZVYybDZBVlZSanVtbGVtdkt1SlBBYlFRNE1SR2xydlFQS0c0dmNXN0tYQ25lZzdpVE1raXFZcVRGb2ZWbE1nYnVUQzFFb1h3bnNzWE4tZjR6bDBMdjVpbzU5Q2JGbGIxSkczWHFRckxBSGpRYnppMUZmYldCWUZXX1p2bU5UQ1pHWXU5SmNHVlVURm92eGZwWmxfbmRzYWY3Y0lpc0ZIT0ptejVpT1E?oc=5",
+      "publisher": "South China Morning Post",
+      "domain": "scmp.com",
+      "publishedAt": "2026-12-26T19:56:06.000Z",
+      "via": "gnews"
     },
     {
       "title": "Dozens killed in back-to-back stampedes in Nigeria",
@@ -720,14 +799,6 @@
       "publisher": "New York Post",
       "domain": "nypost.com",
       "publishedAt": "2026-12-26T18:58:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least 21 people killed in crowd crush in northern Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
-      "publisher": "BBC",
-      "domain": "bbc.com",
-      "publishedAt": "2026-12-26T18:18:43.000Z",
       "via": "gnews"
     },
     {
@@ -787,6 +858,14 @@
       "via": "gnews"
     },
     {
+      "title": "At least 20 women killed in Nigeria food distribution stampede on Boxing Day",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzdYdTNSYUs1TGxWcXdXOXJGRVI4ZU1YNzdZYm9iSjVfNXBhNHZ4amVxcjRYbnlPYkZHVzRZbmJ0MVV0RlFOeDFIekpZbTRjYUkwNmI0dUt2U0Uta3lSWV8wY2MtUllNS0swOGFJQmhaTXRtMXhRM1FlemVoOUQ2V2lybGJGc1E5VlBSekVvWFFHUTdPcm83SEhTRF9mRklyWmJfdjd6d0ZmOGwtV0RyNFNNTWd0Q0c0VkpSRjZJQ2lzTG13eDVz?oc=5",
+      "publisher": "Daily Mirror - Sri Lanka",
+      "domain": "dailymirror.lk",
+      "publishedAt": "2026-12-26T16:39:00.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Nigeria stampede: At least 20 women killed during Christmas food distribution in Bauchi",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamN1a3hhNk5qbUdiNnp3amdVOGVJZWN1OFhXbFVnOVZZWkxRM1c2eHBYU0VXU3BUd1ViUmpzaUNhWVBQU19WODVMcDhSMTdEY3F4bnhmRmxhb3ZMTVp3Y1I2b19Sa1dJQTZGVUZ5aklyS1NqZnJDdlVaTmFxRHpLVk90SWw3ekx2S1pMUlhIamxHS2hnWlFWZG55cVZTUnZuOGNUZ3hyd0tkSkhXT1FtSloxbVhNRktFTE1HblpXZWtFUjNzOFBNLUhjU0rSAdIBQVVfeXFMUC1PMjQ1a0FsU05ObEN3Wm9HMklmd3Z0Qmo1aTR6cnVzZnhnbTNoek9tTFhBVlMtUVBFVXpxVGt2dzhkemQ2SVlub3Vka1g0UG5EbUF4b2ExUWZuTE5tYUFRWVlxSFlJX0dGTWNHOUF2OFdtcEpacTJUcWd2MHVoSHRhUVNHMndzUkp1T0xKVzBrQVhOMnZkVDVTQ0pOYS1YYy1BMEpscFJLbVBmVnBnbFl4R1hacnJlZ25UZFlSYWc0eHJQRElVZExFakIxSEozVm5B?oc=5",
       "publisher": "Firstpost",
@@ -800,14 +879,6 @@
       "publisher": "Latin Times",
       "domain": "latintimes.com",
       "publishedAt": "2026-12-26T16:35:27.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5",
-      "publisher": "CBS News",
-      "domain": "cbsnews.com",
-      "publishedAt": "2026-12-26T16:20:44.000Z",
       "via": "gnews"
     },
     {
@@ -859,14 +930,6 @@
       "tier": 1
     },
     {
-      "title": "At Least 20 Killed in Christmas Event Crowd Crush in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84OE53WEdYOEhmWmhMXy1YVmREZTJhbElzUXdYUHRTLUtzalZBVGlOdWJuZE1xeTJ6WnVQTThGbGxwOGZHUmxTbzJRd2tDbU13ZVln?oc=5",
-      "publisher": "PUKmedia",
-      "domain": "pukmedia.com",
-      "publishedAt": "2026-12-26T15:13:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "At least 20 killed in Christmas crowd crush in Nigeria’s Bauchi state",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1RFJhbF8zUGRvTFUyYkgycmVQbVJHRXlYS283VHhlbXhpMTJuQ0VlT24ybWkzbXV6U282aEJmT0w2OThYR0tpbm9leXRTeUx2S2FBMlhtVkJYSVpERVB0ZmYyaThKOWxpWlJWZFJkZ243MnU4cC1v?oc=5",
       "publisher": "Antigua News",
@@ -904,14 +967,6 @@
       "publisher": "The Times of India",
       "domain": "timesofindia.indiatimes.com",
       "publishedAt": "2026-12-26T14:27:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-26T13:23:28.000Z",
       "via": "gnews"
     },
     {
@@ -997,6 +1052,14 @@
       "via": "gnews"
     },
     {
+      "title": "115 killed, 12 missing as flood wreaks havoc in DR Congo",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMXNGMy11bjhQNUtMb3VteG5JTHlBSnNadlVYTk5YRXFTNnYzT2ZZSXh5dGlTaUJFckdNZUhZdDE3a2RBX19tRjZITk5RbzhwaFNjREtHRzJtV1JSWXhCSnBZLUFyOEE2VW9FcGNZV3B1UHFleWJ5Rm5hMzFoUDZCRnc1dkI?oc=5",
+      "publisher": "Nigerian Eye",
+      "domain": "nigerianeye.com",
+      "publishedAt": "2026-12-26T09:58:00.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Chad says 56 soldiers killed in Boko Haram attack",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
       "publisher": "Al Jazeera",
@@ -1070,10 +1133,10 @@
     },
     {
       "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSlk1VTYyaS1XdVlieDlodE1IS0tuQ1FKSm1qY3BFVVAzT0lCWHhvaWk1b0w0alNpQkZ5dnY2STJOZ2NjQjhUUExhcnFZdEtmckdTcGh2RUNrUkEta0wyazVjOFNJcV9EVnJyVDFFWGhhS1AzRjNIMjRHN040d0tzcXBmRGZaQlRxNnlYTWNsR3ZROXBpYk5zRjRWRjJpcUZ0QmV4dmFETUgtcXgxZUFBeFB1OTRSQngyUFJXNzBRb2tlcXRQWUJxaTdJTFczOVhQdXRsT1EtMVpzc29KbnFiUC05MUtmQmxRMnN5cVZ3aDU?oc=5",
-      "publisher": "The Tribune-Democrat",
-      "domain": "tribdem.com",
-      "publishedAt": "2026-12-26T01:28:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSVhic0plM3AwbkRaT3RhOHR0RW1OUFJKbmdTbDRubkhScllRd0p4RUJ1SWRCbGJINHlRVFpSZ0RUSm96VUsyR3VybG9JYzFXWVZ1UVVBendFMUUwZG94ejNoLTRKV2dkZjhqR0xSS0dnSHd6c0xBZXZfS2NGb3JkTFdlLXpVQkZYN2ZvX2V0bk9PbzJIZUhFdlRUdjlwN3dQSHF5amdOSHNUU0VVYjd5YnR0dm9JR2RWSWNFaF9HNVZKbUxkTktJYmlrSkszYjIwT29vak9LVlI0cU5UYWZmVzBSaDcxZTczaVAtWHF2Zk9VWU5RZWFwcGV3dGVkWFM2YkZB?oc=5",
+      "publisher": "Corsicana Daily Sun",
+      "domain": "corsicanadailysun.com",
+      "publishedAt": "2026-12-26T01:28:07.000Z",
       "via": "gnews"
     },
     {
@@ -1148,30 +1211,6 @@
       "publisher": "The Lufkin Daily News",
       "domain": "lufkindailynews.com",
       "publishedAt": "2026-12-25T21:23:01.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Police rescue 21 kidnapped children in Zamfara operation",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnR6YllRU0xxVUswYUxhSWNYeXJkOVdSOG5wSHRDLTNNQWp2TFIxa1JtNFB5d21IaTg2VUNRZ3hfMjluOFZPUlhuVXFSS2FSa1FxSTFURjByMG1iLWhCNHJWOHZOaXBsNm9zWFgyVVZhVHBaSktMbV9QMHctN0ZFWnA3WGhDVGxoY0xkSmVDT0xCZFU?oc=5",
-      "publisher": "Daily Post Nigeria",
-      "domain": "dailypost.ng",
-      "publishedAt": "2026-12-25T21:18:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Police Rescue 21 Kidnapped Children, Neutralise Several Bandits In Zamfara",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSEFoQThvMWdHZzFWVDkwMklqVi1pTDRadzdqbm91VElvLUR2TmpxYUNOeUFvUjkybjA2RHdpVThHQm5Ydm1CVE1jV2dmazN3Rnp4dGtMUnJJZXhKZzUxMVh1SFRXSFVOQ1lKanIwdjJqMlcyVTZwX0lvQUczcjQxci1tcmJJVVdIWV9ucXpIVDNPVTRoVE9hVVhsc250RWJWd2FBUzRlS0YyTnRteE83cU1B?oc=5",
-      "publisher": "Channels Television",
-      "domain": "channelstv.com",
-      "publishedAt": "2026-12-25T20:42:58.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "80 killed in Nigeria attack: Should the US act? | One Nation Under God",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbE5iV3hKb2JoTk9LTWxhd2I2SGZEMmNBR2JzZVZBSHR1eVJXaXA2SEdSWUg5bjd1Z1hKWkt5YkFmQ0tIM2NIeHhRMnJJeV8zWHh1QnBLak16OVZSd1VsQ2RIVzEyNU1XNXZhakdvbFBLaGZzTXgyWkxJS3ZfaFpERHVzNGk4R1RDMFhtYjZtWXV2R0Vobk9BRlk2dE9wbDgxOGxtczFURXZuc0djcEp3S05xeG9OOWZzdnBqM0ZURdIBxAFBVV95cUxNdmhabGhETDAxdmtFMFdqVlR3SGx6c1FmcENIdU9Va1ZLTFh1cmFrUmJZb3A0OXZXdmk5UlJvZndCV3NBMVZWQ1ZRZE04OC1WWTVEblBlbzBUYlRlbkQ4Tm1XTC1ZNE52UjlZckRhUVNkaFZaTGdQWkJqRGJoTW9iaUJOeEhJVzJldjB3LUhaMUItUEllcmpyWFZkbFZ3NDZvMi1KdkhXTllVa1lLNWEzNmhyN3ZCSjYtV3RDNGQ5X3FpMi1Z?oc=5",
-      "publisher": "NewsNation",
-      "domain": "newsnationnow.com",
-      "publishedAt": "2026-12-25T20:07:11.000Z",
       "via": "gnews"
     }
   ],
@@ -1270,14 +1309,32 @@
   "videos": [],
   "posts": [
     {
-      "author": "The Economist",
-      "handle": "economist.com",
-      "text": "Before 2023, administrative problems and fear of violence usually forced elections to be postponed in Nigeria. This time the electoral commission is determined to press on",
-      "url": "https://bsky.app/profile/economist.com/post/3n5liqbg6dk2b",
-      "postedAt": "2026-12-26T16:10:05.000Z"
+      "author": "The Associated Press",
+      "handle": "apnews.com",
+      "text": "At least 20 women have been killed in a stampede in Bauchi, Nigeria, during a food distribution event.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5m7nktpfc2v",
+      "postedAt": "2026-12-26T23:00:10.000Z"
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Sokoto, Nigeria",
+      "lat": 13.0609,
+      "lon": 5.23902,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_df2a3abece7d12b0",
+      "type": "bomb",
+      "sources": [
+        {
+          "url": "https://punchng.com/ieds-kill-injure-3000-in-10-years-report/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
     {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
@@ -1408,6 +1465,10 @@
       "sources": [
         {
           "url": "https://punchng.com/police-arrest-adc-senatorial-candidate-over-deadly-kebbi-campaign-attack/",
+          "publisher": "The Punch"
+        },
+        {
+          "url": "https://punchng.com/atiku-kicks-as-police-arrest-kebbi-adc-senatorial-candidate/",
           "publisher": "The Punch"
         }
       ]
@@ -1643,6 +1704,24 @@
         {
           "url": "https://blueprint.ng/enugu-police-arrest-man-for-rape-2-others-for-attempted-robbery-on-christmas-day/",
           "publisher": "blueprint.ng"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Osun, Nigeria",
+      "lat": 7.53333,
+      "lon": 4.05,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_e8722e80015518de",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://punchng.com/i-bled-for-35-days-after-policeman-raped-me-in-detention-osun-woman/",
+          "publisher": "The Punch"
         }
       ]
     },
@@ -1997,53 +2076,17 @@
           "publisher": "dailytrust.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Enugu, Nigeria",
-      "lat": 6.4402,
-      "lon": 7.4943,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_65d7c9c2e8a3cf7b",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://allafrica.com/stories/202612240487.html",
-          "publisher": "allafrica.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Enugu State, Nigeria",
-      "lat": 6.5,
-      "lon": 7.5,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_fbea7537c162a923",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://allafrica.com/stories/202612240487.html",
-          "publisher": "allafrica.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 425,
+  "sourceCount": 422,
   "outlets": [
     {
       "name": "The Punch",
-      "count": 76
+      "count": 79
     },
     {
       "name": "thesun.ng",
-      "count": 58
+      "count": 57
     },
     {
       "name": "Premium Times",
@@ -2066,28 +2109,28 @@
       "count": 26
     },
     {
-      "name": "nationalaccordnewspaper.com",
-      "count": 19
-    },
-    {
       "name": "ghanamma.com",
       "count": 18
     },
     {
-      "name": "pmnewsnigeria.com",
-      "count": 17
+      "name": "nationalaccordnewspaper.com",
+      "count": 18
     },
     {
       "name": "dailypost.ng",
       "count": 17
     },
     {
-      "name": "thisdaylive.com",
-      "count": 17
-    },
-    {
       "name": "leadership.ng",
       "count": 16
+    },
+    {
+      "name": "thisdaylive.com",
+      "count": 16
+    },
+    {
+      "name": "pmnewsnigeria.com",
+      "count": 14
     },
     {
       "name": "allafrica.com",
@@ -2170,6 +2213,10 @@
       "count": 4
     },
     {
+      "name": "South China Morning Post",
+      "count": 4
+    },
+    {
       "name": "France 24",
       "count": 4
     },
@@ -2194,20 +2241,12 @@
       "count": 3
     },
     {
-      "name": "tribuneonlineng.com",
-      "count": 3
-    },
-    {
-      "name": "South China Morning Post",
-      "count": 3
-    },
-    {
       "name": "Al Jazeera",
       "count": 3
     },
     {
-      "name": "nigeriasun.com",
-      "count": 2
+      "name": "Nigerian Eye",
+      "count": 3
     },
     {
       "name": "eurasiareview.com",
@@ -2262,6 +2301,10 @@
       "count": 2
     },
     {
+      "name": "Reuters",
+      "count": 2
+    },
+    {
       "name": "The New York Times",
       "count": 2
     },
@@ -2270,15 +2313,7 @@
       "count": 2
     },
     {
-      "name": "Reuters",
-      "count": 2
-    },
-    {
       "name": "Euronews",
-      "count": 2
-    },
-    {
-      "name": "Nigerian Eye",
       "count": 2
     },
     {
@@ -2287,6 +2322,10 @@
     },
     {
       "name": "freemalaysiatoday.com",
+      "count": 1
+    },
+    {
+      "name": "nigeriasun.com",
       "count": 1
     },
     {
@@ -2422,6 +2461,22 @@
       "count": 1
     },
     {
+      "name": "tribuneonlineng.com",
+      "count": 1
+    },
+    {
+      "name": "Premium Times Nigeria",
+      "count": 1
+    },
+    {
+      "name": "Daily Post Nigeria",
+      "count": 1
+    },
+    {
+      "name": "BBC",
+      "count": 1
+    },
+    {
       "name": "LBC",
       "count": 1
     },
@@ -2435,10 +2490,6 @@
     },
     {
       "name": "New York Post",
-      "count": 1
-    },
-    {
-      "name": "BBC",
       "count": 1
     },
     {
@@ -2466,15 +2517,15 @@
       "count": 1
     },
     {
+      "name": "Daily Mirror - Sri Lanka",
+      "count": 1
+    },
+    {
       "name": "Firstpost",
       "count": 1
     },
     {
       "name": "Latin Times",
-      "count": 1
-    },
-    {
-      "name": "CBS News",
       "count": 1
     },
     {
@@ -2487,10 +2538,6 @@
     },
     {
       "name": "Anadolu Ajansı",
-      "count": 1
-    },
-    {
-      "name": "PUKmedia",
       "count": 1
     },
     {
@@ -2550,7 +2597,7 @@
       "count": 1
     },
     {
-      "name": "The Tribune-Democrat",
+      "name": "Corsicana Daily Sun",
       "count": 1
     },
     {
@@ -2575,18 +2622,6 @@
     },
     {
       "name": "The Lufkin Daily News",
-      "count": 1
-    },
-    {
-      "name": "Daily Post Nigeria",
-      "count": 1
-    },
-    {
-      "name": "Channels Television",
-      "count": 1
-    },
-    {
-      "name": "NewsNation",
       "count": 1
     }
   ],

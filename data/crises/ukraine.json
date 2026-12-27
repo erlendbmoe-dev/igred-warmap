@@ -6,7 +6,7 @@
   "region": "Europe",
   "regionNb": "Europa",
   "auto": false,
-  "generatedAt": "2026-12-26T21:00:25.117Z",
+  "generatedAt": "2026-12-27T00:58:35.317Z",
   "countries": [
     {
       "fips": "UP",
@@ -24,25 +24,21 @@
   "bbox": [
     25.94,
     45,
-    56.29,
+    54,
     59.89
   ],
   "stats": {
-    "last24h": 23,
-    "last7d": 177,
-    "prev7d": 124,
-    "last30d": 547,
-    "change7dPct": 42.7,
-    "reported7d": 84,
-    "outlets30d": 325,
-    "corroborated7d": 49,
-    "score": 198,
+    "last24h": 14,
+    "last7d": 165,
+    "prev7d": 145,
+    "last30d": 545,
+    "change7dPct": 13.8,
+    "reported7d": 79,
+    "outlets30d": 321,
+    "corroborated7d": 47,
+    "score": 190,
     "level": 5,
     "daily": [
-      {
-        "date": "2026-11-27",
-        "count": 18
-      },
       {
         "date": "2026-11-28",
         "count": 19
@@ -157,23 +153,27 @@
       },
       {
         "date": "2026-12-26",
-        "count": 22
+        "count": 23
+      },
+      {
+        "date": "2026-12-27",
+        "count": 14
       }
     ],
     "categories7d": {
-      "armed_clash": 120,
-      "armed_assault": 42,
-      "aerial_strike": 11,
+      "aerial_strike": 12,
+      "armed_clash": 113,
+      "armed_assault": 36,
       "violent_unrest": 2,
       "siege_blockade": 2
     },
     "categories30d": {
-      "armed_clash": 365,
-      "armed_assault": 123,
-      "aerial_strike": 33,
+      "aerial_strike": 35,
+      "armed_clash": 364,
+      "armed_assault": 122,
       "violent_unrest": 3,
-      "siege_blockade": 14,
-      "mass_violence": 4,
+      "siege_blockade": 13,
+      "mass_violence": 3,
       "violent_repression": 5
     },
     "hotspots": [
@@ -196,61 +196,51 @@
         "count": 24
       },
       {
+        "name": "Kharkiv, Ukraine",
+        "lat": 49.9808,
+        "lon": 36.2527,
+        "count": 17
+      },
+      {
         "name": "Crimea, Ukraine",
         "lat": 45,
         "lon": 34,
         "count": 17
       },
       {
-        "name": "Kharkiv, Ukraine",
-        "lat": 49.9808,
-        "lon": 36.2527,
-        "count": 16
-      },
-      {
-        "name": "Kaliningrad, Russia",
-        "lat": 54.7065,
-        "lon": 20.511,
-        "count": 15
-      },
-      {
         "name": "Kherson, Ukraine",
         "lat": 46.6558,
         "lon": 32.6178,
-        "count": 14
+        "count": 15
       },
       {
         "name": "Petersburg, Russia",
         "lat": 59.8944,
         "lon": 30.2642,
-        "count": 13
+        "count": 14
+      },
+      {
+        "name": "Kaliningrad, Russia",
+        "lat": 54.7065,
+        "lon": 20.511,
+        "count": 14
       }
     ]
   },
   "status": {
-    "en": "177 armed incidents reported in the past seven days, 43% more than the week before, most of them in Moscow, Kyiv and Dnipro.",
-    "nb": "177 væpnede hendelser meldt de siste sju dagene, 43 prosent flere enn uken før, flest i Moskva, Kyiv og Dnipro."
+    "en": "165 armed incidents reported in the past seven days, most of them in Moscow, Kyiv and Dnipro.",
+    "nb": "165 væpnede hendelser meldt de siste sju dagene, flest i Moskva, Kyiv og Dnipro."
   },
   "summary": {
-    "en": "After the Christmas ceasefire ended, Russia resumed missile and drone strikes on Ukrainian cities, including Kyiv and Zaporizhzhia, while Ukraine continued humanitarian assistance to frontline communities. Finland shot down a suspected Russian cruise missile carrying explosives over its airspace and later accused Russia of another airspace violation. Russia also sent a drone that entered Polish airspace before crashing, and Polish fighter jets intercepted Russian aircraft over the Baltic Sea. Zelensky warned of potentially massive Russian strikes ahead of the next ceasefire, and the UCDP recorded 75,767 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Etter at julevåpenhvilen opphørte, gjenopptok Russland missil‑ og dronstråler mot ukrainske byer, blant annet Kyiv og Zaporizhzhia, mens Ukraina fortsatte humanitær hjelp til lokalsamfunn langs fronten. Finland skjøt ned et mistenkt russisk cruise-missil med sprengstoff over sitt luftrom og anklaget senere Russland for en ny luftroms­brudd. Russland sendte også en drone som kom inn i polsk luftrom før den styrtet, og polske jagerfly avskjærte russisk luftfart over Østersjøen. Zelensky advarte om potensielt massive russiske angrep før neste våpenhvile, og UCDP registrerte 75 767 døde i kamper i 2024, ifølge UCDP.",
+    "en": "Russia has resumed missile and drone strikes on Ukrainian cities such as Kyiv and Zaporizhzhia after the Christmas ceasefire ended, while Ukraine continues humanitarian aid to frontline communities. Finland shot down a suspected Russian cruise missile over its airspace and later accused Russia of another airspace violation, and a Russian drone entered Polish airspace before crashing, prompting Polish fighter jets to intercept Russian aircraft over the Baltic Sea. Ukraine alleges Russia fired North Korean missiles at a Kyiv power plant. Zelensky warned of massive Russian strikes ahead of the next ceasefire. The UCDP recorded 75,767 battle-related deaths in 2024, according to UCDP.",
+    "nb": null,
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-26T21:00:25.117Z",
+    "writtenAt": "2026-12-27T00:58:35.317Z",
     "sources": [
       {
-        "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-        "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-        "publisher": "France 24"
-      },
-      {
-        "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-        "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-        "publisher": "The Washington Post"
-      },
-      {
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "publisher": "BBC News"
+        "title": "Finland says downed object was probably a Russian cruise missile",
+        "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+        "publisher": "Financial Times"
       },
       {
         "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
@@ -268,6 +258,31 @@
         "publisher": "UN News"
       },
       {
+        "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1RDaFhaYUs2SWw4UDZOWUVYLXJTeDlkamFaaWV4T3pyYXIzUHBRMVdBTjFXSy1SekFkRjVqYVEzakRxTE9Xb2pOUU5maVZ3aEtnUlZWV3NoYzVkcTFQRjlWRkhNQndKRndobnk2c1FWY1NlR2ZlYWpuQlRkTldSeDg5Y3QySlIyaXdaTGs2cGJ2NnVzX3dabW5NNUpxTFJTUXBCMjVTNDVnWXl6TjlKX3dHNjRxRVRYclZqeDU4Y0tLRXlNSExR?oc=5",
+        "publisher": "The Kyiv Independent"
+      },
+      {
+        "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalVOdTBpaWFzSl81WG04c0JjbHctb2V4bWdTY2tFLXdaUlF2VW5CaW9jVEJPTkY1cVpkbnVPUFhHRFJ5c3puVkRfSzZ1NTlfa0RTdDBmV2F2NWxwNDBLQWhvdVE5THJzOUVvVkd0c2hkSU9TTHU3VlpwX3RxZ1NaRk5XZHdKSUUwRmM4TVN4ZjNuZE1xWW5QWXZpcHNSNTFWbTlxd2ZPWjgzeHJUVXd5MC1kUHN4Zw?oc=5",
+        "publisher": "The Kyiv Independent"
+      },
+      {
+        "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
+        "publisher": "Bloomberg.com"
+      },
+      {
+        "title": "Poland and Finland report new Russian military airspace violations",
+        "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+        "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+        "publisher": "France 24"
+      },
+      {
         "title": "Russian drone violates Polish airspace before crashing, officials say",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkp1cFV6bjU3RVNXblp3SUFGTEdtdzhudHd6UjUwaUhrTEZjR3VPd1hPeGRYcXkzdWFPUm81YTBFZE00b3FReFVMVS04YkhrdGZWMHNyOVZCeTNwYVBna2l1SGtqZGotQmZ5WjFpM3hfbUhCNFhFUVdfR3haczYwcGNfalFaUkZB?oc=5",
         "publisher": "The Kyiv Independent"
@@ -279,13 +294,8 @@
       },
       {
         "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
         "publisher": "The New York Times"
-      },
-      {
-        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-        "publisher": "Reuters"
       },
       {
         "title": "Polish fighter jets intercept Russian aircraft over Baltic Sea",
@@ -293,24 +303,14 @@
         "publisher": "The Kyiv Independent"
       },
       {
+        "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+        "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+        "publisher": "France 24"
+      },
+      {
         "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "publisher": "BBC News"
-      },
-      {
-        "title": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-        "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
-        "publisher": "The Washington Post"
-      },
-      {
-        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-        "publisher": "The Guardian"
-      },
-      {
-        "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
-        "publisher": "Bloomberg.com"
       }
     ],
     "promptVersion": 6
@@ -565,30 +565,95 @@
   ],
   "headlines": [
     {
-      "storyId": "story_5e7c7265fede11ce",
-      "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "publisher": "France 24",
-      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "lastSeenAt": "2026-12-26T17:51:00.000Z",
+      "storyId": "story_e9be5c996e1bef41",
+      "headline": "Finland says downed object was probably a Russian cruise missile",
+      "publisher": "Financial Times",
+      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+      "lastSeenAt": "2026-12-26T22:15:27.000Z",
+      "articleCount": 9,
+      "outlets": [
+        "The New York Times",
+        "The Guardian",
+        "Financial Times",
+        "France 24",
+        "The Washington Post",
+        "BBC News",
+        "Al Jazeera",
+        "South China Morning Post"
+      ],
+      "articles": [
+        {
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-25T17:47:16.000Z"
+        },
+        {
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-25T22:54:57.000Z"
+        },
+        {
+          "title": "Finland says downed object was probably a Russian cruise missile",
+          "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2026-12-25T23:29:11.000Z"
+        },
+        {
+          "title": "Polish army says airspace breached by Russian drone",
+          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-26T06:05:34.000Z"
+        },
+        {
+          "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+          "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+          "publisher": "The Washington Post",
+          "publishedAt": "2026-12-26T09:02:06.000Z"
+        },
+        {
+          "title": "Suspected Russian plane near Porvoo",
+          "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-26T09:31:29.000Z"
+        },
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-26T16:48:08.000Z"
+        },
+        {
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-26T21:25:48.000Z"
+        },
+        {
+          "title": "Poland says Russian drone crashed on its territory",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2026-12-26T22:15:27.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_10c8112896bf861d",
+      "headline": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+      "lastSeenAt": "2026-12-26T21:11:33.000Z",
       "articleCount": 10,
       "outlets": [
         "The New York Times",
         "South China Morning Post",
         "France 24",
+        "BBC News",
         "Financial Times",
         "The Guardian",
         "The Washington Post"
       ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      },
       "articles": [
         {
           "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
@@ -603,16 +668,16 @@
           "publishedAt": "2026-12-26T02:00:36.000Z"
         },
         {
-          "title": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
-          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-26T06:05:34.000Z"
-        },
-        {
           "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
           "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
           "publisher": "France 24",
           "publishedAt": "2026-12-26T12:55:31.000Z"
+        },
+        {
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-26T13:05:14.000Z"
         },
         {
           "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
@@ -645,93 +710,10 @@
           "publishedAt": "2026-12-26T16:58:49.000Z"
         },
         {
-          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-26T17:51:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_fb4a2dc77019d185",
-      "headline": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-      "publisher": "The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-      "lastSeenAt": "2026-12-26T16:48:08.000Z",
-      "articleCount": 6,
-      "outlets": [
-        "The New York Times",
-        "The Guardian",
-        "Financial Times",
-        "The Washington Post",
-        "France 24",
-        "BBC News"
-      ],
-      "articles": [
-        {
-          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-25T17:47:16.000Z"
-        },
-        {
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "publisher": "The Guardian",
-          "publishedAt": "2026-12-25T22:54:57.000Z"
-        },
-        {
-          "title": "Finland says downed object was probably a Russian cruise missile",
-          "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
-          "publishedAt": "2026-12-25T23:29:11.000Z"
-        },
-        {
-          "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-          "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-          "publisher": "The Washington Post",
-          "publishedAt": "2026-12-26T09:02:06.000Z"
-        },
-        {
-          "title": "Suspected Russian plane near Porvoo",
-          "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
           "publisher": "France 24",
-          "publishedAt": "2026-12-26T09:31:29.000Z"
-        },
-        {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC News",
-          "publishedAt": "2026-12-26T16:48:08.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_c89fbb4aa13fe463",
-      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "lastSeenAt": "2026-12-26T13:05:14.000Z",
-      "articleCount": 1,
-      "outlets": [
-        "BBC News"
-      ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/330px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Press Service of the President of Ukraine",
-        "license": "CC BY 4.0",
-        "subject": "Volodymyr Zelenskyy",
-        "kind": "person"
-      },
-      "articles": [
-        {
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC News",
-          "publishedAt": "2026-12-26T13:05:14.000Z"
+          "publishedAt": "2026-12-26T21:11:33.000Z"
         }
       ]
     },
@@ -814,6 +796,132 @@
   ],
   "news": [
     {
+      "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb1RDaFhaYUs2SWw4UDZOWUVYLXJTeDlkamFaaWV4T3pyYXIzUHBRMVdBTjFXSy1SekFkRjVqYVEzakRxTE9Xb2pOUU5maVZ3aEtnUlZWV3NoYzVkcTFQRjlWRkhNQndKRndobnk2c1FWY1NlR2ZlYWpuQlRkTldSeDg5Y3QySlIyaXdaTGs2cGJ2NnVzX3dabW5NNUpxTFJTUXBCMjVTNDVnWXl6TjlKX3dHNjRxRVRYclZqeDU4Y0tLRXlNSExR?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-27T00:47:08.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Zelensky Says Russia Used North Korean Missiles to Strike Kyiv",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXlCUk5pbGlHTTVkZ0gxRkpuc3FLYVZVY0pfV3N2YlVwLURvS0xCTmh6VXQ2STIyVkhpRHFtQmZrZ1JvRXNlZmFNZGpIaW9NanQxZzZlX0lKM3VnOTlNTUI1d0VPblIwczVDSFRJVWNYRHo1SVZSTUV3ZWdNZ3JwblpXTWVtelhvS0plU05NbXFYU3Bib1AxcFpVMEx6cmd4RDRPTFBFazZid3E1NVl6cXowWQ?oc=5",
+      "publisher": "ClashReport",
+      "domain": "clashreport.com",
+      "publishedAt": "2026-12-27T00:10:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/330px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Press Service of the President of Ukraine",
+        "license": "CC BY 4.0",
+        "subject": "Volodymyr Zelenskyy",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Ukrainian marines deliver 41 packages by drone to Russian-occupied Oleshky on Christmas Eve",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR05LdjkxQWl2MU5sUFNKWW1fNkJLUlZqMlVyYjZtM2s2d3lxYmE1Y21DdFVCLWIyR2NjaVV0OTk3Q0gzTzFMc2ZJeGdVbmR3WG9xeXRKR210Vmo5c2VPLXk4UHJuVWFQY2U1aFdXLUREZHh6N194Y3NZUy1LZ0xNOGJsOVNQdFhJeV9YcVV3dmRpTkoySTZ6S0dKSEtZRU9RMWZaak9TZG1pUXR5MkVNTkNzYnVGUV9lX1hXdkFJXzNXc0hSU0hsUVVucnhXaHJpbkxkTk9aSmJmXzc40gHiAUFVX3lxTFBDTFNkV1BCSTdjZjA4dUZyLXMxQlVUUXQ3eFNoaE5jblZaX0pKcEFEOXFoUzhySEhjMUNnT2xNaDVpS1ZMcHQ4ZzMwTS01bnpBcTEtOFQ1eWJQajd0OFVxeHdEVmQ3MEZFNEdNWlVPMk5HOF8wdVFfQ0t2aDRzVmRmUjRMam5pclhUTVFGLXRHT29NQmswVlk4WkpqeGR0TEdJY1c5WHptOWpoYjg1MmE3U3RudGlyalNNV1ltMWwzZ3RlbmNMb3IxX2RRajdzM0tPLVowbUlDd0lldUlIZkY3Snc?oc=5",
+      "publisher": "Ukrinform",
+      "domain": "ukrinform.net",
+      "publishedAt": "2026-12-26T23:29:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQalVOdTBpaWFzSl81WG04c0JjbHctb2V4bWdTY2tFLXdaUlF2VW5CaW9jVEJPTkY1cVpkbnVPUFhHRFJ5c3puVkRfSzZ1NTlfa0RTdDBmV2F2NWxwNDBLQWhvdVE5THJzOUVvVkd0c2hkSU9TTHU3VlpwX3RxZ1NaRk5XZHdKSUUwRmM4TVN4ZjNuZE1xWW5QWXZpcHNSNTFWbTlxd2ZPWjgzeHJUVXd5MC1kUHN4Zw?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-26T23:28:25.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/330px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Press Service of the President of Ukraine",
+        "license": "CC BY 4.0",
+        "subject": "Volodymyr Zelenskyy",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "From target to shooter: Ukraine's FP-7 puts it in a 13-nation ballistic missile club, its maker says. In Europe, only France shares the list",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNXcweWt5UktFVnY4eFR5MFhqWkRJemk3VmVEa2tfLTQwZ2ZzU1lqdTdaczFNcWZZY1oxTEtvcG4wRnA4bUpQTERBT1ZzRDR5WHQ0TDdVOHlxUzhzQU10NXhKc2ZzUE85V1QwRzE2VjVXdmppTnhlMHRxRnZ6cVloZ1hSUzU5eXV3VG8wMFMtY3E5RmNCOURmS3VHTElrNjNoZWxQVElMSUJUa0tKemI1VENiMTktRzE5TV9HdWVMcFJFM1hKc1p0eXZZQlM2SVdWR2dPR2xHQ2NZRHRoT3pxbngwWEstOWQzbjZUT2NkWXo1clA2aWhqd213cko5SDltd05qd29R?oc=5",
+      "publisher": "Euromaidan Press",
+      "domain": "euromaidanpress.com",
+      "publishedAt": "2026-12-26T23:10:42.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Poland says Russian drone crashed on its territory",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "publisher": "South China Morning Post",
+      "publishedAt": "2026-12-26T22:15:27.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Rise of an AI-powered ‘robot army’: Who will be in control?",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02eHU2cG90YTZfM3RCMjM5MFVaeHd2RU5WeDBSdnRTQ2ZXQVZNckFmc3NuQXYzRVdkbUtHYnctQ1g0Z21CU2t1QnRYZEFXQVJITXVkZVV3?oc=5",
+      "publisher": "朝日新聞",
+      "domain": "asahi.com",
+      "publishedAt": "2026-12-26T22:00:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russian Drone Crashes in Poland Near Ukrainian Border, Probably After Ukrainian Jamming",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUV9WSDRfVm93ZVlCeW1BbElJSFlMamhSNjRVaGRNeHlfVWk1ODMtLWVteTg0LWxZTGtrQjJQc2QweUpQYjRsVVgwTTdiTUdLQ212Y1ZXMFJXbVgtckZNa2tfOW9QS3JKbnQ4TTdGcGh1djIyUEpqOXJFQlJxdmxpYUlNQ19SLUJ2T0Q1ejdBOUNZaGhqRy10ckg0ci1uMEd1LWpZbzJFOGttWFMxeDd6dA?oc=5",
+      "publisher": "upday News",
+      "domain": "upday.com",
+      "publishedAt": "2026-12-26T21:59:23.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
+      "publisher": "Bloomberg.com",
+      "domain": "bloomberg.com",
+      "publishedAt": "2026-12-26T21:45:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-26T21:25:48.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-26T21:11:33.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Birthday run on Christmas Eve: on his 38th, Ukrainian infantry soldier Wolf and comrade Star punch out of 89 days at front through six Russian drone attacks",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNaHZsMmRGd3hKT0RoQVdseXdnZk1pMWZKR2dyRGk4SWVWeHBUSDlydGNGRTFudjZnNldjVzM1eG95eHdsZHlGeHdSZERXZkZkdTNGOWR4THB4cld6MWkzMkdiRUIySVJhdGJiLXJPRHNZZ0ZLT0JJbktPNS1fc1duaE9NNlNFYURVRmdGNVNjcDl5VnN1d1RxeHhSdzJOX2dGdDdzUjdvNGlRNXY1RzBrUmRab082a1dBSkw3UklHdEpuY2ZfdklLcDU3QlBUbWJ1OWZ4OXRSV0pEbWdsZDdNck9MMkJHODdLNDBUWkRNZGlia1BqZ1dlbElVeGNOaUZ3dGd1Z1VOOWtKNFpFTzg3c0JzSnFJQTZaNzVRSlh6TQ?oc=5",
+      "publisher": "Euromaidan Press",
+      "domain": "euromaidanpress.com",
+      "publishedAt": "2026-12-26T21:10:42.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Russia attacked Ukraine’s capital on Saturday after a Christmas cease-fire ended. The strikes in Kyiv killed one person and injured 13, rescuers said. https://nytimes.visitlink.me/n3Rrku",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTVBa1NUV25uTXpLdXY2Wm53UUVLN0FyZ2oxRFQ1eWNsRzg3cW9IbklQd2w5a3kzam1LNTR3d0d5NnVscHRyZnBTUnVfRjBLWVh4Zy05NzE0VDRtU0FSdjl2M2loX2dFaklqZGoyRUF1OWI5NHF6dEpJanMzTHR5N0Q4ZkVrR0lsWXdrSEpVcTJfYVBWQ1kxUUVNaWNMM2ExODQ2OWpNelRqd0wyRFZmTC1MU2lHT2lYekxsbk8tLUFPOUNPcEIwc1BzQjNuRC1pYkE?oc=5",
       "publisher": "Facebook",
@@ -854,7 +962,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sdlNmUXkxOVhKN1BROVZOdHNlajdYdU1YcVgwQUZiWXVwdnE4QWtLTG5hN3BJa3ZYMWR0TFBOTWg4OHNMSnpydlhRZE10VTBNX3NGQXBhWnNZMFBrRWQxZ2J6SmEwaEgy?oc=5",
       "publisher": "RTE.ie",
       "domain": "rte.ie",
-      "publishedAt": "2026-12-26T20:26:15.000Z",
+      "publishedAt": "2026-12-26T20:30:19.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
@@ -881,14 +989,6 @@
       "publisher": "The Times",
       "domain": "thetimes.com",
       "publishedAt": "2026-12-26T20:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ukrainian strike kills 3 in Russia-held Zaporizhzhia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU1VNbW00cEtLQlF3b2FuNWd4Nkppejcza2pjYmFVQzJHQ1hrekdwN2ZEYUd3T0Z1ZHhxWmRTdlphN3JOYjcxal9TbUxkMWFjaHhCTXVPb1VqX2JtdnRuMzhWRW8xZkhFNFVsS19vVEhZSU5ickJwM1lLT1dpaUU5c1NCcndqQks3OWhPblFCODh0Mlh1U2xVMENJekk4QQ?oc=5",
-      "publisher": "Breakingthenews.net",
-      "domain": "breakingthenews.net",
-      "publishedAt": "2026-12-26T19:05:00.000Z",
       "via": "gnews"
     },
     {
@@ -947,11 +1047,11 @@
     },
     {
       "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
       "publisher": "The New York Times",
+      "domain": "nytimes.com",
       "publishedAt": "2026-12-26T17:51:00.000Z",
-      "via": "feed",
-      "tier": 2
+      "via": "gnews"
     },
     {
       "title": "Russia strikes Kyiv as Christmas ceasefire ends",
@@ -959,50 +1059,6 @@
       "publisher": "The Times",
       "domain": "thetimes.com",
       "publishedAt": "2026-12-26T17:46:18.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-26T17:35:47.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "At least four killed in Russian strikes on Ukraine after Christmas ceasefire ends",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWt4Z1dLTnM1RWk3V2VHbU1GbERjbEcxNFBkUmFsekdqaWVoZ2VXbFFSY3VnZVVFREpRejdtN0NoT19UZnAzeTlTQzdWSjZOeUJDWVV3VW1HV2c4MTZZMVJ2RlBZeEtqU2V4a2hsUTNQVUhCLUIwUUdXYkpDZkpGWmZCNGdtTjZ3Rk8wQ0F1UkhXYXl4dGtTZWhJaVFMR21kYndtOFZiM3VIcXhJTGpOdA?oc=5",
-      "publisher": "Channel 4",
-      "domain": "channel4.com",
-      "publishedAt": "2026-12-26T17:11:49.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXgtR01oNkc4MWhiU0RwckM0SVdHZUF4bzZ1X2tydi1zMUs5LXRGclY5SnBILW51WFZCTG16Y3owREUzRU94QVRFcWxnN2hWV2tFX0ZmeUNuaGJvX19SMm5XQXpVV3cyUTU2RThDQngyaFJQa3VTZlpiMEx5OFMyak1hUGNnSEZqeDB2aW13bDY3QzhFaDhkMTg0LWhhY2tjUFh0NV91S1M3VjJsLXZVT0pMRXNLM0taQTZpZEFB?oc=5",
-      "publisher": "Los Angeles Times",
-      "domain": "latimes.com",
-      "publishedAt": "2026-12-26T17:06:30.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
@@ -1058,11 +1114,11 @@
       "via": "gnews"
     },
     {
-      "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWlhZ0NXNGd4ZmdoWEdHRm5YUWJXSzNzRHBpMDVKX3NFQmtVYi1lQnFpcmhES2gtUkdnODdvcEJoWFFVak5YM2Iza0pvT1ZsUEc1M2NDRUJhMXplN2VfTjhnbDFSWktQblR1RWJtajc1amNDZ0RIRXNqU0RINjBWY09EWldqejVTY3NRZ3lPUFpRSVA2MHYwMjczbDJyUGd3c2lvQ2VaazJFYnkwdm9KSXNhVV8?oc=5",
-      "publisher": "LEX 18 News",
-      "domain": "lex18.com",
-      "publishedAt": "2026-12-26T16:01:42.000Z",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEZKNF8yZkN1a0h5Y184VEtMUEN3T1NjNkU1RFJZd2c0TWp0QXJMNUtrOUlzVXZRTGpwb2g1OERhSjJGZXZZdnRubHhVdDItSVNFS2pqekpoQkVjZmxRa0JELW41d1JtdDQ4WnlLSDUxVHVWWE8ycE91UjBYWmdvMWc5Z0hwYzRhVWVNZU14cU1sVU0?oc=5",
+      "publisher": "Spectrum News",
+      "domain": "spectrumnews1.com",
+      "publishedAt": "2026-12-26T16:04:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
@@ -1076,11 +1132,29 @@
       }
     },
     {
-      "title": "Russia targets Kyiv after truce ends",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IWFk5V0lqanpTY2prdlM2TmhRcXF6dVo3Y0R3Q3NHRU84WUpBeERhM3hlOGxreWV5YmpkOGp5SFd1d21BdHNyVnlqNXU1MzZSX3dyY1Z6UTBvRE1GbkFrRm53eDVZV3FxSjBoaV9ibXAyYVp5ZVJpWQ?oc=5",
-      "publisher": "Taipei Times",
-      "domain": "taipeitimes.com",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "title": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1BMF9DVDVsZktKMDM4akdha0x5ZHNHbVk1VktHUVhkcUFIUXl6aEFwbWVjZjMzQ2FjeV80NWtVMmVha2gyUjZydjM5cDljVlFnNnNXNUt6blc0TWRCbEVlSzgwNmJPVW95cGhSc2xMWm50ZGF2R1hjYm1ZcWg4MFFEREF4Nm9uOG1mTFB1TGE5S1NnT0pr?oc=5",
+      "publisher": "AFP.com",
+      "domain": "afp.com",
+      "publishedAt": "2026-12-26T16:03:30.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/330px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Press Service of the President of Ukraine",
+        "license": "CC BY 4.0",
+        "subject": "Volodymyr Zelenskyy",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Russian strikes leave much of Kyiv without water, power after Christmas truce",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWlhZ0NXNGd4ZmdoWEdHRm5YUWJXSzNzRHBpMDVKX3NFQmtVYi1lQnFpcmhES2gtUkdnODdvcEJoWFFVak5YM2Iza0pvT1ZsUEc1M2NDRUJhMXplN2VfTjhnbDFSWktQblR1RWJtajc1amNDZ0RIRXNqU0RINjBWY09EWldqejVTY3NRZ3lPUFpRSVA2MHYwMjczbDJyUGd3c2lvQ2VaazJFYnkwdm9KSXNhVV8?oc=5",
+      "publisher": "LEX 18 News",
+      "domain": "lex18.com",
+      "publishedAt": "2026-12-26T16:01:42.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
@@ -1196,14 +1270,6 @@
       }
     },
     {
-      "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5",
-      "publisher": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "publishedAt": "2026-12-26T14:27:58.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Russia restarts strikes across Ukraine",
       "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
       "publisher": "France 24",
@@ -1216,7 +1282,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUEzZjBMTnFHeGZ4Sk5JMlh0VnAtdzFiUTBFMFY3d1JaSU1EV21RZTVIRmVQVFZZa1p4UkZtZTFPRW9PS3c2WXdtUVlYekZjWmJpZTlvbXdyZXBxY09qQVgyOXdBU2dhdVRlVzlIOTk1N0ZodFUxWjBPX3phWE5oSW9INlZGazBVcXltRzE0NWQ2U3hU?oc=5",
       "publisher": "DW.com",
       "domain": "dw.com",
-      "publishedAt": "2026-12-26T14:04:25.000Z",
+      "publishedAt": "2026-12-26T14:08:27.000Z",
       "via": "gnews"
     },
     {
@@ -1226,24 +1292,6 @@
       "domain": "m.aa.com.tr",
       "publishedAt": "2026-12-26T13:59:29.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Russian missile strike on Kyiv leaves four city districts without water; Klitschko shows wrecked infrastructure site",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbldVVV8zaEV3Njk1NU5nLWhqOC14cnVtZ0ZaXzFTNmJxV2dHcmNBOXl0ajNVNFVvSmdGRjVIdUxHOXNxSk41WkV1Z0d1dzRmaW5wcGpnRTNWMDRCa2xTYzBIcjVtY3Vta3NPUHRZd3d4NmxFSFg2ejlCUjMtM3VGX25sWWF0VGV6NzhsaXBJWmVZNVYyekdib2h3ZHRRQUY1TUtYZjhUVjljbHYwODQzVUxVQ2l4cWd4aWtxZGxjNNIBuwFBVV95cUxOdnRWY2VWSnhzai0tdXdONVc2Skl6SVpVdl9nNXVRSklIb0hMdmItODdFVW9JekFja25qQXkxUzJpWElyZmE3eno4T2FOR29BQlkyQ2wtRGdwTEpRV2d5Y1o3N1RHWEZnXzdiSDlvZXo3RUJ3TFRIX01sa3YxT25BUFNOUzVfNnRaSTNIUk1qODRyVGtjcDIyclZTMWY4Xy1wUFBLMjJPM29oS3hVaUdVSUV0OFV3aVRlaFE0?oc=5",
-      "publisher": "The New Voice of Ukraine",
-      "domain": "english.nv.ua",
-      "publishedAt": "2026-12-26T13:58:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
     },
     {
       "title": "Strike on Kharkiv kills 1",
@@ -1278,24 +1326,6 @@
       "domain": "sfg.media",
       "publishedAt": "2026-12-26T13:20:41.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "New wave of Russia’s drone attack on Kyiv: debris fell near the Southern Bridge, a woman was injured",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGFhZUs4dUt3TzJIYjMyd0RQcGh6ZktJeTNDSGwzZE1XWkJZY2JJVkNwMmlJVGJGMXlmem9CT0tlaTFtMVYzdnVXQ0trcUFfOW52ODRnNjRPN2IxTXRsOU1EMU1QWGdmN0JwTGVnQVBpaUlMeEFhQjNQNUhBZWV2RzlJdHdpTHhwY1VkOHY1R0tMU3JHXy1iZXZOSHg2aS1MVnlRVUdwY2NwdkNLMVNqMGJTOTVOM1FYQThaVjRlUdIBvgFBVV95cUxPakVUVm40SmNmRk1LbGRiazFsVnp0X0MyTHpWWm15TF9URXB3M19yV3dlQmhnOVRka2ZtY3YwSGljVmRKVThGb0dvY0dtYW5XMXZGY053aHJpVk5sYjIzajlXc0REdFI1YzJOZUtMNEtrR1p1U0twM0lQS3hNSGdYNW1HMFRkdTlIcXBvV2xaYjFaU0t5czBRZ1RTRzVFLVVrV0d0M2kzdEtjYmNGZC1yczl5bUxWNGoxOXdobnpB?oc=5",
-      "publisher": "Українські Національні Новини (УНН)",
-      "domain": "unn.ua",
-      "publishedAt": "2026-12-26T13:16:04.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
     },
     {
       "title": "Russia-Ukraine war: Russian missile strikes hit Kyiv as Christmas truce ends",
@@ -1347,6 +1377,14 @@
       "publisher": "UNITED24 Media",
       "domain": "united24media.com",
       "publishedAt": "2026-12-26T12:59:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukrainian troops use machine-gun-equipped ground robot to clear evacuation route of Russian ambush drones – photo, video",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wb0pSZjFYYndFZzkzVHVGWWRCRDFlTlJmdWNZVTFwd1J5UWxnYzFwTGlBckJCTGY5WWN0TzlEbDhwd2o4Z2cxTmxYZnNGU1k1ZmZQSmlMZk5DbzhjUklQUkxic27SAXBBVV95cUxQSV94Nl9QR2FzRnFDVGVGd1o1blgwM0FlWVZ3cGJXZUgwTTVKazgtOERMbFFGSjRRV2IwSmNiZ1FxVUlybkxLUFlJZWdxNG8xc3BEWHh1TWlyeWdQYjdTTWpoVVJ6Q05QNGlFYi1mRjFp?oc=5",
+      "publisher": "Українська правда",
+      "domain": "pravda.com.ua",
+      "publishedAt": "2026-12-26T12:57:00.000Z",
       "via": "gnews"
     },
     {
@@ -1430,14 +1468,6 @@
       }
     },
     {
-      "title": "Russia Says It Hit Kyiv Power Plant as Christmas Truce Expired",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjhqQ3dwbDdMN19VQWlkTmpidFQ4SmRUbFZWY2xJMG5fUTR4T3F0YmtwUHNldG95YVBHdy1jcGNtbExyaGM1b1ZDdVBzUDEzeERXcFoxOUQ5ZzFpRzZqb3pPRWJfaTQtdjl5ZldtQ2NtbE84SUNKWE82clJEMm84aEZzZldXTHpDdkx6bGhGakZSV1A5QjJrbXpoYkRTWEY2THVz?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-26T12:11:02.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "German-Ukrainian factory finishes ten thousand drone order",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORzdiYTZsU3pfY2xmSEdBeEpBbkxSUDJwYnUwdVJhMnRPZVNmdDNTamtFdzBNbjVJdVdKUUVLb2c3cWdMdDhJTFBnVGxQcjFZWVVaMEtOeldRZTdmblZmbHdSbU5KTkhIdllybnU2Uy1XTEZrM25ZWFgyOEFxemtpNF9NVmljbzkzcmZqdjFPVm16TXYxNEE?oc=5",
       "publisher": "UK Defence Journal",
@@ -1498,14 +1528,6 @@
       "via": "gnews"
     },
     {
-      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWJMVmlQdUlnNlYzRXdBdTVndi14VXNyXzZVVW53clVMV3RBTW1sWUFfUkF5NV9XUjBKSmlXa0JIckFKdTd0b3NxZW5qLXZCN0cweVlPY3ZaSVloTmx2cUZEYkVzTm85Xzg4cE9NU0ZKSkVHZ0VMeTlVSEFteFloMzJaazlSSjdaT09QY0trc3RyMWhKRGdHeUhWbXNPdndSTTZxODZkSXJtODlFVWpz?oc=5",
-      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "domain": "abc.net.au",
-      "publishedAt": "2026-12-26T10:56:53.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Kyiv missile attack kills one and cuts off water an hour after Christmas truce ends",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBESzJRTm9adHg0ai02a1cxbE5teFo3Y1FIYmYxcmRVRXhGMFRTcEhTSUFzazBIU0o1M21FVk5NeEs3Uk9VSklPVWpsYzVYNUUxR1EtTVBUcFg5XzJENUlKZjN6TmNsQS1fRFRlQy03MlA0Zw?oc=5",
       "publisher": "PinkNews",
@@ -1522,66 +1544,6 @@
         "subject": "Kyiv",
         "kind": "place"
       }
-    },
-    {
-      "title": "Russians hit nine-storey apartment block in Zaporizhzhia: one killed, four injured – photo",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LQTA4ZGVHM3Z1VkRsRl91UlVna3pFeHRRU19fVzFBT1pWdGJvbW5uUllHcnZVc0c3SE5tT2g0eTlRb0t1Zm5lWGMzeDMzOFlXcUVqVTRiMGh4ZU5wUmhqd2NjWUfSAXBBVV95cUxPVEJOcHEyYlVIQWVkOENHclRxQk92VTItRU9YWHJmSi0wWDdPNHdoemdmM3Eya0VGV0J1VERuOFR5SjBXdWMtTzNKYllIczF3NVp4TUE4bDQ1RmJpWVFKUVVENFZpX1RDQ0lDWjREbHRf?oc=5",
-      "publisher": "Українська правда",
-      "domain": "pravda.com.ua",
-      "publishedAt": "2026-12-26T10:48:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/960px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/330px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Alexey Tolmachov",
-        "license": "CC BY-SA 4.0",
-        "subject": "Zaporizhzhia",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "One killed, five injured in Russian strike on apartment block in Zaporizhzhia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWZELVZ5UjB5cHRHSWhSWU14SXBBdmw3YnE1X29OWXhwQUJVeTBPb3dmY19XLUxqYm1QS1lEYklPTDRZamdvb3dLZUNpWllOb3JjR3doV3RwNmFvNmVCMFlrXzRhWlBnTnNWeXhqcFAtLUoxbTY5ZTBORzFyd09BMXpONVRRMjFfYUtoU0FWaUtEVFQwc3lOOE1NUlVMMWZQSXhCVFJiSi1POWtzT2VnalR4Q09GWEkwTGllX0h0ck9hX0ZU0gHKAUFVX3lxTE5GNEhwTmU1NXNuam5nNjZwOXpyaW1GQ2xvRUdfa0FYNURyX1NPMW9pYUN4ZkZVSFpQN1BJUXIwaE4xUXBRMEVtNVhBNTBXUlhyZ1JuNE8yamwyMkZ3Q0luTVQ3eWNNdFhWN2liMUxxOE1ncEtxY0h1Nml6bnBLdkpUc1Ftak9qOWZmWnViTENITEtydVZFay1EeE1tT1BzNGJNbWxyRWd5Q2p1bjlkVUJ2WG4xV2M2Umw0clFCek8yZjdmTFJfenVVWUE?oc=5",
-      "publisher": "Ukrinform",
-      "domain": "ukrinform.net",
-      "publishedAt": "2026-12-26T10:41:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/960px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/330px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Alexey Tolmachov",
-        "license": "CC BY-SA 4.0",
-        "subject": "Zaporizhzhia",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "5 of Ukraine's biggest military innovations of 2026",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1pnempsT2M4Nmx4eHdLTjhCMFd2ZnFqT1E5ajhlUS1FVXN5TUxVcHZnQWpMSlNsUGdOYnV6cTRVX1l1bG9DVFdDNjFXS2VkSHJLRXBoelhZcmFYZ1ZMZ0Zvc253TmJCUlF0ajBhZWdBRlZ3N0JLbGZoWDQ0VEJxbW96dUdUZw?oc=5",
-      "publisher": "The Kyiv Independent",
-      "domain": "kyivindependent.com",
-      "publishedAt": "2026-12-26T10:40:18.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Russian missile attack kills one in Ukraine after Christmas truce ends",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T10:35:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ballistic Missile Attack on Kyiv Reported an Hour After Christmas Ceasefire Ends",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUREclNRYlNhbWRkR2hYMS1JeE8zcWdTNXR4QTlvSkNVUFpRSk4zbVdsTzhqOEdjYnM5dUU5SndnYVpFbTJKRTRoQXMxaGZtX2NxYTloZDhBclV6d2pBdWU3b1dQcGdyT3VzczJKeXlPWmNsc09JNkNrRU1XcXZBa3Q4VFNiX29KV2JNQ2o3ZHVTTWdha3VVcGU1Q0lxUFFVZUgyNzNWTFVZVmdJbWVicEc4aw?oc=5",
-      "publisher": "upday News",
-      "domain": "upday.com",
-      "publishedAt": "2026-12-26T10:30:39.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1678,6 +1640,13 @@
   ],
   "videos": [
     {
+      "title": "Russian launches strikes across Ukraine as Christmas ceasefire ends | BBC News",
+      "channel": "BBC News",
+      "videoId": "_ijK5UNvxSs",
+      "url": "https://www.youtube.com/watch?v=_ijK5UNvxSs",
+      "publishedAt": "2026-12-26T23:19:12.000Z"
+    },
+    {
       "title": "Russia pounds Kyiv as Christmas truce ends: What's Putin's strategy? | DW News",
       "channel": "DW News",
       "videoId": "MVyqL4GBrbs",
@@ -1707,6 +1676,20 @@
     }
   ],
   "posts": [
+    {
+      "author": "The Kyiv Independent",
+      "handle": "kyivindependent.com",
+      "text": "⚡️Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says.\n\nIntelligence reports indicate that Russia is preparing another \"massive attack\" on Ukraine ahead of the next scheduled temporary ceasefire for New Year's, President Volodymyr Zelensky said on Dec. 26",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5mbihlzk22m",
+      "postedAt": "2026-12-26T23:33:06.877Z"
+    },
+    {
+      "author": "FRANCE 24",
+      "handle": "france24.com",
+      "text": "Ukraine : Zelensky appelle à la \"désescalade\", des milliers d'immeubles sans chauffage à Kiev",
+      "url": "https://bsky.app/profile/france24.com/post/3n5lzunwcw32b",
+      "postedAt": "2026-12-26T21:16:46.000Z"
+    },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
@@ -1776,23 +1759,247 @@
       "text": "These are the indicative estimates of Russia’s combat losses as of Dec. 26, according to the Armed Forces of Ukraine.",
       "url": "https://bsky.app/profile/kyivindependent.com/post/3n5kprjqxvk23",
       "postedAt": "2026-12-26T08:43:24.037Z"
-    },
-    {
-      "author": "The Kyiv Independent",
-      "handle": "kyivindependent.com",
-      "text": "⚡️1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends.\n\nThe attacks come just one hour after a Christmas ceasefire negotiated by the U.S. expired at 11:01 p.m. on Dec. 25, 48 hours after it began.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5kpj2rohc23",
-      "postedAt": "2026-12-26T08:38:39.893Z"
-    },
-    {
-      "author": "FRANCE 24",
-      "handle": "france24.com",
-      "text": "Ukraine en direct : Kiev ciblée par des frappes russes peu après la fin de la trêve de Noël",
-      "url": "https://bsky.app/profile/france24.com/post/3n5khode4gz2b",
-      "postedAt": "2026-12-26T06:18:26.000Z"
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Moscow, Russia",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "intensity": 4,
+      "reports": 7,
+      "outlets": 7,
+      "id": "evt_358992724e7c4190",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.jpost.com/international/internationalrussia-ukraine-war/article-919423",
+          "publisher": "The Jerusalem Post"
+        },
+        {
+          "url": "https://www.singletonargus.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+          "publisher": "singletonargus.com.au"
+        },
+        {
+          "url": "http://www.europesun.com/news/279526835/russia-ukraine-exchange-deadly-air-strikes-after-christmas-ceasefire",
+          "publisher": "europesun.com"
+        },
+        {
+          "url": "https://www.thevermilion.com/the-russian-missile-that-flew-almost-300-kilometers-over-finland-it-took-25-minutes-to-shoot-it-down/article_24352/",
+          "publisher": "thevermilion.com"
+        },
+        {
+          "url": "https://nypost.com/2026/12/26/world-news/russian-forces-bombard-kyiv-after-christmas-ceasefire-ends/",
+          "publisher": "nypost.com"
+        },
+        {
+          "url": "https://www.adn.com/nation-world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+          "publisher": "adn.com"
+        },
+        {
+          "url": "https://www.ghanamma.com/2026/12/27/russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends/",
+          "publisher": "ghanamma.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kyiv, Ukraine",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 3,
+      "id": "evt_0ec481b884bc83ce",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.singletonargus.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+          "publisher": "singletonargus.com.au"
+        },
+        {
+          "url": "https://www.adn.com/nation-world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+          "publisher": "adn.com"
+        },
+        {
+          "url": "https://www.rnz.co.nz/news/world/3371054/zelensky-warns-of-more-russian-attacks-after-strikes-on-kyiv-leave-large-swathes-without-water-power",
+          "publisher": "rnz.co.nz"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Petersburg, Russia",
+      "lat": 59.8944,
+      "lon": 30.2642,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 2,
+      "id": "evt_4821246e6e2b147f",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "http://www.idahostatejournal.com/news/national/three-children-are-among-4-killed-in-a-stabbing-at-an-apartment-in-florida/article_04c62ab2-a73f-5429-a3fe-a2caef1f4352.html",
+          "publisher": "idahostatejournal.com"
+        },
+        {
+          "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-6-04-p-m-est/article_0fce1bd3-2813-512d-b037-232eabb36bad.html",
+          "publisher": "idahostatejournal.com"
+        },
+        {
+          "url": "https://www.newcastleherald.com.au/story/9414175/three-children-one-woman-killed-in-us-mass-stabbing/",
+          "publisher": "newcastleherald.com.au"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Moscow, Russia",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_0c10a6d184a8d2b6",
+      "type": "air",
+      "sources": [
+        {
+          "url": "http://www.europesun.com/news/279526835/russia-ukraine-exchange-deadly-air-strikes-after-christmas-ceasefire",
+          "publisher": "europesun.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Daghestan, Russia",
+      "lat": 42,
+      "lon": 47,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_c92e361800f2e583",
+      "type": "air",
+      "sources": [
+        {
+          "url": "http://en.kremlin.ru/events/president/news/81682",
+          "publisher": "en.kremlin.ru"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Petersburg, Russia",
+      "lat": 59.8944,
+      "lon": 30.2642,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_592b4350565d9c47",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.fox4news.com/news/florida-apartment-stabbings-four-dead-three-hospitalized",
+          "publisher": "fox4news.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kherson, Ukraine",
+      "lat": 46.6558,
+      "lon": 32.6178,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b47a170157ee34ff",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.singletonargus.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+          "publisher": "singletonargus.com.au"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Donbass, Ukraine",
+      "lat": 48.5,
+      "lon": 38.5,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_96274605ded06b60",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.singletonargus.com.au/story/9414178/russia-and-ukraine-launch-mutual-attacks-post-ceasefire/",
+          "publisher": "singletonargus.com.au"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Dnipropetrovsk, Ukraine",
+      "lat": 48.463,
+      "lon": 35.039,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_12c81f245c17f74c",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.europesun.com/news/279526835/russia-ukraine-exchange-deadly-air-strikes-after-christmas-ceasefire",
+          "publisher": "europesun.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Melitopol, Ukraine",
+      "lat": 46.8489,
+      "lon": 35.3653,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_054ee4c3a339b164",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.europesun.com/news/279526835/russia-ukraine-exchange-deadly-air-strikes-after-christmas-ceasefire",
+          "publisher": "europesun.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Luhansk, Ukraine",
+      "lat": 48.567,
+      "lon": 39.3171,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_8d862fa695d426f7",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.adn.com/nation-world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+          "publisher": "adn.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
@@ -1986,6 +2193,10 @@
         {
           "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
           "publisher": "foxnews.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/russian-strikes-kill-injure-kyiv-after-christmas-ceasefire-1841053",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -1999,7 +2210,7 @@
       "reports": 4,
       "outlets": 3,
       "id": "evt_44d9406408f4d0f4",
-      "type": "bomb",
+      "type": "other",
       "sources": [
         {
           "url": "https://www.ghanamma.com/2026/12/26/finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-countrys-airspace/",
@@ -2028,6 +2239,10 @@
         {
           "url": "https://www.kyivpost.com/post/94031",
           "publisher": "Kyiv Post"
+        },
+        {
+          "url": "https://www.nzherald.co.nz/world/russian-drone-crashes-in-poland-after-a-missile-was-downed-in-finland/NMY2JXGJ4VELLAXOY4FWRS3QTE/",
+          "publisher": "nzherald.co.nz"
         }
       ]
     },
@@ -2041,7 +2256,7 @@
       "reports": 3,
       "outlets": 3,
       "id": "evt_f85e6dcd562ab70b",
-      "type": "other",
+      "type": "clash",
       "sources": [
         {
           "url": "https://www.kyivpost.com/post/94001",
@@ -2054,6 +2269,10 @@
         {
           "url": "https://newstodaynet.com/2026/12/26/russia-ukraine-trade-accusations-over-christmas-ceasefire-violations/",
           "publisher": "newstodaynet.com"
+        },
+        {
+          "url": "https://gulfnews.com/world/europe/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-1.500796909",
+          "publisher": "gulfnews.com"
         }
       ]
     },
@@ -2067,7 +2286,7 @@
       "reports": 3,
       "outlets": 3,
       "id": "evt_0d82eb379537a4dd",
-      "type": "clash",
+      "type": "other",
       "sources": [
         {
           "url": "https://aa.com.tr/en/russia-ukraine-war/1-killed-in-kyiv-as-russia-ukraine-report-renewed-strikes-after-christmas-ceasefire/4171494",
@@ -2084,6 +2303,10 @@
         {
           "url": "https://www.news-gazette.com/news/nation-world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/article_ca701c77-ca96-5c5d-a061-020d439dc210.html",
           "publisher": "news-gazette.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/russian-strikes-kill-injure-kyiv-after-christmas-ceasefire-1841053",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -2118,182 +2341,10 @@
         {
           "url": "https://www.thestar.com.my/news/world/2026/12/27/three-children-one-adult-killed-in-florida-mass-stabbing",
           "publisher": "thestar.com.my"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Petersburg, Russia",
-      "lat": 59.8944,
-      "lon": 30.2642,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_bfa16d96026adba5",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://theconservativetreehouse.com/blog/2026/12/25/finland-says-it-shot-down-a-russian-cruise-missile-near-pyhajarvi-in-northern-region-questions-remain/",
-          "publisher": "theconservativetreehouse.com"
         },
         {
-          "url": "https://theaviationist.com/2026/12/25/finland-shot-down-russian-kh-101/",
-          "publisher": "theaviationist.com"
-        },
-        {
-          "url": "https://www.wesh.com/article/st-petersburg-stabbing-children-woman-killed/74796042",
-          "publisher": "wesh.com"
-        },
-        {
-          "url": "https://www.winknews.com/news/international/four-killed-including-three-children-in-stabbing-in-florida-apartment/article_65cda5ab-d033-56bd-b1ae-5f1283323bca.html",
-          "publisher": "winknews.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Kherson, Ukraine",
-      "lat": 46.6558,
-      "lon": 32.6178,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_de3c0864e1a0a1b5",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://dunyanews.tv/en/World/990236-us-military-says-no-major-longrange-attacks-reported-during-ukraine-c",
-          "publisher": "dunyanews.tv"
-        },
-        {
-          "url": "https://eaworldview.com/2026/12/ukraine-war-kyiv-russia-fires-missiles-after-christmas-ceasefire/",
-          "publisher": "eaworldview.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Kyiv, Ukraine",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9922d3f007c3dba0",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html",
-          "publisher": "newsroomamerica.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Leningrad Oblast, Russia",
-      "lat": 60,
-      "lon": 32,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_38a9cc2cf29fd87b",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html",
-          "publisher": "newsroomamerica.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Kiev, Ukraine",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_ec8d6e29c3d225ef",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://www.kyivpost.com/post/94002",
-          "publisher": "Kyiv Post"
-        },
-        {
-          "url": "https://www.odnako.org/goodbye-2026-international-tensions-over-1390-long-range-attacks-in-russia-civilian-victims-are-growing-in-ukraine/",
-          "publisher": "odnako.org"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Leningrad Oblast, Russia",
-      "lat": 60,
-      "lon": 32,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_1f8d4d1e5bbb9925",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html",
-          "publisher": "newsroomamerica.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Luhansk, Ukraine",
-      "lat": 48.567,
-      "lon": 39.3171,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_8b5f2a8b4ad01c32",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.rte.ie/news/2026/1226/1604044-ukraine-russia/",
-          "publisher": "rte.ie"
-        },
-        {
-          "url": "https://www.news-gazette.com/news/nation-world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/article_ca701c77-ca96-5c5d-a061-020d439dc210.html",
-          "publisher": "news-gazette.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kherson, Ukraine",
-      "lat": 46.6558,
-      "lon": 32.6178,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_a68d82f2f2b98c98",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.kyivpost.com/post/94001",
-          "publisher": "Kyiv Post"
-        },
-        {
-          "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukraine_s_general_staff_says_russia_launched_101_attacks_during_the_48_hour_truce_which_ended_at_11_01_p_m_on_dec_25_and_russia_rejected_kyiv_s_call_to_extend_it.html",
-          "publisher": "newsroomamerica.com"
-        },
-        {
-          "url": "https://www.whmi.com/news/fox/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
-          "publisher": "whmi.com"
+          "url": "http://www.thegazette.com/news/national/three-children-are-among-4-killed-in-a-stabbing-at-an-apartment-in-florida/article_f216b6c4-75e9-57e8-8e15-17c9683e13d0.html",
+          "publisher": "thegazette.com"
         }
       ]
     },
@@ -3498,239 +3549,29 @@
           "publisher": "neweasterneurope.eu"
         }
       ]
-    },
-    {
-      "at": "2026-12-20T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Moscow, Russia",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "intensity": 3,
-      "reports": 5,
-      "outlets": 5,
-      "id": "evt_b012f724517b42a6",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.brisbanetimes.com.au/world/europe/russian-spies-likely-culprits-of-serbian-factory-explosions-us-intelligence-20261220-p61nrq.html",
-          "publisher": "brisbanetimes.com.au"
-        },
-        {
-          "url": "https://www.newsweek.com/us-officials-link-russia-to-deadly-serbia-explosions-report-12843074",
-          "publisher": "newsweek.com"
-        },
-        {
-          "url": "https://www.theage.com.au/world/europe/romanian-f-16-shoots-down-russian-drone-over-black-sea-20261220-p61ns6.html",
-          "publisher": "theage.com.au"
-        },
-        {
-          "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
-          "publisher": "The Hindu"
-        },
-        {
-          "url": "https://english.aawsat.com/world/5354763-romanian-president-blames-russia-drone-attacks-3-ships-black-sea",
-          "publisher": "english.aawsat.com"
-        },
-        {
-          "url": "https://www.bankingnews.gr/diethni/articles/918250/europe-hides-ukraine-strike-plans-from-us-as-russia-threatens-nato-factories-over-crimea",
-          "publisher": "bankingnews.gr"
-        },
-        {
-          "url": "https://www.newsweek.com/ukraine-peppers-kerch-bridge-with-huge-drone-missile-attack-12843660",
-          "publisher": "newsweek.com"
-        },
-        {
-          "url": "https://www.bankingnews.gr/diethni/articles/918269/palantir-ai-and-pentagon-maven-smart-system-allegedly-behind-ukraine-crimea-strike",
-          "publisher": "bankingnews.gr"
-        },
-        {
-          "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
-          "publisher": "wral.com"
-        },
-        {
-          "url": "https://www.helsinkitimes.com/world-int/29624-ukraine-strikes-crimean-bridge-again-russian-attacks-kill-seven-across-ukraine.html",
-          "publisher": "helsinkitimes.com"
-        },
-        {
-          "url": "https://www.thevermilion.com/rain-of-drones-and-missiles-on-the-crimean-bridge-surprise-move-by-moscow-putins-man-in-the-vatican/article_24128/",
-          "publisher": "thevermilion.com"
-        },
-        {
-          "url": "https://newsroomamerica.com/a/GMoBkaU6quuHxH4eRGqgmDo3lKx/russia_and_ukraine_have_agreed_to_holiday_truces_covering_christmas_new_year_s_and_orthodox_christmas_though_moscow_has_not_publicly_answered_kyiv_s_request_to_extend_them.html",
-          "publisher": "newsroomamerica.com"
-        },
-        {
-          "url": "https://www.newindianexpress.com/world/2026/Dec/20/russia-kills-four-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-missiles",
-          "publisher": "newindianexpress.com"
-        },
-        {
-          "url": "https://www.i24news.tv/en/news/analysis-opinion/artc-will-israel-s-diplomatic-reset-extend-to-ukraine-analysis",
-          "publisher": "i24news.tv"
-        },
-        {
-          "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/21/the-global-south-cannot-afford-a-russian-victory",
-          "publisher": "freemalaysiatoday.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-20T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kyiv, Ukraine",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "intensity": 3,
-      "reports": 5,
-      "outlets": 4,
-      "id": "evt_314806b14b9bf092",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
-          "publisher": "The Hindu"
-        },
-        {
-          "url": "https://www.bankingnews.gr/diethni/articles/918250/europe-hides-ukraine-strike-plans-from-us-as-russia-threatens-nato-factories-over-crimea",
-          "publisher": "bankingnews.gr"
-        },
-        {
-          "url": "https://nypost.com/2026/12/20/world-news/russian-attacks-kill-4-in-ukraine-while-kyiv-struck-kerch-bridge-for-second-time/",
-          "publisher": "nypost.com"
-        },
-        {
-          "url": "https://www.newsweek.com/ukraine-peppers-kerch-bridge-with-huge-drone-missile-attack-12843660",
-          "publisher": "newsweek.com"
-        },
-        {
-          "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-          "publisher": "abc.net.au"
-        },
-        {
-          "url": "https://www.bankingnews.gr/diethni/articles/918269/palantir-ai-and-pentagon-maven-smart-system-allegedly-behind-ukraine-crimea-strike",
-          "publisher": "bankingnews.gr"
-        },
-        {
-          "url": "https://santamariatimes.com/ap/international/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_b025dbb3-b0c3-58ce-9298-5f0dba70be14.html",
-          "publisher": "santamariatimes.com"
-        },
-        {
-          "url": "https://www.dailykos.com/stories/2026/12/20/800144776/community/putin-started-ww3-in-2014-and-is-increasing-his-push-into-europe-putin-must-be-stopped-with-nato-eu-boots-on-the-ground-and-fighter-planes-in-the-sky-it-will-get-worse-otherwise/",
-          "publisher": "dailykos.com"
-        },
-        {
-          "url": "https://econotimes.com/UK-Partners-With-Valarian-on-Secure-Military-AI-Data-System-1788254",
-          "publisher": "econotimes.com"
-        },
-        {
-          "url": "https://newsroomamerica.com/a/GMoBkaU6quuHxH4eRGqgmDo3lKx/russia_and_ukraine_have_agreed_to_holiday_truces_covering_christmas_new_year_s_and_orthodox_christmas_though_moscow_has_not_publicly_answered_kyiv_s_request_to_extend_them.html",
-          "publisher": "newsroomamerica.com"
-        },
-        {
-          "url": "https://www.i24news.tv/en/news/analysis-opinion/artc-will-israel-s-diplomatic-reset-extend-to-ukraine-analysis",
-          "publisher": "i24news.tv"
-        },
-        {
-          "url": "https://www.hngn.com/articles/274184/20261220/ukraine-says-it-struck-crimean-bridge-russia-pounds-zaporizhzhia.htm",
-          "publisher": "hngn.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-19T21:30:00.000Z",
-      "category": "armed_clash",
-      "place": "Moscow, Russia",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "intensity": 3,
-      "reports": 5,
-      "outlets": 5,
-      "id": "evt_a0936e35831014fe",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.theepochtimes.com/world/ukraine-attacks-crimean-bridge-say-russian-authorities-6138899",
-          "publisher": "theepochtimes.com"
-        },
-        {
-          "url": "https://www.hngn.com/articles/274169/20261218/ukraine-hits-crimean-bridge-rail-line-days-before-holiday-truce.htm",
-          "publisher": "hngn.com"
-        },
-        {
-          "url": "https://www.novinite.com/view_news.php?id=242144",
-          "publisher": "novinite.com"
-        },
-        {
-          "url": "https://www.gdnonline.com:443/Details/1416277",
-          "publisher": "gdnonline.com"
-        },
-        {
-          "url": "https://yourdemocracy.net/drupal/node/62268",
-          "publisher": "yourdemocracy.net"
-        },
-        {
-          "url": "https://www.kyivpost.com/analysis/93423",
-          "publisher": "Kyiv Post"
-        },
-        {
-          "url": "https://freebeacon.com/columns/divide-and-conquer-putins-plans-to-defeat-the-west/",
-          "publisher": "freebeacon.com"
-        },
-        {
-          "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-crimea-bridge-strike-b3105500.html",
-          "publisher": "independent.co.uk"
-        },
-        {
-          "url": "https://www.naturalnews.com/2026-12-19-luhansk-minibus-massacre-another-deliberate-terror-targeting-civilians.html",
-          "publisher": "naturalnews.com"
-        },
-        {
-          "url": "https://ksevradio.com/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/",
-          "publisher": "ksevradio.com"
-        },
-        {
-          "url": "https://www.irishtimes.com/opinion/2026/12/19/paul-gillespie-a-peace-deal-for-ukraine-is-achievable-but-only-if-europe-can-get-past-its-divisions/",
-          "publisher": "irishtimes.com"
-        },
-        {
-          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664",
-          "publisher": "Deutsche Welle"
-        },
-        {
-          "url": "https://www.rferl.org/a/ukraine-russia-shahed-zaporizhzhya-strikes/33924155.html",
-          "publisher": "Radio Free Europe/Radio Liberty"
-        },
-        {
-          "url": "https://londonlovesbusiness.com/kremlin-slammed-for-yet-another-irresponsible-escalation-as-three-commercial-ships-were-attacked/",
-          "publisher": "londonlovesbusiness.com"
-        },
-        {
-          "url": "https://www.arabnews.com/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3017112",
-          "publisher": "Arab News"
-        }
-      ]
     }
   ],
-  "sourceCount": 842,
+  "sourceCount": 836,
   "outlets": [
     {
       "name": "Kyiv Post",
-      "count": 102
+      "count": 98
     },
     {
       "name": "aol.co.uk",
       "count": 28
     },
     {
+      "name": "Al Jazeera",
+      "count": 27
+    },
+    {
       "name": "dailykos.com",
       "count": 27
     },
     {
-      "name": "Al Jazeera",
-      "count": 26
-    },
-    {
       "name": "dailymail.com",
-      "count": 24
+      "count": 22
     },
     {
       "name": "jowhar.com",
@@ -3765,19 +3606,19 @@
       "count": 15
     },
     {
-      "name": "bankingnews.gr",
-      "count": 15
-    },
-    {
       "name": "newsroomamerica.com",
       "count": 15
     },
     {
-      "name": "hindustantimes.com",
+      "name": "The Jerusalem Post",
       "count": 14
     },
     {
-      "name": "The Jerusalem Post",
+      "name": "nypost.com",
+      "count": 13
+    },
+    {
+      "name": "bankingnews.gr",
       "count": 13
     },
     {
@@ -3789,16 +3630,8 @@
       "count": 13
     },
     {
-      "name": "The Guardian",
+      "name": "hindustantimes.com",
       "count": 13
-    },
-    {
-      "name": "nypost.com",
-      "count": 12
-    },
-    {
-      "name": "en.interfax.com.ua",
-      "count": 12
     },
     {
       "name": "eurasiareview.com",
@@ -3813,20 +3646,20 @@
       "count": 11
     },
     {
-      "name": "themoscowtimes.com",
-      "count": 10
+      "name": "en.interfax.com.ua",
+      "count": 11
+    },
+    {
+      "name": "The Guardian",
+      "count": 11
     },
     {
       "name": "irishtimes.com",
       "count": 10
     },
     {
-      "name": "dunyanews.tv",
-      "count": 9
-    },
-    {
-      "name": "thestar.com.my",
-      "count": 9
+      "name": "France 24",
+      "count": 10
     },
     {
       "name": "sana.sy",
@@ -3843,6 +3676,22 @@
     {
       "name": "euronews.com",
       "count": 9
+    },
+    {
+      "name": "europesun.com",
+      "count": 8
+    },
+    {
+      "name": "thevermilion.com",
+      "count": 8
+    },
+    {
+      "name": "dunyanews.tv",
+      "count": 8
+    },
+    {
+      "name": "thestar.com.my",
+      "count": 8
     },
     {
       "name": "strategypage.com",
@@ -3865,19 +3714,11 @@
       "count": 8
     },
     {
-      "name": "France 24",
-      "count": 8
-    },
-    {
       "name": "abc.net.au",
       "count": 7
     },
     {
       "name": "rte.ie",
-      "count": 7
-    },
-    {
-      "name": "thevermilion.com",
       "count": 7
     },
     {
@@ -3895,6 +3736,14 @@
     {
       "name": "inquisitr.com",
       "count": 7
+    },
+    {
+      "name": "en.kremlin.ru",
+      "count": 6
+    },
+    {
+      "name": "ghanamma.com",
+      "count": 6
     },
     {
       "name": "odnako.org",
@@ -3917,19 +3766,19 @@
       "count": 6
     },
     {
-      "name": "dailyexcelsior.com",
-      "count": 6
-    },
-    {
       "name": "express.co.uk",
       "count": 6
     },
     {
-      "name": "ghanamma.com",
+      "name": "adn.com",
       "count": 5
     },
     {
-      "name": "the-star.co.ke",
+      "name": "newcastleherald.com.au",
+      "count": 5
+    },
+    {
+      "name": "nzherald.co.nz",
       "count": 5
     },
     {
@@ -3942,6 +3791,10 @@
     },
     {
       "name": "russiaherald.com",
+      "count": 5
+    },
+    {
+      "name": "themoscowtimes.com",
       "count": 5
     },
     {
@@ -3977,6 +3830,10 @@
       "count": 5
     },
     {
+      "name": "dailyexcelsior.com",
+      "count": 5
+    },
+    {
       "name": "econotimes.com",
       "count": 5
     },
@@ -3989,19 +3846,23 @@
       "count": 5
     },
     {
-      "name": "en.kremlin.ru",
-      "count": 5
-    },
-    {
       "name": "morningstaronline.co.uk",
       "count": 5
     },
     {
-      "name": "The New York Times",
+      "name": "The Kyiv Independent",
       "count": 5
     },
     {
+      "name": "singletonargus.com.au",
+      "count": 4
+    },
+    {
       "name": "winnipegfreepress.com",
+      "count": 4
+    },
+    {
+      "name": "the-star.co.ke",
       "count": 4
     },
     {
@@ -4014,10 +3875,6 @@
     },
     {
       "name": "lbc.co.uk",
-      "count": 4
-    },
-    {
-      "name": "newcastleherald.com.au",
       "count": 4
     },
     {
@@ -4049,10 +3906,6 @@
       "count": 4
     },
     {
-      "name": "europesun.com",
-      "count": 4
-    },
-    {
       "name": "northerndailyleader.com.au",
       "count": 4
     },
@@ -4074,10 +3927,6 @@
     },
     {
       "name": "english.news.cn",
-      "count": 4
-    },
-    {
-      "name": "dailymirror.lk",
       "count": 4
     },
     {
@@ -4105,8 +3954,12 @@
       "count": 4
     },
     {
-      "name": "The Kyiv Independent",
+      "name": "The New York Times",
       "count": 4
+    },
+    {
+      "name": "idahostatejournal.com",
+      "count": 3
     },
     {
       "name": "redstate.com",
@@ -4126,6 +3979,10 @@
     },
     {
       "name": "wgauradio.com",
+      "count": 3
+    },
+    {
+      "name": "ibtimes.co.uk",
       "count": 3
     },
     {
@@ -4173,10 +4030,6 @@
       "count": 3
     },
     {
-      "name": "novinite.com",
-      "count": 3
-    },
-    {
       "name": "bournemouthecho.co.uk",
       "count": 3
     },
@@ -4190,6 +4043,10 @@
     },
     {
       "name": "mobile.naharnet.com",
+      "count": 3
+    },
+    {
+      "name": "dailymirror.lk",
       "count": 3
     },
     {
@@ -4221,10 +4078,6 @@
       "count": 3
     },
     {
-      "name": "nzherald.co.nz",
-      "count": 3
-    },
-    {
       "name": "aninews.in",
       "count": 3
     },
@@ -4238,6 +4091,10 @@
     },
     {
       "name": "2news.com",
+      "count": 3
+    },
+    {
+      "name": "South China Morning Post",
       "count": 3
     },
     {
@@ -4259,6 +4116,10 @@
     {
       "name": "UN News",
       "count": 3
+    },
+    {
+      "name": "rnz.co.nz",
+      "count": 2
     },
     {
       "name": "winknews.com",
@@ -4285,31 +4146,11 @@
       "count": 2
     },
     {
-      "name": "japantoday.com",
+      "name": "thegazette.com",
       "count": 2
     },
     {
-      "name": "time.com",
-      "count": 2
-    },
-    {
-      "name": "albawaba.net",
-      "count": 2
-    },
-    {
-      "name": "newdelhitimes.com",
-      "count": 2
-    },
-    {
-      "name": "The News International",
-      "count": 2
-    },
-    {
-      "name": "prokerala.com",
-      "count": 2
-    },
-    {
-      "name": "kaieteurnewsonline.com",
+      "name": "yahoo.com",
       "count": 2
     }
   ],
