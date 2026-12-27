@@ -1,6 +1,6 @@
 {
   "artifactVersion": 1,
-  "generatedAt": "2026-12-27T15:29:40.642Z",
+  "generatedAt": "2026-12-27T20:50:04.358Z",
   "windowDays": 30,
   "earliestEvent": "2026-11-27T23:30:00.000Z",
   "latestEvent": "2026-12-27T05:45:00.000Z",
@@ -99,7 +99,7 @@
       "id": "evt_09acba051d188ab5",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T00:00:00.000Z",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
       "category": "aerial_strike",
       "label": "Aerial or missile strike — Gaza, Israel (general), Israel",
       "cameoCode": "195",
@@ -113,19 +113,24 @@
       },
       "actors": [
         {
-          "name": "HOSPITAL",
-          "role": "initiator",
-          "code": "HLH"
-        },
-        {
-          "name": "GAZA",
-          "role": "target",
-          "code": "PSE"
-        },
-        {
           "name": "ISRAEL",
           "role": "initiator",
           "code": "ISR"
+        },
+        {
+          "name": "LEBANON",
+          "role": "target",
+          "code": "LBN"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "REFUGEE",
+          "role": "initiator",
+          "code": "REF"
         },
         {
           "name": "ISRAEL",
@@ -133,11 +138,11 @@
           "code": "ISR"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 5,
-      "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "intensity": 3,
+      "reportCount": 4,
+      "distinctPublishers": 4,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -147,6 +152,42 @@
           "publisher": "dailyadvance.com",
           "publishedAt": "2026-12-27T00:00:00.000Z",
           "retrievedAt": "2026-12-27T00:57:52.710Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kosovarja-ks.com/en/2026/12/israel-escalates-military-action-lebanon-airstrikes-bekaa/",
+          "publisher": "kosovarja-ks.com",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.businessday.co.za/news/2026-12-27-israel-launches-strikes-on-lebanon-after-killing-hezbollah-commander/",
+          "publisher": "businessday.co.za",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rnz.co.nz/news/world/3374454/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander",
+          "publisher": "rnz.co.nz",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -383,7 +424,7 @@
       "id": "evt_592b4350565d9c47",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T00:00:00.000Z",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Petersburg, Sankt-Peterburg, Russia",
       "cameoCode": "190",
@@ -397,14 +438,14 @@
       },
       "actors": [
         {
-          "name": "POLICE",
-          "role": "target",
-          "code": "COP"
+          "name": "ST PETERSBURG",
+          "role": "initiator",
+          "code": "RUSCOP"
         },
         {
-          "name": "FLORIDA",
+          "name": "AUTHORITIES",
           "role": "target",
-          "code": "USA"
+          "code": "GOV"
         }
       ],
       "confidence": "unconfirmed",
@@ -421,6 +462,15 @@
           "publisher": "fox4news.com",
           "publishedAt": "2026-12-27T00:00:00.000Z",
           "retrievedAt": "2026-12-27T00:57:52.710Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.westhawaiitoday.com/2026/12/27/nation-world-news/mother-and-3-children-killed-in-murder-suicide-attempt-in-florida/",
+          "publisher": "westhawaiitoday.com",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -428,9 +478,9 @@
       "id": "evt_8364367492d2efa1",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:30:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_clash",
-      "label": "Armed clash — Kfar Saba, HaMerkaz, Israel",
+      "label": "Armed clash — Tel Aviv, Tel Aviv, Israel",
       "cameoCode": "190",
       "location": {
         "lat": 32.0667,
@@ -442,24 +492,24 @@
       },
       "actors": [
         {
-          "name": "EMPLOYEE",
+          "name": "TEL AVIV",
           "role": "initiator",
-          "code": "LAB"
+          "code": "ISRCOP"
         },
         {
-          "name": "ISRAELI",
+          "name": "JEWISH",
+          "role": "target",
+          "code": "JEWOPP"
+        },
+        {
+          "name": "JEWISH",
           "role": "initiator",
-          "code": "ISR"
+          "code": "JEWOPP"
         },
         {
-          "name": "BEIRUT",
+          "name": "TEL AVIV",
           "role": "target",
-          "code": "LBN"
-        },
-        {
-          "name": "UNITED NATIONS",
-          "role": "target",
-          "code": "IGOUNO"
+          "code": "ISRCOP"
         }
       ],
       "confidence": "reported",
@@ -557,6 +607,15 @@
           "publisher": "bostonglobe.com",
           "publishedAt": "2026-12-27T14:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.manilatimes.net/2026/12/28/opinion/columns/netanyahus-intifada-a-deja-vu-of-the-1995-violence/2497944",
+          "publisher": "manilatimes.net",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -564,10 +623,10 @@
       "id": "evt_0ec481b884bc83ce",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kyiv, Kyyiv, Misto, Ukraine",
-      "cameoCode": "194",
+      "cameoCode": "190",
       "location": {
         "lat": 50.4333,
         "lon": 30.5167,
@@ -578,34 +637,34 @@
       },
       "actors": [
         {
+          "name": "COMMANDER",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
           "name": "RUSSIA",
-          "role": "initiator",
+          "role": "target",
           "code": "RUS"
-        },
-        {
-          "name": "EUROPE",
-          "role": "target",
-          "code": "EUR"
-        },
-        {
-          "name": "KRASNODAR",
-          "role": "target",
-          "code": "RUSGOV"
-        },
-        {
-          "name": "RUSSIAN",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "UKRAINE",
-          "role": "target",
-          "code": "UKR"
         },
         {
           "name": "UKRAINIAN",
           "role": "initiator",
-          "code": "UKRGOV"
+          "code": "UKR"
+        },
+        {
+          "name": "RUSSIAN",
+          "role": "target",
+          "code": "RUS"
+        },
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKRMIL"
         }
       ],
       "confidence": "reported",
@@ -721,6 +780,42 @@
           "publisher": "internazionale.it",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kyivpost.com/post/94069",
+          "publisher": "Kyiv Post",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theyeshivaworld.com/news/general/2641829/global-campaign-report-details-ukraines-role-in-assads-fall-and-operations-against-russia-abroad.html",
+          "publisher": "theyeshivaworld.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://sana.sy/en/international/2371983/",
+          "publisher": "sana.sy",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://2paragraphs.com/2026/12/zelensky-russia-struck-less-than-an-hour-after-christmas-ceasefire-ended-warns-of-massive-attack-before-new-year/",
+          "publisher": "2paragraphs.com",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -802,7 +897,7 @@
       "id": "evt_db036bdf1452138d",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:00:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Gaza, Israel (general), Israel",
       "cameoCode": "190",
@@ -816,34 +911,34 @@
       },
       "actors": [
         {
+          "name": "HAMAS",
+          "role": "initiator",
+          "code": "PSEREB"
+        },
+        {
+          "name": "PALESTINIAN",
+          "role": "target",
+          "code": "PSE"
+        },
+        {
           "name": "ISRAELI",
           "role": "initiator",
           "code": "ISR"
         },
         {
-          "name": "NEPALESE",
+          "name": "ISRAEL",
           "role": "target",
-          "code": "NPL"
-        },
-        {
-          "name": "NURSE",
-          "role": "target",
-          "code": "HLH"
+          "code": "ISRMED"
         },
         {
           "name": "ISRAEL",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "WEST BANK",
           "role": "target",
-          "code": "ISRHLH"
-        },
-        {
-          "name": "ENGINEER",
-          "role": "initiator",
-          "code": "CVL"
-        },
-        {
-          "name": "NURSE",
-          "role": "initiator",
-          "code": "HLH"
+          "code": "PSE"
         }
       ],
       "confidence": "reported",
@@ -986,6 +1081,60 @@
           "publisher": "honestreporting.com",
           "publishedAt": "2026-12-27T15:00:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kosovarja-ks.com/en/2026/12/israel-escalates-military-action-lebanon-airstrikes-bekaa/",
+          "publisher": "kosovarja-ks.com",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.businessday.co.za/news/2026-12-27-israel-launches-strikes-on-lebanon-after-killing-hezbollah-commander/",
+          "publisher": "businessday.co.za",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/",
+          "publisher": "news.antiwar.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.columbian.com/news/2026/dec/27/rep-adam-smith-backed-israel-for-decades-he-returns-to-power-with-new-views/",
+          "publisher": "columbian.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.sbs.com.au/news/article/israeli-strikes-in-lebanon-escalate-hezbollah-warns-of-retaliation/duue56m1h",
+          "publisher": "sbs.com.au",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.lhrtimes.com/2026/12/28/israel-kills-hezbollah-commander-abu-issa-beirut-ceasefire/",
+          "publisher": "lhrtimes.com",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -1140,7 +1289,7 @@
       "id": "evt_6fc3f9e79a8c96d5",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:15:00.000Z",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Baghdad, Baghdad, Iraq",
       "cameoCode": "190",
@@ -1154,19 +1303,24 @@
       },
       "actors": [
         {
-          "name": "IRAQ",
+          "name": "IRAQI",
           "role": "initiator",
           "code": "IRQ"
         },
         {
-          "name": "IRANIAN",
+          "name": "THE ASSOCIATED PRESS",
           "role": "target",
-          "code": "IRN"
+          "code": "USAMED"
         },
         {
-          "name": "IRAN",
+          "name": "KUWAIT",
+          "role": "initiator",
+          "code": "KWT"
+        },
+        {
+          "name": "A US",
           "role": "target",
-          "code": "IRNCVL"
+          "code": "USA"
         }
       ],
       "confidence": "reported",
@@ -1228,6 +1382,24 @@
           "publisher": "aol.com",
           "publishedAt": "2026-12-27T15:15:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.jpost.com/middle-east/article-919523",
+          "publisher": "The Jerusalem Post",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/",
+          "publisher": "news.antiwar.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -1367,7 +1539,7 @@
       "id": "evt_a35aed7c66e24abb",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T20:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Jerusalem, Israel (general), Israel",
       "cameoCode": "190",
@@ -1381,24 +1553,34 @@
       },
       "actors": [
         {
-          "name": "FIGHTER",
+          "name": "LEBANON",
           "role": "initiator",
-          "code": "UAF"
+          "code": "LBN"
         },
         {
-          "name": "ISRAELI",
+          "name": "MILITARY",
           "role": "target",
-          "code": "ISR"
+          "code": "MILMIL"
         },
         {
-          "name": "DOHA",
+          "name": "LEBANESE",
           "role": "initiator",
-          "code": "QAT"
+          "code": "LBN"
+        },
+        {
+          "name": "CIVILIAN",
+          "role": "target",
+          "code": "CVL"
         },
         {
           "name": "ISRAEL",
-          "role": "target",
+          "role": "initiator",
           "code": "ISR"
+        },
+        {
+          "name": "WEST BANK",
+          "role": "target",
+          "code": "PSE"
         }
       ],
       "confidence": "reported",
@@ -1469,6 +1651,33 @@
           "publisher": "legalinsurrection.com",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kosovarja-ks.com/en/2026/12/israel-escalates-military-action-lebanon-airstrikes-bekaa/",
+          "publisher": "kosovarja-ks.com",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.businessday.co.za/news/2026-12-27-israel-launches-strikes-on-lebanon-after-killing-hezbollah-commander/",
+          "publisher": "businessday.co.za",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/",
+          "publisher": "news.antiwar.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -1603,10 +1812,10 @@
       "id": "evt_8a468c1b3d564c6f",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:00:00.000Z",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Gaza, Israel (general), Israel",
-      "cameoCode": "186",
+      "cameoCode": "181",
       "location": {
         "lat": 31.4167,
         "lon": 34.3333,
@@ -1619,12 +1828,17 @@
         {
           "name": "ISRAEL",
           "role": "initiator",
-          "code": "ISRMIL"
+          "code": "ISR"
         },
         {
-          "name": "MILITARY",
+          "name": "GAZA",
           "role": "target",
-          "code": "MILMIL"
+          "code": "PSE"
+        },
+        {
+          "name": "LAWYER",
+          "role": "initiator",
+          "code": "JUD"
         }
       ],
       "confidence": "reported",
@@ -1668,6 +1882,15 @@
           "publisher": "ibtimes.com",
           "publishedAt": "2026-12-27T14:00:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784211/our-father-is-innocent-family-demands-release-of-gaza-hospital-director",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -1853,7 +2076,7 @@
       "id": "evt_358992724e7c4190",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:15:00.000Z",
+      "ingestedAt": "2026-12-27T20:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Moscow, Moskva, Russia",
       "cameoCode": "190",
@@ -1867,27 +2090,17 @@
       },
       "actors": [
         {
-          "name": "RUSSIA",
+          "name": "RUSSIAN",
           "role": "initiator",
-          "code": "RUSGOV"
-        },
-        {
-          "name": "RUSSIA",
-          "role": "target",
           "code": "RUS"
         },
         {
-          "name": "INTELLIGENCE",
-          "role": "target",
-          "code": "SPY"
-        },
-        {
           "name": "UKRAINE",
-          "role": "initiator",
+          "role": "target",
           "code": "UKR"
         },
         {
-          "name": "UKRAINIAN",
+          "name": "UKRAINE",
           "role": "initiator",
           "code": "UKR"
         }
@@ -2014,6 +2227,15 @@
           "publisher": "breitbart.com",
           "publishedAt": "2026-12-27T15:15:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
+          "publisher": "hindustantimes.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -2021,28 +2243,28 @@
       "id": "evt_96274605ded06b60",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T00:00:00.000Z",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
       "category": "armed_clash",
-      "label": "Armed clash — Donbass, Ukraine (general), Ukraine",
+      "label": "Armed clash — Donbas, Ukraine (general), Ukraine",
       "cameoCode": "190",
       "location": {
         "lat": 48.5,
         "lon": 38.5,
-        "name": "Donbass, Ukraine (general), Ukraine",
+        "name": "Donbas, Ukraine (general), Ukraine",
         "countryFips": "UP",
         "adm1": "UP00",
         "precision": "city"
       },
       "actors": [
         {
-          "name": "RUSSIA",
+          "name": "UKRAINE",
           "role": "initiator",
-          "code": "RUS"
+          "code": "UKR"
         },
         {
-          "name": "UKRAINE",
+          "name": "NEPALI",
           "role": "target",
-          "code": "UKR"
+          "code": "nep"
         }
       ],
       "confidence": "unconfirmed",
@@ -2059,6 +2281,15 @@
           "publisher": "singletonargus.com.au",
           "publishedAt": "2026-12-27T00:00:00.000Z",
           "retrievedAt": "2026-12-27T00:57:52.710Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "http://www.strategypage.com/qnd/russia/articles/20261227110930.aspx",
+          "publisher": "strategypage.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -2205,7 +2436,7 @@
       "id": "evt_13f2c7164b349557",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:15:00.000Z",
+      "ingestedAt": "2026-12-27T19:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kharkiv, Kharkivs'ka Oblast', Ukraine",
       "cameoCode": "190",
@@ -2219,22 +2450,12 @@
       },
       "actors": [
         {
-          "name": "AUTHORITIES",
+          "name": "CIVILIAN",
           "role": "initiator",
-          "code": "GOV"
+          "code": "CVL"
         },
         {
-          "name": "UKRAINIAN",
-          "role": "target",
-          "code": "UKR"
-        },
-        {
-          "name": "MILITARY",
-          "role": "initiator",
-          "code": "MILGOV"
-        },
-        {
-          "name": "KHARKIV",
+          "name": "UKRAINE",
           "role": "target",
           "code": "UKR"
         }
@@ -2271,6 +2492,15 @@
           "publisher": "Kyiv Post",
           "publishedAt": "2026-12-27T14:15:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641895/deadly-day-russian-attacks-kill-at-least-10-across-ukraine-as-drones-cross-into-poland-and-moldova.html",
+          "publisher": "theyeshivaworld.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -2278,7 +2508,7 @@
       "id": "evt_e2a4abe11c549553",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Bryansk, Bryanskaya Oblast', Russia",
       "cameoCode": "190",
@@ -2292,9 +2522,19 @@
       },
       "actors": [
         {
-          "name": "RUSSIAN",
+          "name": "POLICE",
           "role": "initiator",
-          "code": "RUS"
+          "code": "COP"
+        },
+        {
+          "name": "FIGHTER JET",
+          "role": "target",
+          "code": "MIL"
+        },
+        {
+          "name": "CIVILIAN",
+          "role": "initiator",
+          "code": "CVL"
         },
         {
           "name": "UKRAINE",
@@ -2302,24 +2542,14 @@
           "code": "UKR"
         },
         {
-          "name": "UKRAINIAN",
+          "name": "GOVERNOR",
           "role": "initiator",
-          "code": "UKR"
+          "code": "GOV"
         },
         {
-          "name": "RUSSIA",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "RUSSIA",
+          "name": "BRYANSK",
           "role": "target",
-          "code": "RUSMIL"
-        },
-        {
-          "name": "UKRAINE",
-          "role": "initiator",
-          "code": "UKRMIL"
+          "code": "RUS"
         }
       ],
       "confidence": "reported",
@@ -2372,6 +2602,42 @@
           "publisher": "internazionale.it",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.irishtimes.com/world/europe/2026/12/27/russian-attacks-kill-10-in-ukraine-as-european-countries-report-drone-crashes/",
+          "publisher": "irishtimes.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641895/deadly-day-russian-attacks-kill-at-least-10-across-ukraine-as-drones-cross-into-poland-and-moldova.html",
+          "publisher": "theyeshivaworld.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.news8000.com/news/national-world/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/article_c32d1c86-a5de-57bc-a280-cd6ec9bb11ca.html",
+          "publisher": "news8000.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://sana.sy/en/international/2371983/",
+          "publisher": "sana.sy",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -2464,7 +2730,7 @@
       "id": "evt_4867c49536c12363",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:15:00.000Z",
+      "ingestedAt": "2026-12-27T20:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Tehran, Tehran, Iran",
       "cameoCode": "190",
@@ -2478,29 +2744,14 @@
       },
       "actors": [
         {
-          "name": "ISRAEL",
-          "role": "initiator",
-          "code": "ISR"
-        },
-        {
           "name": "IRAN",
-          "role": "target",
-          "code": "IRN"
-        },
-        {
-          "name": "FLORIDA",
           "role": "initiator",
-          "code": "USA"
+          "code": "IRN"
         },
         {
           "name": "IRAQ",
-          "role": "initiator",
-          "code": "IRQ"
-        },
-        {
-          "name": "IRANIAN",
           "role": "target",
-          "code": "IRN"
+          "code": "IRQ"
         }
       ],
       "confidence": "unconfirmed",
@@ -2544,6 +2795,15 @@
           "publisher": "aol.com",
           "publishedAt": "2026-12-27T15:15:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/",
+          "publisher": "hellenicshippingnews.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -2671,10 +2931,10 @@
       "id": "evt_3e08a07d7c9d4337",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Sanaa, Sana', Yemen",
-      "cameoCode": "190",
+      "cameoCode": "194",
       "location": {
         "lat": 15.3547,
         "lon": 44.2067,
@@ -2686,22 +2946,12 @@
       "actors": [
         {
           "name": "YEMENI",
-          "role": "target",
-          "code": "YEMMIL"
-        },
-        {
-          "name": "FIGHTER",
           "role": "initiator",
-          "code": "UAFMIL"
+          "code": "YEM"
         },
         {
           "name": "YEMEN",
           "role": "target",
-          "code": "YEMMIL"
-        },
-        {
-          "name": "YEMEN",
-          "role": "initiator",
           "code": "YEMMIL"
         }
       ],
@@ -2746,6 +2996,15 @@
           "publisher": "islamicinvitationturkey.com",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.standardmedia.co.ke/world/article/2001564994/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame",
+          "publisher": "standardmedia.co.ke",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -3897,7 +4156,7 @@
       "id": "evt_2a27e7706278e4b2",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T06:00:00.000Z",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Pokrovsk, Mordoviya, Russia",
       "cameoCode": "190",
@@ -3911,29 +4170,14 @@
       },
       "actors": [
         {
-          "name": "RUSSIA",
-          "role": "target",
-          "code": "RUS"
-        },
-        {
-          "name": "SETTLEMENT",
+          "name": "UKRAINIAN",
           "role": "initiator",
-          "code": "CVL"
+          "code": "UKR"
         },
         {
           "name": "RUSSIAN",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "RUSSIA",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "UKRAINE",
           "role": "target",
-          "code": "UKR"
+          "code": "RUS"
         }
       ],
       "confidence": "unconfirmed",
@@ -3950,6 +4194,15 @@
           "publisher": "rightspeak.net",
           "publishedAt": "2026-12-27T06:00:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://sana.sy/en/international/2371983/",
+          "publisher": "sana.sy",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -4325,7 +4578,7 @@
       "id": "evt_6d17c4d6f53ffa11",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T06:00:00.000Z",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kurdistan, Khuzestan, Iran",
       "cameoCode": "190",
@@ -4344,21 +4597,16 @@
           "code": "IRN"
         },
         {
-          "name": "SHIITE",
-          "role": "target",
-          "code": "MOSSHIUAF"
-        },
-        {
-          "name": "AMERICAN",
-          "role": "target",
-          "code": "USA"
+          "name": "KURDISTAN",
+          "role": "initiator",
+          "code": "IRN"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
       "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "reportCount": 2,
+      "distinctPublishers": 2,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -4368,6 +4616,24 @@
           "publisher": "rightspeak.net",
           "publishedAt": "2026-12-27T06:00:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.jpost.com/middle-east/article-919523",
+          "publisher": "The Jerusalem Post",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -4698,38 +4964,28 @@
       "id": "evt_dc032c1221da0df9",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T07:00:00.000Z",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
       "category": "armed_assault",
-      "label": "Armed assault — Kremlin, Moskva, Russia",
+      "label": "Armed assault — Moscow, Moskva, Russia",
       "cameoCode": "182",
       "location": {
         "lat": 55.7522,
         "lon": 37.6156,
-        "name": "Kremlin, Moskva, Russia",
+        "name": "Moscow, Moskva, Russia",
         "countryFips": "RS",
         "adm1": "RS48",
         "precision": "city"
       },
       "actors": [
         {
-          "name": "PRODUCER",
-          "role": "initiator",
-          "code": "BUS"
-        },
-        {
-          "name": "RUSSIA",
-          "role": "target",
-          "code": "RUS"
-        },
-        {
-          "name": "UKRAINE",
+          "name": "KYIV",
           "role": "initiator",
           "code": "UKR"
         },
         {
-          "name": "FRANCE",
+          "name": "RUSSIAN",
           "role": "target",
-          "code": "FRA"
+          "code": "RUS"
         }
       ],
       "confidence": "reported",
@@ -4764,6 +5020,15 @@
           "publisher": "newsroomamerica.com",
           "publishedAt": "2026-12-27T07:00:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kyivpost.com/post/94066",
+          "publisher": "Kyiv Post",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -4861,7 +5126,7 @@
       "id": "evt_604b00ae18e151d9",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T06:30:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Odesa, Odes'ka Oblast, Ukraine",
       "cameoCode": "190",
@@ -4875,16 +5140,26 @@
       },
       "actors": [
         {
-          "name": "EUROPE",
+          "name": "UKRAINIAN",
           "role": "initiator",
-          "code": "EUR"
+          "code": "UKR"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "target",
+          "code": "UKRGOV"
+        },
+        {
+          "name": "RUSSIA",
+          "role": "target",
+          "code": "RUS"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
       "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "reportCount": 2,
+      "distinctPublishers": 2,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -4894,6 +5169,24 @@
           "publisher": "twincities.com",
           "publishedAt": "2026-12-27T06:30:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.sbs.com.au/news/article/russia-and-ukraine-exchange-strikes-as-ceasefire-ends/2yhya977u",
+          "publisher": "sbs.com.au",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5141,7 +5434,7 @@
       "id": "evt_e57b3e5fe6de8c6e",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:00:00.000Z",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Volyn, Tul'skaya Oblast', Russia",
       "cameoCode": "190",
@@ -5155,37 +5448,17 @@
       },
       "actors": [
         {
-          "name": "RUSSIA",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "RUSSIA",
-          "role": "target",
-          "code": "RUSMIL"
-        },
-        {
-          "name": "RUSSIAN",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "UKRAINIAN",
-          "role": "target",
-          "code": "UKRGOV"
-        },
-        {
-          "name": "UKRAINIAN",
+          "name": "UKRAINE",
           "role": "initiator",
           "code": "UKR"
         },
         {
-          "name": "UKRAINE",
+          "name": "RUSSIA",
           "role": "target",
-          "code": "UKRGOV"
+          "code": "RUS"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
       "intensity": 2,
       "reportCount": 2,
@@ -5217,6 +5490,15 @@
           "publisher": "aa.com.tr",
           "publishedAt": "2026-12-27T14:00:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kyivpost.com/post/94066",
+          "publisher": "Kyiv Post",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5224,7 +5506,7 @@
       "id": "evt_50c43fcf61e93dd5",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T06:30:00.000Z",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Caracas, Distrito Federal, Venezuela",
       "cameoCode": "190",
@@ -5238,14 +5520,14 @@
       },
       "actors": [
         {
-          "name": "VENEZUELAN",
+          "name": "UNITED STATES",
           "role": "initiator",
-          "code": "VEN"
+          "code": "USA"
         },
         {
-          "name": "THE US",
+          "name": "CARACAS",
           "role": "target",
-          "code": "USAMIL"
+          "code": "VEN"
         }
       ],
       "confidence": "unconfirmed",
@@ -5262,6 +5544,15 @@
           "publisher": "thenational.scot",
           "publishedAt": "2026-12-27T06:30:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.zerohedge.com/geopolitical/chinas-warnings-grow-louder-us-must-stop-threatening-cuba-or-face-consequences",
+          "publisher": "zerohedge.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5269,24 +5560,19 @@
       "id": "evt_7a0208a7309cf01e",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — New Delhi, Delhi, India",
-      "cameoCode": "190",
+      "cameoCode": "193",
       "location": {
-        "lat": 28.6667,
-        "lon": 77.2167,
-        "name": "Delhi, Delhi, India",
+        "lat": 28.6,
+        "lon": 77.2,
+        "name": "New Delhi, Delhi, India",
         "countryFips": "IN",
         "adm1": "IN07",
         "precision": "city"
       },
       "actors": [
-        {
-          "name": "THE UN",
-          "role": "target",
-          "code": "IGOUNO"
-        },
         {
           "name": "POLICE",
           "role": "initiator",
@@ -5298,9 +5584,14 @@
           "code": "OPP"
         },
         {
-          "name": "INDIGENOUS",
+          "name": "ACTIVIST",
           "role": "initiator",
-          "code": "idg"
+          "code": "OPP"
+        },
+        {
+          "name": "POLICE",
+          "role": "target",
+          "code": "COP"
         }
       ],
       "confidence": "reported",
@@ -5344,6 +5635,15 @@
           "publisher": "livemint.com",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://thefrontierpost.com/indias-west-bengal-promises-security-for-sheikh-hasina-bangladesh-vows-to-arrest-her/",
+          "publisher": "thefrontierpost.com",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5396,9 +5696,9 @@
       "id": "evt_7e8487232a569e57",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T07:00:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_clash",
-      "label": "Armed clash — Jabal Sabir, Taizz, Yemen",
+      "label": "Armed clash — Hadnan, Taizz, Yemen",
       "cameoCode": "190",
       "location": {
         "lat": 13.5149,
@@ -5410,21 +5710,31 @@
       },
       "actors": [
         {
-          "name": "MINISTRY",
+          "name": "YEMENI",
           "role": "initiator",
-          "code": "GOV"
+          "code": "YEMMIL"
         },
         {
-          "name": "VILLAGE",
+          "name": "SAUDI",
+          "role": "initiator",
+          "code": "SAU"
+        },
+        {
+          "name": "OIL TANKER",
           "role": "target",
-          "code": "CVL"
+          "code": "BUS"
+        },
+        {
+          "name": "SAUDI ARABIA",
+          "role": "initiator",
+          "code": "SAUMIL"
         }
       ],
       "confidence": "reported",
       "severity": 4,
       "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "reportCount": 2,
+      "distinctPublishers": 2,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -5434,6 +5744,24 @@
           "publisher": "The Express Tribune",
           "publishedAt": "2026-12-27T07:00:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.khabaragency.net/news257735.html",
+          "publisher": "khabaragency.net",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+          "publisher": "maritime-executive.com",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5641,10 +5969,10 @@
       "id": "evt_cbb63b6fb6d20841",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:45:00.000Z",
+      "ingestedAt": "2026-12-27T19:30:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Kyiv, Kyyiv, Misto, Ukraine",
-      "cameoCode": "182",
+      "cameoCode": "180",
       "location": {
         "lat": 50.4333,
         "lon": 30.5167,
@@ -5655,24 +5983,14 @@
       },
       "actors": [
         {
-          "name": "UKRAINIAN",
+          "name": "TUAREG",
           "role": "initiator",
-          "code": "UKR"
+          "code": "tmhSEP"
         },
         {
-          "name": "RUSSIA",
+          "name": "MERCENARIES",
           "role": "target",
-          "code": "RUS"
-        },
-        {
-          "name": "KRASNODAR",
-          "role": "target",
-          "code": "RUSGOV"
-        },
-        {
-          "name": "RUSSIAN",
-          "role": "initiator",
-          "code": "RUS"
+          "code": "UAF"
         }
       ],
       "confidence": "unconfirmed",
@@ -5707,6 +6025,15 @@
           "publisher": "alternet.org",
           "publishedAt": "2026-12-27T14:45:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theyeshivaworld.com/news/general/2641829/global-campaign-report-details-ukraines-role-in-assads-fall-and-operations-against-russia-abroad.html",
+          "publisher": "theyeshivaworld.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5804,10 +6131,10 @@
       "id": "evt_fa0924f1d253d989",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T07:00:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Sanaa, Sana', Yemen",
-      "cameoCode": "182",
+      "cameoCode": "181",
       "location": {
         "lat": 15.3547,
         "lon": 44.2067,
@@ -5818,14 +6145,9 @@
       },
       "actors": [
         {
-          "name": "SANAA",
+          "name": "YEMEN",
           "role": "initiator",
           "code": "YEM"
-        },
-        {
-          "name": "PRESIDENTIAL PALACE",
-          "role": "target",
-          "code": "GOV"
         }
       ],
       "confidence": "reported",
@@ -5842,6 +6164,15 @@
           "publisher": "The Express Tribune",
           "publishedAt": "2026-12-27T07:00:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+          "publisher": "maritime-executive.com",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -5894,7 +6225,7 @@
       "id": "evt_79eaea84807fb443",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T07:15:00.000Z",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Lagos, Lagos, Nigeria",
       "cameoCode": "190",
@@ -5909,8 +6240,13 @@
       "actors": [
         {
           "name": "NIGERIA",
-          "role": "target",
+          "role": "initiator",
           "code": "NGA"
+        },
+        {
+          "name": "TURKEY",
+          "role": "target",
+          "code": "TUR"
         }
       ],
       "confidence": "unconfirmed",
@@ -5927,6 +6263,15 @@
           "publisher": "thisdaylive.com",
           "publishedAt": "2026-12-27T07:15:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.thisdaylive.com/2026/12/27/ndlea-intercepts-large-cocaine-shipment-in-dried-fish-arrests-safrican-with-bags-of-loud/",
+          "publisher": "thisdaylive.com",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -6603,7 +6948,7 @@
       "id": "evt_1a5b1c4867e5ed38",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T06:00:00.000Z",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
       "category": "violent_unrest",
       "label": "Violent unrest — Jerusalem, Israel (general), Israel",
       "cameoCode": "145",
@@ -6617,9 +6962,9 @@
       },
       "actors": [
         {
-          "name": "POLICE OFFICER",
+          "name": "PROTESTER",
           "role": "initiator",
-          "code": "COP"
+          "code": "OPP"
         },
         {
           "name": "ISRAEL",
@@ -6641,6 +6986,15 @@
           "publisher": "siasat.com",
           "publishedAt": "2026-12-27T06:00:00.000Z",
           "retrievedAt": "2026-12-27T07:27:42.838Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://jewishpress.com/thirty-one-police-officers-injured-100-people-detained-in-tel-aviv-protest/",
+          "publisher": "jewishpress.com",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -7343,7 +7697,7 @@
       "id": "evt_bcfe9381d229110a",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kinzhal, Magadanskaya Oblast', Russia",
       "cameoCode": "190",
@@ -7357,22 +7711,37 @@
       },
       "actors": [
         {
-          "name": "UKRAINE",
+          "name": "MAYOR",
           "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "RUSSIAN",
+          "role": "target",
+          "code": "RUS"
+        },
+        {
+          "name": "RUSSIAN",
+          "role": "initiator",
+          "code": "RUS"
+        },
+        {
+          "name": "MAYOR",
+          "role": "target",
+          "code": "GOV"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "target",
           "code": "UKR"
         },
         {
           "name": "UKRAINIAN",
           "role": "initiator",
           "code": "UKR"
-        },
-        {
-          "name": "RUSSIAN",
-          "role": "target",
-          "code": "RUS"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
       "intensity": 2,
       "reportCount": 2,
@@ -7395,6 +7764,15 @@
           "publisher": "internazionale.it",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -7402,7 +7780,7 @@
       "id": "evt_15a96f07241d2a1c",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:15:00.000Z",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Cherkasy, Cherkas'ka Oblast', Ukraine",
       "cameoCode": "190",
@@ -7421,9 +7799,9 @@
           "code": "UKR"
         },
         {
-          "name": "SETTLEMENT",
+          "name": "RUSSIA",
           "role": "target",
-          "code": "CVL"
+          "code": "RUS"
         }
       ],
       "confidence": "reported",
@@ -7440,6 +7818,15 @@
           "publisher": "Kyiv Post",
           "publishedAt": "2026-12-27T14:15:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kyivpost.com/post/94066",
+          "publisher": "Kyiv Post",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -7826,10 +8213,10 @@
       "id": "evt_eba5e91444948bb7",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T14:45:00.000Z",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Khartoum, Al Khartum, Sudan",
-      "cameoCode": "190",
+      "cameoCode": "192",
       "location": {
         "lat": 15.5881,
         "lon": 32.5342,
@@ -7840,14 +8227,14 @@
       },
       "actors": [
         {
-          "name": "THE INTERNATIONAL COMMUNITY",
+          "name": "ETHIOPIA",
           "role": "initiator",
-          "code": "UIS"
+          "code": "ETH"
         },
         {
-          "name": "SETTLEMENT",
+          "name": "SUDAN",
           "role": "target",
-          "code": "CVL"
+          "code": "SDNMIL"
         }
       ],
       "confidence": "unconfirmed",
@@ -7864,6 +8251,15 @@
           "publisher": "english.globalarabnetwork.com",
           "publishedAt": "2026-12-27T14:45:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "http://www.bignewsnetwork.com/news/279528358/6-countries-voice-concern-over-reported-rsf-crossing-from-ethiopia-into-sudan",
+          "publisher": "bignewsnetwork.com",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -7966,10 +8362,10 @@
       "id": "evt_ef8eb3ec19cac3e9",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:00:00.000Z",
+      "ingestedAt": "2026-12-27T19:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Ivano-Frankivsk, Ivano-Frankivs'ka Oblast', Ukraine",
-      "cameoCode": "196",
+      "cameoCode": "190",
       "location": {
         "lat": 48.9215,
         "lon": 24.7097,
@@ -7980,14 +8376,9 @@
       },
       "actors": [
         {
-          "name": "RUSSIA",
-          "role": "initiator",
-          "code": "RUS"
-        },
-        {
-          "name": "UKRAINE",
+          "name": "CIVILIAN",
           "role": "target",
-          "code": "UKR"
+          "code": "CVL"
         }
       ],
       "confidence": "unconfirmed",
@@ -8004,6 +8395,15 @@
           "publisher": "kztv10.com",
           "publishedAt": "2026-12-27T15:00:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641895/deadly-day-russian-attacks-kill-at-least-10-across-ukraine-as-drones-cross-into-poland-and-moldova.html",
+          "publisher": "theyeshivaworld.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -8541,10 +8941,10 @@
       "id": "evt_8ab4048f7cd26404",
       "occurredAt": "2026-12-27T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2026-12-27T15:30:00.000Z",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Karachev, Kharkivs'ka Oblast', Ukraine",
-      "cameoCode": "190",
+      "cameoCode": "194",
       "location": {
         "lat": 49.2656,
         "lon": 37.6406,
@@ -8555,14 +8955,29 @@
       },
       "actors": [
         {
-          "name": "UKRAINIAN",
+          "name": "RUSSIA",
           "role": "initiator",
+          "code": "RUS"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "target",
           "code": "UKR"
         },
         {
-          "name": "RUSSIAN",
+          "name": "BRYANSK",
+          "role": "initiator",
+          "code": "RUSGOV"
+        },
+        {
+          "name": "MEDIA",
           "role": "target",
-          "code": "RUS"
+          "code": "MED"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKR"
         }
       ],
       "confidence": "unconfirmed",
@@ -8579,6 +8994,15 @@
           "publisher": "internazionale.it",
           "publishedAt": "2026-12-27T15:30:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.almontasaf.net/news156277.html",
+          "publisher": "almontasaf.net",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
@@ -8739,6 +9163,1430 @@
           "publisher": "breitbart.com",
           "publishedAt": "2026-12-27T15:15:00.000Z",
           "retrievedAt": "2026-12-27T15:29:40.642Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_897384318af23696",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Karachev, Volgogradskaya Oblast', Russia",
+      "cameoCode": "195",
+      "location": {
+        "lat": 47.6383,
+        "lon": 43.3286,
+        "name": "Karachev, Volgogradskaya Oblast', Russia",
+        "countryFips": "RS",
+        "adm1": "RS84",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "RUSSIAN",
+          "role": "initiator",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://sana.sy/en/international/2371983/",
+          "publisher": "sana.sy",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_c171c22d4fa1f64f",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:00:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Faluja, HaDarom, Israel",
+      "cameoCode": "195",
+      "location": {
+        "lat": 31.6248,
+        "lon": 34.7491,
+        "name": "Faluja, HaDarom, Israel",
+        "countryFips": "IS",
+        "adm1": "IS01",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "PALESTINIAN",
+          "role": "target",
+          "code": "PSE"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_07656d5cf3a255cd",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Baghdad, Baghdad, Iraq",
+      "cameoCode": "195",
+      "location": {
+        "lat": 33.3386,
+        "lon": 44.3939,
+        "name": "Baghdad, Baghdad, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAQI",
+          "role": "initiator",
+          "code": "IRQ"
+        },
+        {
+          "name": "THE ASSOCIATED PRESS",
+          "role": "target",
+          "code": "USAMED"
+        },
+        {
+          "name": "BAGHDAD",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/",
+          "publisher": "news.antiwar.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_f8ad67218efca8b7",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Kinzhal, Magadanskaya Oblast', Russia",
+      "cameoCode": "195",
+      "location": {
+        "lat": 62.15,
+        "lon": 152.2,
+        "name": "Kinzhal, Magadanskaya Oblast', Russia",
+        "countryFips": "RS",
+        "adm1": "RS44",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "RUSSIAN",
+          "role": "initiator",
+          "code": "RUS"
+        },
+        {
+          "name": "UKRAINIAN",
+          "role": "target",
+          "code": "UKR"
+        },
+        {
+          "name": "RUSSIA",
+          "role": "initiator",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_48ec3aacef7558cd",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Kyankwanzi District, Kyankwanzi, Uganda",
+      "cameoCode": "180",
+      "location": {
+        "lat": 1.12372,
+        "lon": 31.646,
+        "name": "Kyankwanzi District, Kyankwanzi, Uganda",
+        "countryFips": "UG",
+        "adm1": "UGG1",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "UGANDA",
+          "role": "target",
+          "code": "UGA"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ugandaonline.net/news/2026-12-27--tragic-christmas-weekend-leaves-13-dead-and-three-missing-across-uganda--1ab73e58e6b3/",
+          "publisher": "ugandaonline.net",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_cdbe1c181309bb16",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Masaka, Masaka, Uganda",
+      "cameoCode": "180",
+      "location": {
+        "lat": -0.312724,
+        "lon": 31.7159,
+        "name": "Masaka, Masaka, Uganda",
+        "countryFips": "UG",
+        "adm1": "UG71",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "NILE",
+          "role": "initiator",
+          "code": "EGY"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ugandaonline.net/news/2026-12-27--tragic-christmas-weekend-leaves-13-dead-and-three-missing-across-uganda--1ab73e58e6b3/",
+          "publisher": "ugandaonline.net",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_514f684969603419",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Gallabat, Amara, Ethiopia",
+      "cameoCode": "192",
+      "location": {
+        "lat": 12.9667,
+        "lon": 36.2,
+        "name": "Gallabat, Amara, Ethiopia",
+        "countryFips": "ET",
+        "adm1": "ET46",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "EGYPT",
+          "role": "initiator",
+          "code": "EGY"
+        },
+        {
+          "name": "ETHIOPIA",
+          "role": "target",
+          "code": "ETH"
+        },
+        {
+          "name": "KUWAIT",
+          "role": "initiator",
+          "code": "KWT"
+        },
+        {
+          "name": "PAKISTAN",
+          "role": "initiator",
+          "code": "PAK"
+        },
+        {
+          "name": "QATAR",
+          "role": "initiator",
+          "code": "QAT"
+        },
+        {
+          "name": "SAUDI ARABIA",
+          "role": "initiator",
+          "code": "SAU"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.standardmedia.co.ke/africa/article/2001564985/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting",
+          "publisher": "standardmedia.co.ke",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_45fe64126b0e2852",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Port-Au-Prince, Ouest, Haiti",
+      "cameoCode": "186",
+      "location": {
+        "lat": 18.5392,
+        "lon": -72.335,
+        "name": "Port-Au-Prince, Ouest, Haiti",
+        "countryFips": "HA",
+        "adm1": "HA11",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PRESIDENT",
+          "role": "target",
+          "code": "GOV"
+        },
+        {
+          "name": "PRESIDENT",
+          "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "HAITI",
+          "role": "target",
+          "code": "HTI"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.riotimesonline.com/haiti-cep-approves-19-presidential-candidates/",
+          "publisher": "riotimesonline.com",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_1ccd435a61242309",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Kolkata, West Bengal, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 22.5697,
+        "lon": 88.3697,
+        "name": "Kolkata, West Bengal, India",
+        "countryFips": "IN",
+        "adm1": "IN28",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "BANGLADESH",
+          "role": "initiator",
+          "code": "BGD"
+        },
+        {
+          "name": "POLICEMAN",
+          "role": "target",
+          "code": "COP"
+        },
+        {
+          "name": "DHAKA",
+          "role": "initiator",
+          "code": "BGDCOP"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.justiceinfo.net/en/170716-bangladesh-cop-killed-as-hasina-faces-arrest-on-return.html",
+          "publisher": "justiceinfo.net",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.freepressjournal.in/analysis/why-sheikh-hasina-is-risking-a-return-to-bangladesh-despite-death-sentence",
+          "publisher": "freepressjournal.in",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_f32abf4e35d97414",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Saidpur, Punjab, Pakistan",
+      "cameoCode": "190",
+      "location": {
+        "lat": 30.0667,
+        "lon": 71.4667,
+        "name": "Saidpur, Punjab, Pakistan",
+        "countryFips": "PK",
+        "adm1": "PK04",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "INSURGENT",
+          "role": "target",
+          "code": "REB"
+        },
+        {
+          "name": "INSURGENT",
+          "role": "initiator",
+          "code": "REB"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.thedailystar.net/slow-reads/focus/news/those-magnificent-61-71-4371061",
+          "publisher": "thedailystar.net",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_dc503dfe84131d3f",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Lake Chad, Nigeria (general), Nigeria",
+      "cameoCode": "190",
+      "location": {
+        "lat": 13.3285,
+        "lon": 14.1217,
+        "name": "Lake Chad, Nigeria (general), Nigeria",
+        "countryFips": "NI",
+        "adm1": "NI00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "YAOUNDE",
+          "role": "initiator",
+          "code": "CMR"
+        },
+        {
+          "name": "MILITARY",
+          "role": "target",
+          "code": "MIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "http://www.sierraleonetimes.com/news/279528103/8-cameroonian-soldiers-killed-4-missing-in-iswap-attack",
+          "publisher": "sierraleonetimes.com",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_90f26b958d4aa468",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Rivne, Rivnens'ka Oblast', Ukraine",
+      "cameoCode": "190",
+      "location": {
+        "lat": 50.6231,
+        "lon": 26.2274,
+        "name": "Rivne, Rivnens'ka Oblast', Ukraine",
+        "countryFips": "UP",
+        "adm1": "UP19",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "RUSSIA",
+          "role": "initiator",
+          "code": "RUS"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "target",
+          "code": "UKR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://sana.sy/en/international/2371983/",
+          "publisher": "sana.sy",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_8b6f5a85e4b9b6de",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:45:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Isabela, Negros Occidental, Philippines",
+      "cameoCode": "181",
+      "location": {
+        "lat": 10.2048,
+        "lon": 122.989,
+        "name": "Isabela, Negros Occidental, Philippines",
+        "countryFips": "RP",
+        "adm1": "RPH3",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PHILIPPINE",
+          "role": "initiator",
+          "code": "PHL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.philstar.com/nation/2026/12/28/2579447/quezon-city-cops-lauded-rescuing-boy-6",
+          "publisher": "philstar.com",
+          "publishedAt": "2026-12-27T19:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_f5e5a5be1683ed28",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Kremenchuk, Poltavs'ka Oblast', Ukraine",
+      "cameoCode": "190",
+      "location": {
+        "lat": 49.072,
+        "lon": 33.4275,
+        "name": "Kremenchuk, Poltavs'ka Oblast', Ukraine",
+        "countryFips": "UP",
+        "adm1": "UP18",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "REGIONAL GOVERNOR",
+          "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "target",
+          "code": "UKR"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKRGOV"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
+          "publisher": "hindustantimes.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_83fa1f72d6c0b20b",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Ingush, Chechnya and Ingushetiya, Russia",
+      "cameoCode": "190",
+      "location": {
+        "lat": 43.25,
+        "lon": 46,
+        "name": "Ingush, Chechnya and Ingushetiya, Russia",
+        "countryFips": "RS",
+        "adm1": "RSCI",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "NATIONALS",
+          "role": "target",
+          "code": "CVL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "http://www.strategypage.com/qnd/russia/articles/20261227110930.aspx",
+          "publisher": "strategypage.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_8b3d5d145ea8589b",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Gandhi Nagar, Gujarat, India",
+      "cameoCode": "182",
+      "location": {
+        "lat": 23.2167,
+        "lon": 72.6833,
+        "name": "Gandhi Nagar, Gujarat, India",
+        "countryFips": "IN",
+        "adm1": "IN09",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "RESIDENTS",
+          "role": "initiator",
+          "code": "CVL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://forcechange.com/683229/bull-allegedly-dragged-by-tractor-and-pelted-with-stones-press-cruelty-charges/",
+          "publisher": "forcechange.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_79bf8f524384e966",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Hamadiyah, Ha?afon, Israel",
+      "cameoCode": "190",
+      "location": {
+        "lat": 32.5183,
+        "lon": 35.5183,
+        "name": "Hamadiyah, Ha?afon, Israel",
+        "countryFips": "IS",
+        "adm1": "IS03",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "SYRIA",
+          "role": "target",
+          "code": "SYR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/",
+          "publisher": "news.antiwar.com",
+          "publishedAt": "2026-12-27T20:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_b1cc4a387e358473",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Amritsar, Punjab, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 31.6331,
+        "lon": 74.8656,
+        "name": "Amritsar, Punjab, India",
+        "countryFips": "IN",
+        "adm1": "IN23",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        },
+        {
+          "name": "AMRITSAR",
+          "role": "target",
+          "code": "IND"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "http://www.bignewsnetwork.com/news/279528361/punjab-and-haryana-high-court-quashes-amritpal-singh-custody-parole-order-rejects-permission-to-attend-parliament",
+          "publisher": "bignewsnetwork.com",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_ce7d0efcf8ab9888",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Palghar, Maharashtra, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 19.6833,
+        "lon": 72.75,
+        "name": "Palghar, Maharashtra, India",
+        "countryFips": "IN",
+        "adm1": "IN16",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "VILLAGE",
+          "role": "initiator",
+          "code": "CVL"
+        },
+        {
+          "name": "SADHU",
+          "role": "target",
+          "code": "HIN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.freepressjournal.in/mumbai/palghar-mob-lynching-case-thane-sessions-court-issues-non-bailable-warrants-against-39-accused-in-2020-sadhus-killing",
+          "publisher": "freepressjournal.in",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_76b526fce20fb99a",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Addis Ababa, (ET10), Ethiopia",
+      "cameoCode": "190",
+      "location": {
+        "lat": 9.03333,
+        "lon": 38.7,
+        "name": "Addis Ababa, (ET10), Ethiopia",
+        "countryFips": "ET",
+        "adm1": "ET10",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ETHIOPIA",
+          "role": "initiator",
+          "code": "ETH"
+        },
+        {
+          "name": "SUDAN",
+          "role": "target",
+          "code": "SDN"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.arabnews.com/world/sudan-says-it-recalled-ambassador-in-ethiopia-after-border-conflict-3017975",
+          "publisher": "Arab News",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_a6e63450fa5b0f59",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Abuja, Abuja Federal Capital Territory, Nigeria",
+      "cameoCode": "180",
+      "location": {
+        "lat": 9.08333,
+        "lon": 7.53333,
+        "name": "Abuja, Abuja Federal Capital Territory, Nigeria",
+        "countryFips": "NI",
+        "adm1": "NI11",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "OPPOSITION PARTY",
+          "role": "initiator",
+          "code": "OPP"
+        },
+        {
+          "name": "NIGERIAN",
+          "role": "target",
+          "code": "NGA"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://punchng.com/2027-adc-warns-against-alleged-plot-to-stop-atiku-other-candidates/",
+          "publisher": "The Punch",
+          "publishedAt": "2026-12-27T20:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_ebc1d3739a659351",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Jabalpur, Madhya Pradesh, India",
+      "cameoCode": "181",
+      "location": {
+        "lat": 23.1667,
+        "lon": 79.95,
+        "name": "Jabalpur, Madhya Pradesh, India",
+        "countryFips": "IN",
+        "adm1": "IN35",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "BHOPAL",
+          "role": "target",
+          "code": "IND"
+        },
+        {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1854290.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_46464cea674c3c08",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Patan, Gujarat, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 23.8333,
+        "lon": 72.1167,
+        "name": "Patan, Gujarat, India",
+        "countryFips": "IN",
+        "adm1": "IN09",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "MADHYA PRADESH",
+          "role": "target",
+          "code": "IND"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1854290.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_82faca4d9151125e",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Kaladgi, Karnataka, India",
+      "cameoCode": "180",
+      "location": {
+        "lat": 16.2,
+        "lon": 75.5,
+        "name": "Kaladgi, Karnataka, India",
+        "countryFips": "IN",
+        "adm1": "IN19",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1854290.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_993237ea7cb1a61b",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Komala, As Sulaymaniyah, Iraq",
+      "cameoCode": "190",
+      "location": {
+        "lat": 36.2255,
+        "lon": 44.9819,
+        "name": "Komala, As Sulaymaniyah, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ05",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "IRAQ",
+          "role": "initiator",
+          "code": "IRQUAF"
+        },
+        {
+          "name": "IRANIAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.jpost.com/middle-east/article-919523",
+          "publisher": "The Jerusalem Post",
+          "publishedAt": "2026-12-27T20:45:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_cfd9f85ca8f49502",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Batangas, Batangas City, Philippines",
+      "cameoCode": "190",
+      "location": {
+        "lat": 13.7567,
+        "lon": 121.058,
+        "name": "Batangas, Batangas City, Philippines",
+        "countryFips": "RP",
+        "adm1": "RPA7",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PHILIPPINE",
+          "role": "target",
+          "code": "PHL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.manilatimes.net/2026/12/28/regions/soldiers-npa-members-clash-in-batangas/2497931",
+          "publisher": "manilatimes.net",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_b9404fd1c4f38eb7",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T21:00:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Lahore, Punjab, Pakistan",
+      "cameoCode": "180",
+      "location": {
+        "lat": 31.5497,
+        "lon": 74.3436,
+        "name": "Lahore, Punjab, Pakistan",
+        "countryFips": "PK",
+        "adm1": "PK04",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.lhrtimes.com/2026/12/28/nadeem-nani-wala-nccia-case-dha-lahore-raid-three-arrested/",
+          "publisher": "lhrtimes.com",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_ca4c467fc9b56967",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
+      "category": "violent_repression",
+      "label": "Violent repression — Jerusalem, Israel (general), Israel",
+      "cameoCode": "175",
+      "location": {
+        "lat": 31.7667,
+        "lon": 35.2333,
+        "name": "Jerusalem, Israel (general), Israel",
+        "countryFips": "IS",
+        "adm1": "IS00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PROTESTER",
+          "role": "target",
+          "code": "OPP"
+        },
+        {
+          "name": "POLICE OFFICER",
+          "role": "initiator",
+          "code": "COP"
+        },
+        {
+          "name": "TEL AVIV",
+          "role": "target",
+          "code": "ISR"
+        },
+        {
+          "name": "TEL AVIV",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "POLICE OFFICER",
+          "role": "target",
+          "code": "COP"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "initiator",
+          "code": "ISR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 3,
+      "intensity": 1,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://jewishpress.com/thirty-one-police-officers-injured-100-people-detained-in-tel-aviv-protest/",
+          "publisher": "jewishpress.com",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_ff423576fd61980e",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:15:00.000Z",
+      "category": "siege_blockade",
+      "label": "Siege or blockade — Jerusalem, Israel (general), Israel",
+      "cameoCode": "191",
+      "location": {
+        "lat": 31.7667,
+        "lon": 35.2333,
+        "name": "Jerusalem, Israel (general), Israel",
+        "countryFips": "IS",
+        "adm1": "IS00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PROTESTER",
+          "role": "initiator",
+          "code": "OPP"
+        },
+        {
+          "name": "GOVERNMENT",
+          "role": "target",
+          "code": "GOV"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "target",
+          "code": "ISRGOV"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 3,
+      "intensity": 1,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://jewishpress.com/thirty-one-police-officers-injured-100-people-detained-in-tel-aviv-protest/",
+          "publisher": "jewishpress.com",
+          "publishedAt": "2026-12-27T19:15:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_eb66ce465fd1c61c",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T19:30:00.000Z",
+      "category": "siege_blockade",
+      "label": "Siege or blockade — Denizli, Denizli, Turkey",
+      "cameoCode": "1723",
+      "location": {
+        "lat": 37.7742,
+        "lon": 29.0875,
+        "name": "Denizli, Denizli, Turkey",
+        "countryFips": "TU",
+        "adm1": "TU20",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "AUTHORITIES",
+          "role": "initiator",
+          "code": "GOV"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 3,
+      "intensity": 1,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://bianet.org/haber/three-planes-struck-by-lightning-as-floods-snowfall-hit-antalya-326687",
+          "publisher": "bianet.org",
+          "publishedAt": "2026-12-27T19:30:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_9d08a45c9a924159",
+      "occurredAt": "2026-12-27T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2026-12-27T20:00:00.000Z",
+      "category": "siege_blockade",
+      "label": "Siege or blockade — Dimapur, Assam, India",
+      "cameoCode": "1723",
+      "location": {
+        "lat": 25.9,
+        "lon": 93.7333,
+        "name": "Dimapur, Assam, India",
+        "countryFips": "IN",
+        "adm1": "IN03",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "NAGA",
+          "role": "initiator",
+          "code": "nag"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 3,
+      "intensity": 1,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.tribuneindia.com/news/comment/return-of-the-naga-remains/",
+          "publisher": "tribuneindia.com",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "retrievedAt": "2026-12-27T20:50:04.358Z"
         }
       ]
     },
