@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-27T00:58:35.317Z",
+  "generatedAt": "2026-12-27T07:28:31.216Z",
   "countries": [
     {
       "fips": "EC",
@@ -19,16 +19,16 @@
   ],
   "bbox": [
     -82.9,
-    -4.12,
+    -2.23,
     -76.9,
-    -0.12
+    0.87
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 0,
+    "last24h": 2,
+    "last7d": 2,
     "prev7d": 3,
-    "last30d": 8,
-    "change7dPct": -100,
+    "last30d": 10,
+    "change7dPct": -33.3,
     "reported7d": 0,
     "outlets30d": 5,
     "corroborated7d": 0,
@@ -153,15 +153,23 @@
       },
       {
         "date": "2026-12-27",
-        "count": 0
+        "count": 2
       }
     ],
-    "categories7d": {},
+    "categories7d": {
+      "armed_clash": 2
+    },
     "categories30d": {
-      "armed_clash": 6,
+      "armed_clash": 8,
       "armed_assault": 2
     },
     "hotspots": [
+      {
+        "name": "Santa Elena, Ecuador",
+        "lat": -2.23333,
+        "lon": -80.85,
+        "count": 3
+      },
       {
         "name": "Milagro, Ecuador",
         "lat": -2.11667,
@@ -169,16 +177,16 @@
         "count": 3
       },
       {
-        "name": "Santa Elena, Ecuador",
-        "lat": -2.23333,
-        "lon": -80.85,
-        "count": 2
-      },
-      {
         "name": "Guayaquil, Ecuador",
         "lat": -2.16667,
         "lon": -79.9,
         "count": 2
+      },
+      {
+        "name": "Atacames, Ecuador",
+        "lat": 0.866667,
+        "lon": -79.85,
+        "count": 1
       },
       {
         "name": "Ayangue, Ecuador",
@@ -189,8 +197,8 @@
     ]
   },
   "status": {
-    "en": "No armed incidents reported in the past seven days; 8 in the past 30.",
-    "nb": "Ingen væpnede hendelser meldt de siste sju dagene; 8 de siste 30."
+    "en": "2 armed incidents reported in the past seven days, most of them in Santa Elena, Milagro and Guayaquil.",
+    "nb": "2 væpnede hendelser meldt de siste sju dagene, flest i Santa Elena, Milagro og Guayaquil."
   },
   "summary": null,
   "nearestRoute": {
@@ -365,81 +373,16 @@
       ]
     }
   ],
-  "headlines": [
-    {
-      "storyId": "story_61c29d18a9328af0",
-      "edition": "2026-12-26",
-      "headline": "El Nino-linked landslides kill at least 17 in Ecuador",
-      "publisher": "France 24",
-      "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-      "lastSeenAt": "2026-12-26T14:17:16.000Z",
-      "articleCount": 9,
-      "outlets": [
-        "Euronews",
-        "France 24",
-        "BBC News",
-        "South China Morning Post",
-        "The Guardian"
-      ],
-      "articles": [
-        {
-          "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-          "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-24T10:13:54.000Z"
-        },
-        {
-          "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-          "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-25T18:45:39.000Z"
-        },
-        {
-          "title": "Rescuers search for survivors after deadly Ecuador landslides",
-          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC News",
-          "publishedAt": "2026-12-26T03:50:18.000Z"
-        },
-        {
-          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2026-12-26T04:15:07.000Z"
-        },
-        {
-          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "publisher": "The Guardian",
-          "publishedAt": "2026-12-26T07:27:33.000Z"
-        },
-        {
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-26T08:25:23.000Z"
-        },
-        {
-          "title": "Peru mudslide death toll rises to 73",
-          "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-26T09:37:55.000Z"
-        },
-        {
-          "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-26T11:16:16.000Z"
-        },
-        {
-          "title": "South America is grappling with El Niño weather phenomenon",
-          "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-26T14:17:16.000Z"
-        }
-      ]
-    }
-  ],
+  "headlines": [],
   "news": [
+    {
+      "title": "Landslides and flooding kill at least 17 in Ecuador's Esmeraldas province",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT2djNUd6akpUME1YY0QxRHA0NXlqUHZKS0RPOERkdmg4cFpTMXBWWGxuOEpGcXpyeWEwX1RuMWN1SDRpaUxraEtZblF0MU14by04YXlObFcxekgxUTFLVGlwTkZNanoxQV8zaGhLRk1UN1czaG02blFHXzIxM3VIa0d5NHhseDZpcUFjV1A4dFc3ZjBwNjJOU29zQnExR3AtVDV1MmJCSQ?oc=5",
+      "publisher": "ontariopost.ca",
+      "domain": "ontariopost.ca",
+      "publishedAt": "2026-12-27T00:06:04.000Z",
+      "via": "gnews"
+    },
     {
       "title": "Ecuador landslides kill at least 17 after torrential rain",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE5lVDdxSU9jbTREdVlqRjl6SDc5blI0ZnZLX0t1NEg5UzVSNkkxU0xGZjhhOTZEUy1vMDRORzRseW1yR3ZvdHdackZsUkY5U2ZFMkFPU1JHTzNwdnV4ZlFxNTZLUzhVYUQwaDRtTHh3emhvZ24zaU1JelNuSVd3c3NjYW5NNVM4Q1ozOHN6VlNJcy1lTVRIY1FaN1FDSm5wZGc?oc=5",
@@ -449,11 +392,11 @@
       "via": "gnews"
     },
     {
-      "title": "Almost 40 people killed in crushes in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkdVNk5mVU9pUUEzTjI1b0o0T1E3MnFORDhiX1h0alh5ZEtNdGpNLS1OdGFYQnN6LWNETUw5TjNyUnhmMVg2bVBYNWM1djlfZEdzc1ZVRVBmN0VTUVlKd2dBbVBuS2paajNmVURoMnhqWUdwSklBYzRHLVZXeHptNkRYeGZTRnR3T1Fz?oc=5",
-      "publisher": "Radio Royal",
-      "domain": "radioroyal.org",
-      "publishedAt": "2026-12-26T17:32:51.000Z",
+      "title": "17 Dead As El Nino-Linked Heavy Rains Batter Ecuador",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmhWUXFmS1JDc09OLWgzQjU1LVdmWWVyemZFSEZ3akNpb1pvdVI1X1Y0TkZuQThUR1g0ak9kdmJiNlZKWEo1WlRjNkFxeW1TczYxdEx6UUYwbWdSQk5JNkZuNTE5cFM0aGFCTGhKY2NPMUNYMldlYmV5cEZ0OUwtME1ORTM1Zw?oc=5",
+      "publisher": "WE News English",
+      "domain": "wenewsenglish.com",
+      "publishedAt": "2026-12-26T17:29:05.000Z",
       "via": "gnews"
     },
     {
@@ -462,6 +405,14 @@
       "publisher": "The Independent",
       "domain": "independent.co.uk",
       "publishedAt": "2026-12-26T15:52:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Landslides kill at least 17 people in Ecuador",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDZRd1JHYzV0Z25Za0VQdXpwd0ZrdTZJZUtDY3o1S2dDbFFNNEd3N0VFYm9WTEZRUW4za0RjVTFmUi1mYlpRM0xqTUY2bGNWMGtkVDNGQ3VMZUQ3LUM3TTdaZ24tN3VmNy1wNG9lRVBkZ28yUFQ5WFVjRlNPQTU1VkVPd3FKd1hGMlp1NHprWTBFdEVGN0FGR3Bn?oc=5",
+      "publisher": "Saudi Gazette",
+      "domain": "saudigazette.com.sa",
+      "publishedAt": "2026-12-26T14:43:00.000Z",
       "via": "gnews"
     },
     {
@@ -479,14 +430,6 @@
       "domain": "rte.ie",
       "publishedAt": "2026-12-26T14:30:52.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "South America is grappling with El Niño weather phenomenon",
-      "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-26T14:17:16.000Z",
-      "via": "feed",
-      "tier": 1
     },
     {
       "title": "Ecuador landslides triggered by heavy rains kill 17",
@@ -521,14 +464,6 @@
       "via": "gnews"
     },
     {
-      "title": "Peru mudslide death toll rises to 73",
-      "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-26T09:37:55.000Z",
-      "via": "feed",
-      "tier": 1
-    },
-    {
       "title": "Ecuador Landslides Kill At Least 17 As Heavy Rains Batter Coastal Province",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0VkT1BIQkdQU0NZNXF1WG9tZk9kcWwzcllNXzBsOU51THpTa1dfTXBoTWxkOWVFNURSLTMtUmo3dllLZnJIdUxZc0JqUUwyLTE5aFNoZGM5RUhMeF9vWGdIMVhka2lVM2Vna2xqLVdtRFBQSkdiTHA0NDFGWDVobXRHdGhSWlRBM2pRb053OWFuQVZkYzFDMnNZNzY?oc=5",
       "publisher": "Arise News",
@@ -546,7 +481,7 @@
     },
     {
       "title": "At least 17 killed in landslides as El Nino rains batter Ecuador’s Esmeraldas coast",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFhPa0RwNkFnSU1KMXFhWlFpeGpCZVZsUFZwZEJGdXJNdVU2WS1LcnJBeDNZYW9pWHdJN1ltdndUREpvakZWTVZCT3hqQ0g5eUJWSVZkNGJRUDZkOFR3Tk4zbDVqRC1vZHBOQmxTaFVPYUpnSVZCQmZOUmd2c2lGa016d2tBVUxpVWFJTzlsV1BqdmdFYTZYenlaZmVsR2JkS0ZBem1hR19Tc1FtUzl3bHRGU3dmWHEyc0hlNmJB0gG-AUFVX3lxTFB4WE9rRHA2QWdJTUoxcWFaUWl4akJlVmxQVnBkQkZ1ck11VTZZLUtyckF4M1lhb2lYd0k3WW12d1RESm9qRlZNVkJPeGpDSDl5QlZJVmQ0YlFQNmQ4VHdOTjNsNWpELW9kcE5CbFNoVU9hSmdJVkJCZk5SZ3ZzaUZrTXp3a0FVTGlVYUlPOWxXUGp2Z0VhNlh6eVpmZWxHYmRLRkF6bWFHX1NzUW1TOXdsdEZTd2ZYcTJzSGU2YkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX20tX1Y2WU1odmdXUFAwT3FBeXNpdVJ3NGU3dGVISmc3UWxfTHlPS2hlaW5HbWxNVXBnYWtSdk1MWnBzX2hXYjJ0d2ZYSUZIYmNoNUZvUDY0Tk9YdmVDMVFRcHFLQ1lKazFZcG5VZ1pyR0xGY1d6T1ZQRGwwTS1odERDS01BZWY1U1FfVTFJdzVENllFckY1Rl9pblhfbnprSXZHb19QZFVza0t3SkI1TzlDWUd3ZXNBU0pIVnFhc1VzRUHSAcMBQVVfeXFMT19tLV9WNllNaHZnV1BQME9xQXlzaXVSdzRlN3RlSEpnN1FsX0x5T0toZWluR21sTVVwZ2FrUnZNTFpwc19oV2IydHdmWElGSGJjaDVGb1A2NE5PWHZlQzFRUXBxS0NZSmsxWXBuVWdackdMRmNXek9WUERsME0taHREQ0tNQWVmNVNRX1UxSXc1RDZZRXJGNUZfaW5YX256a0l2R29fUGRVc2tLd0pCNU85Q1lHd2VzQVNKSFZxYXNVc0VB?oc=5",
       "publisher": "Social News XYZ",
       "domain": "socialnews.xyz",
       "publishedAt": "2026-12-26T08:36:12.000Z",
@@ -554,11 +489,11 @@
     },
     {
       "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-      "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbGxiQzlBMHBnYlRDLV9UaWZOQXZqbTBxWFdqaTVtbktpcmgwbFBNckF1VkJLbW5aY2FZU2cwb3BYalRFWVliakVIcFNJNXNrdkJsT0JQWFNVWGV2ei01WXllUnJfN0VYRHFSUFU3Rnh3LVdubGQ4cE5ESkJkUHNrMkFMQ3hJdmdkY2k2YkZXU0NlOHhvd0dKZUJ1UjdNNEg3?oc=5",
       "publisher": "France 24",
+      "domain": "france24.com",
       "publishedAt": "2026-12-26T08:25:23.000Z",
-      "via": "feed",
-      "tier": 1
+      "via": "gnews"
     },
     {
       "title": "Landslides claim at least 17 lives in northern Ecuador",
@@ -585,6 +520,14 @@
       "via": "gnews"
     },
     {
+      "title": "Aftermath of deadly flooding, landslides in Ecuador",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPekl5c2hGbzRUZ0hIY3MwQ3p5cmdMdk1ETmxZSVQ3aUtWT0ZhYmpsTWF0VDlRT1pCMS1nRU9LckpSSXB5alczUklyUVB4ek5nSTlOWlhlT2dBZExkWjFhano1RlJyQmIyX0U5LWI3OHBiWU03U2lPd0ExUWpwSVV0Xy0zV3dHQVNUbkVKMXRUOWdpNVRRUXlUMy1jTUxtTVNTZW9B?oc=5",
+      "publisher": "PressTV",
+      "domain": "presstv.co.uk",
+      "publishedAt": "2026-12-26T06:48:41.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "How many died in the Ecuador landslides? At least 17 in Esmeraldas as El Niño rains keep falling",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZC1laW1qdVpWdUhnTGlRQUdDV0NvaWNFN1RXUm9oWGpBYmJZLTBFRnFqcGNCajNqb0x3RG5CWWExcl96bzVSeGxLQTRMVEJYZGpScnMtR2k0U2t2S05DZ3IwREZ6bHFsSzhicDctLWM4VnNCT3lrYUg3d0hJWHBUNkRZR0FCMFF4RlZwVElCb0JTU29VWFpJUndtSjItVVdBdXludEo4YS1ZYlpfWDNtdU0zaF92Q3dldlE?oc=5",
       "publisher": "Nacionale",
@@ -602,7 +545,7 @@
     },
     {
       "title": "17 people killed in landslides and floods in Ecuador | AJ #shorts",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43dlNqTmQ3S2R3aGs5T0hPcldrNHZVdEVOSTVfUXRyQjJhbnBjNjcxMml6S3VmRGVRTFU3cnR1WGFVc3pFOWYyMll5R0JhSmRJc25INTVfTzZJTU5HNFVIZmEtdjRuOGfSAVxBVV95cUxPdVlCQml6ZGNrY1JtVm13YTdYLWlEZW9mM0hPNG5WS3NTRlVpaEpOeUI0R1RJcnVqMnJ4SVZ2alhpX2szbld1ZVFoQmF0UjIybzJ0MjVLc2wyU0F0cA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWR2I0Z1dTRzd3RjNuNkhFNjBiUGpxX0Rxd0xaZERrZFA4RzJ1SjBNWTQxY2FqR20zaVFLZ2hDUVhQMUhCV0tDQlR3d1NKTGktUVdiYnp0TjdQanRfcVl3WXFncHFzM0nSAVxBVV95cUxPdVlCQml6ZGNrY1JtVm13YTdYLWlEZW9mM0hPNG5WS3NTRlVpaEpOeUI0R1RJcnVqMnJ4SVZ2alhpX2szbld1ZVFoQmF0UjIybzJ0MjVLc2wyU0F0cA?oc=5",
       "publisher": "Modern Ghana",
       "domain": "modernghana.com",
       "publishedAt": "2026-12-26T06:30:00.000Z",
@@ -633,14 +576,6 @@
       "via": "gnews"
     },
     {
-      "title": "Ecuador landslides triggered by heavy rains kill at least 17 in Esmeraldas",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWJXVWlFU01wdVpVOXlqdTUtS25nd0lUbC0tamdyQ1dDc2twcnQ4MmZiZzlaNE1tYkhUXzRLTDdqb1h4dnJwTEl4MFhOOUJvUFBKdTZDZEV1RFZBZUUxc3pGRzliOTVvMjQ4VHR6cjVMSWJGekZ2ZFFpZHh3bUp6Q1R6dktxUFI1eG5HSFNiY3ZGdHNzaXhEdFktWmNWcWdXSkpZQzNBWTdYYVU0cGZGRktRNU5CNknSAbMBQVVfeXFMT3VyMXNFM3huMGRtSEZpaXhIS1RYemlvVjdYTFNiOGlCMkFOR2lSY25fZEUxSVM3SVhESmx4MTRRWEFUaVB6UlZ0QnFROG0zV0xET2FtT2pYd3RJN25JRU04ZXVRMTVYWjZEeml5aWxhVXd2ZDZmdTJicUJGeGdGazV2UGJXMEFSUEM0RUtGVk1uUmNyN1RSSUV2cjFRWHc2U0NqRGtwbWRNZnVOdk9pMmhQRFU?oc=5",
-      "publisher": "The News International",
-      "domain": "thenews.com.pk",
-      "publishedAt": "2026-12-26T05:00:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "At least 17 killed in Ecuador as El Niño rains trigger landslides and floods",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZF9ET3hJSEtMbHc1d1ZtTExuX2xMeDZhZi1UczhsQl9XblU4V1p6WmtyOVE5QVdsZXc5eHdaTWFpQUN3S3VBdXAxVHhHTkp5Um45bmtvTTc2NDFCX2ZPM3prdS1hSEtaWEhZT1prVVAtR011VjFyVzdoVVJTakdVOEM0Y0pjMW40WFdmRlBNRXVQdFRJVG5URERZYw?oc=5",
       "publisher": "dukagjini.com",
@@ -650,11 +585,11 @@
     },
     {
       "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-      "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWVNS0ttLW1uSUJjaGNONnZGMTRCYzNJY2t1NVJEOXpjZHhWajNhYzh4SVluYW9mcTc2UjIzRUtQelIxSkRacDdHUUZUTEFhQXVMZzlyQXE0LTl5X1R4QzNET3B2cEZsNmlKbDRBUHd3cFlPeFZGNTEzS1M5d0xKSmdTY2tqdEUxOUljTmFVS0ZXLWlVMUxRNUNKNTk4bFlGcTk3SDAyQ0wzeTFrMk85ONIBsAFBVV95cUxQOWVNS0ttLW1uSUJjaGNONnZGMTRCYzNJY2t1NVJEOXpjZHhWajNhYzh4SVluYW9mcTc2UjIzRUtQelIxSkRacDdHUUZUTEFhQXVMZzlyQXE0LTl5X1R4QzNET3B2cEZsNmlKbDRBUHd3cFlPeFZGNTEzS1M5d0xKSmdTY2tqdEUxOUljTmFVS0ZXLWlVMUxRNUNKNTk4bFlGcTk3SDAyQ0wzeTFrMk85OA?oc=5",
       "publisher": "South China Morning Post",
+      "domain": "amp.scmp.com",
       "publishedAt": "2026-12-26T04:15:07.000Z",
-      "via": "feed",
-      "tier": 2
+      "via": "gnews"
     },
     {
       "title": "At least eight killed as El Nino-related rains batter Ecuador",
@@ -666,11 +601,11 @@
     },
     {
       "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90V2gyNElyQjdoY21reEVyMjRZM3JZQ3FtTXhfXzg2UWhiVzhaS251QW5qOUN6TEl3eXNacjBSSXZ3TENkcTB4MUVFd2YwRVJhZU1MSzY2Zmw?oc=5",
+      "publisher": "BBC",
+      "domain": "bbc.com",
       "publishedAt": "2026-12-26T03:50:18.000Z",
-      "via": "feed",
-      "tier": 1
+      "via": "gnews"
     },
     {
       "title": "At least 17 dead in Ecuador after El Nino-linked floods and landslides",
@@ -679,14 +614,6 @@
       "domain": "aljazeera.com",
       "publishedAt": "2026-12-26T03:35:37.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-25T18:45:39.000Z",
-      "via": "feed",
-      "tier": 1
     },
     {
       "title": "Ecuador’s Crocodile Case: A Grim Sign of the Country’s Growing Gang Violence",
@@ -703,14 +630,6 @@
       "domain": "telesurenglish.net",
       "publishedAt": "2026-12-24T23:03:35.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-      "url": "https://www.euronews.com/video/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61",
-      "publisher": "Euronews",
-      "publishedAt": "2026-12-24T10:13:54.000Z",
-      "via": "feed",
-      "tier": 1
     }
   ],
   "images": [
@@ -744,24 +663,49 @@
   ],
   "videos": [],
   "posts": [],
-  "incidents": [],
-  "sourceCount": 43,
+  "incidents": [
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Atacames, Ecuador",
+      "lat": 0.866667,
+      "lon": -79.85,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_0acf0c4cc45e4e4b",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/ecuador-el-nino-rain-toll-101-sngr-december-2026/",
+          "publisher": "riotimesonline.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Santa Elena, Ecuador",
+      "lat": -2.23333,
+      "lon": -80.85,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_40017f31c1d7a455",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/ecuador-el-nino-rain-toll-101-sngr-december-2026/",
+          "publisher": "riotimesonline.com"
+        }
+      ]
+    }
+  ],
+  "sourceCount": 40,
   "outlets": [
     {
-      "name": "France 24",
-      "count": 8
-    },
-    {
       "name": "riotimesonline.com",
-      "count": 4
-    },
-    {
-      "name": "Euronews",
-      "count": 3
-    },
-    {
-      "name": "The Guardian",
-      "count": 2
+      "count": 6
     },
     {
       "name": "Sky News",
@@ -773,14 +717,6 @@
     },
     {
       "name": "Al Jazeera",
-      "count": 2
-    },
-    {
-      "name": "South China Morning Post",
-      "count": 2
-    },
-    {
-      "name": "BBC News",
       "count": 2
     },
     {
@@ -800,15 +736,23 @@
       "count": 1
     },
     {
+      "name": "ontariopost.ca",
+      "count": 1
+    },
+    {
       "name": "UKNIP",
       "count": 1
     },
     {
-      "name": "Radio Royal",
+      "name": "WE News English",
       "count": 1
     },
     {
       "name": "The Independent",
+      "count": 1
+    },
+    {
+      "name": "Saudi Gazette",
       "count": 1
     },
     {
@@ -824,6 +768,10 @@
       "count": 1
     },
     {
+      "name": "The Guardian",
+      "count": 1
+    },
+    {
       "name": "PUKmedia",
       "count": 1
     },
@@ -836,6 +784,10 @@
       "count": 1
     },
     {
+      "name": "France 24",
+      "count": 1
+    },
+    {
       "name": "Latest news from Azerbaijan",
       "count": 1
     },
@@ -845,6 +797,10 @@
     },
     {
       "name": "Khaama Press",
+      "count": 1
+    },
+    {
+      "name": "PressTV",
       "count": 1
     },
     {
@@ -864,11 +820,15 @@
       "count": 1
     },
     {
-      "name": "The News International",
+      "name": "dukagjini.com",
       "count": 1
     },
     {
-      "name": "dukagjini.com",
+      "name": "South China Morning Post",
+      "count": 1
+    },
+    {
+      "name": "BBC",
       "count": 1
     },
     {

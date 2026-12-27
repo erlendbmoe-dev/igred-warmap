@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-27T00:58:35.317Z",
+  "generatedAt": "2026-12-27T07:28:31.216Z",
   "countries": [
     {
       "fips": "YM",
@@ -24,16 +24,16 @@
     16.19
   ],
   "stats": {
-    "last24h": 4,
-    "last7d": 35,
+    "last24h": 10,
+    "last7d": 41,
     "prev7d": 33,
-    "last30d": 116,
-    "change7dPct": 6.1,
-    "reported7d": 9,
-    "outlets30d": 67,
-    "corroborated7d": 1,
-    "score": 5,
-    "level": 2,
+    "last30d": 122,
+    "change7dPct": 24.2,
+    "reported7d": 15,
+    "outlets30d": 69,
+    "corroborated7d": 2,
+    "score": 9,
+    "level": 3,
     "daily": [
       {
         "date": "2026-11-28",
@@ -153,32 +153,38 @@
       },
       {
         "date": "2026-12-27",
-        "count": 4
+        "count": 10
       }
     ],
     "categories7d": {
       "aerial_strike": 7,
-      "armed_clash": 23,
-      "siege_blockade": 1,
-      "armed_assault": 4
+      "armed_clash": 27,
+      "armed_assault": 6,
+      "siege_blockade": 1
     },
     "categories30d": {
       "aerial_strike": 18,
-      "armed_clash": 81,
-      "siege_blockade": 2,
-      "armed_assault": 15
+      "armed_clash": 85,
+      "armed_assault": 17,
+      "siege_blockade": 2
     },
     "hotspots": [
       {
         "name": "Sanaa, Yemen",
         "lat": 15.3547,
         "lon": 44.2067,
-        "count": 37
+        "count": 38
       },
       {
         "name": "Bani Al-Harith, Yemen",
         "lat": 15.6333,
         "lon": 44.1667,
+        "count": 7
+      },
+      {
+        "name": "Lahj, Yemen",
+        "lat": 13.0567,
+        "lon": 44.8819,
         "count": 5
       },
       {
@@ -186,12 +192,6 @@
         "lat": 14.7978,
         "lon": 42.9545,
         "count": 5
-      },
-      {
-        "name": "Lahj, Yemen",
-        "lat": 13.0567,
-        "lon": 44.8819,
-        "count": 4
       },
       {
         "name": "Kahlan, Yemen",
@@ -220,14 +220,14 @@
     ]
   },
   "status": {
-    "en": "35 armed incidents reported in the past seven days, most of them in Sanaa, Bani Al-Harith and Hudaydah.",
-    "nb": "35 væpnede hendelser meldt de siste sju dagene, flest i Sana'a, Bani Al-Harith og Hudaydah."
+    "en": "41 armed incidents reported in the past seven days, 24% more than the week before, most of them in Sanaa, Bani Al-Harith and Lahj.",
+    "nb": "41 væpnede hendelser meldt de siste sju dagene, 24 prosent flere enn uken før, flest i Sana'a, Bani Al-Harith og Lahj."
   },
   "summary": {
-    "en": "Houthi forces have repeatedly struck Yemen's Ras Isa port, hitting a fuel vessel and a tanker and seizing sailors' passports after one attack. The Saudi-led coalition has responded by striking Houthi missile and drone workshops and intercepting missiles aimed at eastern Saudi Arabia. Saudi air raids have also hit civilian areas, killing two civilians and injuring fourteen. In Taiz, Houthi fighters claim control of Al-Arous Mountain while government forces report killing senior Islah commander in clashes. The conflict caused 918 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Houthi-styrkene har gjentatte ganger angrepet Jemens havn Ras Isa, rammet et drivstoffskip og en tankskip og beslaglagt sjøfolkets pass etter ett angrep. Den Saudi-ledede koalisjonen har svart ved å angripe houthienes missil‑ og dronverksteder og avskjære missiler rettet mot Øst-Saudi-Arabia. Saudi-luftangrep har også truffet sivile områder, drept to sivile og såret fjorten. I Taiz hevder houthi-krigere kontroll over Al-Arous-fjellet, mens regjeringsstyrker melder om drap på en senior Islah-kommandør i kamper. Konflikten forårsaket 918 dødsfall i kamp i 2024, ifølge UCDP.",
+    "en": "Houthi missile debris fell on Riyadh, killing two women and wounding 24 people, while a Houthi drone strike hit a school in Taiz, killing seven and injuring 60. The attacks extend Houthi strikes from Yemen into Saudi Arabia and intensify civilian targeting within Yemen. Saudi and UAE officials condemned the attacks and pledged responses, while the Houthi group claimed further Saudi airstrikes killed dozens. The conflict caused 918 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Houthi-missildeler falt i Riyadh, og drepte to kvinner og såret 24 personer, mens et houthi-dronangrep traff en skole i Taiz, og drepte syv og såret 60. Angrepene utvider houthi-angrep fra Jemen inn i Saudi-Arabia og intensiverer sivile mål i Jemen. Saudiarabiske og emiratiske tjenestemenn fordømte angrepene og lovet svar, mens houthi-gruppen hevdet at videre saudiske luftangrep drepte dusinvis. Konflikten forårsaket 918 dødsfall i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-26T10:25:10.312Z",
+    "writtenAt": "2026-12-27T07:28:31.216Z",
     "sources": [
       {
         "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
@@ -235,74 +235,74 @@
         "publisher": "UN News"
       },
       {
-        "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXk1a0VISGlFZjhNYjFTaW54aXQwanVDVVFqZW04UHFpUng3dnlvaC1FSHJVTm5rQUJTTlM0ZVJSVmpqOFhaX0FzTWtBSUlwc1M5dENBSmVuMWhFbXhILUF3czBiQlNpUkYwX2VNOG03MTl6em1OWVR1dzdSTkE4ZkhPTVkxZnB60gGOAUFVX3lxTE9Qa0JidzBLQzhDYTNZYVBULUh0U2xiZy1hcTc2ZFdDeW0zSE11cm5lenc1X0NjdDNKQ1hQTGdkeDlXRlF6VklHaWZzVlVoWmRoMUNEQXlfMVM3ejhibkxfbERWbWtIa2RhY2Exc0xmRlB3M1hFNmtJSC02ZHdkX21TTTNJa3U2dllRd1NOUEE?oc=5",
+        "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5",
+        "publisher": "DW.com"
+      },
+      {
+        "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNG55NWdSdDk4SUY1UHdFREFJLTkwYlVMcmM3WUhmMWtCQkZFYy1yak4yWTZqUWV1bnkzOUxIN1d0cU5tLUhhdlpiUmlTeS03cTQzeVM4OHlnUUtISGJJVkU3RV9Nc3FyTS1BRjVoeXRPdVl5a0lyTEJwR3F4VkQtanJJbmZoS01ON05rN2Jhd2hRZnhZ?oc=5",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Alleged Houthi attacks kill 2 in Riyadh, 7 in Yemeni city held by Iran-backed group’s rivals",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW9UY0doaHl3NnB4OGhBUE5tUGJJb3AwUUp4YXVmU01weVpZRjJsQm9NQmlZWTdiLWx0NlVGOVJ5QVFMQ3d4STdYWnYxNFp2cGtyN0FqakF0ZGtyZ194Y3hGSGZmUnRhWWJRcWoxU1BrQUdwOGNrVWFOTm9qdWpXWndXbjRBYlNHU05EZXBPMi13VDNWMzE1ektZd3RxbDIxUUlHZHFTWE45VkJvNmxPaGRRdVZlbDZRWEh3ekp30gHDAUFVX3lxTFBsOVJXRzFxU3RBUHlMcDI5N1FNZFdBQU9oRlVXNTVKM2R1SmlreldYMW4yQlRpeERpYk1GZHJORFRsaHRBd0NlTXZFdVFXZUluNWstMHVkaXl2S3RqT25LTUpsVnhzZUswaGkxODhtNk9xMzJVSGtydHZZUzc2ZVNvUkljWXgxSk5lR3lOREVkQXZtZm52aUNzb3V6WGt4c1NycGNpQzVaT1Y4TjVyYjNLRXZHbVJQam5YY2x1TzliOUQ5aw?oc=5",
+        "publisher": "The Times of Israel"
+      },
+      {
+        "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUJCN1o5cXdVZ3FsSFY0Tlc3TW1KeHNkbjVfV21PRmlkQ3FfNkVFa2tHcGxMQjl2STJEQTVNVG9HNXFQcW5ERGtwaU5fajRJMC04V1BUSG1pRHUtVjRjRnZTY1RWdXdYQnlYYTBER3k0QmJHTjVnMXZzYkF1YTc1WVM3U2tsZGhNZjBySDFSRFR2Q1p6SHAyUXNQbE1CWjdHUHF3eElXRWxacWJsWW5zYzh30gG3AUFVX3lxTE5aV3VzTGYtc0EtZTZYalEwc3NIT3NJQ1cwd1hOSG43SDI5UVczdmgzSjFoUzdzVS04YmJuRE5iTzlFaFRhY2Q4cmpkMUhRX3hqYWh1NERUeC11NEpnU2NhT2ROWEVDX19uQWNCRVJwTFZ1ZU0zVjhQdFFiRHVjbkV4QUJzSGw3UnpneTNLMW95dE1vSmxxcFZRUEdpeDc4UTZwUE4wU0xwZG9acGVmQUtFMjZRdkJRVQ?oc=5",
         "publisher": "Al Jazeera"
       },
       {
-        "title": "Yemen’s children take on the burden of feeding families as war rages",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkdoeThqbEpWZHlDcWVwa0VOZGlpOTdqSjdQcFZVU2l3ZTZFTkxualFpU3BBSWVKRnY1c1N6WlBWdS1CcDFmWEJ0dXlQVExUb3FkVUpIMlpBNVZWbFcyTm9paVVSMkh2azF4YlNQZEtyUmpDQU1OWG1pbVI1XzBqV0ZRb29GX01tR1Uwam1Ba3RmUnFyS2FzdzRFTDRTRVVEUTY2RjJ0bmtPbGQ1dXfSAbMBQVVfeXFMUFd5V3pCNEFqczR6WGpXVDVXVkVaaEVsRC12MHUzS25ZLWgwTHdWOWJIRFNpYTl2UEdKa0RjeWRFYmR3d3ZqcnBta01uTXBXM2Z5LUVyY2VCck1SQzdtbFN4bzdtU2JVQnJjTWo2aDc5TWlRX19fZXhyTWYwUnJhYnZnSUtzTExLeXoxX2Y1U3lBaHJWZy1ITmYwcGVYWkJZVjZXMlJ2b2hzODF2QWZzTGhlZkk?oc=5",
-        "publisher": "Al Jazeera"
+        "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+        "publisher": "South China Morning Post"
       },
       {
-        "title": "Saudi air raids kill two civilians, injure 14 across Yemen",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlFkLTRyZVpDTjN2VzNWOGgwMDVKM3lHOG9ZOVFubU92elBvWWpWaFQxQmMxMkJlQmpaaFE2OTcxckxSMmVBalk2bnhkdXRPQzE2dWVjdHBBUE0wYWFRVHNydTJwSWxnSWdGVW1DRUctZVFtUlZRWFFqdVJQak4xVUNHNEljdEx2RF9ORW9vbGFmSU1wWmJMR3RPMTEwUQ?oc=5",
-        "publisher": "PressTV"
+        "title": "Türkiye strongly condemns Houthi attack on Saudi Arabia that killed 2, injured 24",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlRja1pESnZlV1Y4RDR1SmszVENjWTNCX1NBWmJkdGZOM1NsS2hGdWQ1cjVicVl3Y1VBZXY1UUVBbXhqVWdyUmxxeGctMVU3N1NzZlcxbkt1ZlZ1X19zWmhIYldscFpVVGd1RmFsWHJLb2pudDRsRnZjNDhyZDZ6UU9RUTJhUmF4QWYyYkhOVE9SU2llUnNQTlR4bl83YkNjcUg0OTNYMWdOYlVMX1VuVFdYcFZSRUVzYUFNZzF0d0pZdw?oc=5",
+        "publisher": "Türkiye Today"
       },
       {
-        "title": "Houthi Missile Threat ESCALATES! Saudi Coalition Unleashes Airstrikes on Yemen Targets",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNk9nMGQzXzFweFowQnJ6TFNiajlfRVR2MUlpRlNicFlKRTFVdHNkNG91RjhPYWJDd2RjMUZXLXoxMGROWXBpQ0FmNFpFeEQ3Y1VseXJJQTdnRXZrU3AtSnB4U2FJazFuWmYtVjNXYXU1em9lXzNlNnZ1dV8zSjQyT3FadFpybHh1Tng1a0ZaT1loOEpkNWY4azM4bDZLOGYza3d5VnNXRjVtQWp6OWg4Q05LWmIyVzFjNnRpbkdpYXFZRmtDT2pWeTZoS0cybVctclRTV0hn?oc=5",
-        "publisher": "Mid-Day"
+        "title": "UAE strongly condemns Houthi attack on Riyadh that killed two civilians",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjZYc0xwNndPNGxqUW0xY1dkUC1kRmlJT09GeHhVS0VZY1pJeW42RFhPOGEtU2ZEb1VGTGs3cmloVmxxd2diV253RHRldlN1NkdlaXdsUUdteXowQ2Y1Q2Z1NWpGNUhMU1JQdHR2WlhGenFxSGZrd0pyMUpFVHZSZkxaZkVNbk12TW1MbDdwQVExcDNmVnVQOXk1ZER3YkQyclotZzhSQkdhUmE00gHHAUFVX3lxTE5zLTlCWElGQ19mX1F3QUszTGl4aHpwSVZzZEJ0R2h1dGVCMWlkelpwb0xOdTJTZHJaNW4tWGhxVXhJOTl5Rnl1UzY1elgyQnRoMENXMHlTX3ZyTGN4VFdoWXJQa2YyY3NzeEZyTUZWX0VZM2dSNjhrNHEwZUM0U0hWMWFsY3pYSWdnWUpaVHpIYkowMFRpcmlqMnhuRDMxMGJwZFJQRkYxeXF5SHU1T2ZoS1JVMi1sSUV4LUFWandZd2hLV3hzOG8?oc=5",
+        "publisher": "Emirates 24|7"
       },
       {
-        "title": "Middle East war, latest news. Kuwait: pro-Iranian Iraqi group claims responsibility for attack on US base",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc0k5MG9zV2lIYkVGZ3NjSTBkQ3FHN1hmNmItQnpIamNaU3o1NUR6NGFkcmpOSUUyek9pbnBURlJHdWxmTWRuTTF1S28tUVV4MUhsYlpjamhQWjRPUlMtMnVwX2U3akk2NTNPODJYYnhuRjBvNWxCcERWZjlLSW55TG9vSE5vczNPTVlnMGRMMWM5ZHhPNVA5dTY5MGlMUUw3TjFJVTBNcXVCaG5WZXpCOGxLVkdXdFQ4Zk1ZOUhWbVZJM3ZabWE2eTRUdE9wbXV0S3R6Y1V1c095Zw?oc=5",
-        "publisher": "Il Sole 24 ORE"
-      },
-      {
-        "title": "Houthis announce control of Al-Arous Mountain in Taiz amid fears of a worsening humanitarian crisis",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTEZrcGtEVGNKMHZISjBiS0s1di1KRU9URklDd1dYSFY3RGI1N2g0ZGFZSUpXdkZCSWxVZTVKaTVoQUFBZVBtejJySVN3Y2E5QnNwLXk0SHg5Q3NTclBzTWdRaTUxMDBLMDVZZ3ZnTDJHai0wZlJBR2xGcU9OWnBPRGJfbHA4Z3VWZEk0dTRNSDNwdWZFajU4Zk1SQnl1aUpIOER5WW9WbjZYN3pramFzdEJpY2Y?oc=5",
-        "publisher": "جريدة القدس"
-      },
-      {
-        "title": "Airstrike Hits Fuel Vessel at Yemen’s Ras Isa Port Amid Escalating Tensions",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbkliX3hrSkZFd1JYR3MxZEZ1YklqZzlBUDAtelpyVGJrV1dtQkduTndOa1htOTdUOHo0WWNnWWpUdFNxOWdnU3lNM1pQZ193dmxOajFQdEJwNGdyV3p1NjM1VDJ1RU1waW1uNTJCSmJ2Q09QMlUwTXJtUjdVUmRFSHF0RmRUWm5WMWtj?oc=5",
-        "publisher": "The Diplomatic Insight"
-      },
-      {
-        "title": "Fighting Continues in Yemen as Attacks Target Ports in Houthi-Controlled Areas",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrYnMxSnF6alZCZFFFVUYzdmFpRENDTWtEVzdJelVEZzhpdFdYLTktM2ZvM1JLejlHbUplelRvdUozdkwyNzhfM1pzVW15d1ho?oc=5",
-        "publisher": "شبكة يافا الإخبارية"
-      },
-      {
-        "title": "Airstrike Targets Fuel Vessel at Yemen's Ras Isa Port",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3dFdKZXVHNEZfMTNVM3FOYWpLblFTc0ljRldkVVp2MEtWNUQ1ekJJTWpUTG5BT0pueDFOZVF0M1ZzUGVCYnBhMmNrdl9aTWdXRjRFZWpHaHA?oc=5",
+        "title": "Yemen: Seven Civilians Killed, 60 Injured in Houthi Drone Attack on Displacement Shelter in Taiz",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4cWNqZEhxdHB1dk9WUUw0TmZ2d0lxSjdEVWJGT3NnRURScWFfV2JxTXVSQ3l4Wm9kcVVyN0ZKLXctLXVEOVk1MGltalE5ZU9hUVRWR242U2pRdw?oc=5",
         "publisher": "Yemen Online"
       },
       {
-        "title": "Syria arrests Assad-era deputy defense minister",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10VUhfZTI2ZVZvSXpqMnVoYWNXdzZWUXZfRWx0QkdzQ0NaX1FjdGNxbWUyU0k3NDYzLUdtTm90ZUd6ZGNkOW5BVEZDNWxPZ296SXB0Qw?oc=5",
+        "title": "Houthis Claim Dozens Killed in Saudi Airstrikes",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVW9iY214aUZNQkk3XzF1WVVyLXh3dUk5bGdvMFpsanNhV2gtbHBtSF9nSTBuWU5SWThaNXY0bGJtQ1V5TElnTnFGNVZvQWNiZXFYbWtaTng2S3pOTENiSV9UenRqa1JidmY2X1ZyTVlTTHg0MjFYeEpn?oc=5",
+        "publisher": "8AM Media"
+      },
+      {
+        "title": "Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWdMT1k4Z0hneEtTOXNzaW9VWVJpTWNWbkx3QXg3R3VyT0JZU3FWUzJiR2lHbGhXdG5MMFhsRzJtcW5yeWk0WHMwR1hMNW1lTUE3TWc0U3FzczdKUjZoTVRnMV82NUg3TEhDQUZYLTFWN1VuSUxmcEFzQURXZHQ0aG4wUEZSd21oUmRnSXRzSlNMVGI3eWszVk03SF9pQXB0NS1nc2ZNaU80TXVwNFQzaENodkZaWC01aUHSAcIBQVVfeXFMTW5tUGVaUVZKSHRpTC1scmRYOHlfSXkzdHc3bnVvdEFSVjJQTXR2VFp1UlF4bVc0ampuaUo5bS1MR0h3N08yVVpDMC1aSTZLcXBnVXVEMEQwSGY5cnFVeTZVVklOckl3ZTZwa2Z6ZWFiYU9sUnd5WHJhajZsOWc3YXVQTEVUVGl5Rm9mR2tFR3dmZVFpcHlTYXdRYVh6RnppQU4tU0taVGpXSEJtWFFSajlMVThFaWhPWldoR1N0OW92ZUE?oc=5",
+        "publisher": "The Express Tribune"
+      },
+      {
+        "title": "UAE condemns terrorist attack on military patrol in Chad",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbzViMy00em9sb2lkTk5lbnBrWWNHN1Vad0g2Vy13aWVQZ1lMbncwbGQxbFBaWlVVQmFCLWZrVzdSUUpVdllvOGJoUW1aSWpaVmc?oc=5",
         "publisher": "Yemen Online"
       },
       {
-        "title": "Saudi-led coalition says it struck Houthi missile and drone workshops",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ib20tbXNvci1BclREN2ZBeFBfYm9lbDY1cjZZXy1RVzdLTjVaMV9QTF9rY2lXSkFsN2pBbUJacmxWX1ZyS3RBSUw2QlBxbVM2S1paTGpEaHJLOXNwNEYyRGh4SWYtRE55bUdqRmdJdzZTQlkt?oc=5",
-        "publisher": "newsage.in"
+        "title": "Seven Killed, 60 Wounded in Houthi Drone Strike on School in Yemen’s Taiz, Govt Says",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1vempfWEhJS0twRC0yUGU1LVlON3pNSDJsNHpYeW9RWkxtUlhVYzNpaWVSVFc1QnYwRndRdDZyOWJzMEFFYU1ha2h1QUJRX0hXdzJXR1NpU3R4aTdNcnRTV2VBaldGa3pfUVBvTkpfSFZfOVJHSkpnMnZkTDg0RU9MMU4taXdxejJYcTNMejktWVBvdE5UdUZDV2JUaHlWeE5iSzlsMmVZTmJyZ1g3NlVlZDRfb0tBeGVETUh3bXR4SV8xSnc?oc=5",
+        "publisher": "ASHARQ AL-AWSAT English"
       },
       {
-        "title": "Iraq's Kataib Hezbollah claims responsibility for drone attack on Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53d0d4VDZmU3I4VExqUjZZZjlLU003Q2VYZXlwblBleGhId2ZqMG50NElNVUZ5Ump5NEY1NjFHaktiTmNqN1IzWHRNdFJIUTlR?oc=5",
-        "publisher": "Yemen Online"
+        "title": "Houthis’ Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xOEdXaHl5b21VRGdEUXItVExmbk5wRHFaLTlmSGJZMmFHdEtFcHdCVkNIVG96UFF5cEpSR1luVzhjR1BtaXVGb3Vucy1NZ0o5V2JSbTNKWXV2YzBVZ1RPc0F1eUQ4UUl6d3VsLVNUYw?oc=5",
+        "publisher": "Informed Comment"
       },
       {
-        "title": "Senior Islah commander killed in Taiz clashes",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYndEMlFwNnpaUDJqWXNiUHdWLTR5T29XVTZUS2o2NmtkSmw4QktYVmlkS0tBUGRtLXhtX18xeFJTS2E3Um1HY28yS0xmaGp2a2ozMkhUbVJ0eUdmajNMM0k2b2Y3SUg0R1pWUGJwOUR2MVhaZ29jcEtDNW53T0tPNFFmTThHTGs?oc=5",
-        "publisher": "ABNA English"
-      },
-      {
-        "title": "Tanker catches fire off Saudi Arabia as Houthis say Yemen port strike killed two",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBncHZxSUtRaDB1WUpjZVlGbnF1aGh4ZkJmRFFUMlA1Z2FUbDNZTDlzWkJnUktmZHgzSHFZQlE0V3doazdFdkc0V1c2eUdPU05fZEpxME9PZ09scTRvTk5Yc2wyVFdVNHlxSHRJUkgxTkQzc00tVkJIQnA3M3Q1VVU?oc=5",
-        "publisher": "3News"
+        "title": "Two women were killed and 24 people wounded in Riyadh on Saturday by falling debris from an intercepted Houthi missile, authorities said, as the Iran-backed group reported deadly Saudi strikes in Yemen.Read more:https://www.gmanetwork.com/news/topstories/world/1013827/2-dead-24-hurt-in-houthi-missile-attack-on-riyadh/story/",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3Q4WHZOclJsVHdSemdNdUpYRWUtS3MzSUN3ZU9UenlSamtPSVBqejdvTnpJWk82Tms2T2p0X2xMbVVtMmhjN2U3cGtmNmwwbUpmcDB2QlZmQ1RwWGVrcUlyX3BoRmxCUGotcnQ5RHI5ZkJZVmtfZXRoV0h5UDc3WjU4SWlwaVhWOHk5YVdEeFFIVVZaVWVKSHdsbGR2elBldFBRV0JkbEQybkdqWXdpZUxfRG0xTUhtcnMxUGxnbDdDQXAyZkNXTWJZTWozWGZqU0I1Rg?oc=5",
+        "publisher": "Facebook"
       }
     ],
     "promptVersion": 6
@@ -552,12 +552,296 @@
   ],
   "news": [
     {
+      "title": "Türkiye strongly condemns Houthi attack on Saudi Arabia that killed 2, injured 24",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlRja1pESnZlV1Y4RDR1SmszVENjWTNCX1NBWmJkdGZOM1NsS2hGdWQ1cjVicVl3Y1VBZXY1UUVBbXhqVWdyUmxxeGctMVU3N1NzZlcxbkt1ZlZ1X19zWmhIYldscFpVVGd1RmFsWHJLb2pudDRsRnZjNDhyZDZ6UU9RUTJhUmF4QWYyYkhOVE9SU2llUnNQTlR4bl83YkNjcUg0OTNYMWdOYlVMX1VuVFdYcFZSRUVzYUFNZzF0d0pZdw?oc=5",
+      "publisher": "Türkiye Today",
+      "domain": "turkiyetoday.com",
+      "publishedAt": "2026-12-27T07:22:20.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UAE strongly condemns Houthi attack on Riyadh that killed two civilians",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjZYc0xwNndPNGxqUW0xY1dkUC1kRmlJT09GeHhVS0VZY1pJeW42RFhPOGEtU2ZEb1VGTGs3cmloVmxxd2diV253RHRldlN1NkdlaXdsUUdteXowQ2Y1Q2Z1NWpGNUhMU1JQdHR2WlhGenFxSGZrd0pyMUpFVHZSZkxaZkVNbk12TW1MbDdwQVExcDNmVnVQOXk1ZER3YkQyclotZzhSQkdhUmE00gHHAUFVX3lxTE5zLTlCWElGQ19mX1F3QUszTGl4aHpwSVZzZEJ0R2h1dGVCMWlkelpwb0xOdTJTZHJaNW4tWGhxVXhJOTl5Rnl1UzY1elgyQnRoMENXMHlTX3ZyTGN4VFdoWXJQa2YyY3NzeEZyTUZWX0VZM2dSNjhrNHEwZUM0U0hWMWFsY3pYSWdnWUpaVHpIYkowMFRpcmlqMnhuRDMxMGJwZFJQRkYxeXF5SHU1T2ZoS1JVMi1sSUV4LUFWandZd2hLV3hzOG8?oc=5",
+      "publisher": "Emirates 24|7",
+      "domain": "emirates247.com",
+      "publishedAt": "2026-12-27T06:29:06.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Yemen: Seven Civilians Killed, 60 Injured in Houthi Drone Attack on Displacement Shelter in Taiz",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4cWNqZEhxdHB1dk9WUUw0TmZ2d0lxSjdEVWJGT3NnRURScWFfV2JxTXVSQ3l4Wm9kcVVyN0ZKLXctLXVEOVk1MGltalE5ZU9hUVRWR242U2pRdw?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2026-12-27T06:24:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthis Claim Dozens Killed in Saudi Airstrikes",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVW9iY214aUZNQkk3XzF1WVVyLXh3dUk5bGdvMFpsanNhV2gtbHBtSF9nSTBuWU5SWThaNXY0bGJtQ1V5TElnTnFGNVZvQWNiZXFYbWtaTng2S3pOTENiSV9UenRqa1JidmY2X1ZyTVlTTHg0MjFYeEpn?oc=5",
+      "publisher": "8AM Media",
+      "domain": "8am.media",
+      "publishedAt": "2026-12-27T06:01:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWdMT1k4Z0hneEtTOXNzaW9VWVJpTWNWbkx3QXg3R3VyT0JZU3FWUzJiR2lHbGhXdG5MMFhsRzJtcW5yeWk0WHMwR1hMNW1lTUE3TWc0U3FzczdKUjZoTVRnMV82NUg3TEhDQUZYLTFWN1VuSUxmcEFzQURXZHQ0aG4wUEZSd21oUmRnSXRzSlNMVGI3eWszVk03SF9pQXB0NS1nc2ZNaU80TXVwNFQzaENodkZaWC01aUHSAcIBQVVfeXFMTW5tUGVaUVZKSHRpTC1scmRYOHlfSXkzdHc3bnVvdEFSVjJQTXR2VFp1UlF4bVc0ampuaUo5bS1MR0h3N08yVVpDMC1aSTZLcXBnVXVEMEQwSGY5cnFVeTZVVklOckl3ZTZwa2Z6ZWFiYU9sUnd5WHJhajZsOWc3YXVQTEVUVGl5Rm9mR2tFR3dmZVFpcHlTYXdRYVh6RnppQU4tU0taVGpXSEJtWFFSajlMVThFaWhPWldoR1N0OW92ZUE?oc=5",
+      "publisher": "The Express Tribune",
+      "domain": "tribune.com.pk",
+      "publishedAt": "2026-12-27T06:01:12.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UAE condemns terrorist attack on military patrol in Chad",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIbzViMy00em9sb2lkTk5lbnBrWWNHN1Vad0g2Vy13aWVQZ1lMbncwbGQxbFBaWlVVQmFCLWZrVzdSUUpVdllvOGJoUW1aSWpaVmc?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2026-12-27T05:43:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Seven Killed, 60 Wounded in Houthi Drone Strike on School in Yemen’s Taiz, Govt Says",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1vempfWEhJS0twRC0yUGU1LVlON3pNSDJsNHpYeW9RWkxtUlhVYzNpaWVSVFc1QnYwRndRdDZyOWJzMEFFYU1ha2h1QUJRX0hXdzJXR1NpU3R4aTdNcnRTV2VBaldGa3pfUVBvTkpfSFZfOVJHSkpnMnZkTDg0RU9MMU4taXdxejJYcTNMejktWVBvdE5UdUZDV2JUaHlWeE5iSzlsMmVZTmJyZ1g3NlVlZDRfb0tBeGVETUh3bXR4SV8xSnc?oc=5",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "domain": "english.aawsat.com",
+      "publishedAt": "2026-12-27T05:26:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthis’ Missile Kills 2 in Riyadh, as their Troops advance on Taiz: Saudi Setbacks",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xOEdXaHl5b21VRGdEUXItVExmbk5wRHFaLTlmSGJZMmFHdEtFcHdCVkNIVG96UFF5cEpSR1luVzhjR1BtaXVGb3Vucy1NZ0o5V2JSbTNKWXV2YzBVZ1RPc0F1eUQ4UUl6d3VsLVNUYw?oc=5",
+      "publisher": "Informed Comment",
+      "domain": "juancole.com",
+      "publishedAt": "2026-12-27T05:15:53.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Two women were killed and 24 people wounded in Riyadh on Saturday by falling debris from an intercepted Houthi missile, authorities said, as the Iran-backed group reported deadly Saudi strikes in Yemen.Read more:https://www.gmanetwork.com/news/topstories/world/1013827/2-dead-24-hurt-in-houthi-missile-attack-on-riyadh/story/",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3Q4WHZOclJsVHdSemdNdUpYRWUtS3MzSUN3ZU9UenlSamtPSVBqejdvTnpJWk82Tms2T2p0X2xMbVVtMmhjN2U3cGtmNmwwbUpmcDB2QlZmQ1RwWGVrcUlyX3BoRmxCUGotcnQ5RHI5ZkJZVmtfZXRoV0h5UDc3WjU4SWlwaVhWOHk5YVdEeFFIVVZaVWVKSHdsbGR2elBldFBRV0JkbEQybkdqWXdpZUxfRG0xTUhtcnMxUGxnbDdDQXAyZkNXTWJZTWozWGZqU0I1Rg?oc=5",
+      "publisher": "Facebook",
+      "domain": "facebook.com",
+      "publishedAt": "2026-12-27T05:05:23.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVWp6eGdmbW5pQzhCdHZiVzctMjFuVmxZa181T29sNUFBNkZJTUp0by1XX0piRUM2MWpFYkltQkpFXzVvMTNZM1JYdjg1dGQzUFVNaXBfdTVpSlNBTWwxeWNEelFlYXlRRzF4dmo1RUhVOWdFeU5OZWxFLWp3eHBUR0N3Ym1sWDkzN2lQOXA5bXZXaEZsMnRxQWx0MUVGUFljZk8zZFFEVldoTVF6bWNtZm0wZnFWbW5TOENreHEwVElkR1Fjb2l0S1F3bldRaTd4YkIw?oc=5",
+      "publisher": "アラブニュース",
+      "domain": "arabnews.jp",
+      "publishedAt": "2026-12-27T05:01:48.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Saudi airstrikes kill six, injure more than 30 across Yemen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGNsWDRhekZzbDJyZllEOUZQN055Q3NSb0ViTURPdW5QdVJ4UjZGdEEtWi1reTJ4Z19WM3RRTE9heE1nQlhoaC1obDRpZVZjcVF1RGRIVkJ1QURYVFV2a1hHWkQtM3JyLXpWeTNIcGp1NC1fZm56Q0dPbk1OeWVJWWNxUHVQNThZLW5IYkhxQzNJclR3RXN0Yg?oc=5",
+      "publisher": "ABNA English",
+      "domain": "en.abna24.com",
+      "publishedAt": "2026-12-27T04:41:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5",
+      "publisher": "The National",
+      "domain": "thenationalnews.com",
+      "publishedAt": "2026-12-27T04:29:31.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Coalition takes action against four vessels accused of smuggling supplies to Houthis",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUFIxM1FJZk5MczFzMHJHRDd4WEJibHR1d0QzanRiUHdnUFI3ejRsbzc5MTU0WTh0dzNqZHRhWWVHbmhRSGJKNkNDd3F0OFl5VG1zaHlUM2cyZ2dVc1hIc2JsNVRYeS04WGxQWkZPdE8zdXRPVnAwY2treUR1YmV0MEkyTjVhZGVlNnpNT3J5XzgxcURQR3l3dHRsVHpjeFJrWHMtaGp3bUJFb3pOUW9YRHRMZGFqQ1JxbWhod3ljUk9rUEFkTXZwRGVGOA?oc=5",
+      "publisher": "アラブニュース",
+      "domain": "arabnews.jp",
+      "publishedAt": "2026-12-27T04:25:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Two Women Killed In Riyadh By Shrapnel From Intercepted Houthi Missile",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVENNLVBOWGc4SUVLbDB2bVRyY2FWWEVFQUt0SWdoalA1UGJhRDc1Nlo0a2hMaU9VLS11Rm9DblR3WlJ3SUdSeHMzallHeko0VGVwUXJ6VmtWZUwxMGZsX1pPWS1hbi1VMlpfZ2EtTlJXRWRxQUh2ZVJCVVhxNlJuU0J0ZHhuZ2xOc3ZYcHFtNTZxMXppb1BR?oc=5",
+      "publisher": "Arise News",
+      "domain": "arise.tv",
+      "publishedAt": "2026-12-27T04:07:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Two killed, 24 injured as missile debris falls on Riyadh after Houthi attack",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaHczQjNwOGptS3gwaHJ2RWJwNmt4ek1xZnhIaGtsdVVCb0N4bUpJeFZmTmpLSXd3ajk3VFpCWHctcThYSEVacGxJSDlxMXd2RVlWSWEzZ1FReHJMS01yY3lUTnhXVFoxOHppNnFBMV9ITTBTTV9MYTBSREVHQzFkWGdvYWF0VTY0LXpwQUgyNGJmLW1JN3R1NnZpRG1PUFFJTkdVR00zRTdEMFZETlNRazNwb1ZCZw?oc=5",
+      "publisher": "TradeArabia",
+      "domain": "tradearabia.com",
+      "publishedAt": "2026-12-27T04:03:15.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Yemeni armed forces target Houthi tankers moving fuel from Taiz",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2kyUUVVaTdKdERtNllBVUFUb2RadGJrZHRGZ2t6WlZabWZpZG9nLXdiYktTZVVDVlVncWZJY18tU0NhNGI1ck9MMjdQQzkyN3RYQ1IwRGhPUDVKLUZtVTAzTldWRWNEbHpmTk8xeURwR0ZvZ1ZJUkNpTFlmRlFITFFXdnlSdU1Vc1hSLVZuU0ZROTFkcHFBd1E1VW9lTEY0Qkg3Mk1rMnIwVHJw?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2026-12-27T03:28:39.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "المصور أنس الحاج",
+        "license": "CC BY-SA 2.0",
+        "subject": "Taiz",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Houthi Missile Debris Kills Two Women in Riyadh, Saudi Civil Defense Says: how 67 outlets framed it",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNEdMZDV6NnE5ZVV1MklGRFQ2MnllSS05UTlyaERpWUtrV0JpeFl6OHBLc3NTTm1Yb1BsU2VVejBFd1h4U1RaRkwySnhXWkVrREl0VkJTREhwZnJnXzY2ZTA0aTZEOEVTdXJxUWtpUkQ0ZEZYV3VQcTRwRlVZRzJVeTZ0RU9ZRHpRTUlGeDdSWTJGc1E2b3ZRR0QtSW5McVZHblR0M0xXU1ptVEl5QmU0T05MX2V4a1NTYXBzc0Ria2xzOU1mTGxJelpSX1A0TURNYVhQWVc0Ri1tTl9rNE84?oc=5",
+      "publisher": "NewsCord",
+      "domain": "newscord.org",
+      "publishedAt": "2026-12-27T03:03:09.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Saudi aid for Yemen: 2,160 food baskets in Lahj, but shelter is the top reported need",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb05kT2Q2dlNnLUVVSlU4ZTBDRHFobWtJbkxseDctNURIYnQzSm1aYjR5NUc1TkF3M0lkU2hzU1Q0MzR3UkNxUlBtWE1OekJjM0o0UlBSME5vLXdLaFdWbFJZdmRaaUM1MU1Fd0pDOWpRaUJXb0tvV1p1Nm1ocUZucXp2TV9oVkdw?oc=5",
+      "publisher": "houseofsaud.com",
+      "domain": "houseofsaud.com",
+      "publishedAt": "2026-12-27T02:10:39.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Al-Hawtah_Lahj.jpg/960px-Al-Hawtah_Lahj.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Al-Hawtah_Lahj.jpg/330px-Al-Hawtah_Lahj.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Al-Hawtah_Lahj.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "وافي العياضي",
+        "license": "CC BY-SA 4.0",
+        "subject": "Lahej",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Video | Houthi Missile Attack On Saudi Arabia: Air Defences Intercept Missile Over Riyadh, Two Killed",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWF1WWhtWW5EUlZObFJWNjBuYk93Mjh4MzRIbi12d1pPYzI4OGRQaHdCNnJuQXRhNF8xYnhBaW9LLVVJSEtHWWMwcmoxSjZHQllXblY4LWNYWEdmd01KdXBuU0NOMERMWnIwUUtvUk5ScUhyQ3Zudl9aMURCaVJ4dzlCeERmUDNVSzBSS2JHb1l2cUVJT0hIdE1COWE2ajdjWW9OTDQzZnpHSVJ2LWk4dEU1WURkNjhTQTNzTllIVVVDVG1s?oc=5",
+      "publisher": "NDTV",
+      "domain": "ndtv.com",
+      "publishedAt": "2026-12-27T02:10:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthi officials report 2 killed, 15 injured in Yemen airstrikes",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWtwOHptTDUwSGN3VFM4WHY3Z0xQQUVtdm9BMFp0VFNCM3FxaWJxMHNrdHpfdUE3QXFKMXI1ai12U2RMbFBGNDcwZ21tTE5OZ1pWS1FWS25fcFdsQVU3b1p2SXo4UVVOUFpZWC12LTRZTHVyUFo2cXZBNzUyRU5yX3dnRlNDeURwSUthUFo5UU9QZGNjdXN2Q3YyYkluTHF5RnhqZUZwT1ZDcVEyZmNTWWFDQU01N0g3SVFmc0VBYW9qM08td2QzLTVQU2d5V0NVRHc5NTdkaWk0Zw?oc=5",
+      "publisher": "WQAD",
+      "domain": "wqad.com",
+      "publishedAt": "2026-12-27T01:47:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthi missile debris kills 2 women in Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEV4MlZSVmR4cmtCR0NId0FMclhtTXQyQVJ2Z29JUjFjNXB6U01CVDI2LW13THdLd0Nxc0pIaDNjaDdzV2xQcGRDMWYta0pCS3dodXZpbW1mOWdoR3g1bHpTQXhoVWVMUFZILVdKNW9ILTdOXzdiYTAzNVM0aDkyb0VHU0dBazdnQWfSAZIBQVVfeXFMTm5BbmloRkZCSnRoeHJ5ZW9fd0Zha0dESVE3QTFxeGRCbldzNm5UMnJsU1JLc2huU3hsRFE1eklqRXFlZFBlM3NiTUNuS2d1XzhadFZfQXdPU0g0QmFSZHFZWEtneXpGLWJ2X1IwaFl1bUo4ZkhjcW9ITmd4UDlGVFRrdXRiM1FUNEtkMHJIMzI1dmc?oc=5",
+      "publisher": "The Express Tribune",
+      "domain": "tribune.com.pk",
+      "publishedAt": "2026-12-27T01:14:37.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Houthi missile strike kills two in Saudi capital",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnJ2WF96TGNKY1B1WEpTMDNEM2Yzb3Y3b3RFQW9ST0JNTFRFOXVvWVpFb0xORXl6Z2JiQk1RQW9taUo4Y2g5YkZFVUFmbkVWa0ZGOEQwYnBQX3BMMjhFSlRpQlFGYlRMcW9oVFk4Rk14VFl1UHhEUEZXdDk4VmdJeU5HNE5LeGM0RE1OR1RwZ3NFTE1FdFdKRE45cmRENk5VV3NpdnlUeFhDTFFnamJrYnZOa2h1VFlBN1NiSHNOT083dw?oc=5",
+      "publisher": "The Australian",
+      "domain": "theaustralian.com.au",
+      "publishedAt": "2026-12-27T00:43:29.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkxPU3RlaFYyUlFFTkNnU0RHV1hjSDdVQzJsSzRIelhLTkxpM2VtUEM4T3BkNk9IYWgya3RyU0F4MGVYWHBnTkJZQ1N5NzFUMTJnT1hIbUdIcFdRSFgzbXlXRUNDc01CSEtZQkdLY2w0YVFSNGxZcF8xLWh1a2VpQkxqUzB5SFJmdGF0YWVJQnNsMDZEQVpDazNXeUdmUm80T2dDSjloblp3UlBvdnV0NE5oaVpRMzBBWU0tLWZUbw?oc=5",
       "publisher": "Sight Magazine",
       "domain": "sightmagazine.com.au",
       "publishedAt": "2026-12-27T00:36:59.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Two women killed and 24 injured after intercepted Houthi missile debris strikes Riyadh residential area",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zZjAzQWJTbk81d0JJMGtwbS1DTjFFS0xwRVloMk92aTh5MFlZanVTZll6NWk5RWdnWW00NGxKanBoQy1rcGRSNTd4STRNc2lXWGJF?oc=5",
+      "publisher": "Erithazhal News",
+      "domain": "erithazhal.com",
+      "publishedAt": "2026-12-27T00:05:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
     },
     {
       "title": "Live - Iraq on alert over Iran-backed militia threats, Israel targets Hezbollah military chief",
@@ -622,6 +906,24 @@
       }
     },
     {
+      "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5",
+      "publisher": "DW.com",
+      "domain": "dw.com",
+      "publishedAt": "2026-12-26T23:20:25.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
       "title": "Türkiye 'strongly condemns' Houthi militia attack targeting Saudi capital",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04bHhkMjA1dHdwcTJybjAxRE5qVXJoWGQ4ZGVXMzJSeVBieDNqX1UtRThIdDl0WkRWeUV3dmN2YjFTMGNKSmxlbjk0UEh3X0Q2QXNGcy1UbXg?oc=5",
       "publisher": "TRT World",
@@ -646,6 +948,14 @@
         "subject": "Riyadh",
         "kind": "place"
       }
+    },
+    {
+      "title": "Syria condemns deadly attacks by Iran-backed Houthis on Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iV1RmWklpNWtUWkNMQ2p6UUtReU5VOG90cFB1VWUyTmlvWHUtSlVpQzJreldqUmNoNkppa2NTMDd0UHM0WnNWbEZqRHk4Z0NhUUE?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-26T23:13:55.000Z",
+      "via": "gnews"
     },
     {
       "title": "World news today, 26 Dec: two die in Riyadh missile attack",
@@ -674,6 +984,24 @@
       "via": "gnews"
     },
     {
+      "title": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFJGeDd1UXd4WEswTnJKU1BwUWVCaWxYRXJrdjRBbWVCM25hQ0N2NG94MW9oU1pFN081YkF5OUVqRGNZek9Lckd6SXNYTEtIRTFvQW5McmZYdDQ3UDQ0YUJEbFk3VnIzYTRzQzJqMTlkVkY1bFl0NndIRTdYYWV2VkZ4TGlNd3l3UGJ1MXV5TUVOOEtVOFplaWx4MzEwZEpMaGZCQVpmaFBKR3ljQjk2UFRUUWs?oc=5",
+      "publisher": "Geo News",
+      "domain": "geo.tv",
+      "publishedAt": "2026-12-26T22:18:10.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Faisal_Mosque%2C_Islamabad_III.jpg/960px-Faisal_Mosque%2C_Islamabad_III.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Faisal_Mosque%2C_Islamabad_III.jpg/330px-Faisal_Mosque%2C_Islamabad_III.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque%2C_Islamabad_III.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Fassifarooq",
+        "license": "CC BY-SA 4.0",
+        "subject": "Islamabad",
+        "kind": "place"
+      }
+    },
+    {
       "title": "MWL Condemns Houthi Attack on Saudi Arabia’s Riyadh Region",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnNnUUtVdnVxaG9Wb3pWQ0g3WFNsTGRWS3F5bks0RUhyXzZhekVvZHlBVGgtLXJsUWQ4U1BFaGg0d29VTC1GTElXWm9fdVBIMWZsX0toTTZWR05zMm42cWV6MktoNXpneHpXNzZHVFdQMlNnVGl1QjhzSGZiQzVUUXVvcFdYVnRRcWNCbFQtc3pldklfOVp4MldHSQ?oc=5",
       "publisher": "Fana News -",
@@ -698,19 +1026,19 @@
       "via": "gnews"
     },
     {
-      "title": "Houthi missile strike kills two in Saudi capital",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnJ2WF96TGNKY1B1WEpTMDNEM2Yzb3Y3b3RFQW9ST0JNTFRFOXVvWVpFb0xORXl6Z2JiQk1RQW9taUo4Y2g5YkZFVUFmbkVWa0ZGOEQwYnBQX3BMMjhFSlRpQlFGYlRMcW9oVFk4Rk14VFl1UHhEUEZXdDk4VmdJeU5HNE5LeGM0RE1OR1RwZ3NFTE1FdFdKRE45cmRENk5VV3NpdnlUeFhDTFFnamJrYnZOa2h1VFlBN1NiSHNOT083dw?oc=5",
-      "publisher": "The Australian",
-      "domain": "theaustralian.com.au",
-      "publishedAt": "2026-12-26T21:56:52.000Z",
+      "title": "Houthi missile debris kills 2 in Saudi capital",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFhJbWphUWJFOGU1eU52XzEyUEE5SWpVcmZCZFhnRFFQQ3gtT2hfMGFMbTFTemxoU3pjZzE2NUdWS0tINWxER2YtZ3Nyb1psVE9vMHNIeU00VDNLWWI1TE1KbWN2RUVqMjNQMDVqaWRINmdDNWprTFJGS0FaQUVxVVpYY05xNzlscXFLTk9FaVRYLVNZdWhEamFTbmtxQXJ1RUI3OUVtbmZSd1BoVGVV?oc=5",
+      "publisher": "Free Malaysia Today",
+      "domain": "freemalaysiatoday.com",
+      "publishedAt": "2026-12-26T21:35:34.000Z",
       "via": "gnews"
     },
     {
-      "title": "Bahrain Strongly Condemns Houthi Terrorist Attack on Civilians in Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uN092XzJqcVFHOTYwR3J3MGxwNVV6bFJTZmtxejI5MWZ6eko0ZHczVGNTY2xKZTZ6TkNQc1VZSllDRjZsMnduM1BR?oc=5",
-      "publisher": "وكالة الأنباء السعودية",
-      "domain": "spa.gov.sa",
-      "publishedAt": "2026-12-26T21:33:34.000Z",
+      "title": "Secretary-General Strongly Condemns Terrorist Attack by Houthi Militia on Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tek4tTDQ2REdCZW5MdkI2Xzg4U3p4MHpzNk4tSWpET1JHX3Q0OGR6c21iYVlqZFRRY1V4a1dLYVlMTlBiMlphaFkwUzQ?oc=5",
+      "publisher": "Organisation of Islamic Cooperation — OIC",
+      "domain": "oic-oci.org",
+      "publishedAt": "2026-12-26T21:31:11.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
@@ -724,22 +1052,12 @@
       }
     },
     {
-      "title": "Exchange of attacks between the Houthis and the Coalition results in two deaths in Riyadh and the targeting of ships in Hodeidah",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWTdRLUlkNFhfQ0tkZTFxWVZrOER2VlBjU2Y2RXlqWlNrY0wtYzNNVEFzWFptdDczbHRDTnR1RDFzRW5mRnRTZHptc3d2aEw2UlN2M0huRG9VZXpDNlNIdXA3Ni1OQm5JUlB1S005aDlfMkcxQXA1OV9GODBFNkhUUFRaUGtORV9ZRFQ2RkR4Tm5lbkxITk9RMEYzZHQwMDJscS1KeEtEWGZJV1FPbUtqZ1ZmRDU?oc=5",
-      "publisher": "جريدة القدس",
-      "domain": "alquds.com",
-      "publishedAt": "2026-12-26T21:15:03.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
+      "title": "‏Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JT05oWDNEa2NpaENSeWZ6SzU2YUJuaVdnSHRpdXI4dldRYUFrbmJuaE1wVDlfdmNhWnp1X3djOFQ1TWhDaWFDTWxn?oc=5",
+      "publisher": "وكالة الأنباء السعودية",
+      "domain": "spa.gov.sa",
+      "publishedAt": "2026-12-26T21:22:20.000Z",
+      "via": "gnews"
     },
     {
       "title": "GCC Secretary General Denounces Houthi Attack Targeting Riyadh Region",
@@ -812,11 +1130,11 @@
       }
     },
     {
-      "title": "GCC Secretary-General condemns Houthi attack on Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Y3JVQmI4QkR5MTcxOE1yR0o2cmV3N0taQnJXVE9fMlNSZmhCSExPSmx6b2tjZDZxbHVjdlhjQ2pVRmZONHIxTjlVR0NHQXNnV1VDeDdCNXJ3NHc?oc=5",
-      "publisher": "Sharjah24",
-      "domain": "sharjah24.ae",
-      "publishedAt": "2026-12-26T20:35:15.000Z",
+      "title": "Houthi missile debris kills 2 in Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmpNQ21wWHZTZkdwdVlVOWk4Y0RjWkVNMDR1ZlN1TFhzb2pFeW51YV83cXJuSm0wb1cyTjFFMkJnN3l1VmFLeXZsUjQ0Vy1iVUMyOUpWOTRVLTBzXzRpT1JOTTRNRDVXYmFXc3lQQTRDMlJHZUN0Z1Q2VkRxblZmeko0dF9PT0pjbFk3eGVhLS0wcjVzdEMyUXRqX3Nrd2xmRWtR?oc=5",
+      "publisher": "The Daily Star",
+      "domain": "thedailystar.net",
+      "publishedAt": "2026-12-26T20:11:46.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
@@ -828,40 +1146,6 @@
         "subject": "Riyadh",
         "kind": "place"
       }
-    },
-    {
-      "title": "Pakistan condemns Houthi missile attack on Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRzh4R3dScWZfSUZIb251MzBrY2xhdXN0ejNyZERqY1lvZ3VHRXFfdnk3SjI5UTdRanlMVGVLU3Z6b0N0OFgtUWJyRUdCY1d1Y0l5c2lpbDRZUDJqUFNMVFV1b2hsajlUc1VfVXJZenVoREpiQmpzRTQ0Y2dWV2pPVEVVam1fMGNWdFhZckczTGxSTDZQZEhXQkpR?oc=5",
-      "publisher": "Breakingthenews.net",
-      "domain": "breakingthenews.net",
-      "publishedAt": "2026-12-26T20:31:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Houthi drone strike on school sheltering displaced people kills seven in Yemen's Taiz, government says",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWGJpWVRiS0wzSzVlSGRkaUtDMllEcGdHY3dnLTNBRDZRYkdqTnQyVW9vTk15VFpjZkN2dXhqWWVIYXNyLTNHb0lWcE1VSkE4UzFBV2ZpelRBRk9mUWZVZmRtYWtrZ2pDcDRnU2xzaFpLZ3RhcEZBTTREZDg2VmhWc0d2VjdiNWhqaVRzTVhCQk5wbTFlWXkyTXNOLUVDemFsdU1LaHVkVHppR0VRem9ZWU4yNDZBckxPX3pqVGJTVXVod1dE?oc=5",
-      "publisher": "Goa Chronicle",
-      "domain": "goachronicle.com",
-      "publishedAt": "2026-12-26T20:13:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthi missile debris kills 2 in Saudi capital",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVC13Q2xfck4tZHJmNEcyVmZCeWx1YnhqR2c0dGVEa24wRW51b2t2Zmx4M0wzME8wRVItMFVPaVhaTGcwTmJvMEZlNGZHNGEyMFNfa2FWTy1WZW1wVzFQZ1pQUEZXTUpNRGsyOEFjQ25HcWxrR2ZNX3NYbzR1b3ppaGtOVzBvQncyWjlibURtZw?oc=5",
-      "publisher": "Yahoo",
-      "domain": "yahoo.com",
-      "publishedAt": "2026-12-26T19:59:01.000Z",
-      "via": "gnews"
     },
     {
       "title": "The UAE condemns the Houthi attack on Riyadh and considers it a blatant violation of the Kingdom's sovereignty",
@@ -917,8 +1201,8 @@
     },
     {
       "title": "7 killed, 60 wounded in strike on school in Yemen’s Taiz",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpEWnBkNjcxbUxnZ2FrMUl0MEVWcHNRQXNKUDRJaDUxTlVHWUdTcGI3V1hZaFdpcXY2TnRhSUp5WlZzMUk2MlVtMGxSTnZESjhYOGVIQ2xnRHFVcWJwRWxMSGtQRkFMa1BBWDBsQW5Yb3VoVEZDM3FuZDdVYmpKeHVVMTV4YnFyX2lrQXNmZ3hTWV9xTHNabFR3?oc=5",
-      "publisher": "Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JR1NLaEF6cGNtZGN5ZURSaVJrb0M0UXdDTUJFNDBwdkM3dkhoYi05czAwbHYwS0F5c2xLNjNCcWJLTjcxTlB6WXhRclA4azg?oc=5",
+      "publisher": "www.daily-sun.com",
       "domain": "daily-sun.com",
       "publishedAt": "2026-12-26T18:50:45.000Z",
       "via": "gnews"
@@ -929,6 +1213,24 @@
       "publisher": "The Times of Israel",
       "domain": "timesofisrael.com",
       "publishedAt": "2026-12-26T18:42:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Two women killed in Riyadh as Houthi-Saudi hostilities intensify on multiple fronts",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdXpPcXR1T1hRQjViTFRMZDdGYXpjUGJULVJQbEduSkswOTM5SmtLWUQxaHpVc0pXYW56UDlSQTUxLWVqVmpxT1hoc3p1a3ZlU2NieDhRSy1WeUE3cEdWdXpHNHVISHQ1dkN2UVJzZlBpb2ZHUjF2dEIyNi0zdFh1aVhoMGFhdlhYdDRtMl9aMzdBWWJkb3l0QWR4d0JJc0R6dkNkNUl6dzhXWk1KdVUzODI2QTlJbkU?oc=5",
+      "publisher": "Geo News",
+      "domain": "geo.tv",
+      "publishedAt": "2026-12-26T18:31:03.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
@@ -1004,82 +1306,6 @@
       }
     },
     {
-      "title": "Egyptian woman killed by Houthi missile debris in Riyadh: Saudi civil defence - Foreign Affairs - Egypt",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CRzJWeTVYTUJSeEhPbGxMcEJ1R09ieDk3MGl2R0ZYUHJOZ2k4MFdlU3lXZHg5akNYTW9iN0dILUZlVjB2cUVvM0dKbklFSVBranlOQjh4Skw?oc=5",
-      "publisher": "Ahram Online",
-      "domain": "english.ahram.org.eg",
-      "publishedAt": "2026-12-26T17:48:23.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5",
-      "publisher": "DW.com",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-26T17:46:27.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "At least 10 killed in Gaza and Yemen as Middle East tensions rise",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbG5WdV9kTDRsazdydGVLbWttMHNCcmZZMHhfQ0hQd0ZWQ3lTYzAxNzU1MWRBcFRrTzJoalE0VjFUaHM2QzlqWGlDQXEtekF1RE9oak5ZOGliY1FsTFpEZ0hiWnA3U1ljUlU3NkdJZERBbU1DNUVkRk1Rd3I2bmxYTmZMeWJLMlQ2b2EwenNXSEVnUEVoS0RadExfMTVYYms?oc=5",
-      "publisher": "980 CJME",
-      "domain": "cjme.com",
-      "publishedAt": "2026-12-26T17:36:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Seven Killed, 60 Wounded in Houthi Drone Strike on School in Yemen’s Taiz, Govt Says",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTS1vempfWEhJS0twRC0yUGU1LVlON3pNSDJsNHpYeW9RWkxtUlhVYzNpaWVSVFc1QnYwRndRdDZyOWJzMEFFYU1ha2h1QUJRX0hXdzJXR1NpU3R4aTdNcnRTV2VBaldGa3pfUVBvTkpfSFZfOVJHSkpnMnZkTDg0RU9MMU4taXdxejJYcTNMejktWVBvdE5UdUZDV2JUaHlWeE5iSzlsMmVZTmJyZ1g3NlVlZDRfb0tBeGVETUh3bXR4SV8xSnc?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2026-12-26T17:35:49.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "publisher": "AP News",
-      "domain": "apnews.com",
-      "publishedAt": "2026-12-26T17:32:20.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmpzMFh1dExsRm1ia2xYYjZXSTR3SG5DcmlBNWNUU0Q3LU5wNlJtd1plcGhjdnBpSjlHb0xrcHk0Y29tbmxJRVRoU09TV0haNDAtcFNSRGFsY0IzNUtaNlgzNXhidklCbmZOTzdhX1g0clY2eVppMld0TW41bFZpV1NWUGdxVVRpcFVPZ1JXcENMTElwNXRlLTBaYjNaTkx1azBEZjFpWmNTV3VpbE1FZkFnMFZiUQ?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-26T17:28:43.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least two women killed, 24 injured after intercepted Houthi missile debris falls in Riad",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNV9XaXhfaklXU1lNZTQxZXpGbG0xNnRhRmNmX1BWb0hwZzBHQmkxVkJ2OEc5VmRranNkZ0xaRHlERXFJV29rb1c4TnlpTERHWmFKUWM3RjNEZHZrcGlycGRwLXNiN21yTUVGYVdMR2hST0JKcUtvR2lPOEFET1Q2aTRJZDVDU1I2bENydGItRnNKM25fSGN2ZmhwWjJmUFJOS2lVTjFzZVRpZw?oc=5",
-      "publisher": "www.dukagjini.com",
-      "domain": "dukagjini.com",
-      "publishedAt": "2026-12-26T17:26:15.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Two Killed in Riyadh Following Houthi Missile Interception",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFVjcm9qU3hrMXdkd0M4YnV0VENjTlltUDdIb2hqQjZVcmxPVi1Zd3M0TElNYlZQLWl2QndMU05SSVlPdFA2ckJ3U3REMThKTVNHdFU0c3F2blJ0RjJEUW9QUWszV0ZHVUVSc3BkUFFiV3Z3cGR0R0gwMDk2VVJKMTFRTGZaMjNuZnZRUmRtTllkd2NHVXBldjN5RlZMYWJiTkNMeDdpUk5xSlBk?oc=5",
       "publisher": "Global Arab Network",
@@ -1104,252 +1330,6 @@
         "subject": "Taiz",
         "kind": "place"
       }
-    },
-    {
-      "title": "Shafaq News..Attacks in Yemen and Saudi Arabia kill 10, injure 48",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRS14dHBrTkFzc2s1VlZVVnFidlRoS29CdExwOFVIMjkwY1RrallQTDhyVmxRMkV5dEk3TTdVTEVxS0FESndTZWlmRWVlWUdrMU5VeTZjb1J0ajZkV2luR3lBS2RTUmhiaGJyNzdRTTNkM3lZbkx4dlJGY3I4eDJ6MjQ3eU5UQmxMdk1QUVp3?oc=5",
-      "publisher": "شفق نيوز",
-      "domain": "shafaq.com",
-      "publishedAt": "2026-12-26T17:15:56.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-26T17:11:21.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Egyptian , Syrian women killed following the interception of a Houthi missile in Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VQ3p2aERpdk9BWTNHd1JPV3pTZ05Lb05GYWZGbFROOEJ3TDFRRU5Qd1RoSFpVRFFMNTV3aG1mMmFvWnJkTmNXc2phaDktS0VIOEE?oc=5",
-      "publisher": "Yemen Online",
-      "domain": "yemenonline.info",
-      "publishedAt": "2026-12-26T17:08:54.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Houthi Attack Kills Two in Saudi Capital",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX250cHJBTlY5RkVYRzg5TW9EN0g5R3FZV2dkUHlMdlZfTWdlbFlicDlWdEZNQWZ4QV9ERVl2NnVBa0NxYjJxNHJSRElmTTZYWmVYcVJFRU5wempjTVFGMENMT2NnQVRYRXFSQTVjZU5JbUV2Zjd5MXFraDB4MDVmXzFrY014SktTUEdkSjZB?oc=5",
-      "publisher": "WSJ",
-      "domain": "wsj.com",
-      "publishedAt": "2026-12-26T16:49:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Debris from intercepted Houthi missile kills two in Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ3ZOVWxnVlB5b2c1Q3duZWJtWlRaUklIa01CVzRxX2Jyc2cwSFpTYjhseGJ4Q2lhRGtheTRFMUo1TlN2blR6bS12d2JCVl9NYzREUkJ3ejNXQmd6Ml8zcmhONjBQdzFqaE5iVkJvZ1BIYmxMaHl4SkhCUHdtaU8zV3Bhb3BCcGVNSWJZT01uZzhDLVNrRGkyT3J5ODg?oc=5",
-      "publisher": "Yahoo",
-      "domain": "yahoo.com",
-      "publishedAt": "2026-12-26T16:48:23.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Egypt, Eritrea FMs discuss bilateral ties and Red Sea security",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFpKV3labFd5empZS0xFUF8xMk9adkJLaGtDcXRNZ3VOZGtVVlowRzZYLXNPbVNoMWZRT0dTbnU0VHNyOE5DXzZlUGhyWEJzYXhibldReVEtSTkwWW9FWUJIdzdoeWFJRHIxbnJubWdzeDhtMEktX3ExMXFTTmhwa3FYVVZmS00tc0N5Yzlub0NoZw?oc=5",
-      "publisher": "Shabelle Media Network",
-      "domain": "shabellemedia.com",
-      "publishedAt": "2026-12-26T16:48:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HV3NmYURKN014RDVYY0JwQ0FGeWJzX1dQeW5wYnQzYXE0RTZHQ3FpMndfdlM5MnNrVmdYaExaS0pSd2FiMWdTbmFBR3EtelBNcmFBc1lvMEVXNm83YXJ3RGFzQ0xQcC1pMVNwNERtejhRSDF2TGtiSUFIQnc2WTA?oc=5",
-      "publisher": "CNN",
-      "domain": "cnn.com",
-      "publishedAt": "2026-12-26T16:45:53.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Jordan Condemns Houthi Cruise Missile Attack on Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlpHbVRHUjF3SkdNa05DZzk3R2swUXdXUU5UNExYdWxKZnVzcVJ2Mnpwb194VDVGNjd4TU11dmhpcWVSTUVONGdpdmdISWhicmpCNkdJSWVGal9ZMUFkM0E0ZEdhOWZXU2tUNldsSms5eE9pVWpjX2d1UF96VTAtU21mbUtOY1hJY1pERlJ3?oc=5",
-      "publisher": "وكالة الانباء الاردنية",
-      "domain": "petra.gov.jo",
-      "publishedAt": "2026-12-26T16:45:44.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Riyadh Missile Debris Kills 2: Houthi–Saudi Escalation Ledger",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWnBYbEdfU1dQWkplN1gyTmhLY05UR2NBTEZXNTJNSGpINHZOc245ODdsazBpSU1ab3hPd0F4VUFoSnFjd29wTFNybzNrMDZjYWEwcloycy1JaVEyX2VYeVdwT29kdzFab0hkWkxlcE4wb2Y5SWprRV96WHBQcHpDSmZuaEhPRDF0clBqRm9fMV96ZlRlZVo5X25fQ05OQS1wTS1QNDNkUVFmZVV0SFpOSkZSWUdkSnZTMTNraVRFdmZPTmFYWTlJ?oc=5",
-      "publisher": "ClashReport",
-      "domain": "clashreport.com",
-      "publishedAt": "2026-12-26T16:37:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Seven killed in Yemen in Houthi strike on camp for displaced people",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQXV0TDItUUtKNjZ0MHV6U1k4eTR4ZXVRTktEdDZQd2ZoNVJ0YlNDblc1aEwzTWE2M1Z3SW05WE01WWhIV3FkX3pwbUpmampCQ3V1UjNYT3hZOWc1ZjBuNEpyNFJyYU9nNkR0SnB3NEpWYldYMmx4Nk1JUE9Fc1Y1T1V0Qm0yMzh4TEF1bHJLZTFiZUhKcVRmclRQYWl3eEI5RnZ5N1hwcjA1QXVsVzNF?oc=5",
-      "publisher": "1News.az",
-      "domain": "1news.az",
-      "publishedAt": "2026-12-26T16:25:41.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "publisher": "The Guardian",
-      "publishedAt": "2026-12-26T16:23:08.000Z",
-      "via": "feed",
-      "tier": 2,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "المصور أنس الحاج",
-        "license": "CC BY-SA 2.0",
-        "subject": "Taiz",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Yemeni authorities: Seven killed, 60 wounded in Houthi attack on school in Taiz",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWNMOG5lY0ZEUWhqNVF6d3IxU2VWekdjblpHdUtzYXQ4UEZud0E5TE45Q2JENTZ1YjAwTk9sMHliVmZSUlZ2djVjWXA3M3A1Nlk5RWlENUpKQ1dLc1k1dGRyVmtyWkRhZERCZEtDZGVwNEs0alVMdGFsUEJIcVQ4MW9wQ3oxYVAzYUlFd3NCeWpFTzFwQmFVSkJ6LXFQRjU5cjd0U2J5WlZCcGFyVk9pakp3NlhhRnE2U0U3U09udl8wdUlPWWVjQ9IBugFBVV95cUxPZmhUQy11ZUF5cE1EZ2IxMWdIcTdfZnZRSTNEeVlpaW1qei1ONXNfUEV3cV8zR2xCcDUwVFZHMnRaRUp4SGNIVnBnX0ZVVmRNeUpSZHAyeF94aFlrNVZTa2tjVnA2YUx3Zmtya2JpS0xCYnFxcXQ0MW93T3dWTEt0VUhQQzQ4U1ZsWjJhdWFBWUd1VmxuTWdDVzJVSTl0Z3I3QWlLbzZIMTZMVjZVaUVGNVJ1QlFOSHBrWlE?oc=5",
-      "publisher": "vijesti.me",
-      "domain": "en.vijesti.me",
-      "publishedAt": "2026-12-26T16:22:51.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "المصور أنس الحاج",
-        "license": "CC BY-SA 2.0",
-        "subject": "Taiz",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "2 women killed, 24 people injured in Riyadh amid fighting between Yemen and Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmxoemd0dHczOGY2cjhsMGdGbkdraDVVQzJtcS1kOTBFTEFHT01CeUVKS0dDVE9odDlqUGduVnF1Y0J2djlZYXBFdzkwQlhrdHdfbG9vZGdURHhXUHNaVm5wZFlzR1dKaTVwOXpiNTByVjR6T1RVWXJ6WHpTQUhuTEdrM25iSnd0T2ZMZTRnenpmWFNXQlBaNkh3NTRFa3pYZklfNlpBMA?oc=5",
-      "publisher": "Tehran Times",
-      "domain": "tehrantimes.com",
-      "publishedAt": "2026-12-26T16:10:25.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Two women, including a Syrian, killed by intercepted Houthi missile debris in Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lVGRRWDhqMmVqYTM5R0s3cjJXQlpSQmJIdXZ4bEpwbFpmdi0yYTMyZDRWclF1N3RNVGV3cE1SMHg1Ry11dEdISnR2VU1FaEFr?oc=5",
-      "publisher": "سانا",
-      "domain": "sana.sy",
-      "publishedAt": "2026-12-26T15:51:44.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Civil Protection: Fragments of a missile fired by the Houthis fall in the Riyadh area, killing two women",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM0U5d2lXVllWSlowQTlJRTJtdlR1YUtyQjV2Q1FXMjJfUlVmRGJraVkyTUlrNWZKelBkbVA4eHhrTE5QZzdjRUt2ckhSenlSM0xHZzhRQ2dDaDNnTEUtSnExbFJJdmxzZFpkbkNVaGppbFN0ZWp5QnlPUzZYenUtLUpnZFVFSWQtMEduSHlXSHV3RlVwSkg0OU5LNGpDQmlybzgyTVdjb25CU2RiZDJrSk9VOXR2MU1RQnA0MlZ3c25RWWQwS3U4N3JKOXAxQkU0WlFEUk5hSk8xYkRi0gHOAUFVX3lxTE44dGZ5cW9ldWdKQ2xKUFYtVnZPdEpnT1l1VGtWUkFNSGV0NWEtVW5EMzQ0cExtUk5BaGlYRng3ei12eDhSS2gwcGR3NGdZLVZ0VlAtOW5GX0NtUkM4c2k5ekcteTRQbzQzdTRkNjZsRE84Tm85dm0zeFJWZWc5TE9vZ0FwaWJsaFZzNjRic19ucWQyMk5yVHNZSXFvTjI0OU9JNHVoLWppLUE3cFNGZVdYSEdyNkJhSkN6Y3dLdFptZngwZnJJSTRPRW40Q1BB?oc=5",
-      "publisher": "vijesti.me",
-      "domain": "en.vijesti.me",
-      "publishedAt": "2026-12-26T15:49:56.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Two women killed, 24 injured in Riyadh as Saudi Arabia blames Houthis for missile attack",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjJGazdGc0ZWQ0xCajU3M3RoRnB2b0szYmNnOTd6VGtJYXVCTXViczgzWDBneUw3Z0xyOUhqWmxRekNnbFlYQ25pVU5ydmNyc1Y1QlBJVUJVVjJMTWY2TTBmcEZFX2doUVFOaXN2SlRuYzF6by1DMmpoWVFpTDhaNWZJRWR4NEpuTFV1Qm5ldFc5cUdYeTJLajBVOVE0Q2tZOTh4YmVoaGctN1BNMG5OdXBRRkc0QjkwdnVlVHZwS0JTMHctaTlIX3pmcGlWeWtzMzFv0gHgAUFVX3lxTE14em91cXlnUXpGbFhxRkNQUG12T1MzNDgwUE5Bd0hsQ2FRVDItZUdiX3UxWGFtWmI4eHJhZXFZNGZ1MGNuRE52YUlSall2QjBySllWVHRZdktmYzAxbXdFbmdfTjR3STFnR2VFdlU3REx2eVV0OG5qRXdkSENuNGxrZHJoWGdJTXR3dFJGb0R0QWp3eGNIRE9EaF9pWEpTVEpPaGpENlZZZWNvcjNzUEMtMTNJYnZfeXhRRFV5QkNwRDMxeFI1N0RDcmdwNE1OR05peVoyS3JRSmFIRnRLY3Z6?oc=5",
-      "publisher": "National Herald",
-      "domain": "nationalheraldindia.com",
-      "publishedAt": "2026-12-26T15:42:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYmQ1ZkVySlp1ckZjSXZrVFdJTGFvTGVUNEt4WmhNU1dfazdUSjFuMkh6czdIbW0ySzFZd0VnSG5TRzdKZUtRR21lUlo5STc2aWJ6RGR3MU83UjdmNDZxTUktbnZwbGp4ZWk0N3V0TXN4emhURER1REhVSS1LTjB4R3RhMUQyN2MzSXJqYmJCQ1VySGtXXzdlZUl2U1BGUnIwRWFwY3lmWjdvZDJ3VHJXVA?oc=5",
-      "publisher": "Middle East Eye",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2026-12-26T15:41:00.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1452,13 +1432,6 @@
       "text": "Missile debris kills two women in Riyadh as Yemen fighting intensifies https://aje.news/pj8ak6",
       "url": "https://bsky.app/profile/aljazeera.com/post/3n5lqkltpbm25",
       "postedAt": "2026-12-26T18:30:04.550Z"
-    },
-    {
-      "author": "The Guardian",
-      "handle": "theguardian.com",
-      "text": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "url": "https://bsky.app/profile/theguardian.com/post/3n5lk4r42352l",
-      "postedAt": "2026-12-26T16:34:58.000Z"
     }
   ],
   "incidents": [
@@ -1527,14 +1500,130 @@
       "lat": 15.3547,
       "lon": 44.2067,
       "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
+      "reports": 2,
+      "outlets": 2,
       "id": "evt_3e08a07d7c9d4337",
       "type": "clash",
       "sources": [
         {
           "url": "https://www.channel3000.com/news/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/article_774c672e-75b9-5516-9858-9d2700fc71cd.html",
           "publisher": "channel3000.com"
+        },
+        {
+          "url": "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/",
+          "publisher": "arabtimesonline.com"
+        },
+        {
+          "url": "http://www.china.org.cn/2026-12/27/content_118829197.shtml",
+          "publisher": "china.org.cn"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Bani Al-Harith, Yemen",
+      "lat": 15.6333,
+      "lon": 44.1667,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_ba5d2b848e7e36ab",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+          "publisher": "The Express Tribune"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Jabal Sabir, Yemen",
+      "lat": 13.5149,
+      "lon": 44.0517,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_7e8487232a569e57",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+          "publisher": "The Express Tribune"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Bani Al-Harith, Yemen",
+      "lat": 15.6333,
+      "lon": 44.1667,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_dc836738ceeed714",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+          "publisher": "The Express Tribune"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Sanaa, Yemen",
+      "lat": 15.3547,
+      "lon": 44.2067,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_fa0924f1d253d989",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+          "publisher": "The Express Tribune"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Lahj, Yemen",
+      "lat": 13.0567,
+      "lon": 44.8819,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a9063f7e19b01ebb",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://tribune.com.pk/story/2647627/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa",
+          "publisher": "The Express Tribune"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Al-Matar, Yemen",
+      "lat": 14.4758,
+      "lon": 44.9017,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_ab4b07b9241c4ff1",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://middle-east-online.com/en/school-sheltering-displaced-hit-latest-deadly-strike-taiz",
+          "publisher": "middle-east-online.com"
         }
       ]
     },
@@ -1849,24 +1938,6 @@
       ]
     },
     {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "siege_blockade",
-      "place": "Sabir Al-Mawadim, Yemen",
-      "lat": 13.478,
-      "lon": 44.0806,
-      "intensity": 1,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_c0f9e60c9fb0333d",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october",
-          "publisher": "Middle East Eye"
-        }
-      ]
-    },
-    {
       "at": "2026-12-24T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Sanaa, Yemen",
@@ -2105,11 +2176,11 @@
       ]
     }
   ],
-  "sourceCount": 182,
+  "sourceCount": 186,
   "outlets": [
     {
       "name": "Arab News",
-      "count": 14
+      "count": 15
     },
     {
       "name": "english.aawsat.com",
@@ -2120,16 +2191,16 @@
       "count": 10
     },
     {
+      "name": "The Express Tribune",
+      "count": 9
+    },
+    {
       "name": "aa.com.tr",
       "count": 8
     },
     {
       "name": "Al Jazeera",
       "count": 6
-    },
-    {
-      "name": "Middle East Eye",
-      "count": 5
     },
     {
       "name": "almontasaf.net",
@@ -2144,12 +2215,20 @@
       "count": 5
     },
     {
+      "name": "Middle East Eye",
+      "count": 4
+    },
+    {
       "name": "prokerala.com",
       "count": 4
     },
     {
       "name": "khabaragency.net",
       "count": 4
+    },
+    {
+      "name": "middle-east-online.com",
+      "count": 3
     },
     {
       "name": "english.news.cn",
@@ -2160,15 +2239,11 @@
       "count": 3
     },
     {
-      "name": "The Guardian",
+      "name": "ASHARQ AL-AWSAT English",
       "count": 3
     },
     {
       "name": "Anadolu Ajansı",
-      "count": 3
-    },
-    {
-      "name": "ASHARQ AL-AWSAT English",
       "count": 3
     },
     {
@@ -2177,10 +2252,6 @@
     },
     {
       "name": "The Jerusalem Post",
-      "count": 2
-    },
-    {
-      "name": "middle-east-online.com",
       "count": 2
     },
     {
@@ -2201,10 +2272,6 @@
     },
     {
       "name": "theepochtimes.com",
-      "count": 2
-    },
-    {
-      "name": "The Express Tribune",
       "count": 2
     },
     {
@@ -2240,7 +2307,23 @@
       "count": 2
     },
     {
-      "name": "Breakingthenews.net",
+      "name": "The Guardian",
+      "count": 2
+    },
+    {
+      "name": "Yemen Online",
+      "count": 2
+    },
+    {
+      "name": "8AM Media",
+      "count": 2
+    },
+    {
+      "name": "アラブニュース",
+      "count": 2
+    },
+    {
+      "name": "Iran International",
       "count": 2
     },
     {
@@ -2248,19 +2331,11 @@
       "count": 2
     },
     {
+      "name": "Geo News",
+      "count": 2
+    },
+    {
       "name": "Fana News -",
-      "count": 2
-    },
-    {
-      "name": "سانا",
-      "count": 2
-    },
-    {
-      "name": "Yahoo",
-      "count": 2
-    },
-    {
-      "name": "vijesti.me",
       "count": 2
     },
     {
@@ -2273,6 +2348,14 @@
     },
     {
       "name": "channel3000.com",
+      "count": 1
+    },
+    {
+      "name": "arabtimesonline.com",
+      "count": 1
+    },
+    {
+      "name": "china.org.cn",
       "count": 1
     },
     {
@@ -2408,11 +2491,63 @@
       "count": 1
     },
     {
+      "name": "Türkiye Today",
+      "count": 1
+    },
+    {
+      "name": "Emirates 24|7",
+      "count": 1
+    },
+    {
+      "name": "Informed Comment",
+      "count": 1
+    },
+    {
+      "name": "Facebook",
+      "count": 1
+    },
+    {
+      "name": "ABNA English",
+      "count": 1
+    },
+    {
+      "name": "The National",
+      "count": 1
+    },
+    {
+      "name": "Arise News",
+      "count": 1
+    },
+    {
+      "name": "TradeArabia",
+      "count": 1
+    },
+    {
+      "name": "NewsCord",
+      "count": 1
+    },
+    {
+      "name": "houseofsaud.com",
+      "count": 1
+    },
+    {
+      "name": "NDTV",
+      "count": 1
+    },
+    {
+      "name": "WQAD",
+      "count": 1
+    },
+    {
+      "name": "The Australian",
+      "count": 1
+    },
+    {
       "name": "Sight Magazine",
       "count": 1
     },
     {
-      "name": "Iran International",
+      "name": "Erithazhal News",
       "count": 1
     },
     {
@@ -2420,7 +2555,15 @@
       "count": 1
     },
     {
+      "name": "Breakingthenews.net",
+      "count": 1
+    },
+    {
       "name": "Nacionale",
+      "count": 1
+    },
+    {
+      "name": "DW.com",
       "count": 1
     },
     {
@@ -2432,7 +2575,11 @@
       "count": 1
     },
     {
-      "name": "The Australian",
+      "name": "Free Malaysia Today",
+      "count": 1
+    },
+    {
+      "name": "Organisation of Islamic Cooperation — OIC",
       "count": 1
     },
     {
@@ -2440,11 +2587,11 @@
       "count": 1
     },
     {
-      "name": "جريدة القدس",
+      "name": "Gulf Times",
       "count": 1
     },
     {
-      "name": "Gulf Times",
+      "name": "سانا",
       "count": 1
     },
     {
@@ -2452,11 +2599,7 @@
       "count": 1
     },
     {
-      "name": "Sharjah24",
-      "count": 1
-    },
-    {
-      "name": "Goa Chronicle",
+      "name": "The Daily Star",
       "count": 1
     },
     {
@@ -2468,15 +2611,11 @@
       "count": 1
     },
     {
-      "name": "Daily Sun",
+      "name": "www.daily-sun.com",
       "count": 1
     },
     {
       "name": "The Times of Israel",
-      "count": 1
-    },
-    {
-      "name": "8AM Media",
       "count": 1
     },
     {
@@ -2488,75 +2627,7 @@
       "count": 1
     },
     {
-      "name": "Ahram Online",
-      "count": 1
-    },
-    {
-      "name": "DW.com",
-      "count": 1
-    },
-    {
-      "name": "980 CJME",
-      "count": 1
-    },
-    {
-      "name": "AP News",
-      "count": 1
-    },
-    {
-      "name": "The National",
-      "count": 1
-    },
-    {
-      "name": "www.dukagjini.com",
-      "count": 1
-    },
-    {
       "name": "Global Arab Network",
-      "count": 1
-    },
-    {
-      "name": "شفق نيوز",
-      "count": 1
-    },
-    {
-      "name": "Reuters",
-      "count": 1
-    },
-    {
-      "name": "Yemen Online",
-      "count": 1
-    },
-    {
-      "name": "WSJ",
-      "count": 1
-    },
-    {
-      "name": "Shabelle Media Network",
-      "count": 1
-    },
-    {
-      "name": "CNN",
-      "count": 1
-    },
-    {
-      "name": "وكالة الانباء الاردنية",
-      "count": 1
-    },
-    {
-      "name": "ClashReport",
-      "count": 1
-    },
-    {
-      "name": "1News.az",
-      "count": 1
-    },
-    {
-      "name": "Tehran Times",
-      "count": 1
-    },
-    {
-      "name": "National Herald",
       "count": 1
     },
     {
