@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-27T07:28:31.216Z",
+  "generatedAt": "2026-12-27T15:30:15.491Z",
   "countries": [
     {
       "fips": "SU",
@@ -14,7 +14,7 @@
     }
   ],
   "center": [
-    30.82,
+    31.35,
     13.5
   ],
   "bbox": [
@@ -24,13 +24,13 @@
     15.64
   ],
   "stats": {
-    "last24h": 1,
-    "last7d": 30,
+    "last24h": 3,
+    "last7d": 32,
     "prev7d": 20,
-    "last30d": 83,
-    "change7dPct": 50,
+    "last30d": 85,
+    "change7dPct": 60,
     "reported7d": 4,
-    "outlets30d": 41,
+    "outlets30d": 43,
     "corroborated7d": 4,
     "score": 16,
     "level": 3,
@@ -153,16 +153,16 @@
       },
       {
         "date": "2026-12-27",
-        "count": 1
+        "count": 3
       }
     ],
     "categories7d": {
-      "armed_clash": 24,
+      "armed_clash": 26,
       "armed_assault": 5,
       "violent_unrest": 1
     },
     "categories30d": {
-      "armed_clash": 65,
+      "armed_clash": 67,
       "armed_assault": 14,
       "violent_unrest": 2,
       "aerial_strike": 2
@@ -184,7 +184,7 @@
         "name": "Khartoum, Sudan",
         "lat": 15.5881,
         "lon": 32.5342,
-        "count": 7
+        "count": 8
       },
       {
         "name": "Blue Nile, Sudan",
@@ -193,16 +193,16 @@
         "count": 6
       },
       {
+        "name": "Gedaref, Sudan",
+        "lat": 14.0333,
+        "lon": 35.4,
+        "count": 5
+      },
+      {
         "name": "El Fasher, Sudan",
         "lat": 13.6333,
         "lon": 25.35,
         "count": 5
-      },
-      {
-        "name": "Gedaref, Sudan",
-        "lat": 14.0333,
-        "lon": 35.4,
-        "count": 4
       },
       {
         "name": "Dabanga, Sudan",
@@ -219,14 +219,14 @@
     ]
   },
   "status": {
-    "en": "30 armed incidents reported in the past seven days, 50% more than the week before, most of them in Darfur, Kordofan and Khartoum.",
-    "nb": "30 væpnede hendelser meldt de siste sju dagene, 50 prosent flere enn uken før, flest i Darfur, Kordofan og Khartoum."
+    "en": "32 armed incidents reported in the past seven days, 60% more than the week before, most of them in Darfur, Kordofan and Khartoum.",
+    "nb": "32 væpnede hendelser meldt de siste sju dagene, 60 prosent flere enn uken før, flest i Darfur, Kordofan og Khartoum."
   },
   "summary": {
-    "en": "The Rapid Support Forces have entered Sudan from Ethiopia, prompting the Sudanese Armed Forces to repel attacks that include drone strikes on the Blue Nile youth centre and El Gedaref, and the SAF describes these incursions as Ethiopian aggression and a declaration of war. The Sudanese army chief has accused the Ethiopian army of joining the attacks, while the United Nations reports that 380,000 people are now displaced by the escalation. The United States has called for an immediate halt to the cross-border attacks. There were 4,680 battle-related deaths in 2024, according to UCDP.",
-    "nb": "RSF-militsen har gått inn i Sudan fra Etiopia, noe som får den sudanske hæren (SAF) til å avvise angrep som inkluderer droneangrep på Blue Nile ungdomssenter og El Gedaref, og SAF beskriver disse inntrengningene som etiopisk aggresjon og en krigserklæring. Den sudanske hærens sjef har anklaget den etiopiske hæren for å delta i angrepene, mens FN rapporterer at 380 000 personer nå er fordrevne på grunn av opptrappingen. USA har oppfordret til umiddelbar stans av grenseoverskridende angrep. Det var 4 680 drepte i kamper i 2024, ifølge UCDP.",
+    "en": "The Rapid Support Forces have crossed from Ethiopia into Sudan, attacking the Blue Nile youth centre and El Gedaref with drone strikes, which the Sudanese Armed Forces describe as Ethiopian aggression and a declaration of war. The Sudanese army chief accuses the Ethiopian army of joining the attacks, while the United Nations reports that 380,000 people are now displaced by the escalation. The United States has called for an immediate halt to the cross-border attacks. There were 4,680 battle-related deaths in 2024, according to UCDP.",
+    "nb": "RSF-militsen har krysset fra Etiopia inn i Sudan, og angrepet Blue Nile ungdomssenter og El Gedaref med droneangrep, noe den sudanske hæren (SAF) beskriver som etiopisk aggresjon og en krigserklæring. Hæren sjefen anklager den etiopiske hæren for å ha sluttet seg til angrepene, mens FN rapporterer at 380 000 personer nå er fordrevne på grunn av opptrappingen. USA har oppfordret til umiddelbar stans i grenseangrepene. Det var 4 680 drepte i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-27T00:58:35.317Z",
+    "writtenAt": "2026-12-27T15:30:15.491Z",
     "sources": [
       {
         "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
@@ -244,71 +244,31 @@
         "publisher": "UN News"
       },
       {
+        "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQVgtSDU5b1V2RmkxODNpX2YwWWVIQ21aR1pwTElDTEtmazdIck9Ic0xjOTFpR1F4SDZ0YWplc05WeXZoOVA2TzBaNGwwQWFtMC1oUmpHZ2RiZVI0ZGNfeVRsczNDSElWSmIwbS05dlNzUW00YVdza1BfU3BWQ3JNWDdpTlljbS1xNW5wYldDMEdaUmdKclBjdFlSREdUdk9fYjdnZmxxWjBOWHU4X2E4bGt6YUhZd2NadDJtOEhEMmJiWVUwaDhVTVN3ZXQzS1pUbWdDSjdiQ0otTURU?oc=5",
+        "publisher": "ReliefWeb"
+      },
+      {
+        "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
         "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
         "publisher": "Al Jazeera"
-      },
-      {
-        "title": "What’s happening along the Sudan-Ethiopia border?",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXB0ZDBSaU9RNjl4bm1zXzV6aWk0Q1ZXWklaNDVtX1JYZ0x5RGtYazIxOXhMaDN2SEgxbTlqNVlUYW1wX2M3dGxGeVpBX09qTkF3QzFCR1FkdzI4ZzlHWEt0T1AxUjN4RkNoMlZPWDFBSXVNdVRIeV85dTFKXy0tMV9ucjl1emlQdEpHbTZjb2swY3pmbG9TWml1WjZLNzZJYlJYbkphMDZWYkJV0gGyAUFVX3lxTE5LQjNHeFRjSFJyTDZreFdhWE5oQ3Vha012RDJ2QVFvNkx3M0cwRmtQNk9MbjQ5M3p4M0w1VEpTZG85SDVXRUdYVGRKNWZ0Z3hOd0hxclEtUV9LTzNVUWdWZXZwMnRMbW9VVGNGZ0t1OWYxN0M3WUM2Y3FfOFd2ZGRJNlVQWng2MVpjeGZmVGNqT05YVWFuQ00tZnhkcTV3SUd5b2UtUFFwODVBNzFjb240aHc?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Drone attacks hit displacement camp and civilian sites in Sudan's Blue Nile region",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zNkFHRy1zTmJFNEFMMnUtemNkTGF5UE1SX05fMnRneUcwcFpVN0xPUlRZaWZOcjJ1MU1lZWdsYXRMZ21RTVFVYnFuQWZoWHdXeGNCTWJ3emNOUzJncmxTSmRzY0xHSk3SAVxBVV95cUxNd2tqd0w0MEJsZW5Rd1dDU1lOVUZwTjlLclRvVGJHUmRoNEhodFR3V1dyS1IzbkFRemdpMHJjUHVtNHAxMTdpUHpLOURES3FkSEJHcWY2WUQxcGNiNQ?oc=5",
-        "publisher": "Modern Ghana"
-      },
-      {
-        "title": "Sudan army chief accuses Ethiopian army of joining attack",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wNDRqMDhWX3RvaW9IcVBJOHhIWF9tbElZdVhaY0gyNG1vc0JrX0dQRGY3anFaWmJmZ1JseldSd1V3ZHFaSE1mSUx1bnZhNTU5czFTN1VhdFBiU0ZjRVZzZkdKX2xQYmlIV1B0TA?oc=5",
-        "publisher": "DNE Africa"
-      },
-      {
-        "title": "Somoud coalition warns of widening Sudan war after border clashes",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fTkhGM291dTAtRzRlMzBBTDBSdENFRjdyVU1MUU14Vl92dXpEYlJsU1NRek90MkhMWnk4NEhwOWZIU3o5aWFsT05famh1SklU?oc=5",
-        "publisher": "Sudan Tribune"
-      },
-      {
-        "title": "Sudanese refugee on rebuilding his life in Scotland",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNclJuZTJiUWM2NzFkRnhnUUdkaVRNN0RrZlZrNTNQRVlHUC1aN2tyMkdOVGJaS3NwNTVveVJGTWhrS21mX3RpeWRJbjhUeVNVeWZaUlotRVg3WFJ1MktXTU9xQUJYTVpjdFdVWVpsS1dvTkNHNEQzQXd2ck93X3VRNGZYUDJnZzByRzhyc1FadDk?oc=5",
-        "publisher": "The National Scot"
-      },
-      {
-        "title": "Egyptian source rejects Ethiopian adviser’s claims on Sudan ties",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1OERSMU5lRjlxeEJXZlZQU0lBYlhaMl9sam1rLUxDclUwQ05hN0VDdmZVTmRWSnZmY240MlRZSDhhcnhRYUQyU2hJS2NLeGpZbWgxcExjWmRHUFFzbmd0cGo1M3BtQl9kS05pdjRQSXZCZw?oc=5",
-        "publisher": "DNE Africa"
-      },
-      {
-        "title": "Sudan border attacks: US calls for immediate halt",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tWnJGWWxiZkJlUjdqc202Z0hYTTcyZHFsdzdUMXY4Q1lYRDFRbllvOE9zY1h1eVNUbXJDX0M2dW9qZjJ4SXZreFdhR2J1cXhCSzBQLUN4UkEwOFhxMEpIc3JIOVVxMDhZby1ELUllbXdBYmt3aEVB?oc=5",
-        "publisher": "DNE Africa"
-      },
-      {
-        "title": "U.S. urges halt to Sudan border attacks, warns neighbours against backing war",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ldXN1b0xFd3h3dDZhN2lWekdlTm1RR3ViTnZsRy1Wd1NfOG15dGNEd3ZiaWg5MTl0VlVocm1PbFpkdlRPQnJ5YU4tZ01MdmVy?oc=5",
-        "publisher": "Sudan Tribune"
-      },
-      {
-        "title": "Sudanese AKINCI destroys reported RSF FK-2000 near Ethiopian border",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFZscGdsdWVsdUIzTmw3TTJycWRoejVwbEw4YUJQaFdWaG5LWGxsanlXaDI3dFdGeDNEZThjc2pJMzhSRUFzMFpycGhsVHdCTzRYUlVFaUdIN1hpcC1pM202R2psZjA0aXZCdGlDSWRwUEJ1RjJVTGVhUHAzbU40MUQwajNjd3R4SUI2QkhQVlowYnl4?oc=5",
-        "publisher": "Military Africa"
-      },
-      {
-        "title": "News Alert: US says RSF launched ‘ground and drone attacks’ in Sudan’s Gedaref, Blue Nile states ‘from across international borders’",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQWdDSzhDQmVnLS1yWmlCU1BYaHlRMkdzV19VaGpsYVVuNjMzTU9LMWhrbm1rY3VOM2lfNEVaN1ZDUkNWdHAyR2p5bDN0TnMyb3lVVFZRNHowdl9MMU1od1hPN3BzZGZlck5WblgxaXhhRmNFUEptRlVEUko1TmFBWXF0NG93b1NNd3FxUHNUZG40U01MWTl2THNNZi1xZTNuaTNSZ01iaGxFMjRUR2FaMDlPLUFpbnA4TkFpUHQtX1NROUp6V1Z5Q3RxajV0NVRjR3dxRy1aQkdFbWxJdW1YTFhLM2E0R2M?oc=5",
-        "publisher": "Addis Standard"
-      },
-      {
-        "title": "Drone Strike Kills Three In Gedaref, Medical Source Says: 37 outlets compared",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHpzeWZ4ZktSZDhrZkZpNzJjQUJ1aGRqZ0FxcUZrYTB5cUdvYkxWWTUxX1IxYlltTjBoampWMjJwSjZXRUtxeGZVcTdBalpwR3UtR25kOC1Pd3pvbjBOUng2TVFtdVUybnEtRmVhUDllWkE2S0NFLTN5bFM0OGQzeE9Tbzd3Szg1OWVmSnk5NU9ESkYwWTJpbXNBZUdjSk95Q0UzdUtkRHZpamNhRmc?oc=5",
-        "publisher": "NewsCord"
       }
     ],
     "promptVersion": 6
   },
   "nearestRoute": {
     "id": "bab-el-mandeb",
-    "distanceKm": 1359
+    "distanceKm": 1302
   },
   "ucdpFatalities": {
     "battle": {
@@ -666,27 +626,329 @@
   ],
   "news": [
     {
-      "title": "US Calls for End to Sudan Hostilities, Halt in Regional Support: 7 outlets compared",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRRczZMbzNaOUtKNC13T3YzbHZQR0syd0c1eEg3bHl6WVFCYzdsZkZ1eUVEMkg5RnpKcmRqTnVMcmlBdWZpRWR1T0xJdV9IVWpNdF9vUVhUbE0wdk4xaThOSXROS09ldTR2NmlvT2t5S0ZiTjd4YWotaWVvdDB4UG1LSzltbkhReWhhMUQ1Rkx6ZEpWSXpZUmM5SDNaZEh4WG1DSEdXaTN2TmsxNzlmZWhTQWsxcGM?oc=5",
+      "title": "Ethiopia calls for immediate ceasefire in Eastern Sudan - War in Sudan - World",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEI5ZzlUbkxoLWF2aF9OcmdWdm9fOU5CY094OUc1RWpUajV2TlpxRjVtQ3czREVzdWFaQndmUHpCUU5ObmZiZ2tqSklsZy1QLWVtQnUyX25VbUN5TzlDaTdNbnJCbmtjcDRtR0Q0RS1nT3pKZDYtZ0NPR05oMDg1Y2Q0Y2JzbUpyUEF4Y2RLcDZaQmVOSzVGX0NwdnBVWEFuVWZieERXd2FYY09JT1NtNjR3?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2026-12-27T15:09:22.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UN warns Sudan’s Gedaref fighting puts more than 200,000 people at risk",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenphdlhmRWJwVnB2dHdhWmtCV1BOY1hUTEFBakZTWWx2MERTVldBbExZektDZWdCbXN6X3VNcXVDWGhEWHJiZVJZZmd0MUNKMGE1bWJKUnAyT1NNdFNKZHVOZTVyekZHcjBlQ3ZnN2MzZWxBNmFrSUFPSmx1X3pOUzJNVUlxamRRejRvTDFZeWNkMk9CbE1XQnFuRnVyQ2Y1X0FuUmFIZTBxZlprbm41Zw?oc=5",
+      "publisher": "The Eastleigh Voice",
+      "domain": "eastleighvoice.co.ke",
+      "publishedAt": "2026-12-27T15:00:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands flee fighting in Sudan's Gedaref as UN warns of risks",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXNlYUVtZ005bVpwSC1MX3VEazNsRXBhSmoteXdWSTdOTXVBdVdmd3ZNSElUdENkLV9aYm1XSlEzbmNlemVrYVlyOHVSbXpKLWRWdW5UXzREa01vOU53c1gxMEt6em42X1lVMmkzeVhhOUNhSkFnc3NGYzBPV3RDVGw3SFAwN21DZHhNa0ZCZHlJekVadEludkR4UVd6MVZGYmlN?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-27T14:54:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands flee as fighting rages near Sudan-Ethiopia border",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDhhY0VaOGlOUDg4cFptTnJVWHFpNTVSeGlVX19nX1pxWFR2bHd5c2hfbTdCbHFUQ0NtaklUa2wyUXpBWFJIVnl1aTRLQUszVjA2M292bmRuclRleG9WZDlGX2oyaVRHQ0l5aHp1VFlCYy1hT3YxUnI2NmFVMmZtMm14U2p3Y2kzUG1TamZSelVINTJrMXhlajF2cVlsRkU?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2026-12-27T14:39:57.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "South Sudan Says 16 Security Personnel Killed in Military Helicopter Crash",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGRnczBpT3JsWjFjbl9LZ0N2OWFwX1ZHWmV0cktJZGw2ZFBkZHNCT2ZFdkxNNk90RG85TmpCdFZ3RTRDWFhrQjNkQ0VpankxNGtadVNCVnV0eDMxcmRsQlNkaURWZm42OWxCbjRfV1F5ZWlfaURrd05QSnlGbTZfcG5vd2lVdVdMN1E4LWhKaVpKT01URl9WOU1fYTlDYU1IeHpvNlJwcTVsRVVoc2JFdnVpNA?oc=5",
+      "publisher": "The Defense Post",
+      "domain": "thedefensepost.com",
+      "publishedAt": "2026-12-27T14:32:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ethiopia Warns of Alarming Sudan Border Tensions, Denies Backing RSF",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX0tjYTdNbU1abGF2bnAycmdQY2dKV2FnaDA0NHVSZ04zWDgyWlJUSGFnRjVnWm5Wdm14LV9US0tGdGs5cDVFZVlTcExLanN0S3ZNc0tLRi03MjVJUm95bE9vY3AwV2hWNTc5bE1qbDc3V2l6eHBPa1JrNG5TRnlmNFJoVFdNRk5BY3ljelZSbUxNWXZRazVGSlVRMUcyZ2tTMXVFWDhWVkpyQQ?oc=5",
+      "publisher": "Modern Diplomacy",
+      "domain": "moderndiplomacy.eu",
+      "publishedAt": "2026-12-27T14:10:59.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "More than 6,000 flee Sudan’s Gallabat areas after RSF attack, IOM says",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yTGR2X0tfYkRNdlFEV09ISkpOUXpKeVBoT1BVWFE3MWt1QUpnaHVTMWQ1azBFdGpJQ1ViamdzMkJwZEhVbnhTQmR6WUpxLWU0?oc=5",
+      "publisher": "Sudan Tribune",
+      "domain": "sudantribune.com",
+      "publishedAt": "2026-12-27T13:41:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Egypt responds to Ethiopia’s accusations of interference in Sudanese crisis",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXJoWUFqMFphLVpuU2NpTWtMTmpoYy1oVGs4NWVoMGRJUjdsV1lWcmVGcGlUdDhDdFlvTFFuSHdZSldfY3lYTkN4Yks2c0RLcW5IWS1feTlpaFpWRFkyTl9pbVI4cmhVOHBHMkN0ZC1kQk1DX29nRkxHR19TcDNuT2pMQVIzWUcxUkZaSjJtakZDQ2RWMFJJNV9Dd0xzdmVvWlUzSElOMHAtbUlq?oc=5",
+      "publisher": "Egypt Independent",
+      "domain": "egyptindependent.com",
+      "publishedAt": "2026-12-27T13:41:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Clashes at border with Ethiopia: Sudan’s army - War in Sudan - World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qc2ZwdnpaT2dqeDRzNEcxa2o1bk9WdGI2LU5Jdi0xekpZYk9VTVJEVjBSc1JiajZhRGdsMjJiMEVRN191cnJwTEdTQzdENUdfc0hiTFotZlI?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2026-12-27T13:22:07.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gallabat displacement tops 6,000 before UN meeting",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ST2d3M0Q5NzJDeUl3SldZVmRONkxiM0hwVWVUVHVHc0o1eFQtdnY2aU9YUnhFZ2REd2lfMDBFbTczOUdNZFZQdUVDTGV6OXRid21BWHg3dGozejRGdEJueHRmV3YtRllJb2VzeGpUNA?oc=5",
+      "publisher": "DNE Africa",
+      "domain": "africa.dailynewsegypt.com",
+      "publishedAt": "2026-12-27T13:14:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Libya’s Tripoli government condemns attacks on eastern Sudan",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WNEptLWx5UjlmcVFhMGJzLVBDdE90RUF5dExudFJ1YTBWV09TUUdTWDNLMXVIdEh5T3JVdXZGU19NelREUlROSG1aY2dFYmE3Qlg3SXh0aDcyOVFRSmF2YlpVVmdhOTltMmhfc0tQaw?oc=5",
+      "publisher": "DNE Africa",
+      "domain": "africa.dailynewsegypt.com",
+      "publishedAt": "2026-12-27T13:11:57.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudan's war reaches Ethiopian border as nearly 5,000 flee Gallabat",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWI3bjhDVERzdlJqZUR2bzNwRXk5MWJRcXBEYXhneWpyVWVHUWlZOWZhQ0VCcVNMOXhwYXF3WDV4VGpGWGg1dVlCNFdINlhMSEFnM2ZZRDkybHRPb09wV2lhbV9UMU80S1pIRmpxRk1DTEJaV05sSy1OVU8tcmJPcTdrNUlHT2NoOHBETzJ5QlNBQkNlRlBTYTZMWWo?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2026-12-27T13:05:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudan Army Chief Says UAE Seeking to Undercut Djibouti Port",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVp3LU9YYnZGZ2h0YXBFQ1g1VUE0SDlIWjVkVUVpWXAxckdTQ0hCQ2hxU0FPNFBnd3B3RW5RYnF5SkNvLUFrTWE4c1BDaW56dWIwOGRJS3ZRZTZ4WWlpenR2NXBpSTZtRjV5T3FHWno0ekVjNGROVTJCMFRoNGVwbjlWdjlYYUd4M3VJRXpDYlgyUFE?oc=5",
+      "publisher": "Dawan Africa",
+      "domain": "dawan.africa",
+      "publishedAt": "2026-12-27T12:42:31.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ethiopia Dismisses RSF Allegations as Sudan Tensions Escalate",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHZpeXJFTDBrMVR1SHRlRjNwdWlYbHkzWDVUMHo0THQ3OWJJRm1TWTZ3XzlFRFZ2bGpSRVYwcHpNRTNIei1RTnNLUXBnNzlPdWlUdG43SnVmWlpVMFhEZ1dVeXFmOGJLWkJyNUJSbENSUVlteWFpdU1QVlI0WXlYUTA0TmdjTGtQX3YyWG1UU3pJQk11X1E?oc=5",
+      "publisher": "Mena FN",
+      "domain": "menafn.com",
+      "publishedAt": "2026-12-27T12:20:09.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T12:18:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US Says RSF Attacked Sudan’s Army From Across International Borders",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmE5SFpwRG5fUGpBSHhrWWFfenNGUkZIU0M2bWZQbHkzWmdnZUV1Q0x5R1JUbmt3S1J3Znp1WDF2U0VnajZqdTQ1TWctZkpIZ3ZnSGZvMTJzZmc4QnVJdTRpQ0VZRk54X1k0Q1k0ZVc1RTVNRHZVZld4RDZjQ3Z0OWp2czNzNy0tdm0wZkZEdEEtdmItU0ZSUjZldWhSQlF1ZTlQOEdrQ0w?oc=5",
+      "publisher": "The Defense Post",
+      "domain": "thedefensepost.com",
+      "publishedAt": "2026-12-27T12:09:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands flee escalating fighting in eastern Sudan as UN warns of growing humanitarian risks",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFMxVmVUUU9kYlpaOGhzU0kzUkR6di1Fczk0cUh6MF8tU3Z3c3V6ZjBSWFdZNl9LS01YRkR6YnB3Tzd1NEJlYmZPZ2xKTXR2a19wbFJnWnB0M085UHlxbS1lWXFMY1JzQkhnUkFmZzh3d1dTOW9kY2ZZRGR5dGgzZVhoVnozMVF6Z2FoaDIwU0psMHc4SUlVTGZOSnhlSmNjZ2tmX0pEWXVjc25YVkFtREE1U2VDMkVMb0lMbXJldnZ2RTJnMnpsMV9Wd2hYQQ?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-27T12:05:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Nearly 5,000 Flee Sudan’s Gallabat As Army And RSF Clash Near Ethiopia Border",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOFJjMUQzZkFIdXFuZXU2QU5xWm9RRjBlOHM1RUZKYVc0d2hWWVZic3ZMajMxSk5Fb2I2V1dLdUVuX1BDVE1RcnE0aUZRSlVlZTdMNjJkS1pBYXdZckJtaUZaeldreUtob1NVeXhLQjh0ck9CenVfVXRMZTBVajNvbkstVzRqaGJjeWVreGQxbDB0N1lVNDFva3Ffd1Jidw?oc=5",
+      "publisher": "Arise News",
+      "domain": "arise.tv",
+      "publishedAt": "2026-12-27T12:04:08.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands flee Sudan’s Gallabat as army and RSF clash near Ethiopia",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbXhfUnFZQ2lMaEJqNTQ3U2s3NzJUQWVPSWtOYWE1RWpYR1JFLUMyUkxTa0RITVBSOEEwNVI5SF9oNC1QZE1xeVRmT3NOZFJaQktubTFad3VOanhFNDV4dWlWWDdWMVFwRlhBamNIODVabVd3cVMwN3BicEVoOGJhT085UnM0U2toS1otaDh6SUg?oc=5",
+      "publisher": "Latest news from Azerbaijan",
+      "domain": "news.az",
+      "publishedAt": "2026-12-27T11:45:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudan Army AKINCI Destroys RSF’s Chinese JY-11B Radar Near Kurmuk",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc01QVFFCaWI3ZHNaaGJEZ0NwTzRLTjgzMjVxZk5LZk9jTVQyRzMyTTVFR1g1OHBWNTk3WGE2NGFyVGNXakd5U1FsRXVpZExoNmpYU3pkTTJmZDNYbzF5X2JDc0lCc1FVV0k4bjl6VW1pdlljMmIyQUs0SEw0Q2huN0NOWjd3SC1GZ3NNYXk3TVQyX21MUm5MejFTaU1YcGw1bzNwb201bDRNN2RCUUNQOHBmdUJmV3FI?oc=5",
+      "publisher": "ClashReport",
+      "domain": "clashreport.com",
+      "publishedAt": "2026-12-27T11:43:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Why Does the SAF Blame Every Neighbors Except Egypt?",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUtjU1BSSmJCSUdhRGRXX2hneGxFNWVsVFcxemNKemg1S3hBZl9rNFJQZWJtSGVBa3VUVExVcnpLSUFsNUc3cDJ0M2ZMUVlleW55LThYYkEtdk5XYjdQSWpEMUF5UTl6bk9rd2JnWExuS29qVUZXMjZBczJSMFJoQWxTMmF4MWJ2Z19QaDNuMA?oc=5",
+      "publisher": "horn review",
+      "domain": "hornreview.org",
+      "publishedAt": "2026-12-27T11:34:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudanese army says it destroyed RSF military vehicles near Ethiopian border",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1NBY0VnOTUwNHVSYktnZWc0N0w2dFhQZDJCUlFwWTBtcWVHSFVGYTJiT3dsSExRYXlBb2QySndFcnVFQWVZUmljSE83RFZETklFZVdkOThGcjRlTTBiaG0xSjBjZUYzUjhoYlRCMzFVcG5QT0JtSmVfbWNxR05PYmw3RXQ2cEszRHJCQUJucExaZEdaOGtfUUNFVzh0SzhqSWlzck9lZVNNMDdYcHNiekEtbEQ5SGM?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-27T11:22:35.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQVgtSDU5b1V2RmkxODNpX2YwWWVIQ21aR1pwTElDTEtmazdIck9Ic0xjOTFpR1F4SDZ0YWplc05WeXZoOVA2TzBaNGwwQWFtMC1oUmpHZ2RiZVI0ZGNfeVRsczNDSElWSmIwbS05dlNzUW00YVdza1BfU3BWQ3JNWDdpTlljbS1xNW5wYldDMEdaUmdKclBjdFlSREdUdk9fYjdnZmxxWjBOWHU4X2E4bGt6YUhZd2NadDJtOEhEMmJiWVUwaDhVTVN3ZXQzS1pUbWdDSjdiQ0otTURU?oc=5",
+      "publisher": "ReliefWeb",
+      "domain": "reliefweb.int",
+      "publishedAt": "2026-12-27T11:15:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Khartoum not surprised by Ethiopian attack: Sudan FM - War in Sudan - World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3X0tLcEtJTWM3cGhWbDg3TVNyZ0EyWXNZU2lqdVUwWXliaXdoY1RvX1d3TGVnVUxxVkp2Y2lNRnVSOTV5ZHFBaE5GbFhUbldIRmFRRmo1MzA?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2026-12-27T10:59:16.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%C2%A9Nile-Project_-Sari_Omer_0025.jpg/960px-%C2%A9Nile-Project_-Sari_Omer_0025.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%C2%A9Nile-Project_-Sari_Omer_0025.jpg/330px-%C2%A9Nile-Project_-Sari_Omer_0025.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%C2%A9Nile-Project_-Sari_Omer_0025.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Evon2023",
+        "license": "CC BY-SA 4.0",
+        "subject": "Khartoum",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Sudan Condemns Missile Attack on Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IdnZjVnNSdHVoQlY4Zjh6Rko0MDJyTk5DU0lHd3hrU2pFejJCTnRkY0FZNnZ2S2JUS3hhM1JNdWY4Vk9SU1NYTHhR?oc=5",
+      "publisher": "وكالة الأنباء السعودية",
+      "domain": "spa.gov.sa",
+      "publishedAt": "2026-12-27T10:22:09.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "More Than 6,000 Flee Sudan’s Al-Qallabat Border Areas, IOM Says: how 18 outlets framed it",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXk0N21GZXgwYXlZRUI0bnZUcjY3T0ZFRzNINmJ6RmZ4bHc1eW84T19DRjVRMzlEYnlLaTYyWUtCNjRfSHF0MlBWS3Z1Z005bXd0RUlEeHRKOVBqS2RJZ3JfVlZfNDNSN2JmOHg5SGVnMkItWnRQdXBxYkhIT3l1cEpyWHlreU5PZzAxa2FPelY2aFJvR1NFOHcyVVFkVElrWHdoV1ZWZ21HYTIxZEl0TTFNMTJPMEtLTjBLS0ZjcGpBWUMxVThuY3ZfRC1ob0E?oc=5",
       "publisher": "NewsCord",
       "domain": "newscord.org",
-      "publishedAt": "2026-12-27T06:20:15.000Z",
+      "publishedAt": "2026-12-27T10:21:12.000Z",
       "via": "gnews"
     },
     {
-      "title": "Famine Threatens South Sudan as Mothers Go Hungry",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdC1xMVRWOVNyY19nR1p2Tnl5VGQwclVtbTVLT0ZMQkZDbEVMU2pKbUpoMWNKTmdoWXkzUGJodlg1aVFULXgzbHF4ZWhKMlBhaVdpT3pmMmVGUTlyb3BjMFZxVF9yRzl3eTVsR0wyT1VqajVCZ1ltOG14dUNMeDQ4aDZwSUw?oc=5",
-      "publisher": "Mirage News",
-      "domain": "miragenews.com",
-      "publishedAt": "2026-12-27T05:30:00.000Z",
+      "title": "Sudanese army claims ‘heavy losses’ inflicted on RSF in West Kordofan",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGpoVEFyOTJkbTVYZEQxeG5ZNi1OT0pLRGVreThFMW1VNlZDdjJvLUxpaHpUVWhPRjZjdzRPM2tzYU12WUt3b3BjZm52VFVUVHFoYV8ydVRHTEhWYkN2SlBZbFA5MzV4cFUyY1IyOW5qVTkwb09DSnU3a0VnakhVVnV3LThJbVRLN0ZmZWFmYndlWlJTTU11R2JBd1dCN2RIb0ZfMDMyUmJodw?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-27T10:09:07.000Z",
       "via": "gnews"
     },
     {
-      "title": "Macron Steps In as Sudan-Ethiopia Tensions Raise Fears of Regional War",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObkV0V1kxTmZKMnNkb0Q0b3FJUmF0RkJMQW1xLVlWTFIyNWcwM3V2c19vTjZhUzZDRGo0ZTNNeDZpY2ZqZmxHOVpGeUcydkJSNlpPeENRVHRfd3BrdHJVOVo2aWp5a1JrOUpjU2xXRDZwR3lmcmt0Z1duZU5wN0tKLUpHMENKclFCbjFFU2FxUjIyN2l1RDRuclR0S20?oc=5",
-      "publisher": "ChimpReports",
-      "domain": "chimpreports.com",
-      "publishedAt": "2026-12-27T04:58:38.000Z",
+      "title": "SAF drone strike kills civilians in Central Darfur’s Zalingei",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTVkN2pjZHdxZ3BpWElCcGRxWENwNjNzbjViQnN1ZllJT3BwME5zdVk1WkNmOVRzVzRBdlBCWTN1ZGRrOGFpRG9wUDJQZnFmMWpMWURnREpDTEdUbVhSNlRmVXpPZmxNMkxIMUdpVHY5YjZOQWhpUm9obGVHSVA1WGFucUJpM1lERmhuSzRVN3ZRLWQ2a0Jxc2dOTFlSMEwtcVg3aHRCRXY?oc=5",
+      "publisher": "Radio Tamazuj",
+      "domain": "radiotamazuj.org",
+      "publishedAt": "2026-12-27T10:06:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudan asks AU to convene emergency meeting over alleged RSF attacks from Ethiopia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjA2T3FCYmlQcjY0WlZZZXczbzNzNFVvQmpuS2l0MnFYeExSTFQyQTVITm4zWjF6bWNCMW9BSl9PaHRFeGowdmczZ2tKdk1NTE1kd0J6V2xvSWRDb3BuTmFiVVlTUFlTQXFtTmp6Zk1ZQWppclJ5MlZudTBpVDVrZTNTOXJBVjRvbVEyOEFNcUg2V1cyWXk2NlBWd3dmOUhCZkFac3h3MENEV3dQeEc0dThZUE0ycHNJeExEOEFUYw?oc=5",
+      "publisher": "The Eastleigh Voice",
+      "domain": "eastleighvoice.co.ke",
+      "publishedAt": "2026-12-27T09:59:14.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "In pictures: World chess stars battle for titles in Istanbul",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iSGx3cDRUaFBVRGVPUnotbmd0U280WVdKSjRSRklCT2dKTnhwNXFidGp5T01pcy1COVpmVC1saF9iV3hGSndBaFMwNDVBOThHdXBCcW5reDk?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2026-12-27T09:58:59.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Hunanuk",
+        "license": "CC0",
+        "subject": "Istanbul",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Ethiopia’s Strategy of Restraint and SAF’s Despair",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWm5fVFZVcFJRVUliUll6TWZfazljYldLZkpVRlA1aVljOTVNUE9ELUl6dmRXa2F4REdxR3NrM1RwV2tRdFRJd0FMalB1U1pRT2h3S0RkbUxLRHg2TjNxRnI0aHNiY1ZGQnMtaldrdW1sZmFZUFZNY3JGeUNnMnFqOS05bHBoZlRMbERV?oc=5",
+      "publisher": "horn review",
+      "domain": "hornreview.org",
+      "publishedAt": "2026-12-27T09:43:12.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1JENjF0YTFhRFhsT1UzQTFCTlQ2SDk3SXhmN29kNDM5YnNwOE5uXzEwb1QwNl81MDg3UEZBMDdYQ2JiYzF6S21OeXZyZVFQREJLWExmejdkLTJjTkRyaWdRQ0pvX0QtaGd0ZlRLQ2ptQmVJOUdvOXhQRU5IMFhLaV9XajVFclk1ZExzMTNVNEh0dFB6aGNJOWVIUGlkeVhP?oc=5",
+      "publisher": "Johannesburg Sunday World",
+      "domain": "sundayworld.co.za",
+      "publishedAt": "2026-12-27T09:15:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-27T08:30:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US demands immediate end to Sudan fighting as Ethiopia denies backing RSF attacks",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHVmUDhSenJrTmlNODE4TEV5Qkt4eHRuQ1p6bElwbzNKb2JIZmRSZXBfRFIzMi1UMXF6eGdEQUpDOUJpZWdwU3luR28xajdUbGp2dnplbFRqcFYwQXBYaUVnOG5OVkppUjVkZ2VpNVBLSmNaNkJJLV9NMndubEJfS2hNeENTSmRDQVI1NHJJenJPN3dJWE0yZXNWTVpublFuemF1UjJPeWFRU2d2M2s3Ml95U1U4T21CRTZaanJMNzVhdw?oc=5",
+      "publisher": "Türkiye Today",
+      "domain": "turkiyetoday.com",
+      "publishedAt": "2026-12-27T08:24:49.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Egypt accuses Ethiopia of plotting ‘aggression’ against Sudan | Africa News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYU45WGQwQW1lUURhQmxOVWNWM0VWLVBpOFl5RDJocF9wektJamlvLWNpWjI2MDZuS1VpV1hEd0pGS3lCRkF5QXFtYVQzZHBoNU1VVUtQNGhtN3hxaUZBRjR5TXR4cklXX19QQURidGFEdWgxakVvRGNOcVVMZHktcjYyUHZNX1RJOHc3dmo3VXBZREVibllVMktxa2N6VTg?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-27T08:22:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US Urges Sudan's Neighbours to Halt Material Support for War",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzNuX2g0eUxZWTV3eXUtR3hXR3otazBfMzR6U1NfZVpEbEd0U1ZWbmNyazQ5S3MxYktKWmtOOTdHdHRmTi1pamxadkNYMS1PY19NSUtCa3k3NS1ZQUM2bFRaS1dBeUZTd1YzYUVhODBTMDJ5c0lvMG1nZ0wzbUxuYjRPUWo3ZUkwcTE2S1pVZjdBdkE?oc=5",
+      "publisher": "Dawan Africa",
+      "domain": "dawan.africa",
+      "publishedAt": "2026-12-27T08:21:46.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Macron calls for end to Sudan fighting after talks with Ethiopia's Abiy | Africa News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzlmaGloSHlJSHhKTE5pTlhQdThwZ1pTM1JFY185N2pkdWt5LWExamJHUWg1SzF0NWdzcWpRZ2RlVmNvdHNOTnRzODF6N1lDWktQU00zZEVEbVRyY2dqUk15Z2pqLXVnV09iZnFHb2g3cGZmdjU1Rk9FaUNZM1RWUjk0bVo0aE54bGV2X1J1MjFJT2NWeHJpbDNKTXd3RUVEa1NEOFR4cUlibnUwd2c?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-27T08:21:37.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/960px-Emmanuel_Macron_2025_%28cropped%29.jpg",
@@ -700,11 +962,45 @@
       }
     },
     {
-      "title": "Military helicopter crash kills 15 in South Sudan",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa19WRjJZM2dCaEpBakxyeW9EQjlubGdnU015SWc4UlMwWmlkWGI1VVJIS016MFhEeDNEbkxaWmdhVkRKRExsa0g4LTZDU2U2WG0yQ3RFaTdXaVhfV3VoNjNPODFZeDFGSHNxSDM5dEVJUC11SHVNY0VsSDdmVnloQ2Y4WElXWTUydTNfVDVjeU5RbnN5MDhxVDVCWmowQTFhekhLb0V30gGrAUFVX3lxTE1Hd0Y0emVRWlhEMERqWGg4NDZLdE5sNWRZWUdnOW9oWUxyMUc0RF92aExXMTJiVG9jcnFiWFZtSnhLYlI4cnU5eExPZWtEOE81eU1yUGRrcGdXb2FOeFhMYTl2NGd4MW44X2phVHF2akZ2RkdBOVBKcHQ2Ujg1bDJUMlkzWFRwcHF2Nlk1RVhNcjFQN3ZWcV9KbTBVeFctUmNZMmR6aTE5NUp0UQ?oc=5",
-      "publisher": "upi",
-      "domain": "upi.com",
-      "publishedAt": "2026-12-27T03:25:35.000Z",
+      "title": "Nearly 5,000 flee Gallabat on Sudan-Ethiopia border in 1 day: UN | Africa News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlptTFBzWElJZUV0X0JUUHlyOUh3aXpTbkZUcExvcU5EczZBc0J6YnJoY3pKZkxKY2hKZG14ekFZbEx3M2pOYzBnYVhzNlpkamMwVnFDcXhhTjhiWDRCaG16VE9Pend1NjRrVmhwcEs0MmZINGFRcHVQSUEzLWQ0UjJ0X1BhZW4tMmNybk8yRXgzc0s1YXRUR2p4MURGS2FmRTVj?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-27T08:20:22.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudan Adviser Accuses Macron of Giving Ethiopia Diplomatic Cover",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVZoUS1ESXJRZnFzeUdQSmRjS2pqVl9hTHRjRElnTUVMNVNFbUliYkNXdlVLaVZyTlcxZTkzTXFSMnUzSDdSVUF2Q1Rzc2NHV2N4c2tNOTN5VWNDemJqc0hXUXB3dGN4UmhUcjN2Ymx5cGNJcEZXeGVTVlpsWE8ybU5nQWJ1VElXQnNxYTQ5djlFZWJ4MGhjczlB?oc=5",
+      "publisher": "Dawan Africa",
+      "domain": "dawan.africa",
+      "publishedAt": "2026-12-27T07:49:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/960px-Emmanuel_Macron_2025_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/330px-Emmanuel_Macron_2025_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nebojša Tejić",
+        "license": "Public domain",
+        "subject": "Emmanuel Macron",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Egypt accuses Ethiopia of backing RSF militias' attacks in eastern Sudan - Foreign Affairs - Egypt",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSFlNQXpjYk5sMGRiRjNka3JJVTBLbGk0M3BDUjdhZHE4V09NOFc2RG1WVEJmeVczTkJnNFdWanNIYW5KbVRSMDYtTGVJZGVTSFdlbGxyekNKWFE5dVRBcDcwdU1IcVZMUjJvN2ZyWjF3UlBiRTVfaDBxLXpubUN0TC13SDRFeUJocVI0OXctd0F3SmlfUkEyMW9sTnB5ODk1SWVHT3hVRFloWktKVFBpS3ZicmttQlVlYVhtTUQxWVE0NFYwLWdYWUltUHo?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2026-12-27T05:15:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hR2podjJMYk5HMlVxRkxqdnhnQ3lXay1JNmxqb25VMXlzbnpaY19pUDJEeXdOa3g4dWZoOFI3Wk9lYy1WX0xKMWlCc0ZSWGU4VVlrS1BrZw?oc=5",
+      "publisher": "UN News",
+      "domain": "news.un.org",
+      "publishedAt": "2026-12-27T05:10:00.000Z",
       "via": "gnews"
     },
     {
@@ -713,22 +1009,6 @@
       "publisher": "Modern Ghana",
       "domain": "modernghana.com",
       "publishedAt": "2026-12-27T03:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T02:33:31.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan-Ethiopia tensions rise after RSF’s cross-border attack",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWpGUEduOUNXaDdEQ3B4c3hRSGdjOC05bE5EX2JWUTdTVWlobGJVamZmTjB5M1NsOEVSWkVmYkhWTUVYMi1vS1JTSlV0Mm1KRWJ1SzE3enFseUpEZ3RibEdEaHJfa0d1Szd6SGs5eV92dW16aXdDSEZFVkVMal83dFZ6ZHJCQ1B6djlhYkVIaTR4eHpzTTB6V0lacDdEOUFYc2g2dTVUTmtKRzFqbWZF?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-27T01:11:08.000Z",
       "via": "gnews"
     },
     {
@@ -780,19 +1060,11 @@
       "via": "gnews"
     },
     {
-      "title": "Africa news today: Nigeria crush kills 20, US warns on Sudan border",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KZUxiV3JRT0VqQUx1M0pyY3llN25wRVZWdWcxdWhhSF95bDNTcEVLZ2o3X0oybEdYYUdITndzMEtkcldDdnBHQ01oWlY4YnhkQ3JMSFhDd2dvaVIxMmRkZldlQjhvM2pfTU5DN21RdnlHaTJh?oc=5",
-      "publisher": "DNE Africa",
-      "domain": "africa.dailynewsegypt.com",
-      "publishedAt": "2026-12-26T22:50:20.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Egyptian source rejects Ethiopian adviser’s claims on Sudan ties",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1OERSMU5lRjlxeEJXZlZQU0lBYlhaMl9sam1rLUxDclUwQ05hN0VDdmZVTmRWSnZmY240MlRZSDhhcnhRYUQyU2hJS2NLeGpZbWgxcExjWmRHUFFzbmd0cGo1M3BtQl9kS05pdjRQSXZCZw?oc=5",
-      "publisher": "DNE Africa",
-      "domain": "africa.dailynewsegypt.com",
-      "publishedAt": "2026-12-26T22:16:09.000Z",
+      "title": "Türkiye expresses 'full solidarity' with Finland after airspace violation",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LTnFSdXc5TU0zY1drZmM2bUcxYmZlNjdyaEhWaF9MdkFuZFRJRlRQSHVUX1FVUXptaUl4NjEyWDZqd3c3cWFsdmlscTd3OU9IeE5TU2Fka1c?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2026-12-26T22:36:41.000Z",
       "via": "gnews"
     },
     {
@@ -801,14 +1073,6 @@
       "publisher": "DNE Africa",
       "domain": "africa.dailynewsegypt.com",
       "publishedAt": "2026-12-26T21:57:41.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "U.S. urges halt to Sudan border attacks, warns neighbours against backing war",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ldXN1b0xFd3h3dDZhN2lWekdlTm1RR3ViTnZsRy1Wd1NfOG15dGNEd3ZiaWg5MTl0VlVocm1PbFpkdlRPQnJ5YU4tZ01MdmVy?oc=5",
-      "publisher": "Sudan Tribune",
-      "domain": "sudantribune.com",
-      "publishedAt": "2026-12-26T21:37:20.000Z",
       "via": "gnews"
     },
     {
@@ -856,22 +1120,6 @@
       }
     },
     {
-      "title": "Children among four killed in 'horrific' Florida apartment stabbing",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DZjVVTG8tZHdFS1VuMmpzRmtQVlF0VDl4eUY4R2UzSl9UY0ZEZERhbk92MWEzVm80U1YzZTZSeWdSTjM5QXVXaGgzRHBjeHk4MkZIdTVPdmE?oc=5",
-      "publisher": "TRT World",
-      "domain": "trtworld.com",
-      "publishedAt": "2026-12-26T19:35:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudanese army claims major RSF losses in West Kordofan — Anadolu",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGx6azg0NlpPcXBXSHl5WWpzY1AwX3poYXN0YjF0cFBuQWU5cy0zNnBaazBDd2w3UTNsdHgzVnBBc1ZxNW5WNjBoSnNqRktCRzVRaXFiZ1hyZDZkdzBUX0p2b0owWl9mazhIbzg5ZlFkSklmODZRb1B1YmpEWlBYQ2Jja2dhX2RRMkZ0MWltSWZpdElsdUQ1SExNV25vOTJoQ3paMlZXRUk0dw?oc=5",
-      "publisher": "UA.NEWS",
-      "domain": "ua.news",
-      "publishedAt": "2026-12-26T19:24:42.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Ethiopia again denies involvement in Sudan’s conflict",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNHhIeFNjRlRTZ2daTmxpSnIyeThTU0RvRGZ5VTZ2Y1JOemxvOTJ2S0FJbFdGZjlmcHJSU3padU5oLWJyOWIwVmRBeC1rTGlsWDdhY3pON3IyRHg5c01hZW1BZ19aanAwSmFSWFhkSEtoSVlYMFBwRW1hUzJTQmNQSzBXNkxodFBKTXNBVUZaN3R3STYwTmZZd0EyOHh4UQ?oc=5",
       "publisher": "Ethiopia Observer",
@@ -915,26 +1163,10 @@
     },
     {
       "title": "Nearly 5,000 flee Sudanese town on Ethiopian border in 1 day: UN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGdZdE1uaU1Wckc1NFV0WEtwcUl0M01BNENEaHJiMG51elg1N3k3ZG00TERuNUtscDA3VF8zNFRzYUpSUk50Y04zQ1owdGNfWVhpZGYwcUE5dWtvWHRSZHBVYjZibUNOYm1saG0yWlkyamthOElYcllNeGFOUG5CVzM0VjM2empwWHhVLVNDMW1KYkJBQjVpTUNtVmlNVGZC?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2Z0VnZzbm0wS3Y1cUNTZzZTdnZJRFYwaEpmTW9QenZKd3dKQ29kbEdLZk9nMDVJVnJFM1ZHUkZPbndCdlRKUHRwdjFjRzJZQjN6ekFxR0V3b1NDSHdRNk14RmxucW5SeklfVWFZOHhXT2E5MHRBZENsaUdJbXBfTXBZYkhaejBRWkp2cUpESElycW02Umh3OFo0amFUUXBLalo1SDhB?oc=5",
       "publisher": "Anadolu Ajansı",
       "domain": "aa.com.tr",
       "publishedAt": "2026-12-26T18:29:47.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQnNqSlo4QW95ZkdzbHk3cm90MnhfTTVtYjJ0Rk9CVzJMSldxSUxGTW9fU2N5UGZQRWxTc2V3RTN6OUpOZWVxSnNpbWhUMTROMzA0TmRPVmQzY21vT2xvNUppOGFiSkpnblppVWhka1pEckJCYXZBcVlWQ1ZZZlZTWHE0aS1XMlJHQjEwcnZRNzNfVjNjZDdrSk56WUR3Zw?oc=5",
-      "publisher": "WINN FM",
-      "domain": "winnmediaskn.com",
-      "publishedAt": "2026-12-26T18:15:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan Accuses Ethiopia of Declaring War Through RSF",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0JoMVdwX0V3XzhEVnJOUWVlUHNMLThOZFRNbWFHc0QtelFfV2xUazh4TGRMMjdHWEJzNC1iZ0ZMazhiUVVEMTBLSWFmVGViN05vNE1hQ3ZicGp6ci1Fam8tUjRVUG43d1VYOTZRdE1wQTdnZFQxLXpxN2dlWG41cXJqMTJNbVd6?oc=5",
-      "publisher": "Dawan Africa",
-      "domain": "dawan.africa",
-      "publishedAt": "2026-12-26T17:49:51.000Z",
       "via": "gnews"
     },
     {
@@ -947,272 +1179,10 @@
     },
     {
       "title": "Egypt accuses Ethiopia of plotting ‘aggression’ against Sudan",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3p2Zl9oUFRKV3RjTmFVeXQ4MjBIVFpuaVFRdlJsekFLWXM4UmFJSERqZmhBSmFsaVc3OVZuWHNULVZDbG5FR2FIZGcxMW5CUmUwcWN1VVh5Xzd1b082aFUxaFZsTWhIZkdaMHUwd3RyYWVtaW5fd0xqbko4VGxyWk1idjhRWWhQMkxXMHZQcEVmNk5ZSHJNV1pHMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalFYU3V4UDNCN2U1bklOS1pXdUJ1VF9SdDA2d09qWEVXeHFUMHlGbzREQUQ3OFl1WDdpOGExU3ZkaHI3VXByWG5YSVFJUzhzOC16cVlxZzlzSUZ4Wm4wWXdpTXZhYTFuSzBqM2hBWmpPeUM3ZWFodmlTUVVWQ2M0U0JFRzRLWHVGNFhOWDFpWGtwSTlfT21TVDNLb1d6NURl?oc=5",
       "publisher": "Anadolu Ajansı",
       "domain": "aa.com.tr",
-      "publishedAt": "2026-12-26T17:10:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ethiopian aggression against Sudan is 'an act of war': Sudanese FM - War in Sudan - World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zQnl3SU4yUEpZTlV3aE0xY01NaWtybW9tZk1EanNnaWtSYlRyRUhSX0RjS1hZLUFNQktFLXZvTmMwNUJ4TU1LRjNkNV95ZVF2WGZnT0lKR0E?oc=5",
-      "publisher": "Ahram Online",
-      "domain": "english.ahram.org.eg",
-      "publishedAt": "2026-12-26T17:04:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Deadly back-to-back Christmas stampedes hit Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzYWJPUlVZTXJyTTFDY2g1MldDS1ZTSWZTRGNMNHVHSkRiZE54OXJ3VXdRQ254dndSU0V1NkZrRHo2VHNCd0hoSnA3RTBQNFlFUDd3OXEtekU?oc=5",
-      "publisher": "TRT World",
-      "domain": "trtworld.com",
-      "publishedAt": "2026-12-26T17:00:14.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan Seeks Jets and Spares to Revive Its Battered Air Force",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNm9sVHZqTzNFWWl3Z3JQb1lnVzBRaXh5eXFKQmZVVFFRVk1KbFlKbmdTWkd4cERIWk9tZTZSWmxYWC1LWW0wZVJUQnpfRWxia2hLUzZGelZGQUUtYzF1anpDV0xjY3gwX2Rqc3RSMFMyVk9raktNWi0yUGZZeWYxMGJXa21BcFUxanV2djBVWF9Dd0toSG1janQxTDVGdw?oc=5",
-      "publisher": "Military Africa",
-      "domain": "military.africa",
-      "publishedAt": "2026-12-26T16:55:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan–Ethiopia Border Clashes: Who Claims What Ahead of UNSC",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVFc1eS1pa1JfcHhNdUhxV3llTmc3clRwWXRfV3Vwcjg4QTk4enAybkdJeDZKRUdyeUlWQVhWS0VjdzFmVmNiOVE4bkwtUlBfeGJ6eDJRU0lqQXl5OG5WRkRCRzFVN2N2MTR6ckd3UmpmS2E2YzVKUXJBMUZxTHBlSDdsbGpRWUowV2xPZW11dUZLUVN4Nzl0dFF1S05CTG1HMzFNTmFDa1pMYVdHYWdqM2pXbDFvV3V0Z3lZVmdQTmpkZw?oc=5",
-      "publisher": "ClashReport",
-      "domain": "clashreport.com",
-      "publishedAt": "2026-12-26T16:20:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0lvMnhLamZFdUpudTdxNkEwRVRtc1lZNHR4RG5adXJPcEg5MFBJUVFIbHdvM1d0M3Y5TFdwT25IMHcyblhsNW9TZ1o1a2dqU0hPOU91RzdtZWRvelpOT3I4VnMtRHFwcjhmeGhRb0RRR1QyVEE3a05qSUhUY1lLYUxIVDg0NUc3TlNSbVVhUXBWZmNYb244MDVHZUFWWknSAZ8BQVVfeXFMTjRrRzBzX1JsODVxNnIzOS1aS0JGYkVDTHhXREV0eGw1aElUUjhkd2hpUnVNNWZkZ0VDWUxiVjFZQU8yVndRXzBaQkZyLUZBTi04OGxSU1A1MGFRZ0JHUU1oUm1GU1h2czY4RlJCUTV5V2ZYb3BqRnpiVTdwdHBXMWlrMFNaaElhUmNvclBGRFRHXzc1X2FXdmVoUjcteHdB?oc=5",
-      "publisher": "DW.com",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-26T16:17:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ethiopia expresses alarm over Sudan border conflict, denies supporting RSF",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEhKcUpXX1U0NVRaZl81MUN6dHlKX2tLWnNReVhpc29xVUtRMUVKTGZseFdCVU1RUUw5NlJNdHl6eUJqRHdIUnlkZHRVRmN1VEZzQm95LVJUdThUUi1tRGM5RVFZeTlucmR4R1VNM1IzU0JLaDdUNlhDTjRtYkhMZzhvbnBwX0NSVDk5Um5sNUY1V3JfNXZVY2J3?oc=5",
-      "publisher": "Latest news from Azerbaijan",
-      "domain": "news.az",
-      "publishedAt": "2026-12-26T15:48:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Macron urges end to fighting in Sudan after talks with Ethiopian premier",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaThTQ3pPcFNTZDVaWFB2dWkyWmFPVExjXzFCUmJUaXlSaC1PMzNxc05nNEpXMWJKaUFiSGxmbDE1U285dXRVb3ZhYnMyb2tvWk04S2IyanQ2enlDWFVxcUNWRkI1UXltWG4zSXN1RVd3dnF1WWlWSklvSTFBa3A1SV9faUstYlFlU3lQN29rZnZwNHRRUEVRd0JTbUFZX3FFM0NmemQ0M0NObk9rLWtZNg?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-26T15:13:58.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/960px-Emmanuel_Macron_2025_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/330px-Emmanuel_Macron_2025_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nebojša Tejić",
-        "license": "Public domain",
-        "subject": "Emmanuel Macron",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "15 Killed in Military Helicopter Crash in South Sudan",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CRzgzR1puWnlYVDQ2bDZ2Z21hYkNmNFpsenNEZTNtWk55TlVFQzVMWGE3UTdiVWxteVctalR3Yk9hLV96ZUt1Rl92YjhnTXJX?oc=5",
-      "publisher": "شبكة يافا الإخبارية",
-      "domain": "yaffaps.com",
-      "publishedAt": "2026-12-26T15:04:52.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ethiopia rejects allegations of involvement in attacks by Sudan's RSF",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjU3TEcxdml5Z0VZQWdtSDRpTTBnMm5aZF9USmJEY015aWR2Z0tjaE5nTFlWV2RUVmdCYzBYWERaWHlYM1d3MG5melcyVEd6TnJENm1BUWtveVhLSG83dTFtNUFiYmdkNExlZlJEMUZXU0hOVmdyYkhxUlI2SzlLX09rVXVfazNnUTktNXpFWDZVMlIwZ0h4dG5XYXQxNFQ2OTFhYk1lVFJkRkRh?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-26T14:47:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan’s army accuses Ethiopia of joining attack on Gedaref state",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lVWZLR0p4R19laEZ4V1EyUWhsVXZnYjRFMDhkSGhDWVBBRzZjVzdMQ1ViWEJ0WV9qX3ROeGdxeV9iSktmeEpESEtxUEZXZm5a?oc=5",
-      "publisher": "Sudan Tribune",
-      "domain": "sudantribune.com",
-      "publishedAt": "2026-12-26T14:39:51.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vegetable-market.jpg/960px-Vegetable-market.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vegetable-market.jpg/330px-Vegetable-market.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Vegetable-market.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Saeed Habib Saleh",
-        "license": "CC BY-SA 4.0",
-        "subject": "El-Gadarif",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTRjbmNiVEhoM2IwS2JiWFM0X2xfR1ZjR0R3RFlnWm0wVE01b01JdTl2OG02dWE4blpwbTVmdlotcnpIUV9weG1PUWRjbnpPelRfUlFmVXVqaGpDWDFhZk0zcWJMbl9teVExTkpzTzZMY3hfbjN4VVgyYnpLaW56UEkwOW4zR1JvaUdMMUtyTDctd0twQzJWU2hpeG1Pb3BPaXFB?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-26T14:39:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Yemen Army Says Houthi Drone Strike on Taiz School Shelter Killed 7",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2ZKTEVtYzNfa3pXemVDNElDZW5JNUlQaDJEaDRXUkl3ekQzX0RYSVg1c1U2NWhhdUhaYjZyMmxMYjJVREdhb1lPdHVjVVpLeW1HSDh6dGI3aHZzbGFhUXVuSVlGR0dpaW93amE5clk1SlEzNDMtY2hTQW9JVDFWdUFpUW0xQ1hESlc0ejU0NXFxWmlTeloxRTFPUldnc1Y3Y0RLdDA0X2hnQQ?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-26T14:39:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ethiopia Demands Sudanese Army Cease Support for Armed Groups Operating Against It",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xWXBCU0Yxc05xOUd6R054NEtsY3lUOUpEMlhJYXBjMmNfekpKTE1zVzVSNDExdGNENXJNeFl6Z3Zia0FlYjNtQTAxUjIzZTNIOW1Yaw?oc=5",
-      "publisher": "Yemen Online",
-      "domain": "yemenonline.info",
-      "publishedAt": "2026-12-26T14:07:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan calls RSF border attacks a declaration of war by Ethiopia",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kTmRhOUpqNHBDUlVka2hNV09NQ3lvQUdnSXc4LUJNSE9CRlA2WXJEOTJ6U2U3eEQzZDQyWHRFX0tMNEJ4NldQNmNWQktqYlRE?oc=5",
-      "publisher": "Sudan Tribune",
-      "domain": "sudantribune.com",
-      "publishedAt": "2026-12-26T13:48:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "RSF launches ground offensive in Gadarif; Democratic Bloc, Umma Party face inner turmoil; RSF seizes Blue Nile gold mines; Kabbashi restates settlement terms",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZk5ocUlTanlWdVBUU29oQkd3QXk1V2RmU2RTUWJIY2hIQmN5TXV2R2ktRW9LRHkxYTFiRWsydDJoVGQ1R3J6NVlGb3YxemFPUDFESF9TSTd6RnB6WDZZNzJMSkpjTHdLX3dKTGJTM0ZDUXM2b29td3ZMOUpneXVWX3NjcXhZMTk1aHlOWnR5TUZaWVd6d3lwUnZfdC0zcXR5ZDFTajVEMUpKYzY0M2l2N2NYVURuY1dXWDJ3OS00YnEzbzR2QmcxWFp2VksxNjlfbk44enkyQ0V1aEJ5ZmdFMEJObmJ4cE5YNnVzbWVmNVBFczBMWU0zcUI2VG5QbThrSnhnTThqNnF0QUx0SW1JZjZ0MTFiWXFFWkwta2ZUckRhbFpSSkw4?oc=5",
-      "publisher": "مدى مصر",
-      "domain": "madamasr.com",
-      "publishedAt": "2026-12-26T13:41:01.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vegetable-market.jpg/960px-Vegetable-market.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vegetable-market.jpg/330px-Vegetable-market.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Vegetable-market.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Saeed Habib Saleh",
-        "license": "CC BY-SA 4.0",
-        "subject": "El-Gadarif",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Sudan says attack launched from Ethiopia amounts to “declaration of war”",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HaEp2bjh3dEdXeTlCMm9tZ0x6YkFHdURnaXEwNGcxQmFVVGpYV3F5RnF1R3JuaGtrT0FwUENyNjhxaGFTVWpHX0VnOFBDVHowaU84?oc=5",
-      "publisher": "سانا",
-      "domain": "sana.sy",
-      "publishedAt": "2026-12-26T13:22:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Abiy Ahmed Lies to the World as He Fuels RSF’s Invasion of Sudan",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkRIa0t1dVduZmFIaG5LYThyOVBfei1OeTdoM0VJdC1pQjVuVTV6LXB1aWxzbjVkMkM0dE5rMS1XTG9rTVhIb0JMMENoUW5ILW5jeGw0Q2s0eHJVREJ1R2h6RXUxR2NqdnBkVExfbXBEUl9TVU5wNkpkSlRXX1owbmotODNlMWRTb2VFa3ZUX1Vpek9RV1VmRjlUTzU2TC1MQmUxVUxmbDE4TlBVdWRLaDJhTFFTVEdxTjZ6LUhfeHV0TTR4NkE?oc=5",
-      "publisher": "ClashReport",
-      "domain": "clashreport.com",
-      "publishedAt": "2026-12-26T12:31:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ethiopia calls Sudan border conflict alarming",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnNtOW9JdVh5Wng2VW9pTngzc2NmTlBXV2dENnJtTHgwNkJsbUVvRWxXSUFpRTE5WnVZSVZWZUtndkhxZHA2OHowZVIzazMydjhaRUxPNElHMnVIQzMyS05DdmVoWG00dTNBaTJ3NmtrdEVIWk54RjRnUVFQZ0taZ1FGaXU4cU1C?oc=5",
-      "publisher": "Egyptian Gazette",
-      "domain": "egyptian-gazette.com",
-      "publishedAt": "2026-12-26T12:29:51.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "#Video_News :-Sudan’s foreign minister calls border attack ‘declaration of war’, military says army prepares RSF counterattackswatch",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObGJJRzk0Nms1RURBOThnQm9aVXZsZGZyMlo2SHd6eWkwNkNSNm9mRXZQaGJTaXc3cVI1T2ZoNGNwRXo1dGx1bnBjMGdGR3hYN3QxRXZpVFZxTVhsVXRFVG14Ymt3Uko2cUNyOWFGZTAxQWFMb1NsY0hhZFI2aGQ5VjRySlpnaTkxN0ppV2s0Y0lLNXVPS0dlV2VOV0R6QlVDdHd1cFBZMHRET0k4N3BiSjJ1aDZ1LWxtT1Z2VFh1eXF3ZGpHb0xnOTVfaUZMb3gycGJQVlJ2eGg1Uk5GZl9nSg?oc=5",
-      "publisher": "Facebook",
-      "domain": "facebook.com",
-      "publishedAt": "2026-12-26T11:14:23.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ethiopia rejects Sudan's claim that RSF attacked from its territory",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YOUxkUHllazY2dW9rcldiUHZEeUp4el9iQTd1T2pSTVFaY0xRZndSTFdDNVFiZ0VxMHFRU2YwTUtzSTMwVU1ZSWluYzRlSEk1SWxyZDRiVTY?oc=5",
-      "publisher": "TRT World",
-      "domain": "trtworld.com",
-      "publishedAt": "2026-12-26T11:10:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudanese Army And RSF Clash Near Ethiopian Border As Regional Tensions Escalate",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkhDSjdvMzJDdVlnR0p0SEhPbmNYYy1fZnhPREtSZlM1ckdCLWY0ODhVNG5ZS3E3c3lFWWJzY3VLdU11ZmplSTE2WU56Yml2X2FtUHhuU2NERG1TWDhNZTlqemlwSXVqTHQtUm5SU2VnNFdqbnlEaXRBSkJLZUR3OXYwMzFNeF83S0RTQk5oaWNPSlhXdjdBVnBaSlMtcEg5MjBN?oc=5",
-      "publisher": "Arise News",
-      "domain": "arise.tv",
-      "publishedAt": "2026-12-26T10:43:18.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXB0ZDBSaU9RNjl4bm1zXzV6aWk0Q1ZXWklaNDVtX1JYZ0x5RGtYazIxOXhMaDN2SEgxbTlqNVlUYW1wX2M3dGxGeVpBX09qTkF3QzFCR1FkdzI4ZzlHWEt0T1AxUjN4RkNoMlZPWDFBSXVNdVRIeV85dTFKXy0tMV9ucjl1emlQdEpHbTZjb2swY3pmbG9TWml1WjZLNzZJYlJYbkphMDZWYkJV0gGyAUFVX3lxTE5LQjNHeFRjSFJyTDZreFdhWE5oQ3Vha012RDJ2QVFvNkx3M0cwRmtQNk9MbjQ5M3p4M0w1VEpTZG85SDVXRUdYVGRKNWZ0Z3hOd0hxclEtUV9LTzNVUWdWZXZwMnRMbW9VVGNGZ0t1OWYxN0M3WUM2Y3FfOFd2ZGRJNlVQWng2MVpjeGZmVGNqT05YVWFuQ00tZnhkcTV3SUd5b2UtUFFwODVBNzFjb240aHc?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T09:57:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Drone strikes kill 3 in Sudan as army reports RSF incursion from Ethiopia | Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWMtUFZKSmlrY1k0N3gxUzZMZlBCRnNUQVh6eVcwbXVOZVlNeWVDREJHam5RQWliN0wybk95ZUUxNE45S3R6aGxWcjVyQkkyVG1yTjJLWHp0WXhTOTU5djhWOHQ3ZGdMd1d4TEVCOEZKQnMzMERqTThVbnJKTEdxcW85cUt3UlRGeWpCVk4ySU1FcHVXS3lLbDl6ZkxvTXA2T2Y2S1dMS3VmNTFHUXZEOWdpd9IBuAFBVV95cUxOd1M2MUVTX29XZlNsZFFSX1JCR0FhQXJfT0FBaHhkZWMwRllYSTZQb2hVclpaQS1ORnV1ZkdidXJjdkFyRGhPTWM4ZG5TM3lWekFLcFJLZ0tOeXZ1RThBaVVUMF82a1BDbDBMWEljcE1LT3ZpMFJDQ2daRTlpYzZUZHFCbFk3aVRyb0RUNjhtSW9aVHNpYU5kX092ZFQybzYwRUw5TTFjd3NSV2xlbzVqN01iVG5qeXlM?oc=5",
-      "publisher": "Daily Sabah",
-      "domain": "dailysabah.com",
-      "publishedAt": "2026-12-26T09:54:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Tension surges between Ethiopia and Sudan's army-backed government over 'act of war'",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU2FjOGxSZnlJMWhOWkhFM0g1Wk41U01Nd3Zybi1VUTRLN1pZa3lRWHlVQlNRWk1ZMWJJeXlHUmQ2Z0Fsa1hIRDJxS2cyVmRxeVhhRXdRMFVtQWpvb2d0bTNlcjg3SWJCTjdmY0NIRFR6QVA2SHJ4S29OQ0R3MkdUVDRUUzVGbmNFTjEyUVlIRzc4aFhPWUI2aGpDN2NqZzAwZEZvRnZfQlptMWh3U2s3c2kyY3M5RzdfeGp3RGUtYXg?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-26T09:32:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan accuses Ethiopia of 'declaration of war' as border tensions escalate",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOei1fNGt3a08yY2hKTXRSS0hHRUhMN3N5VTB0bDFZcHdla3BVOHlURlBIVE8zbXY5N2Y4MnJzQ2R3a3loM2dlZGZSa1gtMkx4eXZPQ2xDQ2trZEdNNnlYT1VnTGNERmxrMk1FWV9IV1duSGZqRWtJb1lrcnlJT2l0VG1wQ1pDV0dIeWpqWXNrOHlXcklCUlM2MFhXVHdNQ3lFXzJGbG8xNENBS3BhWm8ydkVKallWQQ?oc=5",
-      "publisher": "Türkiye Today",
-      "domain": "turkiyetoday.com",
-      "publishedAt": "2026-12-26T08:57:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "#Video_News :-Ethiopia rejects links to RSF actions, demands SAF ‘expel’ armed groups operating against itwatch",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa0tWWUlrX3Z1V2NtN0pIY3E1V1JWYjJicEp3bjhQWUZMaFRPNWNVQThWM3hUSE53ajQ2WGxEZ05tYXJRWmM3RHBVajFmWFkzLUloNlAxVkZtREl0eWtfMU1fdUJVYThsVWYtTS1NY1hheElqTVNaWEdLalJwam5aQ2FXcDN0czRWNXF6bFBETDdZS0N1bVVMY1BMdkZpbGh4R1hhbHFxSXUyVjhQUzBfVElfRzNfMDRXTk5Fb3EyTl9sRGlqcVFqR2phdHJsLVo3VjR1a3ZVUlJOM0dmSjlr?oc=5",
-      "publisher": "Facebook",
-      "domain": "facebook.com",
-      "publishedAt": "2026-12-26T08:56:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan accuses Ethiopia of ‘declaration of war’ over cross-border RSF attacks",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZVFPcFZxRDBwNnZRMUtLNzVJdHFjNUNXNWpka0ZDemFCNG5wOEc1d0N2UG5JcmsydEg2TWF6ZlhvMm9xQURDcE16ZzR6dFgwT2Q3S1l3dWV2S2N6UUV3SUlvdmo1T3Nadm42YUp4QmIwdXpldFNCLXhCTTVZWE1aOEFnTXdTY3ltRFVDRV82NnhGTkRQYVo1SG4tVmFIa1BMeHQ2Z0RqVENRMkRkamFJbllyTXRmVDNEelZOcw?oc=5",
-      "publisher": "Middle East Online",
-      "domain": "middle-east-online.com",
-      "publishedAt": "2026-12-26T07:59:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Sudan says alleged Ethiopian ‘aggression’ through RSF is ‘declaration of war’",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeFh1YjN3UGNYX2FqOWJCX0gyX3d2a0JaYjhTQktZWUppckFfR1pFRXdzVURvZXNXcVN5amFSek4yWTc4bkVIR01KZkJObzktYUpMVFNmLWRYQ2tRand1NkJpZjVNRmdZRXI0ZU5lWDBpZDNJaXJWVXM2NUdvNXlvRmNhUzJhVXViRDZXYVpIMnJnV3g1OWJ5emJkOUFkcUhTcFVyMFZ1NzR2M2t4Z1BnWHh4WTA?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-26T07:08:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Drone strikes kill three in Sudan as army says RSF attacked from Ethiopia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGlyemhScnZZN0JIR2RHZy0xcE13WWRvb1htMElySHB1V21CT0VydEwycnFFMjJaRGhhR3dyaVg4eHRwT2RPczd2cVZPNlVWek9ZM1Ftc0J5NTB5TkVyb1VaSVZBY2JIQUNxVmo0SXNNWGFYN0NtSWdSMlpnejk0b1BDR0QySTV5TkV0d3RNLTFsYUZTYnB1cnl1MHRJbmp1Z2NOSV94bjhEQlJaVk9FclhuOFNjamwzemJz?oc=5",
-      "publisher": "Middle East Eye",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2026-12-26T06:08:00.000Z",
+      "publishedAt": "2026-12-26T17:10:01.000Z",
       "via": "gnews"
     }
   ],
@@ -1308,20 +1278,12 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "Al Jazeera English",
-      "handle": "aljazeera.com",
-      "text": "Could Sudan’s eastern front trigger a wider regional conflict? https://aje.news/igfhu8",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5mn2kwg4w24",
-      "postedAt": "2026-12-27T03:00:05.222Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
     {
       "at": "2026-12-27T00:00:00.000Z",
       "category": "armed_clash",
-      "place": "Al-Qadarif, Sudan",
+      "place": "Gedaref, Sudan",
       "lat": 14.0333,
       "lon": 35.4,
       "intensity": 2,
@@ -1341,6 +1303,46 @@
         {
           "url": "https://kenya-today.com/report-us-says-rsf-launched-ground-and-drone-attacks-from-across-borders-on-sudanese-forces-48124/",
           "publisher": "kenya-today.com"
+        },
+        {
+          "url": "https://www.arkansasonline.com/news/2026/dec/27/israeli-fire-kills-10-in-gaza-threat-issued-to-us/",
+          "publisher": "arkansasonline.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Khartoum, Sudan",
+      "lat": 15.5881,
+      "lon": 32.5342,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_eba5e91444948bb7",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://english.globalarabnetwork.com/2026/12/27/us-envoy-sudans-neighbors-crucial-to-ending-conflict/",
+          "publisher": "english.globalarabnetwork.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Gedaref State, Sudan",
+      "lat": 14.25,
+      "lon": 35.25,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_4f3005cc7398ff48",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/thousands-flee-gallabat-sudan-border-fighting/",
+          "publisher": "riotimesonline.com"
         }
       ]
     },
@@ -1931,22 +1933,26 @@
       ]
     }
   ],
-  "sourceCount": 136,
+  "sourceCount": 138,
   "outlets": [
     {
       "name": "riotimesonline.com",
-      "count": 19
+      "count": 20
     },
     {
       "name": "dabangasudan.org",
       "count": 18
     },
     {
-      "name": "Anadolu Ajansı",
-      "count": 7
+      "name": "Al Jazeera",
+      "count": 6
     },
     {
-      "name": "Al Jazeera",
+      "name": "Anadolu Ajansı",
+      "count": 6
+    },
+    {
+      "name": "UN News",
       "count": 6
     },
     {
@@ -1954,11 +1960,7 @@
       "count": 5
     },
     {
-      "name": "Sudan Tribune",
-      "count": 5
-    },
-    {
-      "name": "UN News",
+      "name": "Yeni Safak English",
       "count": 5
     },
     {
@@ -1966,7 +1968,7 @@
       "count": 4
     },
     {
-      "name": "The National",
+      "name": "Ahram Online",
       "count": 4
     },
     {
@@ -1975,6 +1977,10 @@
     },
     {
       "name": "freemalaysiatoday.com",
+      "count": 3
+    },
+    {
+      "name": "The National",
       "count": 3
     },
     {
@@ -2006,15 +2012,23 @@
       "count": 3
     },
     {
+      "name": "Sudan Tribune",
+      "count": 3
+    },
+    {
+      "name": "Dawan Africa",
+      "count": 3
+    },
+    {
       "name": "Modern Ghana",
       "count": 3
     },
     {
-      "name": "TRT World",
-      "count": 3
+      "name": "pakistantoday.com.pk",
+      "count": 2
     },
     {
-      "name": "pakistantoday.com.pk",
+      "name": "Arab News",
       "count": 2
     },
     {
@@ -2034,11 +2048,7 @@
       "count": 2
     },
     {
-      "name": "Military Africa",
-      "count": 2
-    },
-    {
-      "name": "ClashReport",
+      "name": "The Eastleigh Voice",
       "count": 2
     },
     {
@@ -2046,7 +2056,11 @@
       "count": 2
     },
     {
-      "name": "Facebook",
+      "name": "horn review",
+      "count": 2
+    },
+    {
+      "name": "TRT World",
       "count": 2
     },
     {
@@ -2055,6 +2069,14 @@
     },
     {
       "name": "islamicinvitationturkey.com",
+      "count": 1
+    },
+    {
+      "name": "arkansasonline.com",
+      "count": 1
+    },
+    {
+      "name": "english.globalarabnetwork.com",
       "count": 1
     },
     {
@@ -2079,10 +2101,6 @@
     },
     {
       "name": "bdnews24.com",
-      "count": 1
-    },
-    {
-      "name": "Arab News",
       "count": 1
     },
     {
@@ -2138,23 +2156,51 @@
       "count": 1
     },
     {
+      "name": "Modern Diplomacy",
+      "count": 1
+    },
+    {
+      "name": "Egypt Independent",
+      "count": 1
+    },
+    {
+      "name": "Mena FN",
+      "count": 1
+    },
+    {
+      "name": "Arise News",
+      "count": 1
+    },
+    {
+      "name": "Latest news from Azerbaijan",
+      "count": 1
+    },
+    {
+      "name": "ClashReport",
+      "count": 1
+    },
+    {
+      "name": "ReliefWeb",
+      "count": 1
+    },
+    {
+      "name": "وكالة الأنباء السعودية",
+      "count": 1
+    },
+    {
       "name": "NewsCord",
       "count": 1
     },
     {
-      "name": "Mirage News",
+      "name": "Radio Tamazuj",
       "count": 1
     },
     {
-      "name": "ChimpReports",
+      "name": "Johannesburg Sunday World",
       "count": 1
     },
     {
-      "name": "upi",
-      "count": 1
-    },
-    {
-      "name": "PressTV",
+      "name": "Türkiye Today",
       "count": 1
     },
     {
@@ -2166,6 +2212,10 @@
       "count": 1
     },
     {
+      "name": "Military Africa",
+      "count": 1
+    },
+    {
       "name": "Addis Standard",
       "count": 1
     },
@@ -2174,67 +2224,7 @@
       "count": 1
     },
     {
-      "name": "UA.NEWS",
-      "count": 1
-    },
-    {
       "name": "Ethiopia Observer",
-      "count": 1
-    },
-    {
-      "name": "WINN FM",
-      "count": 1
-    },
-    {
-      "name": "Dawan Africa",
-      "count": 1
-    },
-    {
-      "name": "Ahram Online",
-      "count": 1
-    },
-    {
-      "name": "DW.com",
-      "count": 1
-    },
-    {
-      "name": "Latest news from Azerbaijan",
-      "count": 1
-    },
-    {
-      "name": "شبكة يافا الإخبارية",
-      "count": 1
-    },
-    {
-      "name": "Yemen Online",
-      "count": 1
-    },
-    {
-      "name": "مدى مصر",
-      "count": 1
-    },
-    {
-      "name": "سانا",
-      "count": 1
-    },
-    {
-      "name": "Egyptian Gazette",
-      "count": 1
-    },
-    {
-      "name": "Arise News",
-      "count": 1
-    },
-    {
-      "name": "Daily Sabah",
-      "count": 1
-    },
-    {
-      "name": "Türkiye Today",
-      "count": 1
-    },
-    {
-      "name": "Middle East Online",
       "count": 1
     }
   ],
