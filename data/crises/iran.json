@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-28T01:26:07.406Z",
+  "generatedAt": "2026-12-28T10:01:53.144Z",
   "countries": [
     {
       "fips": "IR",
@@ -24,13 +24,13 @@
     37.26
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 65,
+    "last24h": 7,
+    "last7d": 70,
     "prev7d": 55,
-    "last30d": 195,
-    "change7dPct": 18.2,
-    "reported7d": 15,
-    "outlets30d": 166,
+    "last30d": 200,
+    "change7dPct": 27.3,
+    "reported7d": 19,
+    "outlets30d": 171,
     "corroborated7d": 14,
     "score": 57,
     "level": 4,
@@ -153,24 +153,26 @@
       },
       {
         "date": "2026-12-28",
-        "count": 2
+        "count": 7
       }
     ],
     "categories7d": {
-      "armed_clash": 42,
-      "armed_assault": 11,
+      "armed_clash": 43,
+      "armed_assault": 13,
+      "violent_repression": 1,
+      "violent_unrest": 1,
       "siege_blockade": 4,
       "aerial_strike": 7,
       "mass_violence": 1
     },
     "categories30d": {
-      "armed_clash": 118,
-      "armed_assault": 40,
+      "armed_clash": 119,
+      "armed_assault": 42,
+      "violent_repression": 4,
+      "violent_unrest": 4,
       "siege_blockade": 13,
       "aerial_strike": 15,
-      "mass_violence": 3,
-      "violent_repression": 3,
-      "violent_unrest": 3
+      "mass_violence": 3
     },
     "hotspots": [
       {
@@ -178,6 +180,12 @@
         "lat": 35.75,
         "lon": 51.5148,
         "count": 68
+      },
+      {
+        "name": "Hezbollah, Iran",
+        "lat": 29.8628,
+        "lon": 56.8848,
+        "count": 10
       },
       {
         "name": "Gulf Of Oman, Iran",
@@ -204,12 +212,6 @@
         "count": 6
       },
       {
-        "name": "Hezbollah, Iran",
-        "lat": 29.8628,
-        "lon": 56.8848,
-        "count": 6
-      },
-      {
         "name": "Safadasht, Iran",
         "lat": 33.2745,
         "lon": 50.3911,
@@ -224,34 +226,24 @@
     ]
   },
   "status": {
-    "en": "65 armed incidents reported in the past seven days, 18% more than the week before, most of them in Tehran, Gulf Of Oman and Minab.",
-    "nb": "65 væpnede hendelser meldt de siste sju dagene, 18 prosent flere enn uken før, flest i Teheran, Omanbukta og Minab."
+    "en": "70 armed incidents reported in the past seven days, 27% more than the week before, most of them in Tehran, Hezbollah and Gulf Of Oman.",
+    "nb": "70 væpnede hendelser meldt de siste sju dagene, 27 prosent flere enn uken før, flest i Teheran, Hezbollah og Omanbukta."
   },
   "summary": {
-    "en": "Hezbollah commanders were killed in Israeli strikes near Beirut and in the Beirut suburbs, prompting funeral processions and road blockades at the airport. Houthi militants attacked the Saudi capital, killing two people, and warned residents near the U.S. embassy in Iraq to evacuate. Iran reported that four oil tankers were hit by sea mines and caught fire in the Strait of Hormuz. The conflict has also seen a Houthi drone strike that killed seven at a school in Taiz, Yemen, and a Houthi claim of responsibility for an attack on a Saudi power station. 123 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Hezbollah-kommandanter ble drept i israelske angrep nær Beirut og i Beirut-forstedene, noe som førte til begravelsesprosesjoner og veiblokader på flyplassen. Houthi-militante angrep Saudi-Arabias hovedstad, drepte to personer, og advarte innbyggere i nærheten av den amerikanske ambassaden i Irak om å evakuere. Iran rapporterte at fire oljetankskip ble truffet av sjøminer og tok fyr i Hormuzstredet. Konflikten har også sett et houthi-dronangrep som drepte syv på en skole i Taiz, Jemen, og et houthi-ansvar for et angrep på en saudisk kraftstasjon. 123 kamprelaterte dødsfall i 2024, ifølge UCDP.",
+    "en": "Hezbollah commanders were killed in Israeli strikes near Beirut and in the Beirut suburbs, prompting funeral processions and road blockades at the airport. Houthi militants attacked the Saudi capital, killing two people, and warned residents near the U.S. embassy in Iraq to evacuate. Iran reported that four oil tankers were hit by sea mines and caught fire in the Strait of Hormuz. The conflict also saw a Houthi drone strike that killed seven at a school in Taiz, Yemen, and a Houthi claim of responsibility for an attack on a Saudi power station. 123 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Hezbollah-kommandanter ble drept i israelske angrep nær Beirut og i Beirut-forstedene, noe som førte til begravelsesprosesjoner og veiblokader på flyplassen. Houthi-militante angrep Saudi-Arabias hovedstad, drepte to personer, og advarte innbyggere i nærheten av den amerikanske ambassaden i Irak om å evakuere. Iran rapporterte at fire oljetankskip ble truffet av sjøminer og tok fyr i Hormuzstredet. Konflikten inkluderte også et houthi-droneangrep som drepte syv på en skole i Taiz, Jemen, og et houthi-ansvar for et angrep på en saudisk kraftstasjon. 123 kamprelaterte dødsfall i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-27T20:50:44.110Z",
+    "writtenAt": "2026-12-28T10:01:53.144Z",
     "sources": [
       {
-        "title": "Hezbollah commander killed near Beirut",
-        "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-        "publisher": "France 24"
+        "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+        "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+        "publisher": "The Guardian"
       },
       {
         "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
         "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
         "publisher": "The New York Times"
-      },
-      {
-        "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-        "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-        "publisher": "The New York Times"
-      },
-      {
-        "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-        "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-        "publisher": "The Guardian"
       },
       {
         "title": "Iran: Victims without justice one year after protests",
@@ -269,19 +261,24 @@
         "publisher": "UN News"
       },
       {
-        "title": "Houthis claim responsibility for attack on Saudi power station",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
-        "publisher": "Reuters"
-      },
-      {
-        "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
+        "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
         "publisher": "Bloomberg.com"
       },
       {
-        "title": "US sent secret letter to Iran proposing direct talks within days to avert war – report",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn?oc=5",
-        "publisher": "The Times of Israel"
+        "title": "Israel military denies strikes that caused large fire near Beirut",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "US asked Iran for direct talks, says senior Iranian official",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+        "publisher": "Reuters"
       },
       {
         "title": "Wartime budget leaves Iranian workers facing runaway inflation",
@@ -292,21 +289,6 @@
         "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
         "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
         "publisher": "The Guardian"
-      },
-      {
-        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "publisher": "BBC News"
-      },
-      {
-        "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-        "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-        "publisher": "BBC News"
-      },
-      {
-        "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-        "publisher": "Al Jazeera"
       }
     ],
     "promptVersion": 6
@@ -509,15 +491,13 @@
       "publisher": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
       "lastSeenAt": "2026-12-27T18:26:19.000Z",
-      "articleCount": 13,
+      "articleCount": 10,
       "outlets": [
         "The Washington Post",
         "The New York Times",
         "The Guardian",
         "Euronews",
         "Deutsche Welle",
-        "France 24",
-        "Financial Times",
         "BBC News",
         "South China Morning Post"
       ],
@@ -563,24 +543,6 @@
           "publishedAt": "2026-12-27T10:53:00.000Z"
         },
         {
-          "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-          "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-27T10:57:39.000Z"
-        },
-        {
-          "title": "Hezbollah commander killed near Beirut",
-          "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-27T13:36:18.000Z"
-        },
-        {
-          "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-          "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-          "publisher": "Financial Times",
-          "publishedAt": "2026-12-27T15:37:27.000Z"
-        },
-        {
           "title": "Fears of renewed fighting as Hezbollah military commander killed in Israeli strike",
           "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
           "publisher": "The Washington Post",
@@ -605,7 +567,7 @@
           "publishedAt": "2026-12-27T18:18:58.000Z"
         },
         {
-          "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+          "title": "Hezbollah warns of ‘dangerous consequences’ after Israel killed its commander",
           "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-27T18:26:19.000Z"
@@ -636,62 +598,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-27T12:01:12.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_3931d305784de9ed",
-      "edition": "2026-12-27",
-      "headline": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-      "publisher": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-      "lastSeenAt": "2026-12-26T19:48:09.000Z",
-      "articleCount": 2,
-      "outlets": [
-        "The New York Times",
-        "Financial Times"
-      ],
-      "articles": [
-        {
-          "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-26T18:51:15.000Z"
-        },
-        {
-          "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
-          "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
-          "publishedAt": "2026-12-26T19:48:09.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_5d35c3f20efe13d1",
-      "headline": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "publisher": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "lastSeenAt": "2026-12-26T16:23:08.000Z",
-      "articleCount": 1,
-      "outlets": [
-        "The Guardian"
-      ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "المصور أنس الحاج",
-        "license": "CC BY-SA 2.0",
-        "subject": "Taiz",
-        "kind": "place"
-      },
-      "articles": [
-        {
-          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "publisher": "The Guardian",
-          "publishedAt": "2026-12-26T16:23:08.000Z"
         }
       ]
     },
@@ -768,11 +674,261 @@
   ],
   "news": [
     {
-      "title": "Vance proposed direct talks to Iran; Tehran has not yet responded - media",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2ZYOTF1Q0JtWGlESDNjM0VxWWRjNi1Wd1JjNS1FZzkydnJWWlV5SEZlT3Vob05JdC1lOWhzczU4SmZiOFRleWVjMDZ6MXFqYU90S05oTGd3ejlXeG1kM2k5SDBzeUFGTmRzMzJpdXhiZkJNQVUzTC1qSHZPVUVaRi1BRXB3ZUh2YlpUUW5XRHZKZC1rUGVnVdIBlwFBVV95cUxQMW9VRE96REJqMEwxc0JTcGM1VzBnMG55Q0I3VWF6bnlxemNOcVlTS24xY0FoNXdWSE1aalExSkdzVHZFaGFXUDBKcWFqTHYxVzdkd24xYVByNklNWnpFLTNjZUZCQjVWLXlYaGxkUFZuVnVMSzZjRlE3OGNya1R0Szl5ZDE3eWc5SHhmN1dhWTIyS0NWUS1J?oc=5",
-      "publisher": "Українські Національні Новини (УНН)",
-      "domain": "unn.ua",
-      "publishedAt": "2026-12-27T20:44:57.000Z",
+      "title": "'Unprovoked act of aggression': Iran and Russia blast Trump's precision strike on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxQzdDc0tobHZ6Vmh2VnBfZUliRmxQWDJxWFROWkhIcm9FOTRfWHJLVGRzdWttd2FCSk0xcXhaclhPQXV2X0hDUW91aURpVTFycXlZaThOcWtmVkh1RFpzRzhYQUpyUTBEUVpNWTBxTTFSSE0?oc=5",
+      "publisher": "www.lbc.co.uk",
+      "domain": "lbc.co.uk",
+      "publishedAt": "2026-12-28T10:00:55.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "The Cuba Strike Could Leave Washington More Isolated Than the Iran War Did",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHJESDJycHdlaFNFYmp5V3NMQ0FvODFtdlJGeHNWZVVubUxSSWtYM1RpYlhLZWpDTGd5UWRpV0ozbF9mRS13TklEVF96eDBQMUFTWEZYb1ZPblhaUFNyM3NBSl9BaDNMLVlkVjhyWDZOMWpLYkl6dnZUT3ZTLUdIeUFyOXlON3ktTThmcE9nTXpPbDhqdzBhQnlDbXdfMXVQYkdURnJn?oc=5",
+      "publisher": "Vocal",
+      "domain": "vocal.media",
+      "publishedAt": "2026-12-28T09:59:07.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran Condemns Trump's Cuba Strike as 'Crime and Military Aggression' After Trump's Havana Claim",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nR3Y3d05mWXNqV1R3clNEd3hWNVhsLWU3cFkxQzNGLUpWR2R6d3BVdFdJc3hLdkNLWlVpM18tcWNvdE1PTjZzZTJVYlVpRkRnNTNKM2JJVnRsWlR4VjBnbjYzMW51cnV0ZGVQZDhyUQ?oc=5",
+      "publisher": "International Business Times UK",
+      "domain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-28T09:50:15.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVdibDFfckNEWWhBNklmZFdUc2FaVi1rYWt2aHhxakNzdEQ2ZmgwcV9fdFlydFEyb0pxN0kwei13WmRLWURXcWdzYnM5M1N3X0NJRVYtX0xTOHNHNjZ3RS1zbzdRdkFxOXFzeGthSHJkS1ppLUJTZXdjM0N2WUJLQXdRZGdxQ1BiS2FMLTV6c2h0Q1dpTEVMVkxVREZtdE5IRmF5WlpXd2xfcjYzcklncG1VS3B0Z1E?oc=5",
+      "publisher": "アラブニュース",
+      "domain": "arabnews.jp",
+      "publishedAt": "2026-12-28T09:43:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran’s rising food prices put tomatoes in the jewelry case",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByMW9Vb0JwX1IwOWRLMXBuMVpMMzI5LVYwR29XSldSbVRRZ1Bxb1hlSEh3RXdENTZSUUNYWlIwY3M4MFNmekw5NGQwVEJjOVZaQ0E?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-28T09:12:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "172 Sanctioned Iran Ships Now Go by Other Names",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0M3ZmlwelF6T24xQkI4TEREOXh3Y1NhYjQ0UXlwR3BNSXhhdjN0UGI1UlROQWlTeFJydHREZ2JfaXNpbUoxQXN1MDExMTVfZ0gxaENNNEQyR29yQjloUUs5b09BUW9QOWtLRU4zZU5NTGFVbEo1cXBaY0s2TkZ2X3UyVlVLWHpIbkNr?oc=5",
+      "publisher": "Middle East Forum",
+      "domain": "meforum.org",
+      "publishedAt": "2026-12-28T08:45:35.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran Vows Stronger Response to Any Criminal Aggression",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaGdkRmRFUFV1bkgwN28yMlJudzJjWF8xQ0pXR21vSHVaZG11RXlVV2lsb1Y0ckV4TXhoVTQxaE5mX0Z4LUQxX0ludmZuRWdMSjVlQV91dlZBTEdETFBLR0c4eHkzaGFtSVFHMnEwSmtEMWRkaW9NNTZ0WV80cHFUMXVtV0hjMlZLVW10LWN6RWpqdXlXa24wR19OTkVXVXI1alc3RU9xQkhrNGPSAbABQVVfeXFMTmhMTFJpMnRjeHhxcExLM185V2xjbWZidGQ0aWpSSm5TOXlMbEVKc1lGVUpoaHRiWWV6aHFOSUI3OXlYZmZ1QTJ4WWprdTZGcDBCQVllaDVNbWVCOXZkQTNQMEhyWnh2am5LNkhIOHQxbU9VenFTQTlJX0M4Qk5zUnlVNjB2dFpISFdlXzlRTEM0bGhwWkRHY3MxblpBZ3VQQjZYX0NSZUZFblRmN3ZVRDU?oc=5",
+      "publisher": "Tasnim",
+      "domain": "tasnimnews.ir",
+      "publishedAt": "2026-12-28T08:43:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran strongly condemns US ‘military aggression’ against Cuba",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnBqOFc5MUpfSWlOakhhTGwxdlY2UjlaVlFPU3lYY3dGVFNhUTZwcDVIRER1bjczYnJPVE1nTlNWR3hnT0dUcng5Z2o5SUotSHNxVlNTMUlDZm1qcHJmdDY1MzdENDY1RFhHck5Vbk9qTWRpUlZZQU82elp1VENGTUxHa3Q3TDlEVk1kdF9yazQ1NTZwV3hxRnN2bGJld1RxVDNDY2h3?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-28T08:34:19.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
+      "publisher": "Bloomberg.com",
+      "domain": "bloomberg.com",
+      "publishedAt": "2026-12-28T08:26:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran says received ‘message’ from US regarding direct negotiations",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlYtc3lSVklQUmdXOGdkakhFQndwOTNuaVZXdXZfQ09CeU9tcDBnYy1CMEpEaHRib282bWhIRGFwUzY2RjVEQmluNVJyajhSeEg4OURFUmxVQXlVNWM4amRDaDlxZXBJQWtfX3RFaFExakFhaDJJQTZOWWxzZlV1SDZQVTBQMFJLUW5PbFhpMHpPeDJVQnljNEV0WTJWc3BRc2c4ZEJ4Ri1tVTByVHc?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2026-12-28T08:11:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran rules out sending enriched uranium abroad",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qczNycDhicXFZUkIwYnlYelYxN0pvWm1EeWFuYm85RE11d1J1Ml82Q3lZak1Fbl9GSlFjY21IcEJjc0pxM2MtR0hsUVo5NGtFR1RLN1IwaTB0VXJVZFZHUDlNcUgxN3BGWEtScWxmZE0?oc=5",
+      "publisher": "Kursiv Media Узбекистан",
+      "domain": "uz.kursiv.media",
+      "publishedAt": "2026-12-28T08:03:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Initial Analysis of the Bessent-Vance Letter",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rbGRjdW5IMG1YSUFKYk83anpPZUFGVWF4c2xpZEtLQi1XREJYMnozNm5hWFZaamFfbWdsN05vOFVCX0VCdTVxdmZEeGJ5dDBoTVdod2JrZDViQ2JIX0l4OURYbld4SWFQM3dSM1k2RzJ3dw?oc=5",
+      "publisher": "WANA News Agency",
+      "domain": "wanaen.com",
+      "publishedAt": "2026-12-28T07:59:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran vows to accelerate nuclear programme despite US and Israeli strikes",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94b0xfRTk5eVpFcnlkN1VpbWl5ZV9jRk5UeXQ3TXdjalRuMlpRYVc1TjNBVHVTcndqTGpJUHpuNmtnUUhaeDV2UE52MWxSSEI2XzVpVw?oc=5",
+      "publisher": "AzerNews",
+      "domain": "azernews.az",
+      "publishedAt": "2026-12-28T07:56:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran Condemns US Military Aggression against Cuba",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzFaUGxPc1ZsSmp5aVpIeTZpLVh3UmRmQmlaVTlPdmo2eHBOR3ZydDhlQVlPZDZZM3VRVlNGZlBJczNjR0FsVTVkYmItYTJyWWhzOGVwdDFxSEZ5LTRxSkQ2WEdwc0xBNU5yQmtXd3h0ZTBJenJFamxEUURBWHdFeUJvR25qSFJqZU1sOVFhNlIzc0REYlM2MHRBRHhEdnpDQzM4QdIBqgFBVV95cUxOUTdOWnI5T1VQdGpqVjNYYlR4VU44STc5clpDdW15YUxNODM3ZUpLSlBzWVhRbkxYZTh3S2l3QlhHV0ZCdmJNektxX3lmOG9BZW9fT1hjeFczMVA3WHZqNW1OakNnZGVPLWNobGdrV0NRYUZSR0RTUnFpejlwOG52N2ZhejZOdHNBczh2eVBJX1pXXzUtbFdseUNqVVdTYjItZEdoTVg4ZjZqUQ?oc=5",
+      "publisher": "Tasnim",
+      "domain": "tasnimnews.ir",
+      "publishedAt": "2026-12-28T07:54:53.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran’s Military: Hormuz Is Under Our Watch",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EdnNzd1poZklYXzBJOXVwdktvUkM3ZGZOcTQzb3BuY09XNFlRRXNfRS1WNGJqZ2pYNnRpaW9JOXNweGRmQTZNYzhNT3gwSjFUT3ZNREhYVGJuSTVZM3paUEdvVERPdkpTQW5MbQ?oc=5",
+      "publisher": "WANA News Agency",
+      "domain": "wanaen.com",
+      "publishedAt": "2026-12-28T07:46:58.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran halves rail transit to keep trade moving",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxRldLWV9vMXhRMjM2TTJTVUZpdzN3T1B0TVNWVTRvalREVzhXZjFWVVZpLUFFVlFmVklpRWNYYS1CN3p5T3cwRXpnZWU5NmJFM2c?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-28T07:32:46.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran condemns US airstrikes on Cuba, urges all UN members to denounce the attack",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HTWNldE9qUWc4N3VoX2lqcnRRbExJcFFmbzdfcklQT29OSnN0NHNqTGlDamhtUDRqOFpsT2NsbmtQRFRVdlRWdTRTR2I?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-28T07:29:37.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iranian president praises Malaysia’s support, calls for stronger bilateral cooperation",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ0s3U0JWbVlnN1hxNlFidnNVTlczZHdGQzVDbjZxazRiQmh3R1hqUUNndDlkM0twOENWWXNzQlZNT3JkUm84TjVhQUhTOVU4U3VzajlRMlhPNGVkbUtqMDdyMDJScWY3TVpyVURrbURwQ2hSdDFRZDNPbDcycjR1REdIRklOc0lSWkJUOUdKREJFQmQ0NzkwcUVBV2FpZzJDczM3UHBzZmhyZW9hSjhsOXVZUGRfRVBDbm5jRExlRXU1bEpwZlFj0gHMAUFVX3lxTFB2RG1JSFlJVlRmcm9KSy1PUFlHbXB1bUJJVFNQUDlhTWlnenUxV2lkUWphOXdaX3RKYm9VcHlOd2VzdFRsQTFOak1Rbl9LUzNfc3NrQXNWdE1tTHpkaTF6Y2dzS0duZ2ljX2tIUzJza1k3a0pUSFBhZHlOX09fS3JMZERaU1c3UF9HdUhIZEZfUktNWmFGaWpUTDJSMG5WbmNzc1VUOHBMdW1meDgxLUM2MDNSbEU2MHFvNHNXdlVtd3FfRHpBRFBocnBnag?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2026-12-28T07:17:23.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzRmRWRUSnFMQWltNHFzd21PamVpWkJEOFlQX0c3OGs4V1k5b084OUk1bHRDT0FBaGVYZWdrTV8yZ09XY0NsdXp3a2pUY2lsOHVOZXFqN21Tc3dmQnJsNk51TVdVWXVCcTRQSmJCTU4ydVlURk44dUpYVzM2RklfSVZLdjBpOWI4TXUtdXFCd2tWSHY3aWZEYlBsb29NVXVOMXNraTdJNUZFajMwdVhOX2J2dzFLQzZCdEI0?oc=5",
+      "publisher": "Open Magazine",
+      "domain": "openthemagazine.com",
+      "publishedAt": "2026-12-28T07:10:41.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Military Spokesman Highlights Iran’s Surveillance of Borders",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHJBQ3dkNlBZMldLVDlYdVNKTTI1d0NlRTVnWW9DOFNva05IRjVxYlNCVTdwVG9haURKLTQ1VE95YWNHeGxEUzhTZndUb2I5ZVdZVmV1VHByYmhvUWVmWVhuNnJ1eVRIWVF5Nl82YkNIOHpwVEI5anlKYU56c0dIREJRUWZSeldNam14S3k5bmdvSVJJdGlmdjJwWXZZemVBVzhMRjdfcHNuNG80ZVJqMUQ4c9IBuAFBVV95cUxOX2NRQjBNNUxxQ2hoNDZqeHhTd0JnWGhmUTd3OHZZT3pIU0h3eTI4OUdobEl1RmRmNjgzbUQ3ZUY4NE52UDhUNV9KekxKSGFUX05DSm9aRnlpN01LT3JLczhHbjJvVHJiczlJVmVfZU9CV05nR2pwZTBlcXVSQW5JRkFlRWJZaElFMmpsWTZJRlhnYkZiVE9menpSVTlUOWNNYWlReEZNWmRwcTBXOVlUS0FyTHowUGIz?oc=5",
+      "publisher": "Tasnim",
+      "domain": "tasnimnews.ir",
+      "publishedAt": "2026-12-28T06:44:28.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump Called Iran War Success, But Secret US Report Reveals Military Failures",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQmowOXJMYjlSa1I5V0Qtb0wzZnMxTENUUFdOT1hqWGtTMWs4VVdKc09qZjVtZ2UxU2pDT2VCUFcxYWFnTmJVX1AteGxhVkVUZTVhUDA3TTdJb1FaaGRyV2tYTnI4WHlJbUo4Zm0tSnB3d00zdndXNlVLeFpCNmw2TE1XeURCOFdGbEVMdTJrYy1mbmlKaE9EYkhPVVBFY0FzdlZvNjRraGFTVGNPOUpDR3ZxN18tWHJwZzU1R2VDVl9VRndGa1hxR1FENE13Mk1oaVpzM3oxaTU2ZzNvUy12ZE9HUdIB6wFBVV95cUxPR1NiNm53aUhhSHVvVHZpdHNHSXRadGJUY3Mya0tzcjVZbnM0T1RMdVZKN0htR1ZkM2RqRHM4U3dpUl9SbjdkaU5weWlvd3hmWnF1UWk2V2NHbjZoYXlpMzREbE9NdkVxZEdRQUhtZ3lucGliUmJQdFlqYjFqOU1CQ19RNlNJcnZXU0ZKcnRZSFVwRF9OOVpKcDVERWxiWTliZWFpSkpZSl91WmdTcHN3WmJEYlNHQ0dzb092YXJ2T21TZk1yaXE5M2lGSDUtN3Ywa0V4VFhGT0UtRmxGMVVLWVVnOFFPY2s3eEVr?oc=5",
+      "publisher": "NDTV",
+      "domain": "ndtv.com",
+      "publishedAt": "2026-12-28T06:19:33.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Classified U.S. Air Force Study Exposes Major Iran War Failures - Warns Forces Far From Ready to Face China",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHdFVmk5MktOSS1iZEFUUjNLUnByMzFtWF9xekFRYTZXRG5ydlVZWnRKREZIdWlGalJFNTNYNjFPdXRaMC1kS1RweUV2ZmowZFg2WUh2VDR6SUtKVG5qOXlGSnZkLV9YalVmMWZ4eERRLTFfQ1dUVjNmU3pxSkFNZkJEcEQ1Umx5anVxUmNWeTZFanJ3TEhYYm83bXRKOWdmek5YMjdn?oc=5",
+      "publisher": "Military Watch Magazine",
+      "domain": "militarywatchmagazine.com",
+      "publishedAt": "2026-12-28T06:17:41.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran ignored US proposal for direct talks to avoid escalation: IRGC media",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMkQ2WVI5R3hMb2ZEQzNESVBWdllZbVp6Y2ljQmppRG5oRkpBTDVMYzd2cTdqRDhoZnNBUXZhTk5ZSmNQT3UxVzlpSTFyc0dIUS10OWx2TVhsbzV5TlUxSEd4VnREMEVoM2NCbDlhUHdfaE8yLTliRmNveE5yQXNRTkx0Qkk2cERFZXlRUmk4bHpLZkluOWZaQi1DYW1XNzFiUXpka2FlZXdCaFJZNW1BRFlDVDc3eU55YUNvaFEtcWZnOUdR?oc=5",
+      "publisher": "Rudaw",
+      "domain": "rudaw.net",
+      "publishedAt": "2026-12-28T05:56:04.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US Seeks Direct Talks With Iran as Trump Warns Tehran Against Further Escalation",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FUUI0OU5zblZ0ZjdLME9KYWw0Ulc3Mll4VGg3U2V3Uk5aOFZ5RS05b1plNDY4QnBsSUVKd3J5U2lzNE1vM0ZOaE9ENmxRLUtpM1g3TVpR?oc=5",
+      "publisher": "Kurdistan24",
+      "domain": "kurdistan24.net",
+      "publishedAt": "2026-12-28T05:50:13.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Israel military denies strikes that caused large fire near Beirut",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-28T05:36:14.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/960px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/330px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Richardsaad75",
+        "license": "CC BY-SA 4.0",
+        "subject": "Beirut",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "US proposed direct talks with Tehran earlier this month, Iranian official say",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iQTExaFlLR1QzY0dMZmdiQk42RFlmT0E5Qk1BZFB6WTFRcmp1UmlqZmhDc1kwY2FxRWo5YmdQWWNXd3BQLWNBZzg5bG1CLXVLOFdyYnd5VnU?oc=5",
+      "publisher": "chinadailyhk",
+      "domain": "chinadailyasia.com",
+      "publishedAt": "2026-12-28T05:15:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
@@ -786,11 +942,61 @@
       }
     },
     {
-      "title": "Iran’s nuclear chief says program will continue ‘stronger than before’; prompts reaction from Trump | World News",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWW9pUkczdTRjLUlkRG5zQXBBeHhJZnUyUFhYMW8wYWI4NDF5TXNTd1hjU3RSSHlHcmpUbTM3NGpidm5hT1lsY3A1ZkxuZDFfWk5ZNXlYT0JoUDEwcjQwaXNKdkV0WU1WX2MteDNyLTUxdzBPQjFfTmtNQjFMU0xMQ09jUjFMUlkzWXl0NXBpMjNpLVhURTQzSVp5N2o1YUNQQk1sV3lsQVI3UEdIMG5tRWxjeEg3cUR3VVl2SGVfY2ZCeUZpclVZWDBKSGlDYTl5VWE4dWRackJjZTBHNnNVNGhndkRQaVZ3WnFaUk9HZ9IB9AFBVV95cUxPY2JyMHdzSkNjTG5kLXhqZEtLbkNvNTRYSk81YTdOT0NXaWR3aHpjdkU0VmhGWFhVSm1LV2d5TVNYRG9XRXJsT3c5c25iZGxkNUpNOHNtN0c1UElXY05hRHhfQVFadWtlN2Q4UnVBR0tWVFBxLVVmX1IwWUZzbFI5V1VGeUR3dV9xTWEyR2F1bE16RVp3MzZWUFZpcXZQVmlMWWxvR0ktWUdwLXJiLTFTQUhLQzQ5aTFBUEJubDJqUzMtb0Z0Zm9GclZ4RGF6WlEtOXFobHlWemp2MzJ1RW1fNmlETS1MYzZwUkNaa0Z1d2Zkbkg5?oc=5",
-      "publisher": "Hindustan Times",
-      "domain": "hindustantimes.com",
-      "publishedAt": "2026-12-27T20:30:19.000Z",
+      "title": "Bombshell report claims understaffed Air Force was unprepared for Iran war",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmszM3dLOFBaZXhYNVVjM2Zldnh1bVg5OXhsWWtiRGo4YjRveF9zU3JJLTk2UFEyVVZiTExXa21LYnpuVi04NUo5YmtPMmVlRjBnemkxSzRZd0RQOVB6NUx5YWpDRGh3LXpNbmpsXzMtMEtaa0QxSWx6R2ZMRTdYUlNUbDN0RVk3UmlQZlUzdw?oc=5",
+      "publisher": "AOL.co.uk",
+      "domain": "aol.co.uk",
+      "publishedAt": "2026-12-28T04:30:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2ZvZGVGOXlVdmx2ajk3RWtDUlFqMVg3V2QxdTBuS1ZzVlQ4T1lYN1JsaUhQak5yZ2tGRVItV2JhLUtNdXBMZy1WQTM5RFA0RlotMDBfTWdmMGlKMXUyOXRCVTBOR285VlJlcUhLQkRobjJBVEcyaGNKRWljVDAwNktMR2dpXy1ZalZpUXVrZC11NEFDOG9Bc053T0EwdF8yMThTOXlKQTZiRWhJZlBZ?oc=5",
+      "publisher": "The Defense Post",
+      "domain": "thedefensepost.com",
+      "publishedAt": "2026-12-28T04:29:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel Indicts Air Force Major Over $52,000 in Polymarket Bets on Iran Strikes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTduNFV0dE92VzNfa2pLb2RqTm9TNzNiQnVrVF80aE1nbFI1aElPRF9ZQ2hKZmJKa2wtaF8tZUpJa09ONkJ1WmtKR0tpQXpWRHh3SlpIVlZ1SjFEanRZc0oxR3JOVVd2VnBhRVBWaDlxZlFnUnVfUmtlUmR1WVI0a2RXbXNiR2JVYU5admNDUF8wNkpxU2lwUWJWRlhuVm52a0g1V1JSMVpGRlNDdjMtUzcxY21sZw?oc=5",
+      "publisher": "The Defense Post",
+      "domain": "thedefensepost.com",
+      "publishedAt": "2026-12-28T04:29:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Inside story: Tehran yet to answer US letter seeking direct talks",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDBwc2R3SzdOTTR4UW1Fc1JJR083MHFoU0ZDOG9DT3dyM2pTblJSaW1FVTdrUU43b3pmS1ZvQVFWdWFWcFAwamVrVFEzc3JUOVcyZ2g2b2VPU1B4R2Q1Qy1IQTYySDNGcUttanZINjdUT1ppTnpyRExJQWxVWlhnU2Z5c25YaVR3d2VJVmlFS1J0bVY5bWVJV21Ncw?oc=5",
+      "publisher": "Amwaj.media",
+      "domain": "amwaj.media",
+      "publishedAt": "2026-12-28T04:16:50.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWVEemlESUhLcmJXLVBPQUVyMXdaVW1XeHRNek1tTDRtQlM3WVhGal9vVk1td1MweTVQZWhUSlVkODlxbFczdWRiRVNjQ1VNRXhfemR6c0cyMFNoaGcwR1N5Q2lFM3NOemZXZ2FZaUlCTTdwLWdhTTVQMkQyaTJaemJBaw?oc=5",
+      "publisher": "The New York Times",
+      "domain": "nytimes.com",
+      "publishedAt": "2026-12-28T03:34:55.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "How the Iran war tested China, Trump and Asia: top 10 SCMP analyses from 2026",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUl6bXdTZFYyVnM3Y3FjU0N5eVNieTRjUFRhRG5MZThFbHlXRWxNaGpleUJ3cFpodXA1Vjh2S0g0UWFDZHNWY2hFYW5vOTdaa3hzM0ZpR2JjUEM1ZmlBT2FtTGNId2tLMS1sTFUtdUExV3paNEFyWllKS0N4N2MxR1FseEJJc18xc3VjWHdTM1RxbzhfYlBmdlJEd2xvUEFJUTJJNUlBMjBoVWJnNGlUMkpfcmV4WUNucmt4VWtlbS1MZzZWYWVJalNad9IBywFBVV95cUxQNUl6bXdTZFYyVnM3Y3FjU0N5eVNieTRjUFRhRG5MZThFbHlXRWxNaGpleUJ3cFpodXA1Vjh2S0g0UWFDZHNWY2hFYW5vOTdaa3hzM0ZpR2JjUEM1ZmlBT2FtTGNId2tLMS1sTFUtdUExV3paNEFyWllKS0N4N2MxR1FseEJJc18xc3VjWHdTM1RxbzhfYlBmdlJEd2xvUEFJUTJJNUlBMjBoVWJnNGlUMkpfcmV4WUNucmt4VWtlbS1MZzZWYWVJalNadw?oc=5",
+      "publisher": "South China Morning Post",
+      "domain": "amp.scmp.com",
+      "publishedAt": "2026-12-28T03:20:08.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -804,91 +1010,187 @@
       }
     },
     {
-      "title": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWFKUUFXMGRtM21qRVEwY2FPTmJWV1B2bHpFZGFmdzJmM0tGLU9LNmRmYS1fMjJ1ZF9vTVh0aEJQcjI5SGgxZ0lQWURIb2VGU2hISEp4VGJYaldlNlE2aFBNRFA3am56YXlvOERXYUZzd0hFWnNtT21uV3VGQ1UzdWhBeWxvelhIa3NGODZxZ1ZhN0FxY3hqUDN3UkVEREF1MkJzMWNIVG9reDY2OVc5VGxxYk1IUQ?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-27T20:17:01.000Z",
+      "title": "Iran rules out uranium transfer as US seeks direct talks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkRxbGVtUHJUazlOcnk5R2Q4dkxaUHJOMF85aFk4M1FfZWJycG0wcXdxYndGMjRjSUw3SmFiVGI1Qm95SDRibkdpM2VSYzJBQ1REd0tEMVVPakNsNmlKaVp4Q2p2d1hUNnN0SmNzeEVKNVVxNVBFNGd3OVhJVTZsUTdycEhtaWhNcUNrQ0ZySXdWbVR0YzhqM1RaTElVUQ?oc=5",
+      "publisher": "Hürriyet Daily News",
+      "domain": "hurriyetdailynews.com",
+      "publishedAt": "2026-12-28T03:10:47.000Z",
       "via": "gnews"
     },
     {
-      "title": "Shafaq News..Vance and Bessent propose direct talks with Iran",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYlNvVU1RR3c4dF9RQW5ETjVqTzRpajJQbG11a2cxRHdPbDRuUXVRNENCbTdsdlQ0dkJOcXFlU2NHWVRJdkxidHVieFNYT3RIZzVqUDBzaEJ6Mkk1bUppY3FrSm4wZTZLY1hBVWdHLU5SQkE2eDhCaHdIeEw3Z2YwaDdn?oc=5",
-      "publisher": "شفق نيوز",
-      "domain": "shafaq.com",
-      "publishedAt": "2026-12-27T20:06:22.000Z",
+      "title": "US asked Iran for direct talks, says senior Iranian official",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-28T02:42:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US seeks direct talks with Iran as Yemen market strike kills 18 amid renewed tensions",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSEd4ZGZ4MWQ2VXhZWnFmc05GMjBBR2R2dFVzdFJTY19XT1JTZlpsTUduZ3YyVmpiVmpkTU9QNjh3aV9TR2huX3hzckRfMXlVUU5vRHZiblEwYmJxWGo1RXpSdXJVd3Zxem5NWnJVdUtQYUFDWjl4T1hKMExCbldqdkdQYVFFamVnY1ZYTS0wUjJzZEVJN18yd2JfbTBsYnhROU9WVklrRnJJTXJ3WmhuVUphTWVJNDU2TlBzcHBUU0FPUEt5YUE?oc=5",
+      "publisher": "Geo News",
+      "domain": "geo.tv",
+      "publishedAt": "2026-12-28T02:15:42.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran prioritises military spending as war squeezes finances",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkxxdUt3bW9aMG5STkFnYUFyUEtYZWhTMXlvVV9HbG0tYTZnMkx4ZllCeUhwUHExSDVKX2dudldzNXg1VlRwcmZfaERCdGFSTHJsTTJmZkV0MXhsSmlCRlFPLWthZGttbFdKdXZxeHZqOWdac29sWG9uZVBjVXNqSkxuMk5IN1hCM2taZWM2THptNTg3dktzTjhn?oc=5",
+      "publisher": "Sight Magazine",
+      "domain": "sightmagazine.com.au",
+      "publishedAt": "2026-12-28T01:32:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2026-12-28T01:23:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Maritime security incidents in Middle East waters reach 251 since March",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JaF9tYUZkZ0dndmFBOGI0MTl2OXVRRUNxOEVXMGhTejlIeER0RzBCVld4R3VmZ2lJcVJCZXBEN3VSMktOTHhwU0xtSlZzYkNjTnc?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T23:21:03.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Air Force did not properly prepare for Iran war, report says",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWQ5bm9XY3Jpd0lSVENPOURoQjlYUGljWmJYaTN4Vm54U256Rms0RVdwak1OWmdSZ3hLTmExSHlBY0R3UUF6d3NSOVhtc2ZCdDJ2bThxUnM4b1Y0SWpMcENseXJucVNSMmt0bXQyeVp2ejJ1aDJFdlpuem1OeHZzVlRpSElsSUhkc2Mw?oc=5",
+      "publisher": "MS NOW",
+      "domain": "ms.now",
+      "publishedAt": "2026-12-27T23:06:41.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran’s plan to sell oil to its own people may barely dent revenue losses",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IQnNJM254eVItYmpIUmZrSmI1SC05S3dNX245dzNBYmNtNGEycmUzaklzWVpIV3kxX09YcnU0d3dMQkF4X1BISFNZT05GTDZQelE?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T22:59:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US President Donald Trump warns Iran over renewed nuclear activity in an",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0lGMVBCdW8wclhzS2kycDlpSzV2VWpfRXF5RnZlMW5YYXZPM0h5R1VWMDdFeHVreHN1ZjlNczZJN1g5YkgycmRJZ0pQTWd3eUhrajJ5NmU2ZVVZc0hRdmZEZ0dyQ2ZNX1V0REhrbnFqMG95Wms3Q0VhV2t2dURnM2dVbzRWTHhhaHdtRmVtVHk2NmNqMTAwdWRwRXN2T1o3aUg5bXEtNTA5R3AxY1lhTVpidEZhNkdEWVo1MmE3ckFEREXSAcgBQVVfeXFMTUpnbldDTGFqQnFxQkhhNVlaTF84M2w0Q1dyVFZZM3dTWmF5VGY4alNBdGdNeUtjQm5RUE5hRzk2YTBybFlnSTFDMUNWbEs3VWpEZFJuQzRyYjF4NkJsYXhiaHF2Z0lhMzk3MWVQTnBJR21zeDBrekQwSTV1YlFfeElfVVNSei01RlhKUFhZRGtBY0hPZkQ4UjRxVGxrUjRUSnhsM1dvelYwYmI4OGJ4aWVEY2d0N3FJVjlMM3QwMnEyTUFVQWdhYms?oc=5",
+      "publisher": "Al Arabiya English",
+      "domain": "english.alarabiya.net",
+      "publishedAt": "2026-12-27T22:44:58.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Yearender: Iran through 2026 -- weathering war and sanctions",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ul9Ud3FzNHZZUTczR0ZaVWp4V2JndWVIZDJWOG5MM1FuS2dRNmNuQlNaTGVIdXQzWDVzNHF3cVRRVzR6NkdhcWJSVFlJeWFYNVlhZ2Qxd0JJMzdJV2JnNEtoUUoycFVxVkowNzF4QUxlUGt0WHBXWk83TFM?oc=5",
+      "publisher": "Xinhua",
+      "domain": "english.news.cn",
+      "publishedAt": "2026-12-27T21:51:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump warns Iran against escalation, says he approved strike on Hezbollah military chief",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xUHNESkl5Q29VaW85MWRvdlctTHZhUjlNbU4tdS1WdklLWF9vSWR3XzZyNFdpVXV1LTdLM29DNjNCSmRSZlZmYmtqdlF1NjVDQVE?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T21:46:44.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "US push for diplomacy goes unanswered amid Iran’s taboo on direct talks",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83bXdRelhzQkNMZkkzV2VmYVZ6R2lwQ3hWWVdLaExldDJ1UnFWX0pUeTlCUDk3RldlVVoweEZTdUlNTWNablNFVEVTQXNMSXB2MUE?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T21:11:44.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Prison transfer raises execution fears for two political prisoners in Iran",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96QzB5Um5JN24wLUVrdFpXM0JyZVd0WkNUblptNWUwOVBGSEhWb2pYbGQtWkdJU3VuWnBiZW1UOTNRWkh5TkJocHY0aE4?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T20:58:49.000Z",
       "via": "gnews"
     },
     {
       "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanl4MmNTTkRjNXNtcldNWVEwVnpYUWNkS3l6dldSMGZPZzNlZE8xM3JHMkE0Z1I3SWZjZWtJQldzdGt4Q2hYVHBRalpYY1otZjAyMTYwQmpEeFBmc1d2enExS29ZdkY4ZkxGZXpCem15ZU85bGRMN0FPRnprOHpjaUc2eVotQVBkYTVVaG9zbncwQ0XSAZgBQVVfeXFMUHFsYXdTYkhuWDNBRUxBRy1KOERSX0NCT3BycWRNQ0syUmpnSGNrZzFjb0RKSWt4bFowbEFDTUtncURCZWpjaHBpRDlsOFVpY2V1NGxsd3BiSWh5eERaTWNOZXJSWUlfSndRem5GbVNSU0E1RE52WGRVNGJCdnJLYURDbkd3N3RnSEdfT2xDX003RHJ3N05Ed1c?oc=5",
-      "publisher": "The Hill",
-      "domain": "thehill.com",
-      "publishedAt": "2026-12-27T20:04:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVmpoT2lwa1F6MGx0S0RyQ2FWLWlUWkdxSVhaZ0RrNkJTeTRKQXhMMjNnQ19hbEpRRUhmcHJnMjR2aHVCLXBITjJmOTZ1WDJXM1V5TlNsQnVuUmdfRk9faEJYWHRJTzQwcXh3cEJwM1NzZFgtSXQxQnBQMXY0TFE?oc=5",
+      "publisher": "AOL.co.uk",
+      "domain": "aol.co.uk",
+      "publishedAt": "2026-12-27T20:55:53.000Z",
       "via": "gnews"
     },
     {
-      "title": "'Revenge Imminent': Iran's Top Security Chief Vows to Avenge IRGC Deaths In Iraq Strike | Watch",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeE92M1JBcm54RU5CcUNlTFRrNl9jX05OenRHV0l2T05yNHQ1TjRwVDAydjV4ak4tLXVNMWNrRHFxakFLZFNhVk1tZTBTRmd5SV9fMEVnY2ttVzZXVDNQc0dBd21kdnd2Nm1lS05pRGR3RG11QmhMTHVJWVg1X0l6NFl6d1NnLTJuNGwyMjQ0REpBQ1A3Z0lCR19KYXlUa3NJZTRCQmgxMm1ieTd0WHJjYVQ5VEdocGNRQV9IRGtiejdldDkzVnE3NVBHeWc0Z2haRzJ5Qnd2SUpzS3RuWGE1Z1J2d0JJOVNBMGFyUGRBMllobFNXbzRPYnNTWEpjSFnSAYQCQVVfeXFMTkZRaWhaMURBekxXb0FBNFNSS29FR2ZnaGNVdGQwUFNhSl9NSWN3TkZZR25DVzZxOGU5b2JXODdQZ2dYQzdSVTlUU2VFbjdweFVZdDA3SDVsSUpqM1BiQ2JCeGdrSXBaVlBwQzBnWnVZU1NONzJOckZCNko4RHdWbkdPNEpIM1daR0x5bDNyd3g5VEhDMmxLVE4xZU56TnBBSGFidThzZDRRQjRaTmNRNW52elZaTjBXaG44Y1hLMXpZdEtXWHdpX214X1VweWwxakhidzZOdFB5RWdDWnZRWVBURnRvVFQybHdjeVUwUkdNMWRPcFIwci1qdi0tWDZCbzZWVDQ?oc=5",
-      "publisher": "The Times of India",
-      "domain": "timesofindia.indiatimes.com",
-      "publishedAt": "2026-12-27T19:51:01.000Z",
+      "title": "US ‘needs 10 years to prepare itself for war with China’, report warns",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONTNEOUJpVnU4cU0wTy02U2J2c0dWV3ZFWElkZnpJZFIwYVFVY1BWUXpNRjRCUm1yUmxmVlFoZ2NtY0V2TG1fcTZNMVJNOWVhbElnRnZPZUFldDlLMFc4QVlXRVJ5ZFgxMHZBa1VSYlVDV1Nya3RkQmt4Vi1QejhOT3NOb0hHNmZZU0JscVhxM0Q?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2026-12-27T20:51:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israel likely to intensify targeted operations against Iran",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41RWRrRURGMDllcThNdTlySXlGcjFpQm1fdXgyWkJhRF9lTHktOUlTRnRIMzZ3QlByenI0RWFjdnZtS1lMSllOVHZJbmdsTFc0SFJ4QVlB?oc=5",
-      "publisher": "Iran Daily",
-      "domain": "newspaper.irandaily.ir",
-      "publishedAt": "2026-12-27T19:44:23.000Z",
+      "title": "Iran’s army says it downed US MQM-170 drone in Persian Gulf",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KbmJUMkMtVkFzclk3NmJFWXpvZXBIQXhuRkE1Q2JEdU5Fak1WTmV6d3ZTWEZhLW9BS1BPcW9TMklfT0JoTEhtVHBpUm1TblNienc?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T20:27:57.000Z",
       "via": "gnews"
     },
     {
-      "title": "Iran condemns Israel’s ‘terrorist’ killing of Hezbollah commander",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWxEQi1taV9pOVcySm1lZ2dHX25KQ1V0b2ZxUmtMeDJMeDJjc0dFQThZQ1dLMVFBVmVrUllpQkR5eUN2cUVOR25mbWRDelVFUkRGcjR1VnZTLWpEZnp4bjM5aFdCOG1XY01lSnM3M283UEU0ZEVBbHNFc0FmZDh5dzRSMGVtRllZYm9qSE52MkFoS1UwWjRHX0tlMmJCb3lpWFI4X0VFUjY2Z1U?oc=5",
-      "publisher": "Arab News",
-      "domain": "arabnews.com",
-      "publishedAt": "2026-12-27T19:41:31.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Vance's message to Iran: Direct talks needed ‘within days’ to avoid escalation",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41b05Rek1hZDZNWmFDdGFuLWNwdHlna2xQYm11WHVraGw3OG5RU01HdWlZcVExa1dsVkF2a3hGQ2JVajE0ZEtvNk1SWkRTMXVFMnZ0M0dn?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-27T19:30:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthis claim responsibility for attack on Saudi power station",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-27T19:25:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Secret study finds major planning, communications failures left US unprepared for Iran war: Report",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnkwbWktSDJONE9EQmFCWVpxVkl3VXFqYWJLMGhTUUJFWkJSeFFLSWV5NnlMeGtCdDk4U2RhMjgxNHJVbGhyTVpVZy01LTR0Z0xlUzJsVkZ3NXI1YzI0Q0lsclNuaDlDaWpYdEI4aUlCNWpWZ29FdjEzRXE5RHFMZzBlTFdyNWQ0TVhWTWl2dTVIVV83QU81a0gyWWRweVBpZEt0RWRIakhaN1EtdEVibTFBdm1LbW5VejBYWlNvWGRrVW5UMmc2ZXo5NUJzcGJCNEtFck5LM0M?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-27T19:24:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Report: Secret study says Air Force wasn't ready for Iran war, risks China conflict",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb19PeVFhay1sd1FiaFY3N2F0bHJkeTRjRWk0OTdjb1p3dVFFRkNYU2paTkRaZDd1d2dmVEVyNFNYc3lFckllbzJSZEFqT1BvUGZtRlRILWRpNmdWZU50TjQtSG5hNnE2Rzd1WlN6RDI0MHNWUW9vR2t5M2lsbW1EVlByZWlBb3pKbm5ScVFFcjc1N09JWWoydHBVSlM3Nk1ORjRXNU9ELW42NFlrY3pRNlVoRVhzQlFNRG9DYmFlN1JFaHR4VEx6VkpZZnkzUkpqVi1hWA?oc=5",
-      "publisher": "KDNL",
-      "domain": "stl30.com",
-      "publishedAt": "2026-12-27T19:16:25.000Z",
-      "via": "gnews"
+      "title": "Tehran leaves US request for direct talks unanswered – Fars",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SMzl4T1l3V05XYVlNYjhwMFBLQTdIZE05WXRGWWlEOUNoYzNxeVhxN19OM0pnMjhITzVkQ1RITE9URTZfMl9nbUdMaEtFZl92Mmc?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T20:25:53.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
     },
     {
       "title": "New Russian and Iranian Strike Drones Arrive in Cuba: Havana Braces For U.S. Invasion",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR2N3Q3ZjczRzNzNKTGtkdFZoQXlPMlJjQ2xvYjVPd3JvTHNrbjYyUWFOQmZtRGMyM0x2ZmFOdldsaXVfelpBOEtCZzljSzZIRTk1RU96a0RvcEo1OFp5TExWVU1lR2dDYkRjYTN0NXREUHFvbk0xY0RsVlFFSF92UGdaVVdCV00?oc=5",
       "publisher": "Military Watch Magazine",
       "domain": "militarywatchmagazine.com",
-      "publishedAt": "2026-12-27T19:00:12.000Z",
+      "publishedAt": "2026-12-27T19:42:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/OperationBarbarossa.PNG/960px-OperationBarbarossa.PNG",
@@ -902,6 +1204,22 @@
       }
     },
     {
+      "title": "Secret study finds major planning, communications failures left US unprepared for Iran war: Report",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnkwbWktSDJONE9EQmFCWVpxVkl3VXFqYWJLMGhTUUJFWkJSeFFLSWV5NnlMeGtCdDk4U2RhMjgxNHJVbGhyTVpVZy01LTR0Z0xlUzJsVkZ3NXI1YzI0Q0lsclNuaDlDaWpYdEI4aUlCNWpWZ29FdjEzRXE5RHFMZzBlTFdyNWQ0TVhWTWl2dTVIVV83QU81a0gyWWRweVBpZEt0RWRIakhaN1EtdEVibTFBdm1LbW5VejBYWlNvWGRrVW5UMmc2ZXo5NUJzcGJCNEtFck5LM0M?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-27T19:24:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran expands digital rial program to tighten oversight of financial transactions",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pWnc1WkM1NmV3ZWZuUWY2WlgwUnBWbGRYekhwVXVxTVItY2dGMHdGYXg1LTIzV0l4TmwwXzR6SXdjOFFBYnZNTHNnX194UFZINUE?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-27T19:06:47.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Secret report exposes US failures in Iran war, warns military is unprepared for war with China",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3SVlGaVRSa3JjVjJ2MjVTd3RuU1Z5Tlgwd3ZLQTFyZ2hZNnYyNnFIRHFvcm9CQ1JMNjdWMjhaZ3Z4aTQxY2VCaHhWdnZYcm9Hc1ljS2ln?oc=5",
       "publisher": "Ynetnews",
@@ -910,23 +1228,23 @@
       "via": "gnews"
     },
     {
-      "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5",
-      "publisher": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "publishedAt": "2026-12-27T18:49:38.000Z",
+      "title": "Iran Says to Continue Nuclear Activities 'Stronger Than Before'",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTi1NaWxMWHcxbFVPbHhaN0ZXMHBHZEdSVVJRczZSdkU2WTdPLVh2MVFJbzZ1ekRnT1JZeWVQcWRxSC12allxNFE3UGh6ZkVua1hsOFotUUxnemhWUmlLck9BaDdLcmRRTGltREN3UUFaODh2X1BMUHFleF9sRnlxcFVmWkd3MHcxT0Y4WVlBOEM?oc=5",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "domain": "english.aawsat.com",
+      "publishedAt": "2026-12-27T18:51:34.000Z",
       "via": "gnews"
     },
     {
-      "title": "US sent secret letter to Iran proposing direct talks within days to avert war – report",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2026-12-27T18:30:03.000Z",
+      "title": "Here’s a List of Gulf Energy Infrastructure Damaged in Iran War",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmpSQUpsbFBZdHJBVzE5RksxTlV3a01Mb0c1bHktX0RSeXhLR3c1bC1JZ3FBUUtWcEYzbkNWZEV1SXQ1QUl2LW1oR0VMa2lvQ0dycm1QMHRWQmpRUjNDOTlqZ2xoU2xkOWZab25sb1R6UW56QWJqb0h0NjRaX3RiOFpCQTc5UzQtRjlMWFBFWG9QazFHQnpHTg?oc=5",
+      "publisher": "EnergyNow.com",
+      "domain": "energynow.com",
+      "publishedAt": "2026-12-27T18:49:28.000Z",
       "via": "gnews"
     },
     {
-      "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+      "title": "Hezbollah warns of ‘dangerous consequences’ after Israel killed its commander",
       "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
       "publisher": "South China Morning Post",
       "publishedAt": "2026-12-27T18:26:19.000Z",
@@ -938,26 +1256,8 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdOTmxDYl9qelFMMmtqRlNtSXlzQW8wVlNQTER2TlA2X1pTU2xnMXZhaHVYQmFYQzROVXBEVWoxQkFPbU9Vb0lPSGI4Q1gzd21zclMxcGZReDZTR1hPZnFBU2NweUN6SzhDTk1nRUZLLVYyc2JRWkxZWnVCNWJhQ21XcVFFQmVlRmpHMzVZVURmUF9FamZGblJVRHJwQW5ERWJ4N3pZRlBwQnPSAbABQVVfeXFMUElsWWFHOWpqX2g0UGhRWkk4czk4US1oYjZVaU5rWGFWa0dmcXNrVktCS2xNaVFoeE90ZXo0bEx0WmdTdGkxMURHVS11cjFLbXUzeUVwY3dYSFVPNEdzRllJMW1Xa05kd1BzQk84ODJtVFBKVzBUTnFOOE51UmFZdFVYblZfLU1yUFVzaWlpMjJaRjdnMENIVXV2LThrYWRjb09jMV9ldW1GM1FaMnplUVM?oc=5",
       "publisher": "Al Jazeera",
       "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T18:20:36.000Z",
+      "publishedAt": "2026-12-27T18:22:16.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
-      "publisher": "The Independent",
-      "domain": "independent.co.uk",
-      "publishedAt": "2026-12-27T18:19:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
     },
     {
       "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
@@ -986,158 +1286,12 @@
       }
     },
     {
-      "title": "Iran’s South Pars risks becoming a giant museum, executive warns",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE96NWYtbkJGazd3dEItZy1TWGlnaFBpcmtmejFZWHRkTlA1TmphSkU1RGpkRTBmUjJ6UEQ4dmN0XzBpZVdsbjVmekJLaFo?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-27T18:01:50.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "publishedAt": "2026-12-27T17:51:10.000Z",
-      "via": "feed",
-      "tier": 1
-    },
-    {
-      "title": "Iran unveils nuclear advances in cancer treatment and agriculture, challenges IAEA inspection plans",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLVgxTTRvN19Kb0RYYWRndC1kTTRQaUE1NFRna2ljNG94UlYzSUtmY2VoVVNKSzRWNzJiaTdjUkdhSFBURngzRzJWUGlGQ09lVUxlWk1VRUdzbFFrcG1xNW4xQ3FYaGpaUGFfME0xX2FkVm9henI0U2hHajB6OUFqMHFEQ2NDVndOb0p2a1hlcVBUeHhaOWllTWZsRHppaUpJTnJEV2VqZjc?oc=5",
-      "publisher": "Tehran Times",
-      "domain": "tehrantimes.com",
-      "publishedAt": "2026-12-27T17:47:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "An agreement with the taste of defeat",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOVRzR2JYRnFrWG0xODkyYWRkbjA5OXQ2blhyZmRwUHpLcUNwTjN2S2tTY2ttYzlyQ2dqYXhneG1xTksxcW9BZHh4djh6ZjFLbTRLdlk3U3pTT25ZdGNqVXlJX0xGS0ZnU0RleHZ1Ylk5Mmd3QW0yVWpoUFFnbFNoelRZTQ?oc=5",
-      "publisher": "Tehran Times",
-      "domain": "tehrantimes.com",
-      "publishedAt": "2026-12-27T17:46:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Internal report reveals US Air Force was unprepared for war with Iran",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlhJM0ZGQzRaSk5lM1VxQUNWLWF0ekpzLWd6Ylczdy1FTUZ5aWZScE1qVGRIMTJPSzQzQkgwaFo0TlJMU1p1b2hoalhaU2F4ZUNSZklFb2xVa2lWTVlkNld5aXBVelZUVTl0SjFFWW5ibXptWm9vc2dpd2dfbUpIQnY5N2toMUJscC14T3Y4RElHRmY3M0lOLTlGUE4tdlp0UV9LMS00Um9wZ3BTaHc?oc=5",
-      "publisher": "Israel Hayom",
-      "domain": "israelhayom.com",
-      "publishedAt": "2026-12-27T17:34:14.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "24/7 Missiles and Drones. Production Never Sleeps",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd0k2UlJORlllaE0xTXdPQXd2Y19xOFROSGg5b0lVXzRnbVlaLTlyb1A1dFFqcThlTkQtaXdlR29BTk9NMlBvQnhUdnk4WkdQeG9FMjg2Z2NQOE53SDAtQURQbV84WHpSenJWaGZJQTN0YkNiLUVYUTZVZlR5Y2Q0U0FKX3NDMDlTaWdPd1VLUkhkZw?oc=5",
-      "publisher": "Tehran Times",
-      "domain": "tehrantimes.com",
-      "publishedAt": "2026-12-27T17:31:52.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "UN expert warns US restrictions threaten Iranian civilians’ access to humanitarian aid",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjBfTjVKQ2JuMEdIR1BvTkFfSkZQa0hKdWdoTFZYWXcwTFlCSkt6OHl2RjZjMUJVaFF6VGxkN2pxcVpwQjdfSlhTN21BNjdhOGtXSlowYjJ2X25rWV9SVV9oX3kxSVVydVV4STJOenBrWmc1Tld3d3pWQ2tiRGNDQVlWWDBLOXBlRXZ4NkZ3TUphbEptWGpCUkJBYi14VWkxYXVFdUFLang?oc=5",
-      "publisher": "Tehran Times",
-      "domain": "tehrantimes.com",
-      "publishedAt": "2026-12-27T17:07:20.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Fear of Israel, pressure from Iran and a battle at home: Hezbollah's dilemma after the assassination",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZRVZ3MGdEUUl6UVd2MVVJa0xfZVNzTXlxcEJ6eFNneGphYnpRY0pOaGEzOUZMQmhTcHdNc2hlcmo5WWpoWHl1V3pWcG1UUDNyNzRUaTVlVQ?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-27T16:59:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-27T16:58:56.000Z",
+      "title": "Eisenkot, Israeli Army Seek to End Fighting on All Fronts Except Iran",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1Q3dV84V09RdVp5WlVXUFpVejhTRU54MHVqRnl4RG9WcVg2U0pTYlR4TzlENEpZQWFjYjN3ZmszTUtkNEtwVzh2YXlLMmROUVIzYjZIUXVuSXBrVk9zNDhKWVFGUnljRl9hUDNBOGhXV2ptLTFnR0F3ZTFXOXphRVQzWDQtLUYtNFJJb0FmYjJsSUZDUl9mcHFXVnhsM0d5Umh1QzR3?oc=5",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "domain": "english.aawsat.com",
+      "publishedAt": "2026-12-27T18:07:25.000Z",
       "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran's Nuclear Energy Chief Said The Country's Nuclear Activities Would Continue",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlRxdkxMNVExcEh1QzNhTU9JVkxjNTNjQVlRak5yamhKbGN2T0w4UVlILUIxemNWNFZTOGVJZUZjVjlUZEFyTUsyYjdDNlN1YzF3RmR1Z2NTa1hGbEhOVk9VaENCRGJuYldlYXBGWkN3a3lOdDQ2TFh5T1dJZmtrMGx2X21HNTIyNnZsZTdMdzVkZw?oc=5",
-      "publisher": "Yahoo",
-      "domain": "yahoo.com",
-      "publishedAt": "2026-12-27T16:50:54.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC News",
-      "publishedAt": "2026-12-27T16:40:24.000Z",
-      "via": "feed",
-      "tier": 1
-    },
-    {
-      "title": "Iran plans to more than double military spending, president says",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2I1VjBZUXNfN1BYQkNGUjJ3R3lveTV0OEtUTEFpMjBNcFU0ak1BdzVfWEtOcjg4Y2JOa0I1Q0dKVmkwemtJMXBCZ25WendVdU5IOHhQUE9KTzdSeGZiRWZpdGJnU2t2cWhBMEVDYUF0b1Y0RTRYOUdTYWs4SmJ5RkZNN1lDeFhMeC1lWTU4bUtYaXdnQ1MwaE5R?oc=5",
-      "publisher": "JNS",
-      "domain": "jns.org",
-      "publishedAt": "2026-12-27T16:39:11.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Betting On Iran: IDF Reservist Accused Of Wagering On Military Secrets",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXRCWF9ZLUd3SXQzRjAwaFR0M01PVnkzbHp6M3EySXhDR0ZOUVE4RFRPa3dfTHhkemtzS1FDOVA4WDIwNnZCdG0wbllzek5GRW5XUTVlZXdpWVUybDFfcmpqQkpwbHZ6aE1zT2pZMlRGMnhURlNzTDZJTjRrMmVtak9jWGgtM2hwRDZhQmNUSzBENDE4TWplRGMyUzR1LVlnb0tDV3BZMU5uMU91SFlQSFhNZkUya1I0MlU1RQ?oc=5",
-      "publisher": "i24NEWS",
-      "domain": "i24news.tv",
-      "publishedAt": "2026-12-27T16:09:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Fears of renewed fighting as Hezbollah military commander killed in Israeli strike",
-      "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
-      "publisher": "The Washington Post",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "via": "feed",
-      "tier": 2
-    },
-    {
-      "title": "Iraq tells Iran its sovereignty is non-negotiable in tense talks – report",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Qc0JpdU9qSml1V2N4ejdQVVJDVERwNmpvMmRFak02bUtyMDR1WUZBZ3dhd25ZT2Mwdlc3VWhGYnFSRk1jRi0xU2pkeWE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-27T15:57:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran's military chief: ‘Strategic’ unity of resistance front will ensure ‘ultimate victory’ over Israel",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT1JJcjV2dkJCX2VNem8wTjdZd0Rsd1lTb0lYVTZrQkJ1NVJiNVlRRUo1OWhLS0xmbDRwVWRxWUM2NXJibTVETm41Z3I5X0Z5R2NWMDN0bnVDTV9fUzhZM2hnV2wwOWg2WFRXQndEZ19adURFbnpQWjMxeTdSd0ZsWVhxMVNfWHozSFJ6VlJhckZHa3pZbDBZdGduSFJETEdzRHNFNVZLZkl1czNXVTBrQTRrdFUwTUNvbjRCMVYyUlp4bWdwZTlLMy13M1BOdXh3ZTFmcGlzVWtSeHRGeFpwRlhB?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-27T15:47:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran Vows to Expand Nuclear Activities ‘Stronger Than Before’ Amid Rising Tensions",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHFINWYzaTlfNTZFY2ZxbzdxeVQ2NElQMkZuV05mWW1ETkZ6dUVoVnRaRzl6SDVLbWFUbkVTV0tPaXNxVGRvYW0yenlvUDNxUHc0QkxOblFxOEE1Q1JocXM0WjhVOVJicjI4RlNnUUM2S0h0NDJmZFVJd3hpd1JDR0p6V0VkdHJxN0x3Q1pJUC00N2ZsRThLNDBnZlNKMnFzTnczdF9KSERrblB6elFHQktHbkFGVlJtQ2lZ?oc=5",
-      "publisher": "Modern Diplomacy",
-      "domain": "moderndiplomacy.eu",
-      "publishedAt": "2026-12-27T15:44:40.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-      "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-      "publisher": "Financial Times",
-      "publishedAt": "2026-12-27T15:37:27.000Z",
-      "via": "feed",
-      "tier": 2,
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg",
@@ -1148,194 +1302,6 @@
         "subject": "Gadi Eisenkot",
         "kind": "person"
       }
-    },
-    {
-      "title": "Iran's Revolutionary Guards recruited Pakistanis to attack Jews in India, report says",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fT1BweWQ5Y09xU3l0Ykg1ZHNnYUJuY1FWUmVnT3Y0dmotWC1EQ0dzNXpDM1J5aDRRMm1KcUY1UjlnSi03ekVlenB0Qms4cHhFME9oelJR?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-27T15:19:25.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The right policy for Iran: Preventing a jihadist future",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WbnIxRFZ0QTQ1STIteEo3ZG9nT25OVGcxS3U1T3g2UWFvakhtSGRRanNsRUMyX0pCcUR1Q2RGMmhRNkRlb1B2VmRzMXZha0Q1ZWZNWXUzZw?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-27T15:09:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran says it will continue nuclear activities “more vigorously than before”",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcHcwdllHMkYxTDlGQW01cDd1WVI0N0NSeDhzd1NUekt1SXloOEJqMWFjdXNJZkJTei1RUUtRcW5VcHBDVjlJMHZhTFlHdnRQVWh1X3U3a3FTSUJ5V0p5MmJ5VmNGbF9hU18xbzJoQXU5Q0V1WHdtZnZ5QV9YYlhtNHltYW9aTGRw?oc=5",
-      "publisher": "dukagjini.com",
-      "domain": "dukagjini.com",
-      "publishedAt": "2026-12-27T15:07:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFhnT1hVRlVtNkVyZUhYZ3liMWpydm9tSU1QQ01FZ05QWHc2WGNidzZvQ1o0M3ZmeFFBZWRjR0tPSmQ2QV9leEY5T1JRQ09pbU1relQwNDIxWHhZNGlqUG5pRFVHbV94b00wcG0zLU1SLU5KVU1OS2JkRlFNbXg0ZUk1RmI4RzRPdm9rc2Nfb0xjamNmVkx3MnV3ZlAySGpMSlNzWGQwQmVRSDQwRkhjeGVQT0Y?oc=5",
-      "publisher": "Türkiye Today",
-      "domain": "turkiyetoday.com",
-      "publishedAt": "2026-12-27T14:35:21.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "How a US military operation in Cuba could impact the Middle East",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LanctUmJkMXJWMXllTXdJUkZOVGZ0R29fZ2Y4WHhUczFJNTg3cmNmMjlOMGVMSjI1N0pXamxKaFJOZ1BMOHhRQW5NRXcwd0IzeThkYTJWemtLVjdk?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-27T14:32:33.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says - report",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtdF9xRHk5emd3UGg4UlBzQ3QxeTlwdFNCbldMZmYzQy1fb2h4VjMzb2Q1eFU1OUQyLUYycjk2QmVzbUNmZWJtR09GcWF3TXFVeF9JSFo4WDdrNE1lNkJ1ZHg5eXZVVFZKb3c?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-27T14:26:53.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran Says to Continue Nuclear Activities 'Stronger Than Before'",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTi1NaWxMWHcxbFVPbHhaN0ZXMHBHZEdSVVJRczZSdkU2WTdPLVh2MVFJbzZ1ekRnT1JZeWVQcWRxSC12allxNFE3UGh6ZkVua1hsOFotUUxnemhWUmlLck9BaDdLcmRRTGltREN3UUFaODh2X1BMUHFleF9sRnlxcFVmWkd3MHcxT0Y4WVlBOEM?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2026-12-27T14:24:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran to raise defence spending so weapons can be produced 'around the clock'",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWm1xdFl6bW5ld1FIcDJUOHRMaWFqX2RBWUVETmQtaFNKUy0zSmp6a1NuekZXbVlvNG9fREZBTDlRUFU2RFJIVFYzcG91QUtwVkl5TmE5MlBSdEFqY3hkWEhOSzVzLWNOcWZiQ3ZmN0gtTVM4dkhTMmRDZEdsakFDbm1iNXFLcWxhandtR0U4Q3lBbWdyLXNncVBzYUp3NEE0WjYwLVJHbUFhd1FZ?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-27T14:23:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Air Force officer charged over $52,000 Polymarket payouts on Iran strikes",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1T3JOMnQ3aEptaU15ckFwN0NJQjlFaDVIUGFYMDd1MzVXelVtSmNXYy1JZWhwUERzaXJhRzJQc3NLY1ZSM3JuZkRnR0dIaHIwRnE3TlJB?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-27T14:21:29.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran says it will continue nuclear activities 'stronger than before'",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLblJTdEd0VEhlVVc5VTBvaXRoVFZvcEdfNExxZWQ3eElWb2RkVFBSNUxLXzN1ZWh1NFBhZDd5eS1HaUtWTEZtTUFMMlpIVS1qSXYwS2ZB0gFWQVVfeXFMUEtuUlN0R3RUSGVVVzlVMG9pdGhUVm9wR180THFlZDd4SVZvZGRUUFI1TEtfM3VlaHU0UGFkN3l5LUdpS1ZMRm1NQUwyWkhVLWpJdjBLZkE?oc=5",
-      "publisher": "Business Recorder",
-      "domain": "brecorder.com",
-      "publishedAt": "2026-12-27T14:17:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran Nuclear Chief Says Program Stronger, Sets IAEA Inspection Terms",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcUllZ1JDSG5zb2pjMnc5WXk1OUpfbjhnMDlValZSQmgyZlhHVUxsMlh0RHhFT1cxRlNvcXdMcnpwNkI2dXl2OG1abWZCeWgyWjhFa2tJeGFPZnlfMnBUR2x6OXU2WTdSZDdKd2tWcjY0UkF3VkVFVW8yejFLYm5BUG14QW9Ba0JDUUZwS1IxWFNPbktCdDk1V2oxWHF2b3RxUTB1ancxaTZ0dVJNM2dIMTZKa1Z0UmlVVzgzaTZR?oc=5",
-      "publisher": "ClashReport",
-      "domain": "clashreport.com",
-      "publishedAt": "2026-12-27T13:51:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
-      "publisher": "CNBC",
-      "domain": "cnbc.com",
-      "publishedAt": "2026-12-27T13:42:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel Charges Air Force Major Over $52,000 Polymarket Iran Bets",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3gybXF5YjI4RVVZZU5Gc00xRWlkVVVMZjVQWW80aTBnaHpZRHlXYXFieHdxU2Vld0c3WFpCVGduYm1rM0lSSm1oeGl2bF9leDJfMVZyYVc2M3U1SXVBMHpSbnhKRUI0Zmt2SkJzRkE2Y0prTG5KYTBvbXhZcTFPelNqS0hITktCSDY0LU5yMVh5MmVUZUJ6UDFCU1IycmduaW9sSUE3dWMtMzdUZlJhajJjQjlLQldjTUVUWnNnblpPZw?oc=5",
-      "publisher": "ClashReport",
-      "domain": "clashreport.com",
-      "publishedAt": "2026-12-27T13:37:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Hezbollah commander killed near Beirut",
-      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-27T13:36:18.000Z",
-      "via": "feed",
-      "tier": 1,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/960px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/330px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Richardsaad75",
-        "license": "CC BY-SA 4.0",
-        "subject": "Beirut",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Iran condemns Israel’s ‘terrorist’ assassination of Hezbollah commander in southern Beirut",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMTJOdUhZZ2c5VS13YzB6LXRZSWVuZ21FU2hnM3NqRmlzTGRqMjNkelM4d1IyVVFzOGdVQ1VoNVJna20zSnZHdW5ybFZRNHVQRF9RekE4d2tqaTZHc3Q4VWYxZWhoX25FaENHM3dfX1hYTHI5WGkxcHY4MHJlVGo3R2dfSVU4MWpPcTV6TmxUdkJXWTVTNDBoZE9HZktxbGQ1ODY3UC1mSnFjaDhEVGNPU1hZa1BSTFp0NWstUExqWEw3cjRhUUJMTnp3?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-27T13:18:23.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/960px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/330px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Richardsaad75",
-        "license": "CC BY-SA 4.0",
-        "subject": "Beirut",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-27T13:11:22.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN242NXd1c2xqbVBHN0Z6dnZCNjltX2RqNHBuY0xoSEhQMkpBMzh2aWNLNUFjNmRXaGVKekhSa3UxVVlkb1NBY1E3Q2x4VFpJMDNvSXFjWmpiWWNQRWE2czFCQnNBM1otb1RjX1Zuc2Vaekk5MDJKekdMajdaQ2J4YjZtRFM4UUpQaXpBQ184VEdzS1JVX3phcTM3UjlXRkQ2OVVZUDdwdW5DMm0t0gGyAUFVX3lxTE9vMGxXOTk0Slh2NXY2eUJjd1U1c1BCb2hXSmYzaHJPaUxUbUE3ZGZvdXMwMlpMcURUSXpSSGs1VkpkVWl2OGExZ0owOGVSdGNweXh3SkpkUnZqTXh6SHVoYmlTRzBuTVhfbWlERmlZNTExWldkYVhSVGJfYU5iemgxaGRybEZieVFycndvSGdTWHBvNTNhdVZqX2RMQkJKV1IwOVkxR3RVYjdYYUhhS2V5NHc?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-27T13:10:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-27T12:59:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran to continue nuclear activities stronger than before: Nuclear Chief Mohammad Eslami",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXBsMzdkNEhjWXkwUjIwWjRHMjVwWDRScHN2X245YjJaMGZUX2s3Q3JXeUlkc09BLUtvMF8tdENldGRFZnpwMVlYWFlHTHNZMGg3T3BWWXZCYi00LUluTndiVjgwamo4akFDSnJ3eTU2TF8tRVVTODFaV3ptRFl4d3RiXzc5aWNNTnA0N2xtOFJZOFg4b3VCRENSV0FsMk51V1hfdjNKeHFOZmFiOGVkTEpJbnlLMEJicXVCWV9JZw?oc=5",
-      "publisher": "sabahnews.net",
-      "domain": "sabahnews.net",
-      "publishedAt": "2026-12-27T12:26:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran’s nuclear program continues ‘stronger,’ atomic chief says",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanI3NnhXWUJkNWtrNHVaT3p2aVVUWjdpX1dxS0hnSjBfLThhdklaM3k0a3JuYWk1YlZHWWsyWVlPd0QyN1ZHOXQxVXRBWDZET2pkM19rT1hMNk5Zc3VxSjJ5cnRPa3V6Q1RlX2ZFZUMwZlRTSHI0NFFCRFZfYXdTNTB3ZnZSelRlUnp0Sk5NR19kS0k?oc=5",
-      "publisher": "JNS",
-      "domain": "jns.org",
-      "publishedAt": "2026-12-27T12:13:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran prioritises military spending as war squeezes finances",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiZW9BZ1h0RW5FdkUzc1dheGJRTVNpa1FQRzhHcWRQTmZHV1lfaXNYcE1US3RQUWlrcnJCUmtBeHRiNXFSNldKOF9hTmFKZVVrX0l2MjBZcHRoRlNQQUlIUmdiQmx1eTYtbzM5aTlBZkNheHFXdWJGNTQ1V2s4d3M?oc=5",
-      "publisher": "Rock Hill Herald",
-      "domain": "heraldonline.com",
-      "publishedAt": "2026-12-27T12:12:07.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1352,25 +1318,18 @@
   "videos": [],
   "posts": [
     {
-      "author": "Al Jazeera English",
-      "handle": "aljazeera.com",
-      "text": "Iran war live: Tehran to boost defence spending, claims to down US drone https://aje.news/nolvqv",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ov5bagtg2t",
-      "postedAt": "2026-12-28T00:30:05.218Z"
+      "author": "Reuters",
+      "handle": "reuters.com",
+      "text": "Iran says Iraq capable of resolving tensions with armed factions reut.rs/3VVOo7o",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5pugqoii32a",
+      "postedAt": "2026-12-28T09:50:09.000Z"
     },
     {
-      "author": "Al Jazeera English",
-      "handle": "aljazeera.com",
-      "text": "Wartime budget leaves Iranian workers facing runaway inflation https://aje.news/3s0042",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5oeetzhrb2j",
-      "postedAt": "2026-12-27T19:30:05.929Z"
-    },
-    {
-      "author": "The New York Times",
-      "handle": "nytimes.com",
-      "text": "A secret Air Force study identified a series of planning, targeting and communications failures in the initial stages of the Iran war that the report concluded would leave the U.S. at risk in future conflicts. nyti.ms/4BSRvMz",
-      "url": "https://bsky.app/profile/nytimes.com/post/3n5o3pmyenu2s",
-      "postedAt": "2026-12-27T16:55:03.768Z"
+      "author": "Reuters",
+      "handle": "reuters.com",
+      "text": "Most Gulf bourses gain on US-Iran hopes as Saudi shares slip reut.rs/4mgmugO",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5pokvca2g2o",
+      "postedAt": "2026-12-28T08:05:05.000Z"
     }
   ],
   "incidents": [
@@ -1380,9 +1339,9 @@
       "place": "Tehran, Iran",
       "lat": 35.75,
       "lon": 51.5148,
-      "intensity": 3,
-      "reports": 4,
-      "outlets": 4,
+      "intensity": 4,
+      "reports": 6,
+      "outlets": 6,
       "id": "evt_7777054a8a0d60be",
       "type": "clash",
       "sources": [
@@ -1401,6 +1360,30 @@
         {
           "url": "https://www.dailymail.com/news/article-16396523/Donald-Trump-wants-free-Cuba.html",
           "publisher": "dailymail.com"
+        },
+        {
+          "url": "https://www.arabnews.com/middle-east/iraqs-factions-face-a-test-of-survival-arms-or-power-3018010",
+          "publisher": "Arab News"
+        },
+        {
+          "url": "https://tribune.com.pk/story/2647807/trump-says-us-military-launched-precision-strike-against-cuba",
+          "publisher": "The Express Tribune"
+        },
+        {
+          "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/",
+          "publisher": "rigzone.com"
+        },
+        {
+          "url": "https://www.thedailystar.net/news/world/news/trump-says-us-hit-military-targets-cuba-4371736",
+          "publisher": "thedailystar.net"
+        },
+        {
+          "url": "https://tradearabia.com:443/News/491824/US-seeks-direct-talks-with-Iran-shipping-attacks-continue/MISC",
+          "publisher": "tradearabia.com"
+        },
+        {
+          "url": "http://www.kenyastar.com/news/279529212/us-attacks-cuba-trump",
+          "publisher": "kenyastar.com"
         }
       ]
     },
@@ -1419,6 +1402,60 @@
         {
           "url": "https://www.dailykos.com/stories/2026/12/27/800147416/community/hegseth-must-go/",
           "publisher": "dailykos.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Isfahan, Iran",
+      "lat": 32.6597,
+      "lon": 51.6714,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_5a86c654944d5de9",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641524/brutal-crackdown-iran-uses-mass-arrests-public-hangings-and-vast-informant-network-to-crush-dissent.html",
+          "publisher": "theyeshivaworld.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Hezbollah, Iran",
+      "lat": 29.8628,
+      "lon": 56.8848,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_972294469247cc0c",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.arabnews.com/middle-east/hezbollah-vows-to-continue-street-protests-despite-israeli-military-escalation-3017950",
+          "publisher": "Arab News"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Hezbollah, Iran",
+      "lat": 29.8628,
+      "lon": 56.8848,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_7fe29a4075059653",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.arabnews.com/middle-east/hezbollah-vows-to-continue-street-protests-despite-israeli-military-escalation-3017950",
+          "publisher": "Arab News"
         }
       ]
     },
@@ -2347,63 +2384,9 @@
           "publisher": "eurasiareview.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Hezbollah, Iran",
-      "lat": 29.8628,
-      "lon": 56.8848,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_31863fdeca2d0a19",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.moneycontrol.com/world/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security-article-14108795.html",
-          "publisher": "moneycontrol.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Hengam, Iran",
-      "lat": 25.8847,
-      "lon": 59.5333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_079fad20e4955f53",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://news.webindia123.com/news/Articles/World/20261222/4535965.html",
-          "publisher": "news.webindia123.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kurdistan, Iran",
-      "lat": 30.6693,
-      "lon": 50.2055,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9d8b2dd0b7798243",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.eurasiareview.com/22122026-baghdads-push-to-control-kurds-threatens-iraqs-stability-analysis/",
-          "publisher": "eurasiareview.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 418,
+  "sourceCount": 424,
   "outlets": [
     {
       "name": "presstv.co.uk",
@@ -2411,7 +2394,7 @@
     },
     {
       "name": "The Jerusalem Post",
-      "count": 26
+      "count": 22
     },
     {
       "name": "bankingnews.gr",
@@ -2422,7 +2405,15 @@
       "count": 14
     },
     {
+      "name": "Arab News",
+      "count": 12
+    },
+    {
       "name": "Middle East Eye",
+      "count": 11
+    },
+    {
+      "name": "Iran International",
       "count": 11
     },
     {
@@ -2434,14 +2425,6 @@
       "count": 9
     },
     {
-      "name": "The Guardian",
-      "count": 8
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 8
-    },
-    {
       "name": "hngn.com",
       "count": 8
     },
@@ -2450,11 +2433,15 @@
       "count": 7
     },
     {
-      "name": "aa.com.tr",
+      "name": "The Guardian",
       "count": 7
     },
     {
-      "name": "Arab News",
+      "name": "Al Jazeera",
+      "count": 7
+    },
+    {
+      "name": "aa.com.tr",
       "count": 7
     },
     {
@@ -2478,18 +2465,6 @@
       "count": 5
     },
     {
-      "name": "The National",
-      "count": 5
-    },
-    {
-      "name": "Ynetnews",
-      "count": 5
-    },
-    {
-      "name": "BBC News",
-      "count": 5
-    },
-    {
       "name": "iranherald.com",
       "count": 4
     },
@@ -2506,6 +2481,10 @@
       "count": 4
     },
     {
+      "name": "The National",
+      "count": 4
+    },
+    {
       "name": "Radio Free Europe/Radio Liberty",
       "count": 4
     },
@@ -2514,15 +2493,15 @@
       "count": 4
     },
     {
-      "name": "Tehran Times",
-      "count": 4
-    },
-    {
       "name": "dailykos.com",
       "count": 3
     },
     {
       "name": "arabtimesonline.com",
+      "count": 3
+    },
+    {
+      "name": "theyeshivaworld.com",
       "count": 3
     },
     {
@@ -2574,7 +2553,7 @@
       "count": 3
     },
     {
-      "name": "The Times of India",
+      "name": "Hürriyet Daily News",
       "count": 3
     },
     {
@@ -2586,23 +2565,19 @@
       "count": 3
     },
     {
-      "name": "Reuters",
-      "count": 3
-    },
-    {
-      "name": "The Washington Post",
-      "count": 3
-    },
-    {
-      "name": "Financial Times",
-      "count": 3
-    },
-    {
-      "name": "France 24",
+      "name": "Tasnim",
       "count": 3
     },
     {
       "name": "The New York Times",
+      "count": 3
+    },
+    {
+      "name": "South China Morning Post",
+      "count": 3
+    },
+    {
+      "name": "BBC News",
       "count": 3
     },
     {
@@ -2635,10 +2610,6 @@
     },
     {
       "name": "worthynews.com",
-      "count": 2
-    },
-    {
-      "name": "theyeshivaworld.com",
       "count": 2
     },
     {
@@ -2694,7 +2665,7 @@
       "count": 2
     },
     {
-      "name": "Hürriyet Daily News",
+      "name": "The Times of India",
       "count": 2
     },
     {
@@ -2718,27 +2689,59 @@
       "count": 2
     },
     {
-      "name": "South China Morning Post",
+      "name": "WANA News Agency",
       "count": 2
     },
     {
-      "name": "Iran International",
+      "name": "Military Watch Magazine",
       "count": 2
     },
     {
-      "name": "JNS",
+      "name": "Reuters",
       "count": 2
     },
     {
-      "name": "PressTV",
+      "name": "AOL.co.uk",
       "count": 2
     },
     {
-      "name": "ClashReport",
+      "name": "The Defense Post",
+      "count": 2
+    },
+    {
+      "name": "The Independent",
+      "count": 2
+    },
+    {
+      "name": "ASHARQ AL-AWSAT English",
+      "count": 2
+    },
+    {
+      "name": "The Washington Post",
       "count": 2
     },
     {
       "name": "fm99.com",
+      "count": 1
+    },
+    {
+      "name": "The Express Tribune",
+      "count": 1
+    },
+    {
+      "name": "rigzone.com",
+      "count": 1
+    },
+    {
+      "name": "thedailystar.net",
+      "count": 1
+    },
+    {
+      "name": "tradearabia.com",
+      "count": 1
+    },
+    {
+      "name": "kenyastar.com",
       "count": 1
     },
     {
@@ -2983,26 +2986,6 @@
     },
     {
       "name": "krmg.com",
-      "count": 1
-    },
-    {
-      "name": "wgauradio.com",
-      "count": 1
-    },
-    {
-      "name": "postbulletin.com",
-      "count": 1
-    },
-    {
-      "name": "The Straits Times",
-      "count": 1
-    },
-    {
-      "name": "krdo.com",
-      "count": 1
-    },
-    {
-      "name": "ktvz.com",
       "count": 1
     }
   ],
