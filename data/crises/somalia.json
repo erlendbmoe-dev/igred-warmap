@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "SO",
@@ -14,31 +14,27 @@
     }
   ],
   "center": [
-    43.93,
+    44.07,
     3.11
   ],
   "bbox": [
     42.77,
     2.07,
     49,
-    9.56
+    9
   ],
   "stats": {
-    "last24h": 3,
-    "last7d": 10,
-    "prev7d": 18,
+    "last24h": 1,
+    "last7d": 9,
+    "prev7d": 17,
     "last30d": 51,
-    "change7dPct": -44.4,
-    "reported7d": 2,
+    "change7dPct": -47.1,
+    "reported7d": 0,
     "outlets30d": 21,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 1
-      },
       {
         "date": "2026-11-29",
         "count": 1
@@ -154,21 +150,24 @@
       {
         "date": "2026-12-27",
         "count": 3
+      },
+      {
+        "date": "2026-12-28",
+        "count": 1
       }
     ],
     "categories7d": {
+      "violent_unrest": 1,
       "armed_clash": 7,
-      "mass_violence": 1,
-      "armed_assault": 1,
-      "siege_blockade": 1
+      "mass_violence": 1
     },
     "categories30d": {
-      "armed_clash": 41,
+      "violent_unrest": 2,
+      "armed_clash": 40,
       "mass_violence": 1,
       "armed_assault": 4,
       "siege_blockade": 1,
-      "aerial_strike": 3,
-      "violent_unrest": 1
+      "aerial_strike": 3
     },
     "hotspots": [
       {
@@ -202,6 +201,12 @@
         "count": 3
       },
       {
+        "name": "Garowe, Somalia",
+        "lat": 8.40536,
+        "lon": 48.4845,
+        "count": 2
+      },
+      {
         "name": "Wajid, Somalia",
         "lat": 3.80958,
         "lon": 43.2463,
@@ -212,18 +217,12 @@
         "lat": 4.82972,
         "lon": 45.2164,
         "count": 2
-      },
-      {
-        "name": "Garowe, Somalia",
-        "lat": 8.40536,
-        "lon": 48.4845,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "10 armed incidents reported in the past seven days, 44% fewer than the week before, most of them in Baidoa, Mogadishu and Shabelle.",
-    "nb": "10 væpnede hendelser meldt de siste sju dagene, 44 prosent færre enn uken før, flest i Baidoa, Mogadishu og Shabelle."
+    "en": "9 armed incidents reported in the past seven days, 47% fewer than the week before, most of them in Baidoa, Mogadishu and Shabelle.",
+    "nb": "9 væpnede hendelser meldt de siste sju dagene, 47 prosent færre enn uken før, flest i Baidoa, Mogadishu og Shabelle."
   },
   "summary": {
     "en": "Federal troops and local militias continue fighting around Baidoa against forces loyal to a former Southwest president, while clan clashes in Adale district cause deaths and displacement. Al-Shabaab logistics commander was killed in an airstrike in central Somalia and two women were killed in a suspected airstrike in Gedo region. Uganda is withdrawing its remaining bilateral aircrew after a helicopter crash near Baidoa that killed all aboard, including two Ugandan pilots. Ethiopia has refused Somalia’s request to take sides in its internal conflict and Somalia has reiterated its rejection of Israel’s recognition of Somaliland at the Doha Forum. The United Nations recorded 2,284 battle-related deaths in 2024, according to UCDP.",
@@ -311,7 +310,7 @@
   },
   "nearestRoute": {
     "id": "bab-el-mandeb",
-    "distanceKm": 1055
+    "distanceKm": 1056
   },
   "ucdpFatalities": {
     "battle": {
@@ -1259,14 +1258,32 @@
   "videos": [],
   "posts": [
     {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Trump seeks to ban Somalis from sending money from US to Somalia reut.rs/4B377gn",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5o5onoj6s2o",
-      "postedAt": "2026-12-27T17:30:18.000Z"
+      "author": "Al Jazeera English",
+      "handle": "aljazeera.com",
+      "text": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’ https://aje.news/gqedpu",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ol3gr2fm2n",
+      "postedAt": "2026-12-27T21:30:06.333Z"
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "violent_unrest",
+      "place": "Garowe, Somalia",
+      "lat": 8.40536,
+      "lon": 48.4845,
+      "intensity": 1,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b7d14f598273e49d",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.garoweonline.com/en/opinions/economic-analysis/trumps-planned-ban-on-remittances-to-somalia",
+          "publisher": "garoweonline.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-27T00:00:00.000Z",
       "category": "armed_clash",
@@ -1410,42 +1427,6 @@
           "publisher": "garoweonline.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Somaliland, Somalia",
-      "lat": 9,
-      "lon": 46,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_37a25c3603bd57e1",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.middleeasteye.net/news/us-remove-thousands-somalis-who-have-not-integrated-american-society",
-          "publisher": "Middle East Eye"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "siege_blockade",
-      "place": "Somaliland, Somalia",
-      "lat": 9,
-      "lon": 46,
-      "intensity": 1,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_3f40aa5fceb37445",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.middleeasteye.net/news/us-remove-thousands-somalis-who-have-not-integrated-american-society",
-          "publisher": "Middle East Eye"
-        }
-      ]
     }
   ],
   "sourceCount": 104,
@@ -1456,7 +1437,7 @@
     },
     {
       "name": "garoweonline.com",
-      "count": 23
+      "count": 24
     },
     {
       "name": "allafrica.com",
@@ -1488,10 +1469,6 @@
     },
     {
       "name": "standardmedia.co.ke",
-      "count": 2
-    },
-    {
-      "name": "kenya-today.com",
       "count": 2
     },
     {
@@ -1528,6 +1505,10 @@
     },
     {
       "name": "wpr.org",
+      "count": 1
+    },
+    {
+      "name": "kenya-today.com",
       "count": 1
     },
     {

@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "MX",
@@ -15,7 +15,7 @@
   ],
   "center": [
     -99.14,
-    19.43
+    19.42
   ],
   "bbox": [
     -116.4,
@@ -25,20 +25,16 @@
   ],
   "stats": {
     "last24h": 0,
-    "last7d": 19,
-    "prev7d": 20,
-    "last30d": 64,
-    "change7dPct": -5,
+    "last7d": 13,
+    "prev7d": 26,
+    "last30d": 61,
+    "change7dPct": -50,
     "reported7d": 3,
-    "outlets30d": 41,
+    "outlets30d": 38,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 3
-      },
       {
         "date": "2026-11-29",
         "count": 0
@@ -154,16 +150,20 @@
       {
         "date": "2026-12-27",
         "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0
       }
     ],
     "categories7d": {
-      "armed_clash": 10,
-      "armed_assault": 7,
+      "armed_clash": 6,
+      "armed_assault": 5,
       "aerial_strike": 1,
       "siege_blockade": 1
     },
     "categories30d": {
-      "armed_clash": 42,
+      "armed_clash": 39,
       "armed_assault": 18,
       "aerial_strike": 2,
       "siege_blockade": 2
@@ -173,19 +173,13 @@
         "name": "Sinaloa, Mexico",
         "lat": 18.4917,
         "lon": -93.75,
-        "count": 12
+        "count": 11
       },
       {
         "name": "Mexico City, Mexico",
         "lat": 19.4342,
         "lon": -99.1386,
-        "count": 5
-      },
-      {
-        "name": "Jalisco, Mexico",
-        "lat": 32.5175,
-        "lon": -115.235,
-        "count": 3
+        "count": 4
       },
       {
         "name": "Puerto Vallarta, Mexico",
@@ -216,12 +210,18 @@
         "lat": 20.6667,
         "lon": -103.333,
         "count": 3
+      },
+      {
+        "name": "Tijuana, Mexico",
+        "lat": 32.5333,
+        "lon": -117.017,
+        "count": 3
       }
     ]
   },
   "status": {
-    "en": "19 armed incidents reported in the past seven days, most of them in Sinaloa, Mexico City and Jalisco.",
-    "nb": "19 væpnede hendelser meldt de siste sju dagene, flest i Sinaloa, Mexico by og Jalisco."
+    "en": "13 armed incidents reported in the past seven days, 50% fewer than the week before, most of them in Sinaloa, Mexico City and Puerto Vallarta.",
+    "nb": "13 væpnede hendelser meldt de siste sju dagene, 50 prosent færre enn uken før, flest i Sinaloa, Mexico by og Puerto Vallarta."
   },
   "summary": {
     "en": "Cartel violence in Mexico is intensifying as younger leaders expand power, with the Sinaloa Cartel spreading its war and Los Mayos members arrested while linked to the figure known as “El Ministro.” Influencers have been gunned down while livestreaming, and a tourist town reclaimed by authorities remains under cartel influence according to residents. Federal forces deployed during Christmas Eve armed attacks in Sinaloa, and U.S. Marshals negotiated the surrender of a shooting suspect after a six-year manhunt. A warehouse under construction collapsed, killing three Mexicans, and a killing was tied to a vampire novel, while the government linked video games to violence, according to officials.",
@@ -1219,121 +1219,13 @@
           "publisher": "engineeringevil.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Progreso, Mexico",
-      "lat": 16.5936,
-      "lon": -96.5025,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_f3b8e8dbb61a3b54",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.yumasun.com/news/san-luis-rio-colorado-police-briefs-dec-21/article_425144a8-6f56-4716-a625-9eb753971433.html",
-          "publisher": "yumasun.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Baja California, Mexico",
-      "lat": 16.4167,
-      "lon": -93.7833,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_09518d7d400b662e",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.yumasun.com/news/san-luis-rio-colorado-police-briefs-dec-21/article_425144a8-6f56-4716-a625-9eb753971433.html",
-          "publisher": "yumasun.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "San Luis Rio Colorado, Mexico",
-      "lat": 32.4631,
-      "lon": -114.777,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_342404ea5ac49393",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.yumasun.com/news/san-luis-rio-colorado-police-briefs-dec-21/article_425144a8-6f56-4716-a625-9eb753971433.html",
-          "publisher": "yumasun.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Baja California, Mexico",
-      "lat": 16.4167,
-      "lon": -93.7833,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_c0d2b5d3f8b71ba6",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.yumasun.com/news/san-luis-rio-colorado-police-briefs-dec-21/article_425144a8-6f56-4716-a625-9eb753971433.html",
-          "publisher": "yumasun.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Juarez, Mexico",
-      "lat": 31.7333,
-      "lon": -106.483,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_2b60e39924e5c6ce",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://krcgtv.com/news/local/rolla-woman-accused-of-assaulting-victim-with-box-cutter-held-on-250000-bond",
-          "publisher": "krcgtv.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-20T22:45:00.000Z",
-      "category": "armed_clash",
-      "place": "Coahuila, Mexico",
-      "lat": 28.6,
-      "lon": -111.383,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_463793a301531d3b",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.krgv.com/news/why-cartels-are-gunning-down-social-media-influencers-in-mexico",
-          "publisher": "krgv.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 80,
+  "sourceCount": 75,
   "outlets": [
     {
       "name": "riotimesonline.com",
-      "count": 6
+      "count": 5
     },
     {
       "name": "krgv.com",
@@ -1341,10 +1233,6 @@
     },
     {
       "name": "yumasun.com",
-      "count": 4
-    },
-    {
-      "name": "breitbart.com",
       "count": 4
     },
     {
@@ -1361,6 +1249,10 @@
     },
     {
       "name": "The Punch",
+      "count": 3
+    },
+    {
+      "name": "breitbart.com",
       "count": 3
     },
     {
@@ -1389,10 +1281,6 @@
     },
     {
       "name": "sandiegouniontribune.com",
-      "count": 2
-    },
-    {
-      "name": "abc13.com",
       "count": 2
     },
     {
@@ -1501,14 +1389,6 @@
     },
     {
       "name": "kfoxtv.com",
-      "count": 1
-    },
-    {
-      "name": "foxnews.com",
-      "count": 1
-    },
-    {
-      "name": "openthemagazine.com",
       "count": 1
     },
     {

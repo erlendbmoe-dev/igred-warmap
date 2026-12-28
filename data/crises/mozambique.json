@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "MZ",
@@ -14,8 +14,8 @@
     }
   ],
   "center": [
-    37.97,
-    -14.2
+    38.81,
+    -13.62
   ],
   "bbox": [
     32,
@@ -24,21 +24,17 @@
     -10.71
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 4,
+    "last24h": 2,
+    "last7d": 6,
     "prev7d": 7,
-    "last30d": 13,
-    "change7dPct": -42.9,
+    "last30d": 15,
+    "change7dPct": -14.3,
     "reported7d": 0,
-    "outlets30d": 7,
+    "outlets30d": 8,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 0
-      },
       {
         "date": "2026-11-29",
         "count": 0
@@ -154,15 +150,19 @@
       {
         "date": "2026-12-27",
         "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 2
       }
     ],
     "categories7d": {
-      "armed_assault": 3,
-      "armed_clash": 1
+      "armed_assault": 4,
+      "armed_clash": 2
     },
     "categories30d": {
-      "armed_assault": 6,
-      "armed_clash": 6,
+      "armed_assault": 7,
+      "armed_clash": 7,
       "siege_blockade": 1
     },
     "hotspots": [
@@ -170,7 +170,7 @@
         "name": "Cabo Delgado, Mozambique",
         "lat": -10.7067,
         "lon": 40.6328,
-        "count": 4
+        "count": 6
       },
       {
         "name": "Niassa, Mozambique",
@@ -205,8 +205,8 @@
     ]
   },
   "status": {
-    "en": "4 armed incidents reported in the past seven days, 43% fewer than the week before, most of them in Cabo Delgado, Niassa and Valoi.",
-    "nb": "4 væpnede hendelser meldt de siste sju dagene, 43 prosent færre enn uken før, flest i Cabo Delgado, Niassa og Valoi."
+    "en": "6 armed incidents reported in the past seven days, most of them in Cabo Delgado, Niassa and Valoi.",
+    "nb": "6 væpnede hendelser meldt de siste sju dagene, flest i Cabo Delgado, Niassa og Valoi."
   },
   "summary": null,
   "nearestRoute": null,
@@ -783,6 +783,42 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Cabo Delgado, Mozambique",
+      "lat": -10.7067,
+      "lon": 40.6328,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f62b01f7e683b676",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://bnonews.com/index.php/2026/12/34-christians-beheaded-in-attack-on-church-in-mozambique/",
+          "publisher": "bnonews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Cabo Delgado, Mozambique",
+      "lat": -10.7067,
+      "lon": 40.6328,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_24965fedc9c73ac9",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://bnonews.com/index.php/2026/12/34-christians-beheaded-in-attack-on-church-in-mozambique/",
+          "publisher": "bnonews.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-22T00:00:00.000Z",
       "category": "armed_assault",
       "place": "Muipite, Mozambique",
@@ -855,7 +891,7 @@
       ]
     }
   ],
-  "sourceCount": 42,
+  "sourceCount": 43,
   "outlets": [
     {
       "name": "3News",
@@ -872,6 +908,10 @@
     {
       "name": "DNE Africa",
       "count": 3
+    },
+    {
+      "name": "bnonews.com",
+      "count": 2
     },
     {
       "name": "christiandaily.com",

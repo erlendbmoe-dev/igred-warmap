@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "NI",
@@ -19,26 +19,22 @@
   ],
   "bbox": [
     3.4,
-    5.75,
+    5.63,
     13.16,
     12.99
   ],
   "stats": {
-    "last24h": 11,
-    "last7d": 175,
-    "prev7d": 146,
-    "last30d": 520,
-    "change7dPct": 19.9,
-    "reported7d": 56,
-    "outlets30d": 86,
+    "last24h": 13,
+    "last7d": 169,
+    "prev7d": 163,
+    "last30d": 515,
+    "change7dPct": 3.7,
+    "reported7d": 63,
+    "outlets30d": 85,
     "corroborated7d": 6,
     "score": 24,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 18
-      },
       {
         "date": "2026-11-29",
         "count": 7
@@ -154,18 +150,22 @@
       {
         "date": "2026-12-27",
         "count": 11
+      },
+      {
+        "date": "2026-12-28",
+        "count": 13
       }
     ],
     "categories7d": {
-      "armed_assault": 53,
-      "armed_clash": 107,
+      "armed_clash": 103,
+      "armed_assault": 52,
       "violent_unrest": 4,
       "aerial_strike": 3,
-      "siege_blockade": 8
+      "siege_blockade": 7
     },
     "categories30d": {
-      "armed_assault": 157,
-      "armed_clash": 325,
+      "armed_clash": 322,
+      "armed_assault": 155,
       "violent_unrest": 7,
       "aerial_strike": 12,
       "siege_blockade": 13,
@@ -192,12 +192,6 @@
         "count": 25
       },
       {
-        "name": "Kaduna, Nigeria",
-        "lat": 10.5231,
-        "lon": 7.44028,
-        "count": 13
-      },
-      {
         "name": "Kogi, Nigeria",
         "lat": 12.55,
         "lon": 6.63333,
@@ -207,6 +201,12 @@
         "name": "Fulani, Nigeria",
         "lat": 12.2658,
         "lon": 6.63738,
+        "count": 11
+      },
+      {
+        "name": "Kaduna, Nigeria",
+        "lat": 10.5231,
+        "lon": 7.44028,
         "count": 11
       },
       {
@@ -224,8 +224,8 @@
     ]
   },
   "status": {
-    "en": "175 armed incidents reported in the past seven days, 20% more than the week before, most of them in Abuja, Lagos and Plateau State.",
-    "nb": "175 væpnede hendelser meldt de siste sju dagene, 20 prosent flere enn uken før, flest i Abuja, Lagos og Plateau State."
+    "en": "169 armed incidents reported in the past seven days, most of them in Abuja, Lagos and Plateau State.",
+    "nb": "169 væpnede hendelser meldt de siste sju dagene, flest i Abuja, Lagos og Plateau State."
   },
   "summary": {
     "en": "Boko Haram fighters attacked near the Niger border, killing 56 Chadian soldiers. Separate crowd crushes at Christmas charity events in northern Nigeria caused at least 20 deaths, with reports of up to 40 fatalities. Bandit activity continues in Kaduna and Zamfara, including kidnappings rescued and a hospital attack that killed a doctor and wounded four others. The conflict produced 1,486 battle-related deaths in 2024, according to UCDP.",
@@ -1215,6 +1215,240 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kano State, Nigeria",
+      "lat": 11.5,
+      "lon": 8.5,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_c49f54d7c7afb9ae",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://thesun.ng/gov-yusuf-and-desperate-attempts-to-stop-obi/",
+          "publisher": "thesun.ng"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Ebonyi State, Nigeria",
+      "lat": 6.25,
+      "lon": 8.08333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_14d411b19887c78d",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://punchng.com/stampede-deaths-hit-52-ig-vows-prosecution/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Gusau, Nigeria",
+      "lat": 12.1628,
+      "lon": 6.66135,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_06e5a083dafafc8d",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://punchng.com/police-rescue-21-kidnapped-children-neutralise-nine-bandits-in-zamfara/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Kogi State, Nigeria",
+      "lat": 7.75,
+      "lon": 6.75,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_4d71b3a5bc972a41",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://punchng.com/troops-police-rescue-four-kidnapped-girls-in-kogi/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Gummi, Nigeria",
+      "lat": 12.1436,
+      "lon": 5.10809,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_0f8d3b7c3882e221",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/police-rescue-21-kidnapped-children-neutralise-nine-bandits-in-zamfara/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Abuja, Nigeria",
+      "lat": 9.08333,
+      "lon": 7.53333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_6cd74b1b810bb672",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://punchng.com/adc-alleges-anti-atiku-plot-apc-counters/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Kaura Namoda, Nigeria",
+      "lat": 12.5898,
+      "lon": 6.57791,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_e64c180564ae0d31",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://punchng.com/police-rescue-21-kidnapped-children-neutralise-nine-bandits-in-zamfara/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Lagos, Nigeria",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_9c9545ecee5d1ffb",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/ndlea-uncovers-21kg-cocaine-hidden-in-dried-fish-arrests-safrican/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Argungu, Nigeria",
+      "lat": 12.7433,
+      "lon": 4.52687,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f3c7c126591a110c",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/kebbi-killing-adc-faults-arrests-govt-alleges-political-violence/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Gulma, Nigeria",
+      "lat": 12.6423,
+      "lon": 4.35545,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_ab3507f843701aa5",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/kebbi-killing-adc-faults-arrests-govt-alleges-political-violence/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Ogun State, Nigeria",
+      "lat": 7,
+      "lon": 3.58333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_e3d92a522f1b137c",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/pdp-apc-candidates-trade-accusations-over-ogun-shooting/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Sagamu, Nigeria",
+      "lat": 6.84323,
+      "lon": 3.64776,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a038bc329cf7e679",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/pdp-apc-candidates-trade-accusations-over-ogun-shooting/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Rivers State, Nigeria",
+      "lat": 4.75,
+      "lon": 6.83333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b7fe5105be9de4b5",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/serap-urges-tinubu-atiku-obi-to-reject-violence/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
       "at": "2026-12-27T00:00:00.000Z",
       "category": "armed_assault",
       "place": "Sokoto, Nigeria",
@@ -1699,114 +1933,6 @@
       ]
     },
     {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Kaduna State, Nigeria",
-      "lat": 10.3333,
-      "lon": 7.75,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_04cfa81799eb78a0",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.premiumtimesng.com/news/top-news/934895-kukah-honours-imam-for-sheltering-262-christians-remembers-abducted-leah-martyred-deborah-others.html",
-          "publisher": "Premium Times"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Sokoto, Nigeria",
-      "lat": 13.0609,
-      "lon": 5.23902,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_65170e8369f00a4e",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.premiumtimesng.com/news/top-news/934895-kukah-honours-imam-for-sheltering-262-christians-remembers-abducted-leah-martyred-deborah-others.html",
-          "publisher": "Premium Times"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Yobe State, Nigeria",
-      "lat": 12,
-      "lon": 11.5,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_5134a63a26177e6b",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.premiumtimesng.com/news/top-news/934895-kukah-honours-imam-for-sheltering-262-christians-remembers-abducted-leah-martyred-deborah-others.html",
-          "publisher": "Premium Times"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Niger State, Nigeria",
-      "lat": 10,
-      "lon": 6,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_c394bff3e58b1534",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.premiumtimesng.com/news/more-news/934894-gov-bago-urges-harmony-vigilance-during-festivities.html",
-          "publisher": "Premium Times"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Enugu, Nigeria",
-      "lat": 6.4402,
-      "lon": 7.4943,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_cf9fa754f39e54f7",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://blueprint.ng/enugu-police-arrest-man-for-rape-2-others-for-attempted-robbery-on-christmas-day/",
-          "publisher": "blueprint.ng"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Osun, Nigeria",
-      "lat": 7.53333,
-      "lon": 4.05,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e8722e80015518de",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://punchng.com/i-bled-for-35-days-after-policeman-raped-me-in-detention-osun-woman/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
       "at": "2026-12-25T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Niger State, Nigeria",
@@ -1831,151 +1957,17 @@
           "publisher": "nationalaccordnewspaper.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Lake Chad, Nigeria",
-      "lat": 13.3285,
-      "lon": 14.1217,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_8d114ae42284f80a",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.eurasiareview.com/25122026-nigeria-iswap-loots-military-stockpiles/",
-          "publisher": "eurasiareview.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Niger Delta, Nigeria",
-      "lat": 4.83333,
-      "lon": 6,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_57d50aa4bc7f4073",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://thesun.ng/protecting-petroleum-assets-to-meet-revenue-targets/",
-          "publisher": "thesun.ng"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Fulani, Nigeria",
-      "lat": 12.2658,
-      "lon": 6.63738,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_5fa458c0b912b17e",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://punchng.com/plateau-attacks-beware-christmas/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Kano, Nigeria",
-      "lat": 11.9964,
-      "lon": 8.51667,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_91a14c238c603ab1",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://punchng.com/kano-police-arrest-five-robbery-suspects-recover-n1-9m-firearms/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Lagos, Nigeria",
-      "lat": 6.45306,
-      "lon": 3.39583,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_680a366364c1e2d8",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://punchng.com/suspected-drug-dealers-killing-triggers-violence-in-lagos-community/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Bokkos, Nigeria",
-      "lat": 9.3,
-      "lon": 9,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_c02a8307c4570c61",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://punchng.com/plateau-attacks-beware-christmas/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Plateau State, Nigeria",
-      "lat": 9.16667,
-      "lon": 9.75,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_a73d8d1b30a49a6b",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://punchng.com/plateau-attacks-beware-christmas/",
-          "publisher": "The Punch"
-        },
-        {
-          "url": "https://theeagleonline.com.ng/plateau-violence-muric-accuses-fg-state-of-neglecting-muslims-fulanis/",
-          "publisher": "theeagleonline.com.ng"
-        },
-        {
-          "url": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
-          "publisher": "foxnews.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 428,
+  "sourceCount": 425,
   "outlets": [
     {
       "name": "The Punch",
-      "count": 81
+      "count": 89
     },
     {
       "name": "thesun.ng",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Premium Times",
@@ -1983,27 +1975,27 @@
     },
     {
       "name": "nigerianeye.com",
-      "count": 44
+      "count": 37
     },
     {
       "name": "dailytrust.com",
       "count": 33
     },
     {
-      "name": "theeagleonline.com.ng",
-      "count": 26
-    },
-    {
       "name": "riotimesonline.com",
       "count": 26
     },
     {
-      "name": "dailypost.ng",
-      "count": 21
+      "name": "theeagleonline.com.ng",
+      "count": 24
     },
     {
       "name": "thisdaylive.com",
       "count": 20
+    },
+    {
+      "name": "dailypost.ng",
+      "count": 19
     },
     {
       "name": "ghanamma.com",
@@ -2046,10 +2038,6 @@
       "count": 8
     },
     {
-      "name": "Vanguard",
-      "count": 8
-    },
-    {
       "name": "naija247news.com",
       "count": 7
     },
@@ -2062,11 +2050,11 @@
       "count": 6
     },
     {
-      "name": "latintimes.com",
-      "count": 5
+      "name": "Vanguard",
+      "count": 6
     },
     {
-      "name": "Arab News",
+      "name": "latintimes.com",
       "count": 5
     },
     {
@@ -2107,6 +2095,10 @@
     },
     {
       "name": "foreignpolicy.com",
+      "count": 3
+    },
+    {
+      "name": "Arab News",
       "count": 3
     },
     {
@@ -2327,10 +2319,6 @@
     },
     {
       "name": "allhiphop.com",
-      "count": 1
-    },
-    {
-      "name": "tribuneonlineng.com",
       "count": 1
     },
     {

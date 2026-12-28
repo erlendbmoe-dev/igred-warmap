@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "EC",
@@ -24,7 +24,7 @@
     0.87
   ],
   "stats": {
-    "last24h": 2,
+    "last24h": 0,
     "last7d": 2,
     "prev7d": 3,
     "last30d": 10,
@@ -35,10 +35,6 @@
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 0
-      },
       {
         "date": "2026-11-29",
         "count": 1
@@ -154,6 +150,10 @@
       {
         "date": "2026-12-27",
         "count": 2
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0
       }
     ],
     "categories7d": {
@@ -385,8 +385,8 @@
         "The Guardian",
         "Euronews",
         "France 24",
-        "BBC News",
-        "Al Jazeera"
+        "UN News",
+        "BBC News"
       ],
       "articles": [
         {
@@ -408,16 +408,16 @@
           "publishedAt": "2026-12-27T11:17:39.000Z"
         },
         {
+          "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-27T12:00:00.000Z"
+        },
+        {
           "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-27T13:34:38.000Z"
-        },
-        {
-          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-27T15:23:21.000Z"
         },
         {
           "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
@@ -462,20 +462,20 @@
       "tier": 1
     },
     {
-      "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publishedAt": "2026-12-27T15:23:21.000Z",
-      "via": "feed",
-      "tier": 1
-    },
-    {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
       "publishedAt": "2026-12-27T13:34:38.000Z",
       "via": "feed",
       "tier": 1
+    },
+    {
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "publisher": "UN News",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "via": "feed",
+      "tier": 3
     },
     {
       "title": "El Nino to persist well into 2027",
@@ -740,7 +740,22 @@
     }
   ],
   "videos": [],
-  "posts": [],
+  "posts": [
+    {
+      "author": "Al Jazeera English",
+      "handle": "aljazeera.com",
+      "text": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms https://aje.news/7dayd9",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5orryhwmj2k",
+      "postedAt": "2026-12-27T23:30:05.658Z"
+    },
+    {
+      "author": "The Associated Press",
+      "handle": "apnews.com",
+      "text": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Nino weather pattern.",
+      "url": "https://bsky.app/profile/apnews.com/post/3n5oq4rzowd2r",
+      "postedAt": "2026-12-27T23:00:20.000Z"
+    }
+  ],
   "incidents": [
     {
       "at": "2026-12-27T00:00:00.000Z",
@@ -779,15 +794,11 @@
       ]
     }
   ],
-  "sourceCount": 45,
+  "sourceCount": 47,
   "outlets": [
     {
       "name": "riotimesonline.com",
       "count": 6
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 4
     },
     {
       "name": "Euronews",
@@ -806,6 +817,10 @@
       "count": 2
     },
     {
+      "name": "UN News",
+      "count": 2
+    },
+    {
       "name": "The Guardian",
       "count": 2
     },
@@ -815,6 +830,10 @@
     },
     {
       "name": "Social News XYZ",
+      "count": 2
+    },
+    {
+      "name": "Al Jazeera",
       "count": 2
     },
     {

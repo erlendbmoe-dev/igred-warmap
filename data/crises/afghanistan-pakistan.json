@@ -6,7 +6,7 @@
   "region": "Asia",
   "regionNb": "Asia",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "PK",
@@ -19,30 +19,26 @@
   ],
   "center": [
     69.18,
-    31.33
+    31.28
   ],
   "bbox": [
     62.43,
     25.12,
     74.24,
-    34.8
+    34.76
   ],
   "stats": {
-    "last24h": 22,
-    "last7d": 172,
-    "prev7d": 97,
-    "last30d": 466,
-    "change7dPct": 77.3,
-    "reported7d": 44,
-    "outlets30d": 171,
-    "corroborated7d": 30,
-    "score": 123,
+    "last24h": 2,
+    "last7d": 148,
+    "prev7d": 115,
+    "last30d": 459,
+    "change7dPct": 28.7,
+    "reported7d": 40,
+    "outlets30d": 173,
+    "corroborated7d": 28,
+    "score": 115,
     "level": 5,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 8
-      },
       {
         "date": "2026-11-29",
         "count": 17
@@ -158,18 +154,22 @@
       {
         "date": "2026-12-27",
         "count": 22
+      },
+      {
+        "date": "2026-12-28",
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_clash": 95,
-      "armed_assault": 46,
-      "siege_blockade": 10,
+      "armed_clash": 80,
+      "armed_assault": 39,
+      "siege_blockade": 9,
       "violent_repression": 2,
-      "aerial_strike": 19
+      "aerial_strike": 18
     },
     "categories30d": {
-      "armed_clash": 285,
-      "armed_assault": 114,
+      "armed_clash": 280,
+      "armed_assault": 112,
       "siege_blockade": 21,
       "violent_repression": 7,
       "aerial_strike": 35,
@@ -187,7 +187,7 @@
         "name": "Balochistan, Pakistan",
         "lat": 28.4785,
         "lon": 65.6436,
-        "count": 45
+        "count": 44
       },
       {
         "name": "Reko Diq, Pakistan",
@@ -199,7 +199,7 @@
         "name": "Kabul, Afghanistan",
         "lat": 34.5167,
         "lon": 69.1833,
-        "count": 28
+        "count": 27
       },
       {
         "name": "Karachi, Pakistan",
@@ -228,8 +228,8 @@
     ]
   },
   "status": {
-    "en": "172 armed incidents reported in the past seven days, 77% more than the week before, most of them in Islamabad, Balochistan and Reko Diq.",
-    "nb": "172 væpnede hendelser meldt de siste sju dagene, 77 prosent flere enn uken før, flest i Islamabad, Belutsjistan og Reko Diq."
+    "en": "148 armed incidents reported in the past seven days, 29% more than the week before, most of them in Islamabad, Balochistan and Reko Diq.",
+    "nb": "148 væpnede hendelser meldt de siste sju dagene, 29 prosent flere enn uken før, flest i Islamabad, Belutsjistan og Reko Diq."
   },
   "summary": {
     "en": "The Afghan foreign minister said Pakistan’s demands are unacceptable, while Pakistan has banned Al Jazeera operations and closed its Islamabad bureau after the network covered a Barrick mine attack. A Houthi strike killed seven people sheltering at a school in Yemen, and an intelligence-based operation in northwest Pakistan killed two militants. Snow-related accidents in AJK caused three deaths and six injuries. The conflict produced 1,794 battle-related deaths in 2024, according to UCDP.",
@@ -277,7 +277,7 @@
   },
   "nearestRoute": {
     "id": "hormuz",
-    "distanceKm": 1364
+    "distanceKm": 1362
   },
   "ucdpFatalities": {
     "battle": {
@@ -1267,24 +1267,35 @@
       "license": "CC BY-SA 3.0"
     }
   ],
-  "videos": [],
-  "posts": [
+  "videos": [
     {
-      "author": "The Economist",
-      "handle": "economist.com",
-      "text": "Afghanistan was never an easy place to be a woman. But the ascendant Taliban faction seems to think women should not have any rights at all. For many, life now resembles a never-ending lockdown",
-      "url": "https://bsky.app/profile/economist.com/post/3n5oahqnu352x",
-      "postedAt": "2026-12-27T18:20:08.000Z"
-    },
-    {
-      "author": "Al Jazeera English",
-      "handle": "aljazeera.com",
-      "text": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ https://aje.news/5tkcdc",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5nqb437dp2k",
-      "postedAt": "2026-12-27T13:30:05.646Z"
+      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "channel": "Al Jazeera English",
+      "videoId": "BZfAYx1Njw0",
+      "url": "https://www.youtube.com/watch?v=BZfAYx1Njw0",
+      "publishedAt": "2026-12-27T22:01:08.000Z"
     }
   ],
+  "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Islamabad, Pakistan",
+      "lat": 33.7,
+      "lon": 73.1667,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_8ccbdde6ea0668a1",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.neworleanssun.com/news/279526777/pakistan-cites-lapsed-permits-in-closing-al-jazeera-office",
+          "publisher": "neworleanssun.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-27T05:45:00.000Z",
       "category": "armed_clash",
@@ -1376,6 +1387,10 @@
         {
           "url": "https://el-balad.com/17079942",
           "publisher": "el-balad.com"
+        },
+        {
+          "url": "http://www.afghanistannews.net/news/279526777/al-jazeera-slams-pakistan-bureau-closure-as-escalation",
+          "publisher": "afghanistannews.net"
         }
       ]
     },
@@ -1826,24 +1841,6 @@
       ]
     },
     {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Reko Diq, Pakistan",
-      "lat": 28.9764,
-      "lon": 62.4345,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_a4ba32f94f7aae26",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/12/26/784107/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues",
-          "publisher": "presstv.co.uk"
-        }
-      ]
-    },
-    {
       "at": "2026-12-24T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Islamabad, Pakistan",
@@ -2270,7 +2267,7 @@
       ]
     }
   ],
-  "sourceCount": 486,
+  "sourceCount": 480,
   "outlets": [
     {
       "name": "The Express Tribune",
@@ -2282,7 +2279,7 @@
     },
     {
       "name": "prokerala.com",
-      "count": 25
+      "count": 24
     },
     {
       "name": "samaa.tv",
@@ -2298,7 +2295,7 @@
     },
     {
       "name": "dailyexcelsior.com",
-      "count": 19
+      "count": 18
     },
     {
       "name": "lhrtimes.com",
@@ -2329,12 +2326,12 @@
       "count": 14
     },
     {
-      "name": "tribuneindia.com",
+      "name": "eurasiareview.com",
       "count": 14
     },
     {
-      "name": "eurasiareview.com",
-      "count": 14
+      "name": "tribuneindia.com",
+      "count": 12
     },
     {
       "name": "pakistantimes.com",
@@ -2345,16 +2342,16 @@
       "count": 11
     },
     {
-      "name": "journalismpakistan.com",
-      "count": 9
-    },
-    {
       "name": "organiser.org",
       "count": 9
     },
     {
       "name": "Al-Monitor",
       "count": 9
+    },
+    {
+      "name": "journalismpakistan.com",
+      "count": 8
     },
     {
       "name": "thedailystar.net",
@@ -2405,10 +2402,6 @@
       "count": 6
     },
     {
-      "name": "aa.com.tr",
-      "count": 6
-    },
-    {
       "name": "asianews.network",
       "count": 6
     },
@@ -2430,6 +2423,10 @@
     },
     {
       "name": "The Hindu",
+      "count": 5
+    },
+    {
+      "name": "aa.com.tr",
       "count": 5
     },
     {
@@ -2490,10 +2487,6 @@
     },
     {
       "name": "jamestown.org",
-      "count": 4
-    },
-    {
-      "name": "sana.sy",
       "count": 4
     },
     {
@@ -2657,10 +2650,6 @@
       "count": 2
     },
     {
-      "name": "theindianawaaz.com",
-      "count": 2
-    },
-    {
       "name": "pidgin.informationng.com",
       "count": 2
     },
@@ -2733,6 +2722,10 @@
       "count": 2
     },
     {
+      "name": "sana.sy",
+      "count": 2
+    },
+    {
       "name": "Facebook",
       "count": 2
     },
@@ -2751,6 +2744,14 @@
     {
       "name": "UN News",
       "count": 2
+    },
+    {
+      "name": "neworleanssun.com",
+      "count": 1
+    },
+    {
+      "name": "afghanistannews.net",
+      "count": 1
     },
     {
       "name": "the-messenger.com",
@@ -2837,6 +2838,10 @@
       "count": 1
     },
     {
+      "name": "theindianawaaz.com",
+      "count": 1
+    },
+    {
       "name": "mirror.co.uk",
       "count": 1
     },
@@ -2862,14 +2867,6 @@
     },
     {
       "name": "newser.com",
-      "count": 1
-    },
-    {
-      "name": "indiapost.com",
-      "count": 1
-    },
-    {
-      "name": "Hürriyet Daily News",
       "count": 1
     }
   ],

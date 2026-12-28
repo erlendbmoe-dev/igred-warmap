@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "YM",
@@ -24,21 +24,17 @@
     16.19
   ],
   "stats": {
-    "last24h": 10,
-    "last7d": 41,
+    "last24h": 1,
+    "last7d": 42,
     "prev7d": 33,
-    "last30d": 122,
-    "change7dPct": 24.2,
+    "last30d": 120,
+    "change7dPct": 27.3,
     "reported7d": 15,
-    "outlets30d": 70,
+    "outlets30d": 69,
     "corroborated7d": 3,
     "score": 13,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 3
-      },
       {
         "date": "2026-11-29",
         "count": 3
@@ -154,17 +150,21 @@
       {
         "date": "2026-12-27",
         "count": 10
+      },
+      {
+        "date": "2026-12-28",
+        "count": 1
       }
     ],
     "categories7d": {
+      "armed_clash": 28,
       "aerial_strike": 7,
-      "armed_clash": 27,
       "armed_assault": 6,
       "siege_blockade": 1
     },
     "categories30d": {
+      "armed_clash": 83,
       "aerial_strike": 18,
-      "armed_clash": 85,
       "armed_assault": 17,
       "siege_blockade": 2
     },
@@ -188,12 +188,6 @@
         "count": 5
       },
       {
-        "name": "Hudaydah, Yemen",
-        "lat": 14.7978,
-        "lon": 42.9545,
-        "count": 5
-      },
-      {
         "name": "Kahlan, Yemen",
         "lat": 15.9995,
         "lon": 43.1983,
@@ -203,6 +197,12 @@
         "name": "Lahij, Yemen",
         "lat": 13.0567,
         "lon": 44.8819,
+        "count": 4
+      },
+      {
+        "name": "Hudaydah, Yemen",
+        "lat": 14.7978,
+        "lon": 42.9545,
         "count": 4
       },
       {
@@ -220,24 +220,39 @@
     ]
   },
   "status": {
-    "en": "41 armed incidents reported in the past seven days, 24% more than the week before, most of them in Sanaa, Bani Al-Harith and Lahj.",
-    "nb": "41 væpnede hendelser meldt de siste sju dagene, 24 prosent flere enn uken før, flest i Sana'a, Bani Al-Harith og Lahj."
+    "en": "42 armed incidents reported in the past seven days, 27% more than the week before, most of them in Sanaa, Bani Al-Harith and Lahj.",
+    "nb": "42 væpnede hendelser meldt de siste sju dagene, 27 prosent flere enn uken før, flest i Sana'a, Bani Al-Harith og Lahj."
   },
   "summary": {
-    "en": "Houthi missile debris fell on Riyadh, killing two women and wounding 24 people, while a Houthi drone strike hit a school in Taiz, killing seven and injuring 60. Saudi and UAE officials condemned the attacks and pledged responses. The Houthi group claimed that subsequent Saudi airstrikes killed dozens. The conflict caused 918 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Houthi-missildeler falt i Riyadh, og drepte to kvinner og såret 24 personer, mens et houthi-dronangrep traff en skole i Taiz, og drepte syv og såret 60. Saudi- og UAE-tjenestemenn fordømte angrepene og lovet svar. Houthi-gruppen hevdet at påfølgende saudiske luftangrep drepte dusinvis. Konflikten forårsaket 918 kamprelaterte dødsfall i 2024, ifølge UCDP.",
+    "en": "Houthi forces launched ballistic missiles and drones toward Taiz, striking a school that killed seven people and injured 60. Debris from a Houthi missile fell on Riyadh, killing two women and wounding 24, and the group claimed responsibility for an attack on a Saudi power station. Saudi and UAE officials condemned the attacks and said they would respond, and subsequent Saudi airstrikes were reported to have killed dozens. The conflict produced 918 battle related deaths in 2024, according to UCDP.",
+    "nb": "Houthi-styrkene skjøt ballistiske missiler og droner mot Taiz, og rammet en skole som drepte syv personer og såret 60. Restene av et houthi-missil falt i Riyadh, der to kvinner ble drept og 24 såret, og gruppen tok ansvar for et angrep på en saudiarabisk kraftstasjon. Saudi‑ og UAE-tjenestemenn fordømte angrepene og sa de ville svare, og påfølgende saudiske luftangrep skal ha drept dusinvis. Konflikten førte til 918 dødsfall i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-27T15:30:15.491Z",
+    "writtenAt": "2026-12-28T01:26:07.406Z",
     "sources": [
       {
-        "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
-        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
+        "title": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
+        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
         "publisher": "ReliefWeb (OCHA)"
       },
       {
         "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
         "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
         "publisher": "UN News"
+      },
+      {
+        "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnlpSUZVWExCVUwxdGhqLXdYc0tDNHBEV0ZDeWRqOVNWMU1qMnhuYWZoZEpFR19wYkJyRWxiTXYtSDRyR2NPNjV1NkJaSkVpb2d0OVZSTlZhMVlxX01EcmdfaDhETzA4S0s3cXAzOThna2VpcUt0eHVzVDFpMll5dEpiQ3BZS1BuXzRWWjhHWDdzRmZUYmpQS0lZeDBmWWZFa2NlYzZUNU44dXh1RGfSAbMBQVVfeXFMTS04UE94dVJHVXdIWnhOOVFqSXptTEo5V3YyY013c2F1TDlJNWVfRmtjNUwwTHM1WTBHYjJJVmhLeHVRQTZTOFloWHhldXp0Vm5sbHFtYzJZbk5OM3M5OEJYU0V5eV9oMXg2MlZFZTVYSVNaZEVTV09xeUtwZVFQWGluT25RcTh1QzR2ZTYzRXEwLVN1cXgzVHBvVTFxT1Q3eXcxbkpSXzktOXIxX0N0Y1VvMUk?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Houthis claim responsibility for attack on Saudi power station",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "Houthis say 11 killed in Saudi strike on Yemen",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTBwc3BieXFidHlieFFzeDA0WUVFdU1MbjROQnpkS3dxQUR5d2Zmd0Rudk5CMFB1ZmhJRXdFYTEzTzdESDFRaDMyY3ZjYVVoX3hzWV81MEFJUEJpelNyamRXZzJyemNmd2gwUDFMNHF6a21hOW5OTXVsVkc0X3Nvc2pqZFhmLUQ4QzlxdjVPeGV3NVZjc19v?oc=5",
+        "publisher": "The Times of Israel"
       },
       {
         "title": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
@@ -255,14 +270,14 @@
         "publisher": "Al Jazeera"
       },
       {
-        "title": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
-        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
+        "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
+        "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
         "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "2 killed, 24 hurt in Riyadh as falling Houthi missile debris hits city",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWhYV1Byc01NMUJuYU9yRFVtZTBjWWVkQjVoY1FFOEwzaTlNUFR5VnRYRk9IOGFzR2pWd25vb2xsa1RnSzJqa0RsZmpPak9HOHJTYmN0b3RJOW5xcTRPaWZKTTlzb3JtLXUyaWE5NTF6WlNpQlg3VjljYjdwNzMzVnU4aTJZUGpCN19XOVNB0gGOAUFVX3lxTFA5X1FBUjFKeGpYVHBaNDBwSUF6Wk1oTVVZZEdMX0RlcWplWGd6b21WaU5zSDFFcUM5MHFjZ0lMSXNTc0dvbzBPR2dWczR2bXFOQ3FYdWI2NGlkOWhaby1RTkFuZkc0bTNHUTlwQmdpaGxrV2VBRXNYNmJGX3JxUkZFTzBPa1BiNlRPQlp6Q2c?oc=5",
-        "publisher": "DW.com"
+        "title": "UNHCR Sudan Flash Update #3 – Blue Nile State",
+        "url": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-3-blue-nile-state",
+        "publisher": "ReliefWeb (OCHA)"
       }
     ],
     "promptVersion": 6
@@ -464,16 +479,22 @@
   ],
   "headlines": [
     {
-      "storyId": "story_6ad4e112620791a4",
-      "headline": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
+      "storyId": "story_d3d025387dbca34b",
+      "headline": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
       "publisher": "ReliefWeb (OCHA)",
-      "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
+      "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
       "lastSeenAt": "2026-12-27T08:39:59.000Z",
-      "articleCount": 2,
+      "articleCount": 3,
       "outlets": [
         "ReliefWeb (OCHA)"
       ],
       "articles": [
+        {
+          "title": "UNHCR Sudan Flash Update #3 – Blue Nile State",
+          "url": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-3-blue-nile-state",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-27T08:03:11.000Z"
+        },
         {
           "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
           "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
@@ -1281,6 +1302,14 @@
       "via": "gnews"
     },
     {
+      "title": "UNHCR Sudan Flash Update #3 – Blue Nile State",
+      "url": "https://reliefweb.int/report/sudan/unhcr-sudan-flash-update-3-blue-nile-state",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-27T08:03:11.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
       "title": "Arab Parliament Strongly Condemns Houthi Attack On Riyadh",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10TW9IT0dydTZuTlFSeTM1MzhrOHg0VndfWnlaaUhDV0NYeEVVdjdHN0hpVi1uaFQ4NVU4V28wdmpvYUZMbmhRNkdnbUtEd0xBOWdaXzhOUm4ySWRuUFhVdU1B?oc=5",
       "publisher": "Bernama",
@@ -1310,14 +1339,6 @@
       "publisher": "وكالة الأنباء السعودية",
       "domain": "spa.gov.sa",
       "publishedAt": "2026-12-27T06:31:20.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthis Claim Dozens Killed in Saudi Airstrikes",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVW9iY214aUZNQkk3XzF1WVVyLXh3dUk5bGdvMFpsanNhV2gtbHBtSF9nSTBuWU5SWThaNXY0bGJtQ1V5TElnTnFGNVZvQWNiZXFYbWtaTng2S3pOTENiSV9UenRqa1JidmY2X1ZyTVlTTHg0MjFYeEpn?oc=5",
-      "publisher": "8AM Media",
-      "domain": "8am.media",
-      "publishedAt": "2026-12-27T06:01:54.000Z",
       "via": "gnews"
     }
   ],
@@ -1414,16 +1435,26 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Houthis claim responsibility for attack on Saudi power station reut.rs/4k4qE8Y",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5oefejj732p",
-      "postedAt": "2026-12-27T19:30:23.000Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Sanaa, Yemen",
+      "lat": 15.3547,
+      "lon": 44.2067,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_72b21ea19aaa99c1",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784228/yemen-announces-strikes-on-saudi-power-military-sites-after-deadly-airstrikes",
+          "publisher": "presstv.co.uk"
+        }
+      ]
+    },
     {
       "at": "2026-12-27T00:00:00.000Z",
       "category": "aerial_strike",
@@ -2165,39 +2196,21 @@
           "publisher": "Arab News"
         }
       ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Sanaa, Yemen",
-      "lat": 15.3547,
-      "lon": 44.2067,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_cc001f8825520a02",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/12/22/783801/over-dozen-killed-41-others-injured-in-saudi-strikes-across-yemeni-capitalyemen",
-          "publisher": "presstv.co.uk"
-        }
-      ]
     }
   ],
-  "sourceCount": 188,
+  "sourceCount": 184,
   "outlets": [
     {
       "name": "Arab News",
-      "count": 16
+      "count": 15
+    },
+    {
+      "name": "presstv.co.uk",
+      "count": 11
     },
     {
       "name": "english.aawsat.com",
       "count": 11
-    },
-    {
-      "name": "presstv.co.uk",
-      "count": 10
     },
     {
       "name": "aa.com.tr",
@@ -2216,6 +2229,10 @@
       "count": 6
     },
     {
+      "name": "ReliefWeb (OCHA)",
+      "count": 6
+    },
+    {
       "name": "khabaragency.net",
       "count": 5
     },
@@ -2228,15 +2245,11 @@
       "count": 5
     },
     {
-      "name": "strategypage.com",
-      "count": 5
-    },
-    {
       "name": "prokerala.com",
       "count": 4
     },
     {
-      "name": "ReliefWeb (OCHA)",
+      "name": "strategypage.com",
       "count": 4
     },
     {
@@ -2305,10 +2318,6 @@
     },
     {
       "name": "journal-advocate.com",
-      "count": 2
-    },
-    {
-      "name": "albawaba.net",
       "count": 2
     },
     {
@@ -2448,6 +2457,10 @@
       "count": 1
     },
     {
+      "name": "albawaba.net",
+      "count": 1
+    },
+    {
       "name": "dailyexcelsior.com",
       "count": 1
     },
@@ -2497,10 +2510,6 @@
     },
     {
       "name": "moneycontrol.com",
-      "count": 1
-    },
-    {
-      "name": "bgnes.com",
       "count": 1
     },
     {
@@ -2633,10 +2642,6 @@
     },
     {
       "name": "وكالة الأنباء السعودية",
-      "count": 1
-    },
-    {
-      "name": "8AM Media",
       "count": 1
     },
     {

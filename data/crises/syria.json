@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-27T20:50:44.110Z",
+  "generatedAt": "2026-12-28T01:26:07.406Z",
   "countries": [
     {
       "fips": "SY",
@@ -24,21 +24,17 @@
     36.53
   ],
   "stats": {
-    "last24h": 5,
-    "last7d": 26,
-    "prev7d": 28,
+    "last24h": 1,
+    "last7d": 24,
+    "prev7d": 31,
     "last30d": 91,
-    "change7dPct": -7.1,
-    "reported7d": 12,
-    "outlets30d": 71,
-    "corroborated7d": 4,
-    "score": 16,
+    "change7dPct": -22.6,
+    "reported7d": 10,
+    "outlets30d": 74,
+    "corroborated7d": 5,
+    "score": 20,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-11-28",
-        "count": 1
-      },
       {
         "date": "2026-11-29",
         "count": 0
@@ -154,13 +150,15 @@
       {
         "date": "2026-12-27",
         "count": 5
+      },
+      {
+        "date": "2026-12-28",
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_clash": 17,
-      "armed_assault": 7,
-      "aerial_strike": 1,
-      "violent_unrest": 1
+      "armed_clash": 18,
+      "armed_assault": 6
     },
     "categories30d": {
       "armed_clash": 62,
@@ -180,7 +178,7 @@
         "name": "Golan Heights, Syria",
         "lat": 32.9049,
         "lon": 35.8072,
-        "count": 15
+        "count": 16
       },
       {
         "name": "Quneitra, Syria",
@@ -221,8 +219,8 @@
     ]
   },
   "status": {
-    "en": "26 armed incidents reported in the past seven days, most of them in Damascus, Golan Heights and Quneitra.",
-    "nb": "26 væpnede hendelser meldt de siste sju dagene, flest i Damaskus, Golanhøydene og Quneitra."
+    "en": "24 armed incidents reported in the past seven days, 23% fewer than the week before, most of them in Damascus, Golan Heights and Quneitra.",
+    "nb": "24 væpnede hendelser meldt de siste sju dagene, 23 prosent færre enn uken før, flest i Damaskus, Golanhøydene og Quneitra."
   },
   "summary": {
     "en": "Israeli forces have continued shelling in southern Syria, damaging a water pumping station that served about 15,000 people and cutting water and power in Quneitra. Syria has renewed an offer to deploy troops to Lebanon to confront Hezbollah and announced the arrest of 874 suspected ISIS members in 2026. Saudi Arabia and Syria signed an agricultural partnership to boost food security, while Somalia condemned the Israeli military presence in Syria. Houthi missile debris killed two women in Riyadh and a separate Houthi attack killed two people in the Saudi capital. The conflict recorded 2,732 battle-related deaths in 2024, according to UCDP.",
@@ -1189,6 +1187,32 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2026-12-28T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Golan Heights, Syria",
+      "lat": 32.9049,
+      "lon": 35.8072,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 3,
+      "id": "evt_2a0e0c22a909b0ff",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.goskagit.com/news/world/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_d89df977-622c-502f-a433-8d69d52059f9.html",
+          "publisher": "goskagit.com"
+        },
+        {
+          "url": "https://www.erienewsnow.com/news/international/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_418d5056-5525-5e6e-bf80-3f10ec1d9aef.html",
+          "publisher": "erienewsnow.com"
+        },
+        {
+          "url": "https://www.timesleader.com/news/1772858/israels-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news",
+          "publisher": "timesleader.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-27T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Golan Heights, Syria",
@@ -1661,63 +1685,9 @@
           "publisher": "kare11.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Damascus, Syria",
-      "lat": 33.5,
-      "lon": 36.3,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_84be4bf4d7a4bc68",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.jpost.com/middle-east/article-918925",
-          "publisher": "The Jerusalem Post"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Damascus, Syria",
-      "lat": 33.5,
-      "lon": 36.3,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_5d5528151bf7a531",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.jpost.com/middle-east/article-918925",
-          "publisher": "The Jerusalem Post"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T00:00:00.000Z",
-      "category": "violent_unrest",
-      "place": "Damascus, Syria",
-      "lat": 33.5,
-      "lon": 36.3,
-      "intensity": 1,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_d1616c0a0878741b",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.jpost.com/middle-east/article-918925",
-          "publisher": "The Jerusalem Post"
-        }
-      ]
     }
   ],
-  "sourceCount": 169,
+  "sourceCount": 171,
   "outlets": [
     {
       "name": "The Jerusalem Post",
@@ -1729,7 +1699,7 @@
     },
     {
       "name": "Arab News",
-      "count": 10
+      "count": 9
     },
     {
       "name": "news.az",
@@ -1862,6 +1832,18 @@
     {
       "name": "Israel National News",
       "count": 2
+    },
+    {
+      "name": "goskagit.com",
+      "count": 1
+    },
+    {
+      "name": "erienewsnow.com",
+      "count": 1
+    },
+    {
+      "name": "timesleader.com",
+      "count": 1
     },
     {
       "name": "newsday.com",
