@@ -6,7 +6,7 @@
   "region": "Europe",
   "regionNb": "Europa",
   "auto": false,
-  "generatedAt": "2026-12-29T12:54:07.748Z",
+  "generatedAt": "2026-12-29T20:53:57.286Z",
   "countries": [
     {
       "fips": "UP",
@@ -22,21 +22,21 @@
     50.43
   ],
   "bbox": [
-    25.61,
+    25.94,
     45,
     52.3,
     59.89
   ],
   "stats": {
-    "last24h": 9,
-    "last7d": 198,
+    "last24h": 27,
+    "last7d": 217,
     "prev7d": 174,
-    "last30d": 578,
-    "change7dPct": 13.8,
-    "reported7d": 91,
-    "outlets30d": 331,
-    "corroborated7d": 48,
-    "score": 194,
+    "last30d": 597,
+    "change7dPct": 24.7,
+    "reported7d": 92,
+    "outlets30d": 333,
+    "corroborated7d": 49,
+    "score": 198,
     "level": 5,
     "daily": [
       {
@@ -157,20 +157,20 @@
       },
       {
         "date": "2026-12-29",
-        "count": 8
+        "count": 27
       }
     ],
     "categories7d": {
-      "armed_clash": 131,
+      "armed_clash": 140,
+      "armed_assault": 55,
       "aerial_strike": 18,
-      "armed_assault": 45,
       "siege_blockade": 3,
       "violent_unrest": 1
     },
     "categories30d": {
-      "armed_clash": 379,
+      "armed_clash": 388,
+      "armed_assault": 146,
       "aerial_strike": 39,
-      "armed_assault": 136,
       "siege_blockade": 13,
       "violent_unrest": 3,
       "mass_violence": 3,
@@ -181,13 +181,13 @@
         "name": "Moscow, Russia",
         "lat": 55.7522,
         "lon": 37.6156,
-        "count": 65
+        "count": 66
       },
       {
         "name": "Kyiv, Ukraine",
         "lat": 50.4333,
         "lon": 30.5167,
-        "count": 58
+        "count": 60
       },
       {
         "name": "Dnipro, Ukraine",
@@ -228,19 +228,44 @@
     ]
   },
   "status": {
-    "en": "198 armed incidents reported in the past seven days, most of them in Moscow, Kyiv and Dnipro.",
-    "nb": "198 væpnede hendelser meldt de siste sju dagene, flest i Moskva, Kyiv og Dnipro."
+    "en": "217 armed incidents reported in the past seven days, 25% more than the week before, most of them in Moscow, Kyiv and Dnipro.",
+    "nb": "217 væpnede hendelser meldt de siste sju dagene, 25 prosent flere enn uken før, flest i Moskva, Kyiv og Dnipro."
   },
   "summary": {
-    "en": "Russian cruise missiles strayed into Finnish airspace, prompting Putin to acknowledge the incursion, while Slovak Prime Minister Fico met Putin in Moscow and criticised EU sanctions. Russian overnight strikes killed at least four people and caused a blackout in Kyiv, and further attacks hit Sumy Oblast’s energy infrastructure, killing eight and injuring 25. Romania allocated $60 million for weapons to Ukraine through the PURL mechanism, and Ukrainian forces continued drone attacks on Russian targets. The UCDP recorded 75,767 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Russiske cruise-missiler drev inn i finsk luftrom, noe som fikk Putin til å erkjenne inntrengingen, mens Slovakias statsminister Fico møtte Putin i Moskva og kritiserte EU-sanksjonene. Russiske nattangrep drepte minst fire personer og forårsaket strømbrudd i Kyiv, og ytterligere angrep rammet Sumy oblasts energiinfrastruktur, drepte åtte og såret 25. Romania avsatte 60 millioner dollar til våpen til Ukraina gjennom PURL-mekanismen, og ukrainske styrker fortsatte droneangrep på russiske mål. UCDP registrerte 75 767 kamprelaterte dødsfall i 2024, ifølge UCDP.",
+    "en": "Russian cruise missiles entered Finnish airspace, prompting Putin to acknowledge the incursion, while US strikes hit Cuba, drawing condemnation from China and Russia at the UN. Russian overnight strikes killed at least four people and caused a blackout in Kyiv, and additional attacks hit Sumy Oblast’s energy infrastructure, killing eight and injuring 25. Ukrainian drone teams continued hitting deep targets inside Russia, and Romania allocated $60 million for weapons to Ukraine through the PURL mechanism. The UCDP recorded 75,767 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Russiske cruise-missiler trengte inn i finsk luftrom, noe som fikk Putin til å erkjenne inntrengingen, mens amerikanske angrep rammet Cuba og møtte fordømmelse fra Kina og Russland i FN. Russiske nattangrep drepte minst fire personer og forårsaket strømbrudd i Kyiv, og ytterligere angrep rammet Sumy oblasts energiinfrastruktur, drepte åtte og såret 25. Ukrainske droneteam fortsatte å treffe dype mål inne i Russland, og Romania avsatte 60 millioner dollar til våpen til Ukraina gjennom PURL-mekanismen. UCDP registrerte 75 767 kamprelaterte dødsfall i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-29T12:54:07.748Z",
+    "writtenAt": "2026-12-29T20:53:57.286Z",
     "sources": [
       {
-        "title": "Putin admits Russian cruise missile entered Finnish airspace",
-        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+        "title": "UN Security Council members spar over US strike on Cuba, international law",
+        "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
         "publisher": "BBC News"
+      },
+      {
+        "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+        "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+        "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+        "publisher": "Euronews"
+      },
+      {
+        "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+        "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+        "publisher": "France 24"
+      },
+      {
+        "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+        "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+        "publisher": "France 24"
       },
       {
         "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
@@ -263,54 +288,29 @@
         "publisher": "UN News"
       },
       {
-        "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+        "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
         "publisher": "UN News"
       },
       {
-        "title": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlpMR0FQUGFWblE5bmI2Wnhkd2tVQzF0ZmZDRVhTN0dZLUxsR2ZfN3l5SEM4emxJSkFzRTZ6LXpSTWh3Q1ViUU5GTnpvajFyMlNpRXV3S2tHTXRxbDFUM1FhbW53dG9SZ2dNWnNQQlVzUjZNNVB2ZW51WDV2ZmNzUXRVV1VVZU51VzNxY0ktdXptSGVTN0gtNExISDVzdDBJTS1TWUNldXpkdGc?oc=5",
-        "publisher": "The Kyiv Independent"
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News"
       },
       {
-        "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-        "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+        "title": "Looking back: The Ukrainian drone team hitting targets deep inside Russia",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHRhVEx2NzhrcEM3dXczdVc1U2JEcDZOdzZoWmxZYWVmQWNOLXFxNWpuUnA3Z2pvS05nbF9LVFJsbUMyRjI1WEZ5NTE3cFZPY2dnbEZRTzZ4OENlVktkT0FZRnpSYnhVQllkQ1FLeEFRSjFfaFNCZ3RQTEE5bWQyZ1NhdkZseW1yVk41c002a2o3TTdvczc2Q2pIeXJWQ2Y0S013X2pJcER5RmVod1E5Ni1hRDNMcVF2?oc=5",
+        "publisher": "NPR"
+      },
+      {
+        "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
         "publisher": "The Guardian"
       },
       {
-        "title": "First Thing : Cuba says nobody here surrender as Trump threatens further attacks | US news",
-        "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-        "publisher": "theguardian.com"
-      },
-      {
-        "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal , analyst says",
-        "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-        "publisher": "euronews.com"
-      },
-      {
-        "title": "Finland to buy €80mn anti - drone radar after Russian missile strays across border",
-        "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-        "publisher": "euronews.com"
-      },
-      {
-        "title": "More than words : How Ukraine Carol of the Bell became a song of protest and pride",
-        "url": "https://www.euronews.com/2026/12/29/shchedryk-carol-of-the-bells-ukraine-christmas",
-        "publisher": "euronews.com"
-      },
-      {
-        "title": "Putin admits 'responsibility' for missile entering Finland",
-        "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-        "publisher": "France 24"
-      },
-      {
-        "title": "Fight , submit or rise up ? What are Cuba options after US attack ? | Military News",
-        "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
-        "publisher": "aljazeera.com"
-      },
-      {
-        "title": "Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUnZlQ3dxbnY1VGFBQWF6LXlWQjFmSV9IMFRMa3RSWHZpR2VWR2VCcm9EQ1dMMTBUcEktbWNsZzdRajFROHZNWkpBUElQV2M3eHVlLTU1Q2ZSMmViQUhKaGRlNjRTbHR5a1ZSMllZNkFDOExYbjJQOWRUUXp3LVlZckFlREx3ejU5RUN4WnN2U09TWTdwOEZMYVVaX0JGVm82SnBQU0UyWDFPWkNIZjVBVjczemNtMkhhNXF0REoyUFZQZmFqajd3R3RaS1p4V1daanhkN2hUbFFjZkxEb3RYVC1mZw?oc=5",
-        "publisher": "The Kyiv Independent"
+        "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+        "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+        "publisher": "The New York Times"
       }
     ],
     "promptVersion": 6
@@ -565,17 +565,89 @@
   ],
   "headlines": [
     {
-      "storyId": "story_4114709380bb4dbc",
-      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+      "storyId": "story_ff3fec45a241ed4f",
+      "headline": "UN Security Council members spar over US strike on Cuba, international law",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "lastSeenAt": "2026-12-29T20:40:58.000Z",
+      "articleCount": 9,
+      "outlets": [
+        "UN News",
+        "The New York Times",
+        "Euronews",
+        "The Guardian",
+        "Al Jazeera",
+        "BBC News"
+      ],
+      "articles": [
+        {
+          "title": "US military attack on Cuba violates international law says UN chief",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-28T12:00:00.000Z"
+        },
+        {
+          "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-29T05:47:03.000Z"
+        },
+        {
+          "title": "Security Council LIVE: US attack on Cuba",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+          "publisher": "UN News",
+          "publishedAt": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "title": "Law Experts Condemn Strike on Cuba",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-29T14:11:25.000Z"
+        },
+        {
+          "title": "UN chief Guterres says US strikes on Cuba violated international law",
+          "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-29T16:07:07.000Z"
+        },
+        {
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-29T19:06:27.000Z"
+        },
+        {
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T19:15:05.000Z"
+        },
+        {
+          "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-29T20:20:29.000Z"
+        },
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-29T20:40:58.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_2a081269bacb5c02",
+      "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
       "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "lastSeenAt": "2026-12-29T12:08:45.000Z",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "lastSeenAt": "2026-12-29T19:39:46.000Z",
       "articleCount": 4,
       "outlets": [
-        "BBC News",
         "The Washington Post",
-        "France 24",
-        "The Guardian"
+        "The Guardian",
+        "BBC News",
+        "The New York Times"
       ],
       "picture": {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
@@ -589,33 +661,183 @@
       },
       "articles": [
         {
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-          "publisher": "BBC News",
-          "publishedAt": "2026-12-28T20:03:17.000Z"
-        },
-        {
           "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
           "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
           "publisher": "The Washington Post",
           "publishedAt": "2026-12-28T21:00:01.000Z"
         },
         {
-          "title": "Putin admits 'responsibility' for missile entering Finland",
-          "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T11:28:48.000Z"
-        },
-        {
           "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
           "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-29T12:08:45.000Z"
+        },
+        {
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-29T16:44:33.000Z"
+        },
+        {
+          "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-29T19:39:46.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_f87369e0c66baa93",
+      "headline": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+      "lastSeenAt": "2026-12-29T18:57:39.000Z",
+      "articleCount": 2,
+      "outlets": [
+        "Al Jazeera",
+        "The Guardian"
+      ],
+      "articles": [
+        {
+          "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T17:43:02.000Z"
+        },
+        {
+          "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-29T18:57:39.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_9969fac9b53b25fb",
+      "headline": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+      "lastSeenAt": "2026-12-29T18:18:13.000Z",
+      "articleCount": 2,
+      "outlets": [
+        "Euronews",
+        "Financial Times"
+      ],
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Kremlin.ru",
+        "license": "CC BY 4.0",
+        "subject": "Vladimir Putin",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+          "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-29T17:31:55.000Z"
+        },
+        {
+          "title": "Russia and China condemn US strikes on Cuba",
+          "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2026-12-29T18:18:13.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_b0dde9ca6daa3565",
+      "headline": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+      "lastSeenAt": "2026-12-29T18:00:00.000Z",
+      "articleCount": 2,
+      "outlets": [
+        "South China Morning Post",
+        "The Washington Post"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
+      },
+      "articles": [
+        {
+          "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2026-12-29T16:51:25.000Z"
+        },
+        {
+          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+          "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+          "publisher": "The Washington Post",
+          "publishedAt": "2026-12-29T18:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_994c8ac9c11ea90b",
+      "headline": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "lastSeenAt": "2026-12-29T16:44:59.000Z",
+      "articleCount": 3,
+      "outlets": [
+        "France 24",
+        "Al Jazeera"
+      ],
+      "articles": [
+        {
+          "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-29T14:43:12.000Z"
+        },
+        {
+          "title": "Russian strikes kill three in battered southern Ukrainian city",
+          "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-29T14:47:37.000Z"
+        },
+        {
+          "title": "Russian attack on Ukraine kills three people",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T16:44:59.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_f886dfd5671c9f64",
+      "headline": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "lastSeenAt": "2026-12-29T15:54:55.000Z",
+      "articleCount": 1,
+      "outlets": [
+        "France 24"
+      ],
+      "articles": [
+        {
+          "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+          "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-29T15:54:55.000Z"
         }
       ]
     },
     {
       "storyId": "story_cf955a638905d9fb",
+      "edition": "2026-12-29",
       "headline": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
       "publisher": "The Washington Post",
       "url": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/",
@@ -635,6 +857,7 @@
     },
     {
       "storyId": "story_8b07ca0dd79349e6",
+      "edition": "2026-12-29",
       "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
       "publisher": "Euronews",
       "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
@@ -664,6 +887,7 @@
     },
     {
       "storyId": "story_2badbfb16c984210",
+      "edition": "2026-12-29",
       "headline": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
       "publisher": "Euronews",
       "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
@@ -712,33 +936,16 @@
       ]
     },
     {
-      "storyId": "story_360a7ddb8c9db1c6",
-      "edition": "2026-12-24",
-      "headline": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "storyId": "story_e9a1ace825a343ee",
+      "headline": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
       "publisher": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "lastSeenAt": "2026-12-23T12:00:00.000Z",
-      "articleCount": 2,
+      "articleCount": 1,
       "outlets": [
         "UN News"
       ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/960px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/330px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Alexey Tolmachov",
-        "license": "CC BY-SA 4.0",
-        "subject": "Zaporizhzhia",
-        "kind": "place"
-      },
       "articles": [
-        {
-          "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-          "publisher": "UN News",
-          "publishedAt": "2026-12-21T12:00:00.000Z"
-        },
         {
           "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
@@ -750,166 +957,70 @@
   ],
   "news": [
     {
-      "title": "Ukraine's drones killed or wounded over 401,000 Russian troops in 2026, Defense Ministry says",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM21LTWFQTkl6dWg0T1FJU2lzM1Qyeko2UGp2WXBNekJFN05JX0c1WHprY0MyMjM4czlLQTdSbEVZUWFEbjFpVlFCNUpFUlVrZ2ZHSmZkZzBSWXp2M0hsQlFFNE1VVWNMSEZRdThiRjQ4VmdpNHhfdzJ6OG5FVW9lWHdHSXpFMzRtdFpZanpIU1preG1RTXpXWmJENUVGTXo0YVZmLTBxUjZmc1ZjY2JZMkI5dmg2eEhPOXR1MS1kbTZpbzl1MXBEVEJ3?oc=5",
-      "publisher": "Euromaidan Press",
-      "domain": "euromaidanpress.com",
-      "publishedAt": "2026-12-29T12:46:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Russia kills at least 14 in a day by one count, then sends jet drones at Kyiv",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0R5VHJfMjMtZFlBZGIzcnN4TThSQVN2SHBaYnJIZnczUVpWZHByY2RPVjBzN3FaM0pwdjhtajBCTlVVYmg4SllITklfVFdncHVYV3pDR3d4SFBwU1FVQjlNbnplMXpPS2MtRUpWaTJhQUNWSWZJMDJWdDlkbWtKQU1HUHhqSkJjb1R4dUliVW5WeFVtM0g2ZGF3SG53bmZ1YUxEdU9oN2owc1AtSnV6RnFFZ0FZaUk?oc=5",
-      "publisher": "Euromaidan Press",
-      "domain": "euromaidanpress.com",
-      "publishedAt": "2026-12-29T12:45:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
-      "url": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/",
-      "publisher": "The Washington Post",
-      "publishedAt": "2026-12-29T12:42:37.000Z",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-29T20:40:58.000Z",
       "via": "feed",
-      "tier": 2
+      "tier": 1
     },
     {
-      "title": "Romania allocates $60 million for US weapons for Ukraine through PURL mechanism",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlpMR0FQUGFWblE5bmI2Wnhkd2tVQzF0ZmZDRVhTN0dZLUxsR2ZfN3l5SEM4emxJSkFzRTZ6LXpSTWh3Q1ViUU5GTnpvajFyMlNpRXV3S2tHTXRxbDFUM1FhbW53dG9SZ2dNWnNQQlVzUjZNNVB2ZW51WDV2ZmNzUXRVV1VVZU51VzNxY0ktdXptSGVTN0gtNExISDVzdDBJTS1TWUNldXpkdGc?oc=5",
-      "publisher": "The Kyiv Independent",
-      "domain": "kyivindependent.com",
-      "publishedAt": "2026-12-29T12:35:50.000Z",
+      "title": "Looking back: The Ukrainian drone team hitting targets deep inside Russia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHRhVEx2NzhrcEM3dXczdVc1U2JEcDZOdzZoWmxZYWVmQWNOLXFxNWpuUnA3Z2pvS05nbF9LVFJsbUMyRjI1WEZ5NTE3cFZPY2dnbEZRTzZ4OENlVktkT0FZRnpSYnhVQllkQ1FLeEFRSjFfaFNCZ3RQTEE5bWQyZ1NhdkZseW1yVk41c002a2o3TTdvczc2Q2pIeXJWQ2Y0S013X2pJcER5RmVod1E5Ni1hRDNMcVF2?oc=5",
+      "publisher": "NPR",
+      "domain": "npr.org",
+      "publishedAt": "2026-12-29T20:30:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Landmine charity says Syrians still face horrific harm from war ordnance",
-      "url": "https://www.ilfordrecorder.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
-      "publisher": "ilfordrecorder.co.uk",
-      "domain": "ilfordrecorder.co.uk",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Russian bombing kills 4 , cuts power in Kyiv | The Arkansas Democrat - Gazette",
-      "url": "https://www.arkansasonline.com/news/2026/dec/29/russian-bombing-kills-4-cuts-power-in-kyiv/",
-      "publisher": "arkansasonline.com",
-      "domain": "arkansasonline.com",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Russians in Europe Face a Long Road Home for New Year The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/29/russians-in-europe-face-a-long-road-home-for-new-years-a812633",
-      "publisher": "themoscowtimes.com",
-      "domain": "themoscowtimes.com",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/960px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Saint_Basil's_Cathedral_and_the_Red_Square.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "U.S. Department of State",
-        "license": "Public domain",
-        "subject": "Moscow",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-      "url": "https://kdhnews.com/news/world/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile/article_ce5f7848-554b-5d5c-9ace-ba28f95c8476.html",
-      "publisher": "kdhnews.com",
-      "domain": "kdhnews.com",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Ukraine Seeks Drone Defenses for Its Growing Fleet of Ground Robots",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QeTFxM3AyS0VvYURBQkVFUnEyMnJqVHROZnZFWTJCLTVCbGpFZlJVOTVIcTU0ZHZ3RkFXeV9kLWNhRzRHdVNSQm4yMmxfUG13WW1MU2ZDWFJrNkk1WDZIMm92M0gwdDY4bVdJWURpQVdFdkswTDJnd2lfQ0lMdkk?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-29T12:29:29.000Z",
+      "title": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMkpXSW1CNU01UGRYWFFJa3A0YldiNTlDaWlxYlUtUU5fN3VzdHdPZUVhamJnc1RoRkp2d0EwN0ppNU5vUmY3TnhpT1NJSXpYc3hKZnVza3oxTEtSY01FeEp2SzlkTXgtQ1dsVGtnRmxIWkswUkxtdFgtYldjSi1oOFdSMkJDRmdOVDBLZXE0LTFZUzN6WkpmWFJaVEFMRlVYQ3B5TzU4d3RMekFXMDViXzRQTdIBuAFBVV95cUxOX3RGRkdOSk9BWEthblR5SGxJaEY4WG1jNXhMU2ZfVFdUNmt0SFhXb3JOaXQ5Vm5JdG5PeXRZdV9VQ3ZZWmt4Um9TTG1hdC1qUnNzbjdtdGZkMnFiOHJ2cVZhaDlSNzdtTE9JbktxcW1QZXhVb09iNEdDWkF2Mi1qSHV6WlFhMGczSnprX2gzNDdSOVRLcDdoaGxpSGFxOTMyUEVsT2Y1TllQQm1MeEIyRkYyblNuYXYy?oc=5",
+      "publisher": "A News",
+      "domain": "anews.com.tr",
+      "publishedAt": "2026-12-29T20:21:59.000Z",
       "via": "gnews"
     },
     {
-      "title": "In the news today : immigration limbo , Scott Moe on 2027 , Schultz hat trick at juniors",
-      "url": "https://panow.com/2026/12/29/in-the-news-today-immigration-limbo-scott-moe-on-2027-schultz-hat-trick-at-juniors/",
-      "publisher": "panow.com",
-      "domain": "panow.com",
-      "publishedAt": "2026-12-29T12:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Russia, Ukraine set to swap 700 POWs but Kyiv fears major attack | Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFNyc2NiVGRwOE5lSHBUc0NFOHZYRmZTQUpWVGRKQk9fMGU1VzY5UXVHc21COXVXOEFDUlVoSnI2THFiM0prZjFfNnV0a3hwUlRjWlp3WEdKVE93SGJKSTBfZkJzSjNoSVRGZUh0VkFnd2dMeGlhcUhXR1l3Y0lvRDA4MEVlMUFVeUhGOVRIUTNRMXpid3FacG5XaXhjNmZkWllKOUxn0gGrAUFVX3lxTE9Ka2xicXRnOENfd1lpbDI5WTNSRU5oX2xNMGRXVTFXM2UyT2l6cHdiVXNTQXVOTjQ3ZFIyV0RqelFNMXRkZ2t0dzB0ekRFRTdLeEc4RzBGdVBxdmtCMzZ2MmVoQ1NYVFJRbHMxY1h1UndkSU0wSXRKNkkxUUp6Y1NUOG9ZQUtmTV9JN2pXZUdSQzhpM0ZEQmhoNGlpYVZlQWUyMnFfVWhCTGJ0MA?oc=5",
-      "publisher": "Daily Sabah",
-      "domain": "dailysabah.com",
-      "publishedAt": "2026-12-29T12:15:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "In 2026, Russia’s war came home. A year of air raid alerts and Ukrainian strikes, from Moscow to Siberia and the Arctic, in photos.",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTDJqSlQ5aW5DeUNpd3V3NFlIWjB5S1k2ZHhhQXJTQm5aWGtjenVncF94UXY0VGRPamZrMGJ6R3ZoUExIQmNEcFQwUTU4MnVxUzNmdk0xZHhpRlJnLUJYaWFVaDZncE92ZndFcHI4TmR2cXJpaGl4bkJhV1hCNEY4R1ZkNjB6enl6S1FUak9YRGxqeGJnYzFrZHZNbFB4VFktR0c5QmlMV3Q2Y2dZOVh6LXdpYVdvTnNldjVHTVRmSkhhR0w3cVl4UVEzM1NPZFI2SnJUcHM3cUszSlhYOHc4Vmx1WklkQVRUY2ZEVzZyR0hXSk42N3p2TWJ30gH_AUFVX3lxTFBoRW5ZNUw5RV9sbUxCYUoyQlNxdWxPVVNrYzQxS3hVVkZqc2h3WmZtQVRPc1llaElwa052WDdfa3R4amlZZ0VNZ1pIUk1UeFNXRURUQ3A5ZW9JSTBPQWdseWxrMkFWX1A2MklCUW1ycUpwRlM1R25Sa1h6RVQyaXJfY1hGeDNVcWJVaE1ZR09od0JOVUZkTUxXMlc0S0FjdllqbENSNHlVY2Vra19EN2g1MHFQb0d4S3YtUkRZXzFOdEI2bXhDd3Q4WFRoc1EyYmp3aFVVZXZlVjlYaTVUa2xHdnNBUnRWSnV2a3RhWk1MUUZlNFpMTXVXZnl3YTBXdw?oc=5",
-      "publisher": "Meduza",
-      "domain": "meduza.io",
-      "publishedAt": "2026-12-29T12:12:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/960px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Saint_Basil's_Cathedral_and_the_Red_Square.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "U.S. Department of State",
-        "license": "Public domain",
-        "subject": "Moscow",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "publisher": "The Guardian",
-      "publishedAt": "2026-12-29T12:08:45.000Z",
+      "publishedAt": "2026-12-29T20:20:29.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "RenaatPeeters",
+        "license": "CC BY-SA 4.0",
+        "subject": "Havana",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Zelensky warns Russia planning massive pre-ceasefire attack",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWJvb3BsWFVtWFNuQ2d2bXZYUFNBTFlFT1d5eUdsMXMtRXdZYk9wWWNiQ09NcG1zV3RWd2dqNTdTdlBOTVd2RVFPZ0l5dUxPcE1leWd4TTBNYmlEWktPZFhjMkhtaGNXTkJfOUNpTENYSlZhRWlUOHJvaEc0X2lHTE43WjNPdw?oc=5",
+      "publisher": "Yahoo News Singapore",
+      "domain": "sg.news.yahoo.com",
+      "publishedAt": "2026-12-29T19:40:46.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/960px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/330px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Press Service of the President of Ukraine",
+        "license": "CC BY 4.0",
+        "subject": "Volodymyr Zelenskyy",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-29T19:39:46.000Z",
       "via": "feed",
       "tier": 2,
       "picture": {
@@ -924,28 +1035,62 @@
       }
     },
     {
-      "title": "Plane crash in Nigeria: four XE Jet crew members killed, including a Ukrainian",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3hJOThYS082eVdCdVE5eHE4RzlnNUxneW5UakFWQ0ZxcTVCM1pCSUQ2ME1UWlBJdXBkZUVfQUJidlNVb1VMY1hLZUtsek4taUtfamFIQkFpSHNiMlNSS0RiaUlBdlVCb0ZyUmJTWkxfOFUzYXBESkdEZnFnUmpJLWFwb2FYdEVsOGc0OWo3ZVdDeGhjeUpr0gGWAUFVX3lxTE1DbVNnV19udDJOSjNtR0tYWWtJTGhtQXVZVHhBLUFuZDhoaGNsbldidy1MeFdOZ2lLUU5xYlRyQW1ldTBhSkliaFc1QlpnRzYtd3dKNnM5TkJoSTlfX05uUWtycm5Pam9wX3I4M1dHeEdUQzlFcWhIZ1J3R2FsNGpWMFNpTnZWd19sS2pWTDVWUDVxdlF3UQ?oc=5",
-      "publisher": "Українські Національні Новини (УНН)",
-      "domain": "unn.ua",
-      "publishedAt": "2026-12-29T12:00:27.000Z",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-29T19:15:05.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "At least five killed in Russian attacks on Ukraine's Zaporizhzhia, governor says",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0s5dEFiOU9FYm83MzVsMVl2S0JYbUhYa0hpMWl4LTJjVmg0SUNnNWlNV0kxVXd0UENjTUlmZWxUTE5Ca3o0OXk2V1ZGbnoxaGp3OGtPTTdaRV8zNnJSbDhwYWZxdURWSVRkUHV3ZW96SHlwR3ZES3l2Ri1IZWpGdDJOQzJ1Q2RaNjdvSmt0R2g?oc=5",
+      "publisher": "Nacionale",
+      "domain": "nacionale.com",
+      "publishedAt": "2026-12-29T19:13:23.000Z",
       "via": "gnews"
     },
     {
-      "title": "Nigeria : Govt Names 4 Owerri Plane Crash Victims , Identifies Sole Survivor",
-      "url": "https://allafrica.com/stories/202612290262.html",
-      "publisher": "allafrica.com",
-      "domain": "allafrica.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt"
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-12-29T19:06:27.000Z",
+      "via": "feed",
+      "tier": 2
     },
     {
-      "title": "Putin Says Russian Missile Fired Into Finland Airspace Was Unintentional",
-      "url": "https://www.theepochtimes.com/world/putin-says-russian-missile-fired-into-finlands-airspace-was-unintentional-6142314",
-      "publisher": "theepochtimes.com",
-      "domain": "theepochtimes.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt",
+      "title": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-29T18:59:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-12-29T18:57:39.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2FXWHZzd3BacUFrcklQU2RQN1RqUHNaLUc2OWhnN3VndDNMejdaS0M5WEVaUGgtZkNsdll3bFVPc2dfV2F4bHhVVWxKNWZYTExqeUNqM0doenIxWWF2eGxQVFV6akJ4OXU3dFhrS1V0Q194NHhsQlBMZnV5RWx5ZjRpOVRIYU5tWkpzYnRfQTBrQk5yWDFkMnRVRDhpOHUxeFFNa1E2eWgtY1hKcW1KWk5Sa3FRMkI1MlFvQkI1Rnoxb08wNnVoTE0xUmlQdmF5bjBv?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-29T18:54:59.000Z",
+      "via": "gnews",
       "picture": {
         "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
@@ -958,182 +1103,122 @@
       }
     },
     {
-      "title": "First Thing : Cuba says nobody here surrender as Trump threatens further attacks | US news",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-      "publisher": "theguardian.com",
-      "domain": "theguardian.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt",
+      "title": "Military Review of The Year: Three theatres of conflict, the end of the ground offensive and a critical threat to Ukraine and Europe",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aMU84LTU2b05fdXRZeFpEQXFaajE3VjhEY1ByQ3c0X21BNXBRMnNEeEF5VGxNZzl2SlM1dVphSFJBc1NCdnNUTHE4eEtmbGtIUlE?oc=5",
+      "publisher": "Re: Russia",
+      "domain": "re-russia.net",
+      "publishedAt": "2026-12-29T18:53:52.000Z",
+      "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/US_Army_Combined_Arms_Command_SSI.png/960px-US_Army_Combined_Arms_Command_SSI.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/US_Army_Combined_Arms_Command_SSI.png/330px-US_Army_Combined_Arms_Command_SSI.png",
+        "url": "https://commons.wikimedia.org/wiki/File:US_Army_Combined_Arms_Command_SSI.png",
         "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
+        "author": "United States Department of the Army",
         "license": "Public domain",
-        "subject": "Donald Trump",
+        "subject": "United States Army Combined Arms Command",
         "kind": "person"
       }
     },
     {
-      "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal , analyst says",
-      "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-      "publisher": "euronews.com",
-      "domain": "euronews.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "RenaatPeeters",
-        "license": "CC BY-SA 4.0",
-        "subject": "Havana",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Türkiye defense milestones in 2026 and road to 2030",
-      "url": "https://www.dailysabah.com/opinion/op-ed/turkiyes-defense-milestones-in-2026-and-road-to-2030",
-      "publisher": "dailysabah.com",
-      "domain": "dailysabah.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Finland to buy €80mn anti - drone radar after Russian missile strays across border",
-      "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-      "publisher": "euronews.com",
-      "domain": "euronews.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Cuba Strike : Blumenthal Says Congress Must Act",
-      "url": "https://ctnewsjunkie.com/2026/12/29/blumenthal-says-congress-must-act-after-rash-reckless-illegal-cuba-strike/",
-      "publisher": "ctnewsjunkie.com",
-      "domain": "ctnewsjunkie.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Russia - Ukraine plan prisoner swap before upcoming ceasefire",
-      "url": "https://www.wgauradio.com/news/business/russia-ukraine-set/7OFFSB3FEM4DFNH6GZDVDTWHTI/",
-      "publisher": "wgauradio.com",
-      "domain": "wgauradio.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "More than words : How Ukraine Carol of the Bell became a song of protest and pride",
-      "url": "https://www.euronews.com/2026/12/29/shchedryk-carol-of-the-bells-ukraine-christmas",
-      "publisher": "euronews.com",
-      "domain": "euronews.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Russia , Ukraine to swap POWs as Kyiv braces for strike",
-      "url": "https://www.bordermail.com.au/story/9415088/russia-ukraine-to-swap-pows-as-kyiv-braces-for-strike/",
-      "publisher": "bordermail.com.au",
-      "domain": "bordermail.com.au",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4 , cut power in Kyiv ahead of planned holiday ceasefire – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/russian-strikes-on-ukraine-kill-at-least-4-cut-power-in-kyiv-ahead-of-planned-holiday-ceasefire-2/",
-      "publisher": "ghanamma.com",
-      "domain": "ghanamma.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Larmarphoto",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kyiv",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Trump gives shifting justifications for Cuba strikes – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/trump-gives-shifting-justifications-for-cuba-strikes/",
-      "publisher": "ghanamma.com",
-      "domain": "ghanamma.com",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Year - ender 2026 : Global Geopolitics",
-      "url": "https://scoopnews.in/year-ender-2026-global-geopolitics/",
-      "publisher": "scoopnews.in",
-      "domain": "scoopnews.in",
-      "publishedAt": "2026-12-29T11:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Encircled Ukrainian Troops Meet Their End",
-      "url": "https://sputnikglobe.com/20261229/encircled-ukrainian-troops-meet-their-end-1125320977.html",
-      "publisher": "sputnikglobe.com",
-      "domain": "sputnikglobe.com",
-      "publishedAt": "2026-12-29T11:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Ukraine Drone Strike Hits Major Russian Fertilizer and Chemical Plant",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSHNvZnFUTk9VM2lRbjdQbUpRZXhNWnVoUXVYUUVQLUZwYUpLaU5UX3JSd2dpb2cxSTRaRTlSbGMwZGtXZmlDUDlPeHQ0U0NqUVpDczZfS2FidUNYX2FKNFFHWG9yejFzR3h5alFzaVR3TVpBNFVXYzB4YTNfVGtFV3U1bk1TYkhWNURxakd0NnlwN0paeXlBMzJ2dXg5VnQ4aHBzX3ZaZWlYQU8zMEJyU2JCZw?oc=5",
-      "publisher": "ChemAnalyst",
-      "domain": "chemanalyst.com",
-      "publishedAt": "2026-12-29T11:41:20.000Z",
+      "title": "At least five people killed in Russian strikes on Ukraine’s Zaporizhzhia, governor says",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM2d6bHl2QWxHaEQ3NVp3M0hBd2FJaWZkM0Q3WWNDYjRESW9KX3FqRmtqVWQyOWhfNzZuM0VibElHb3hRenNacmwtRjVsaFN5Q1JCSkpsQ05jTk9lRGxSYmVQZVRPS0hBMkphZlRIcGJLeHRmckJ0Rko0ZmFXaTl2SDFfbVlRUTg5YnBHelU1UTBLaGhmZmZOczdlVER0RnJvTEF6cVdOT0FsTUF5UExGU0ItbHc3U2FxN2FRTWFGOHJoMDRoUUduMVlCX2pRRnN6OW9RNU85M0pZaHFrRnNRTHk1ZGQ?oc=5",
+      "publisher": "Internazionale",
+      "domain": "internazionale.it",
+      "publishedAt": "2026-12-29T18:29:01.000Z",
       "via": "gnews"
     },
     {
-      "title": "Russians attack petrol station in central Zaporizhzhia: cars and fuel tanker on fire – video, photos",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lR3pQSTNicWtKMHQwTHVaZEJQb25IUS1SQi0xY25iRHVsanFHYXdmbnJGdGI0cTk4Vl9qeEpyVlNqZFAxeHlXdmVlUFhXeHhiTkJhZ3VFNnBqMnhBM1lGV1JlMFfSAXBBVV95cUxNWDA4UVVpa25fenRDdnBXVGtabWhTWFl5ODVSaUZncC1LQ2tKMTVVLS1WSnlNbFU0OUhMYUh2VFUtd1FUSm84Umw1eWJ3bHEwUVNpSTkzSEU2bXkwaV9PcVFVWmV4Q1ZucGJDVUJ1anox?oc=5",
-      "publisher": "Українська правда",
-      "domain": "pravda.com.ua",
-      "publishedAt": "2026-12-29T11:31:00.000Z",
+      "title": "Russia and Ukraine to hold prisoner swap as New Year truce approaches",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYk1FOE1sTzlqeTR0aFpwZzNMYlBURl90WDNpTjhkd2NzNE5IR2F6aHF2ajRyaU9wbWRQblFfZzFNdXpBVU8yN3ItM2xHNzZNSFNfLUlFV3hqRUZiR0NwdVNUaGxaNG4wcW5fX2dZX2NqbU1RNV9SVGR6QXlFcXFsNXdZWTZsWkNkLUE?oc=5",
+      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "domain": "abc.net.au",
+      "publishedAt": "2026-12-29T18:24:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russia and China condemn US strikes on Cuba",
+      "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "publishedAt": "2026-12-29T18:18:13.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Jet drone strike on Kharkiv injures 2",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZmlVNW5OU0lYcHR4VWQtS2dMLWk3WWtBSzZCQ25WdnA5cHc3bkRsdmFiYlZKSV9iRE8wak94YXpjWW40UTBBNzdCQWtNaUZmZWVkc0JzSnIyd3FLVG1VZ0l30gFnQVVfeXFMTmpqU1dWVEZzc3pQTWZlRHYxR0RPV3FsS24wdFoxa2tPOE5NV0Y3NXVvRXBlQmVrTU9RekhMVFExYTlWWEpRbkVydVItMndqWEdGTzA4amticWFZVFhBc0NDUmFPLVM5WQ?oc=5",
+      "publisher": "Interfax-Ukraine",
+      "domain": "en.interfax.com.ua",
+      "publishedAt": "2026-12-29T18:02:14.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/960px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/330px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%2830%29_VIEW_ON_PEDESTRIAN_BRIDGE_OVER_KHARKIV_RIVER_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160616.jpg/960px-%2830%29_VIEW_ON_PEDESTRIAN_BRIDGE_OVER_KHARKIV_RIVER_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160616.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%2830%29_VIEW_ON_PEDESTRIAN_BRIDGE_OVER_KHARKIV_RIVER_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160616.jpg/330px-%2830%29_VIEW_ON_PEDESTRIAN_BRIDGE_OVER_KHARKIV_RIVER_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160616.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:(30)_VIEW_ON_PEDESTRIAN_BRIDGE_OVER_KHARKIV_RIVER_IN_CITY_OF_KHARKIV_STATE_OF_UKRAINE_PHOTOGRAPH_BY_VIKTOR_O_LEDENYOV_20160616.jpg",
         "credit": "Wikimedia Commons",
-        "author": "Alexey Tolmachov",
+        "author": "Viktor O. Ledenyov",
         "license": "CC BY-SA 4.0",
-        "subject": "Zaporizhzhia",
+        "subject": "Kharkiv",
         "kind": "place"
       }
     },
     {
-      "title": "Putin admits 'responsibility' for missile entering Finland",
-      "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-29T11:28:48.000Z",
+      "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+      "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+      "publisher": "The Washington Post",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-29T17:43:02.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Burundi Appeals to Ukraine to Protect Citizens Tricked Into Fighting for Russia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkZGMVcxd281RXQ2NEhiX2hoYjRNM3FpTHNBSlFSWExPLUJkUmNIajdXR2pPc1RUOXF1UmhxMlNadWQ3cldVLWVwaWR5U2laaVlSTTJGTFdCYVl2SlQyMmdkUGZ3X0FpY3p5aURsSDU1RnNCZEJRN1A5a3J0ZkNnWDhNbk1vWlN6MV9HT3YxWGVQanBlTEtRSEQ0ZmxUZ1NyaktodlVTbDdzZzd4YVZRbFdEamcwYWRaTjdJRjIwQUFGSFV4?oc=5",
+      "publisher": "UNITED24 Media",
+      "domain": "united24media.com",
+      "publishedAt": "2026-12-29T17:36:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukrainian drone commander Brovdi: Putin will not talk about ending the war for the next two years",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbUxaLXNqYmNzMmtEc3RkaTZka1FWWHZWVmhRb0RNR0M2OTl2VDdjRHp6TUkwSXYyZmg4bzIxN1lyQk8waENwaGhidjFKNVJNb3hSTWVyVVIyM2R0cXZKMWVhV2g3NS01eERoSHpaWnByYnBxajA5Y25Ja3B4WTh5VDkzb185WlJpZjlISmV2eVN4UjdIQ0FEaXB5OFlMN1RlODhRV1BwVE1zXzFqU0RwSTU5OThDc3BzLTRGQkxybUxnTTE0RkhyUGxvZ0g?oc=5",
+      "publisher": "Cyprus Inform",
+      "domain": "kiprinform.com",
+      "publishedAt": "2026-12-29T17:34:19.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Kremlin.ru",
+        "license": "CC BY 4.0",
+        "subject": "Vladimir Putin",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
+      "publisher": "Euronews",
+      "publishedAt": "2026-12-29T17:31:55.000Z",
       "via": "feed",
       "tier": 1,
       "picture": {
@@ -1148,307 +1233,193 @@
       }
     },
     {
-      "title": "\"Phoenix\" drone attacked car and all-terrain vehicle carrying five occupiers at moment of their collision. VIDEO",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFRhbU9GMV9ReFlRbzQ2Yi14X2dmN1B6UUpxREZmeUszenhmMG1XRDBuV1JnQjVzN0hmNGV5TlBhOV85Um1ZSzUxX3M1V2tNREE3ZFdxVnNIb2xHM0VIRXZyQS16VjFOQnl2Q2lYX3ZuS1dvR1lnM25jZUVMSUJrVzNfTHNqQ1JMcHFqLVR1anhhcTJIOVZyTjRUTEt0Y1g3VElCZ3RBTkFoQV81OF9YNUJhLVN5NDlNbnFsWmRQTHBWdlFqSm5B?oc=5",
-      "publisher": "Цензор.НЕТ",
-      "domain": "censor.net",
-      "publishedAt": "2026-12-29T11:28:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ukrainian Pilot killed in Nigeria’s Imo State plane crash",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOek1NSnk2TzZieVA3YjF4dDlmdldlR1RKNVBRNWl0WlF1VmFlN1NrbHJpUGFOMk1HT09JLXpmOEh2Rm5ySVJlT0g1dkRDQTFLSVUtb0c2VzhUb3ZsS0pKTV8xZGJSam1BbXRVWDFPUVY4QlJ6c3RpSU1qZ0c0Si02UjlFVnAzY2gtdmJZ?oc=5",
-      "publisher": "The Tanzania Times",
-      "domain": "tanzaniatimes.net",
-      "publishedAt": "2026-12-29T11:24:29.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ukraine Says It Struck Russian Plant That Builds Kh-59, Kh-101 Missiles",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WWXBIOFViMVJ5MElIdGlrYThLMmU5R2l5QlBBRUpMbEM0Z0xYOENoTUJIYi1yUE4xOUt6aUU0VHllWWR4QlhFN2l6bmo4UG5NTkpnSzNlQ2lpVEVHUVJ4TTMxQl80UHhJNmVkbnpDUm5CTjVLVGlxTA?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-29T11:21:43.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Oil Climbs as Fresh Tanker Attacks Fuel Supply Fears",
-      "url": "https://www.oedigital.com/news/545378-oil-climbs-as-fresh-tanker-attacks-fuel-supply-fears",
-      "publisher": "oedigital.com",
-      "domain": "oedigital.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "WSJ Opinion Pages Weigh Trump Cuba Strike , $25 Minimum Wage Push",
-      "url": "https://newsroomamerica.com/a/Pp0nmUw33cqXiCeF8xcekKiGo4b/wsj-opinion-pages-weigh-trumps-cuba-strike-25-minimum-wage-push.html",
-      "publisher": "newsroomamerica.com",
-      "domain": "newsroomamerica.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Latest Dispatches",
-      "url": "https://newsroomamerica.com/?before=133979",
-      "publisher": "newsroomamerica.com",
-      "domain": "newsroomamerica.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Six Key Trends Set to Shape Global Energy Markets in 2027",
-      "url": "https://www.oedigital.com/news/545376-six-key-trends-set-to-shape-global-energy-markets-in-2027",
-      "publisher": "oedigital.com",
-      "domain": "oedigital.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Russian missile in Finland : Putin admits it , blames fault",
-      "url": "https://www.newdelhitimes.com/putin-admits-russian-missile-finland-stubb-kh-101-malfunction/",
-      "publisher": "newdelhitimes.com",
-      "domain": "newdelhitimes.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kremlin.ru",
-        "license": "CC BY 4.0",
-        "subject": "Vladimir Putin",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Fight , submit or rise up ? What are Cuba options after US attack ? | Military News",
-      "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
-      "publisher": "aljazeera.com",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Oil edges up as Hormuz attacks stoke supply concern",
-      "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
-      "publisher": "cnbc.com",
-      "domain": "cnbc.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Media Monitor : WSJ Opinion Roundup Features Trump Cuba Strike , Minimum Wage Push",
-      "url": "https://newsroomamerica.com/a/7g4G9RRK540Tfb6FoCfECqKbFgQ/media-monitor-wsj-opinion-roundup-features-trumps-cuba-strike-minimum-wage-push.html",
-      "publisher": "newsroomamerica.com",
-      "domain": "newsroomamerica.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Landmine charity says Syrians still face horrific harm from war ordnance | Harwich and Manningtree Standard",
-      "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
-      "publisher": "harwichandmanningtreestandard.co.uk",
-      "domain": "harwichandmanningtreestandard.co.uk",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "US launches airstrikes on Cuba ; Trump warns against retaliation",
-      "url": "https://www.newdelhitimes.com/us-launches-airstrikes-on-cuba-trump-warns-against-retaliation/",
-      "publisher": "newdelhitimes.com",
-      "domain": "newdelhitimes.com",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUnZlQ3dxbnY1VGFBQWF6LXlWQjFmSV9IMFRMa3RSWHZpR2VWR2VCcm9EQ1dMMTBUcEktbWNsZzdRajFROHZNWkpBUElQV2M3eHVlLTU1Q2ZSMmViQUhKaGRlNjRTbHR5a1ZSMllZNkFDOExYbjJQOWRUUXp3LVlZckFlREx3ejU5RUN4WnN2U09TWTdwOEZMYVVaX0JGVm82SnBQU0UyWDFPWkNIZjVBVjczemNtMkhhNXF0REoyUFZQZmFqajd3R3RaS1p4V1daanhkN2hUbFFjZkxEb3RYVC1mZw?oc=5",
+      "title": "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFU4M3ZrUm1FT1JLX3E5cjFNT3NNczhYcDJBOW11N2xTcTZDbjlKazVlcU5qdnYyendCa0ZiYWlkdVI4cjY1cDlEOTZ1aFhWa0FUY09lTlVWMFVGTTFwVDlKZ3BDcUUtQU96RXZPTzMxTVl0Ykp0X2FlX0tNOFViWVY4dVdaa0ZDQmE5SGhTd2N0V2VRXzcxUlFrZFB5ZldpZWMzOGdSQlJkTUd3R3BibVZUZHJJTF94QjQ3Vw?oc=5",
       "publisher": "The Kyiv Independent",
       "domain": "kyivindependent.com",
-      "publishedAt": "2026-12-29T11:12:51.000Z",
+      "publishedAt": "2026-12-29T17:12:52.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Kremlin.ru",
+        "license": "CC BY 4.0",
+        "subject": "Vladimir Putin",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Defence Ministry announces plans to scale up production of Ukrainian ballistic missiles in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVlKWDR4WUJIMHdrdkVQTUJYYzZGRklNdG9JZFNBWms3MGtJZHRERmJxNkpWN05ROFBJakxJRXZ0WXQxV0p4NndZWVd4dG5sVUx5NG1aWGFKQ1hSTGJjX3dXNVQ2UUxCYVAyY3ZETEtlekpHWlhha3RDMW5VWFNaUXVobDBOWWEyOFRkbEltVFRWSzk4elk5MW1mSk9ZcjA1N2R2cVpkdzNibm1CRGQxZW9sR2FfR1dtZFE4M2ZjTGlDNl9jNjJNZVBR?oc=5",
+      "publisher": "Цензор.НЕТ",
+      "domain": "censor.net",
+      "publishedAt": "2026-12-29T16:58:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Plane crashes in Nigeria: four killed, including Ukrainian captain",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Gd1lkdWxkb1JQMXZydXRSM3VBSGwwa1g2bFNTTFFFNjVpN21tUEJGZUtla2JKYmRkQndlQVlkMExSMDFLS0ZaeFdWS1ZtZ3pzMFl3Mm42M09ZanY4clNZWWtXUW3SAXBBVV95cUxPTm5aWkdMb0d6bkExTGJ1NEVCSGxPSktlT1BTNC0tMV8tcjFpM29JaFpfZTlLSWcyR21KMEItRUtFMWxmNVlyREhxR01PSVdQQVlScDlzWUFjUklBSVlJeWxEaVlEaVo2elQyMVdhQXV2?oc=5",
-      "publisher": "Українська правда",
-      "domain": "pravda.com.ua",
-      "publishedAt": "2026-12-29T11:11:00.000Z",
+      "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+      "publisher": "South China Morning Post",
+      "publishedAt": "2026-12-29T16:51:25.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Ukraine’s Drone Chief Is Getting Worried About AI Use in Warfare",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjd3VzFYTHpvUlJ0WFY5TWEyTHRkU0lQbVlzQ3hjRFNCRmlhc05lbXJxTE5CNmdOYXNRbkpIbzJTVF84Q3VlTzZVbHdLc0VFdTNNX1o3ODEtLWxVM3Vodnd4bWc3Z3FKVDdRb2s2bURkUm5aeW9IbmkxaWRnNzJnVGpyUkh0cy1sMUtKUHNNZFBhQ3hsYUt0YXowcWVvZjVua2NQY1RBaEdTWldHQ25nUFlBRTNrMUFjeXN3eGlBZFg1dw?oc=5",
+      "publisher": "Bloomberg.com",
+      "domain": "bloomberg.com",
+      "publishedAt": "2026-12-29T16:46:36.000Z",
       "via": "gnews"
     },
     {
-      "title": "Over 401,000 Russian Troops Hit by Ukrainian Drones in 2026, Nearly a Third Since October",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXhheEdGZkFsdXJVT2N0bUhYMEdiYnJzOG1sUDJnU0VlQUVJR0RaTzJ5bHROa010TlI4WldHdXVHcE13Ym0wYkdWU1hOTjRTRk5QeEZLalhwdmtkV3dNMHl4Zy1zNjRGbl9PdUR0Um1JenpxUEQ0NUlwZUptQjZHazRSV1AtRzI2dk9GVE9tM1RDNWEzNnpyaWpLMkQyaEFCdkhIOHZRYVZwTW1IM1ZCdDhZd3JSRHRNb0JVRnluZzF3bEFFYW9LbVFKeV9RSVE?oc=5",
+      "title": "Finland's president says Putin apologised for downed Russian missile",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S19JNmxlMFlyY2lST2RuM2F1UWFpc3ZHWm5ZTmg0Z2w3aXBfTEMyRnV0MnJOUExrY0FuTG15dmJieDJRQ2VCa040VURGSE43aXJycXFpWEppalE?oc=5",
+      "publisher": "BBC",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2026-12-29T16:45:16.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Kremlin.ru",
+        "license": "CC BY 4.0",
+        "subject": "Vladimir Putin",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Russian attack on Ukraine kills three people",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-29T16:44:59.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-29T16:44:33.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Kremlin.ru",
+        "license": "CC BY 4.0",
+        "subject": "Vladimir Putin",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Drones have killed or wounded more than 400,000 Russian personnel this year, Kyiv says",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa1hwc2xNXzBWSkREVUM1QVhoOEJ4RUM5alZfNnRRcUo0cmFEZDlfd2RDMUxRUzdEdjZSX3luT2txTVhNaV9uSzl1WXl1R182bWlTalJyYV9aNFZNbDhoWS00aklQSUE0UWhNQ0RYY3JpNmFZNkE4TDdKcFR0R0FvNEdBdEtPQlZSdFNLcWJGMWZzYkQ3NFRIeGNBVEw4ZzdDSVFvbFFkaWxubnc5LUdpOGhWWDVMcVFwM1E?oc=5",
+      "publisher": "Forces News",
+      "domain": "forcesnews.com",
+      "publishedAt": "2026-12-29T16:27:40.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1poenhJZTluV1Axd09ZS2VMSW5Gd2FLc1czSy0xcmttRC12cGg1aU1XZUN1YlVnMjdZTXNZRTdXYTI3TTNiNmFoQlZFNUp2MHNjSjFFQURfMi03b2o5VGc0eW9YSl94Mk44cko5ai1RMlJmcEdUWkM2aFJadE5EZ0FNMlZBRUtDYkREMkd1QXpIUjhxM0J0N2xobU90QVc0Wjl2WG5TNlJFbWcxWnc?oc=5",
+      "publisher": "Tampa Bay 28",
+      "domain": "tampabay28.com",
+      "publishedAt": "2026-12-29T16:23:32.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "UN chief Guterres says US strikes on Cuba violated international law",
+      "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
+      "publisher": "Euronews",
+      "publishedAt": "2026-12-29T16:07:07.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Russian drone attack damages historic park founded by Polish nobleman in Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb0VEdFU5NjVtZE9NODBkeG55U0NCY25QdFdhOVFnMXhLbzNNOTFmbm9RdDRuenBaWERDMFFRVUtkTUtTVWtObjBzNjh2SmRmUlBzUGVBeWZxV1VVNThrS2xoaWUxY043UzhHSXNrQmxwUk43aGtCWUdGN3ZVV2xmcExwRDJxSDFvdzAwTkhhSTBkU1M3?oc=5",
+      "publisher": "TVP World",
+      "domain": "tvpworld.com",
+      "publishedAt": "2026-12-29T16:03:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukraine Is Recycling Naval Mines From 1913 to Supply Its Modern Drone Forces",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc18yY3FiZTJYdGJKdm1BMXg0NWdWbGxxOFhqdGticmR2ZWl5NVNOT3JTVkczdTNLZ2VFckRKM2FCTzMtb3hyd0VINXRUUkdVV0RZNVN0dHBBaWJnc2V3RGNHOHl3LUVmelNtYk9QUGZadHVRVm82cjZSd2M5Skc1OWJnazV3QmQySHA0a1RJV0Y5Z0o0dlJTaFZ2RG1xcVVmVDRlTjVNbWpYMG5aaDU1VzZYOHFtVm16TGZTMUw4b2c?oc=5",
       "publisher": "UNITED24 Media",
       "domain": "united24media.com",
-      "publishedAt": "2026-12-29T11:10:47.000Z",
+      "publishedAt": "2026-12-29T15:57:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Russian strikes kill three in battered southern Ukrainian city",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWZVhvcG1YNDNpRmZveUc3VGZnX3BrVFF5eXFhYXRWMk9EWm81ZEk5S0w5d0ZmZXB4VGZHUjhUZ2tqQTFXdjRtQWlzMmdrOWZocGlPTGFB0gFWQVVfeXFMUFZlWG9wbVg0M2lGZm95RzdUZmdfcGtUUXl5cWFhdFYyT0RabzVkSTlLTDl3RmZlcHhUZkdSOFRna2pBMVd2NG1BaXMyZ2s5ZmhwaU9MYUE?oc=5",
-      "publisher": "Business Recorder",
-      "domain": "brecorder.com",
-      "publishedAt": "2026-12-29T11:09:27.000Z",
-      "via": "gnews"
+      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-29T15:54:55.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
-      "title": "Four killed in horror plane crash before Jay - Jay Okocha was due to board",
-      "url": "https://www.aol.co.uk/articles/four-killed-horror-plane-crash-102733000.html",
-      "publisher": "aol.co.uk",
-      "domain": "aol.co.uk",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "url": "https://thefrontierpost.com/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern/",
-      "publisher": "thefrontierpost.com",
-      "domain": "thefrontierpost.com",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Trump Cuba attack sparks global outrage as Havana vows resistance",
-      "url": "https://www.samaa.tv/2087363037-trump-s-cuba-attack-sparks-global-outrage-as-havana-vows-resistance",
-      "publisher": "samaa.tv",
-      "domain": "samaa.tv",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "via": "gdelt",
+      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON0UzY3pIU0RPdTZ1Ujh0WEZsOURzQXdDZFBOR2xET0txQmZHM0NDNkY0U1FLZGo0SG9BWWNRRkhZQVpuNDBaV0NrRVF3SUNod1Y5a000VlJ1MjM3NC1TczFuOVRYZVNRMjE1Y2Y3a3pLTWduSzhKeGVJTXV6ejM0d1p6aVhaVzVFVUNob3JzYVE5d2E0NENlS28zU0FVdDVWNzc2eWtzQ2xRaG55VS1vay1iUXpjaW56LW53YVhwZUh0VGFGWlJzVUpNSU1wWWdFZjJWMENTNlEySUhfUUpHMzQ0WkxCWWFydGRhOFlMOUZ6SDdwQnR2VS1JRmI4WTlqczFULTh5cXNyVndM?oc=5",
+      "publisher": "Bozeman Daily Chronicle",
+      "domain": "bozemandailychronicle.com",
+      "publishedAt": "2026-12-29T15:53:00.000Z",
+      "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
         "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
       }
     },
     {
-      "title": "2027 Predictions : Hegseth Impeachment and the 2028 Field",
-      "url": "https://washingtonmonthly.com/2026/12/29/2027-predictions-hegseth-impeachment-2028-field/",
-      "publisher": "washingtonmonthly.com",
-      "domain": "washingtonmonthly.com",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Putin admits Russian missile crossed into Finland in an unintentional incident",
-      "url": "https://www.wlrn.org/npr-breaking-news/2026-12-29/putin-admits-russian-missile-crossed-into-finland-in-an-unintentional-incident",
-      "publisher": "wlrn.org",
-      "domain": "wlrn.org",
-      "publishedAt": "2026-12-29T10:45:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kremlin.ru",
-        "license": "CC BY 4.0",
-        "subject": "Vladimir Putin",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "U . S . strikes Cuba : From India to France , how the world has reacted to American attack",
-      "url": "https://www.thehindu.com/news/international/us-strikes-cuba-from-france-to-india-how-the-world-has-reacted-to-american-attack/article71867456.ece",
-      "publisher": "thehindu.com",
-      "domain": "thehindu.com",
-      "publishedAt": "2026-12-29T10:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Russia Putin Admits Finland Missile Incursion , Blames Technical Fault",
-      "url": "https://www.chronicle.lu/category/international/65435-russias-putin-admits-finland-missile-incursion-blames-technical-fault",
-      "publisher": "chronicle.lu",
-      "domain": "chronicle.lu",
-      "publishedAt": "2026-12-29T10:45:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kremlin.ru",
-        "license": "CC BY 4.0",
-        "subject": "Vladimir Putin",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "AP News Summary at 1 : 49 a . m . EST",
-      "url": "https://www.gjsentinel.com/news/us/ap-news-summary-at-1-49-a-m-est/article_c80d306a-9beb-51c2-9e52-fc2d45c1c9dc.html",
-      "publisher": "gjsentinel.com",
-      "domain": "gjsentinel.com",
-      "publishedAt": "2026-12-29T10:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Putin tells Stubb missile entered Finland due to technical fault",
-      "url": "https://yle.fi/a/74-20264274",
-      "publisher": "yle.fi",
-      "domain": "yle.fi",
-      "publishedAt": "2026-12-29T10:45:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kremlin.ru",
-        "license": "CC BY 4.0",
-        "subject": "Vladimir Putin",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Russian Strikes Kill at Least 7 as Military Warns of Massive Missile Attack",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wRXE3RloyOTJpZDhVc1ZmdTdvQU5vdlR1aHk0MHk3Zm5hRkRUOVVSUDJtRkM4cWUtYkxSRmJlY1BianFLZkpOSXhMSQ?oc=5",
-      "publisher": "Kyiv Post",
-      "domain": "kyivpost.com",
-      "publishedAt": "2026-12-29T10:26:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Russia attacks three Zaporizhzhia districts, damaging dormitory and killing civilians",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjlSRzZBZzJjTEVIbmhza3NNSlNyU0szOGxIajN3MG1WMDZFaUx6YTBMUzZHX0hHTmlzZVYyeHRqT0ZiWFhWeE5wT3FLSFlSd2hvZk94UTdhS2N4LTBPNFJMaHFZSXNzcmZSdmhoSGRDMmZGeWtwZ2Zlc3NqOFJUOWVEMmloOGVEQjc4bmhiWXRmUDhJeGFZR19qREJwb21CcGtmNGtlNTVFNHppUU1naERqZ1ozdVlI0gG0AUFVX3lxTE00Y0pvOVlRTXlJdGNuclNoWU9zLWpVVElZT3BGS1FsU3J3em43Ukh1bnMyNGJPUDQ3YXhPczZKa0dQcmRRMk1ZZFZMT09aSklvNkxsV1dfSE5VWERSenc5TTliYmFqRVBOanZHb2tPd3A2Q29sLVRTWnJmMmNJd2UzR29Cb0dxUFBnZnhUS0NkWlUxai1KMlgxa0xtUVVHVFd2VXJROVhuam1Gem1aS2ZxQkNJTA?oc=5",
-      "publisher": "The New Voice of Ukraine",
-      "domain": "english.nv.ua",
-      "publishedAt": "2026-12-29T10:23:00.000Z",
+      "title": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRhcDNiOFl0NmYyOFZwNXNZMFExemtfT2hiejg4UWZ2TTAxYjBEQmVtSlhVNVhiTHk5WW1kZ2ZqLUpNWGFvay0wMGhVY0VfbUZVT05ONGZaVnY5cHh2YnRiRXUxQVlSOVY0eHN5dVhpdnBOSVo4MlJuV2ktTldGM2FtaWNqZ0VTMWdRUFlXUHN5NWttN3ZwdW9hUnpJNmRBNXQzM29oVjh2N2ZCVjNn?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-29T15:46:52.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg/960px-%D0%9D%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82.jpg",
@@ -1462,11 +1433,45 @@
       }
     },
     {
-      "title": "Russia’s war against Ukraine could freeze by summer 2027 if Kyiv gains the upper hand — expert",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaXVOSThsOElXOWZFaTNfNng5ZnhYUng0ek9TM2xHUnF2VGpBSHktRlZqb1VtSXBkUUpyVEJGNnpKX0tkd0E0R09JMjVoMVNTS2hjZnFCN3pyR2tZR3ExRHNXWmFpeWlaelhncmNDODJzM0hzRHN0RDdEWlJYemJFNlJleHZHNU9zSlFLZ01LSjI1SFh6dmVoVUl0R1dBZHNWMllQaDc3SmNSbVNUWmxscDhfUEZsbHhOeEdGcVFLbzI5TkpLNVdrcThn0gHGAUFVX3lxTE5WRkZGVERIeERhWDliSUVvanN4QnRmaUllR0wzYXhhSURTRFd3WXpEc2NrSHhWOXFQX1B6SnJ4NGdVT3hnbkdXMnp3aUhQSzdFcFd6QkF0RjZmRmREZnVvUWgwTUh2V1ZSdk5zcWt1VnBKbzlmNXFrVEQ2SEptWmJ4QzBmN3RSTkdUb0pDTDZ5NHNkSzRFY0RCSVlLVDZVbmRJM3lPUVZsc2NxTTBKYi1IUXo0MHhydXRDMmRjeWVOX1BRaEw3Zw?oc=5",
-      "publisher": "The New Voice of Ukraine",
-      "domain": "english.nv.ua",
-      "publishedAt": "2026-12-29T10:06:00.000Z",
+      "title": "Russia Has Stopped Building Drone Launch Sites in Crimea, Ukrainian Commander Says",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVG4zRG54ZXdOWWVNb1ZSZF91LUl6U3RoM3pQZm50WXV5dk5xTEdGajlfVnZvY3UyS3VJS05nb0l0bmFPbTRKcDlaejEwNk53WnIzcW5RYVlWYUhGNmVPSmZLZlhDWGxhZkhsU0laZlp4cThkVjlwdFdEYzhoblhtd2tZSmt6MjVRNnphRVZZcWdXb01qaHFvWjNwRWRSdThhb2JVQ0k4TUV1a0Q5R0xYT3RwWmF0bHhXaTVVMTBfTXdRSTdlZ2dR?oc=5",
+      "publisher": "UNITED24 Media",
+      "domain": "united24media.com",
+      "publishedAt": "2026-12-29T15:37:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Plane crashes in Nigeria: Ukrainian pilot among four killed",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93WkFYSkh6SFpFN1VtMnROeFhkNXNneEFyaThMWTBsV3RoTDg3TzBXUG1ycGRqX253UWlfNTZRZ2I4OFZLY3RJZUFhcnlTc0JxYVFqeUxUbmdzWVNoNDh3bWxseU0tNXdJSnZnUzh3?oc=5",
+      "publisher": "Рубрика",
+      "domain": "rubryka.com",
+      "publishedAt": "2026-12-29T15:34:27.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukrainian forces strike Russian drone hub in occupied Donetsk and repeater in Kherson Oblast",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92UXpYVGY2S3VvbklhMmxqNU5WVUJjbGh4VHJoR19xamhXOFlfWVNSSUk2SndoeG1QTXRfMTFsU1Uyb3hlUXpXUV9QMVo5RnFRR1hadEI3MzYwUzRJa3k3eFExQjPSAXBBVV95cUxNc2pjSHNITzFVZ0ZwQWtYNUhqUjRXemJRYnJsQVd3WUdFUUFZaUFBNVlEOTE3bk1xa1liNHhURFpOdnNId0o4TTRfeWpjdEtScm9ZOWpEYVRDNDZDMjZ6MlRDb3VYSEtlVVBkT2NxYV91?oc=5",
+      "publisher": "Українська правда",
+      "domain": "pravda.com.ua",
+      "publishedAt": "2026-12-29T15:30:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_-_panoramio_%282%29.jpg/960px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_-_panoramio_%282%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_-_panoramio_%282%29.jpg/330px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_-_panoramio_%282%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_-_panoramio_(2).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "[Olya Usovaツ ]",
+        "license": "CC BY 3.0",
+        "subject": "Donetsk",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Ukraine ‘significantly reduced’ Russian military use of Crimea, Kyiv says",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRHY1YzE0UkQ4VXVKRVNZVWlVNy1fWjB0N1ViVmFENnFLUElLN0UyemhlUHluNzEwZW5IaDA0cm9FbzFvenJfckNZOUt2OHRrVGJ2UFVaa09OT1BfN0tjalU1Ymd3YTcyQ0F1NWNsT2hGREVwV3dFYXU4TXNtODRiOWlURmpZWThfRWdPNW5KMzBxWXlVZ3l5UFktZnFNUnFQaFZIT2NGWUo5SThCOU9icy04RkJzWlN5T0o2VzVuUTFJNDlZMHNrZkI3emR0Vms?oc=5",
+      "publisher": "Internazionale",
+      "domain": "internazionale.it",
+      "publishedAt": "2026-12-29T15:26:08.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
@@ -1478,6 +1483,178 @@
         "subject": "Kyiv",
         "kind": "place"
       }
+    },
+    {
+      "title": "Ukraine Has Cut Russia’s Iskander Missile Engine Production by 36%, Drone Forces Chief Says",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHVoOUNkeEw3ZXR0Y3dNMDMxUDl6SDRCRWJ4dzlmQ3haVWduQmgzQi0zdUItOUJnYzJxM2wyR2hGMTY5NG9aMWFqNGk4M0dES1Y1ZEFVR2F1cEVhVWZENG1rMS1nMmZCckxnVVBNM2ZaalBiMDFkamJOeVQ4VVFsT3hycFp1TDR6VjRPS3lpX3dBTWhrVktnWTlwb0JrYmMzeEZ2czJMRXRKX1ROUkNRcGh1YVFlb1Zkemc0ZHpDdmlNMVhELU9XdXdWZmY0TzlE?oc=5",
+      "publisher": "UNITED24 Media",
+      "domain": "united24media.com",
+      "publishedAt": "2026-12-29T15:19:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukraine’s Drone Campaign Cut Traffic on Russia’s Supply Route to Crimea by 89%, Madyar Reveals",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUWFrWk1vNmRJb2RVQm5qblBPanRCOVBVVTVQekZicElJS3Vsby04RGhRMDFrOVN2WXQ1M3NVeGlrWTdJNzNBRU9Fci10NDVjU2xWcWprVkhKZ09iR1hPLTZFb1NXTy10b1ZULTJoTDZTUmdqNi11Mzg5MkJOWHo0ODV2SnFyV1NLZUlSVEFhX0doekJqelBPSlpRNm1zbzVna1RFdDFMbnl1aUpTY3RkN0ZiSU5XOHpwQzBEWWVfRFJMMlY1VWxOQkE4T2hvclVMQThJ?oc=5",
+      "publisher": "UNITED24 Media",
+      "domain": "united24media.com",
+      "publishedAt": "2026-12-29T15:16:44.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Theft case against fugitive billionaire Zhevago sent to court",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObWZfb0NIZS1YcFlCUE5STVF6VU16WUZ5YXFyTUZTeHI1b1RJaFJuVkFPNDBMaXZGUXVfZnRvOExWdDk1YmJVeHpMSmhnTkxTUGxRejdtTkFVTTBHU2xfSlE2S19zSlVGTnkxRWotMlIzcmJHZW5jVlNuUWQxYzhueEZyQ2MwZjVWQWcwdzlxcTBJaVlt?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-29T15:13:05.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Update: Ukraine says FP-7 used in strike on Russian plant with four domestic missile types",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObEp3WDFoc2tXakNvelAxMm1SUkVPNzZ1bUhJMVU3RHh5Snh1X25KZE43NEgtQXJzVzF6UC0wSmNPejgtVzZPLXRlbUJ6WWIxSlk5WGpiQjlpNnd1OE1IelVBYkJUMU1odEhjdnpTdTFaLVhrVXlHd2VPRU9sNWJqMjQtUDUwN1FWMnpTenFEOTNaNWJCc0g3R1RCV05NeEJXRXgzSXQ5b19YOXpfQVlPT1dLaFRJOFFVWHhEdkl5VGtPUFRGcGF4LWM4RjJhc2JRQmZTbm5CTjd5SEl6RURHVVE4NDJINFE3VDZzUnVhNEM4dFBu?oc=5",
+      "publisher": "Janes Defence Intelligence",
+      "domain": "janes.com",
+      "publishedAt": "2026-12-29T15:09:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukraine War, Day 1,769: Putin — Our Missile Entered Finland’s Airspace",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV19kU2pzR3M2RXB5eUtaeG9qblhTZGtlZFBPdEplU3ZDbm1lU2N1MnA5VW96eGEzemI0UUNZQng0cTgySEVGY3VCcTJYMXRVdUNYUkZVUkFsNUVCSlNwbnYyaEoxZUFwZ09JWlZwREZFMVgtT29YdnZmcjNmZGRQOGxzRTRVYkZzRWxLZDhSWGQ?oc=5",
+      "publisher": "EA WorldView",
+      "domain": "eaworldview.com",
+      "publishedAt": "2026-12-29T15:03:42.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Kremlin.ru",
+        "license": "CC BY 4.0",
+        "subject": "Vladimir Putin",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Ukraine’s Unmanned Systems Forces Increase Monthly Target Strikes Over 24-Fold Since May 2025",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUZJM3U5YncwazUyekUxUkJLYi1EZ1JqTnlpUjlfZ1IwLS1FYjZSaEdPSzd6c0lKa1hYRWNleGY0UG5GU2VZZ2c1UkJBbjhGdGlSZ3VJTk80LVR6cy1FdVIyY0VzaWt3TTV5S0REd082VU9lbDJHa3JIZTF5cE04RmFLTUFyWVdUa0M0NkN1cm1BQ3ZBUm1UajVsd1cyUkJWdWNmR05IZFNSX2Y0N1dRRlVYWDMtYmEzeU91T1J5ejhNbDdMYTVvSE14VVBlY3BHYmJ0X2tB?oc=5",
+      "publisher": "UNITED24 Media",
+      "domain": "united24media.com",
+      "publishedAt": "2026-12-29T15:01:33.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russian strikes kill four in battered southern Ukrainian city",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTFFd2RlY2p4bmdwbE01UmJlcGlzYTc4TFFHalVjbVFmbzgzclpERm85TFhBM01iMWxNSUNGakdBbHp6ZG1XMWlKckZiZFYwUmIycFlYMFdidzI4Y1A4ZmZqb24zSWQyTU5pc1hNWFRhWi1PckNmS18tM2xJMHRVR1V6dUVoNDZIZ0dWYnJDWndFRFhJRTBxNVJtalZLVS1LU0IwYjZXdHFxNGV1?oc=5",
+      "publisher": "France 24",
+      "domain": "france24.com",
+      "publishedAt": "2026-12-29T14:56:05.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russia preparing large-scale missile strike on Ukraine in coming days – military",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWpFZXVUbktxU3NyNVY4VU92M0RsM0Q1RXdTbzFuR2NaYjZ0S0liYmNxZzUyRVpyTFNIM0V2dld1Rkh5alFVQzd2NEdoeFBoRTA2UUFWaFlsV3FiRVM1SURNVS1lbTMtNEVNVDVBY0QzWUdYWHExSFVncEdjbHJpcFByWDJvenMtNktvNlVQbTZ5LS1SbW1va0w1cmxvMXp0Y041YTdNbFRuenJsZ0t5Nkt3SHYtRDlDNHYtX2ZlQmhzVkxILUHSAcsBQVVfeXFMTmtER3l4YUg5QzcxQlg3TW0tbjBqZk4ydUwybnZXcHctQlFub192WUZZaDRXS3hMX2c0elZ0MElsNzNqYkFXUEpERGRwTFpCN2x1aUFULU1UanZWRjhTc2p3NVpPZWpOSzFKZ3p6T054cnVYeVNFaGxlcjZnYVBDQkVFTDBlTVlOek53d1kta3dlYjZVUWNHSngtT2JyYXJ6NGtlQXY3RFVLNTNVTnBGS3dJNE1fcTkzQnhpcUZQQVRXcTZXcDc0VTh3SGs?oc=5",
+      "publisher": "Ukrinform",
+      "domain": "ukrinform.net",
+      "publishedAt": "2026-12-29T14:55:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "10 Ukrainian defense tech companies to watch in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUW5sd0FHM0Rjc3BnOXUzMmJxQ3V2LVNycGgyQThvNi1yRDJZdGJXZHMyOWt6dUhURDg3SGdwRDdPenVCd3E5U0cwT2tkV01zNFVaZk85VW40bzU2azBOUGNFR0JZOENoUjlvQkwydDN0QTAtT3NmUmxrdWUxUVFrc01pMEtvN1FJ?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-29T14:52:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russian strike on Ukraine’s Zaporizhzhia kills 3 and injures 6, officials say",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTExVG44YUZDMm81LTNHZWhVdzNkbWVSNXotT3V1c2JkNXRESm9scmpUMkZGdm9NSDJkQXlETGhCbWpKMGVra2phMFlTU01qSF9XaUdXT2JYVV84M0dySWhyZ0kwS2NCWGJWS1ZDMlJiS3psRDBEcXJ6WW8xWG8weGFnck5MeVppV2c?oc=5",
+      "publisher": "Yahoo News Canada",
+      "domain": "ca.news.yahoo.com",
+      "publishedAt": "2026-12-29T14:52:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Kyiv halts most electric public transport services as Russian strikes strain power supply",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdm5jYVZjR2xMTG11ZlU5eDZYR0hpdjQydGFvdVNPcWxiUmRkUklSNjZ4cV83Ujd2all6N0tzQkpPTkhPS08wZm9wLW9RRDdkYlc5Zzl5Wm5LaXNPMGV6c1RUandCclhFalpHQkpMVnpfZjljTDFDTXpOWXhoMnNES2J3czFlTUVUYnllOWZqV2xIVEhjWUZKLTk3X2hFSktDZS0tX3d2NXktVk1ETXZpQ3BmWDNxWDJsa3c?oc=5",
+      "publisher": "The Kyiv Independent",
+      "domain": "kyivindependent.com",
+      "publishedAt": "2026-12-29T14:51:50.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/960px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/330px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Larmarphoto",
+        "license": "CC BY-SA 4.0",
+        "subject": "Kyiv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Ukraine’s drone forces nearly triple average strike depth inside Russia - commander",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlMtamd1Q2dpdlYwdmJTX1dWcnNTUDd4RXRxRTQwZHNsYVpVNlBxNkFfYTBmZEhiNkcyb2VFNVExdFNjSkstay1Vbi13dUtodXpiOWV6Q0Jib2duQTBiaU83N0tjX01IT2NQa3dtRHNmdmliOXVrSy0zeU9NOHBhNlZ3MHJiSXlFTTlkWWlZNnRkYTF5YzdNSjNSUnNnYjhhS2RQX3RLRzdYS3RVdHRmRkVWN0l2d9IBuwFBVV95cUxOc3lkbVkzOGR3b1h5OEZPdmd6X3ZpX2J1MTZETDh3enlVdUJBZTdSdG9EYjRubEVZS3U3bzZHM015czVaWS0tZ0dWZGVJclVOa0xNMndnUnFxbGZvUHFtMVZsR3lWRUc2VmlwMTU5cmlRdnpVZHViV2MzbF9XREZxYzVOS0MzYnRKZWY0cVdMYjZDMndQdEdRakE0MkplaU1ueWh0OXgySF9UR3Q4aDVjYTRqZUExQjYyZU5n?oc=5",
+      "publisher": "Hromadske",
+      "domain": "hromadske.ua",
+      "publishedAt": "2026-12-29T14:51:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Prosecutors drop criminal probe into Hengelo arms maker Destinus over Ukraine war role",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYU1hY3l0WFNoeXFnV2NBRkpBOEJxUGFCQkx3czdBVEJCT0hUVlM4akxNd1ZZZ2sxeFplR0dKTXYzeXhnT00wcXQ5Y3RhTzVWN3c2WW1yMWJFM3FzLW1CTXZXUnVRMDBQMVJQN2NId1NzRmJiamVNQUt6cHV1emNhMV9iU0FMVVNBaUZwSDlkWFJEd18xUW1EcHFWRWxreHJPZ1o2eGFuSTRDdw?oc=5",
+      "publisher": "NL Times",
+      "domain": "nltimes.nl",
+      "publishedAt": "2026-12-29T14:50:42.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Russian strikes kill three in battered southern Ukrainian city",
+      "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-29T14:47:37.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-29T14:43:12.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Russian drone crashes into car repair shop in Kyiv’s Darnytskyi district",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRm9MOXFvUW44UXdIcHVjdk9BTEpIdzdoQkJKeENKSE9vTUpDbHlMaEZQUG15QVI2akhKWGdPdzAtTVB4Qmx6V1JuVzF6Z0kzV1dMeEZOSTZzMDh5UUx4R0pSSlJMc2tFeTFuTjBVbFEzTm1ibEJmTFFKelJNX1hyTFo0Ny0xSjB5N25jMFMzUGVtVW11cnJXdi0xcVlEakVpQlBXd2ZHLWFKalV4Mzl5M2owSHFxNkNCTkJ1RG130gHDAUFVX3lxTE10Z3J0aU5IM0cyX2ltMng1ZHlHNzAxcmtTRGJ0blgxLXB1NVFvNnVxd2Zsa0dqLVhFRTBZcWNwNHhGWFJGRldvSGhvRi1va29rbEpaQmJDOXlNZ0lCZE1tSXM0Q211TG9XNTRXNGNWeG83MV91T0ZFX2FlcDMwZ3hQY1RXTk84aE1wUFhrS2dLOGhEYXk3c3dYVUdYaXU5YnNHLUpXS1piMmtFYnV6N01wVmcyWVMzdmsyblVQWUtQamNwZw?oc=5",
+      "publisher": "Ukrinform",
+      "domain": "ukrinform.net",
+      "publishedAt": "2026-12-29T14:32:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ukraine's drone strike depth tops 2,500 km – commander",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tdjZkRWFOTWZVQ2xFUzhsejczT2ZQVGUyVEdaaHlxVzJ5TmJld2h3cHBGYUVXUzZ1YVkwVmtBcjQtVkhSVGUxbW5qbU01LTdWTi1iRG9HZm1yc2UzRUlQQ0xB0gFnQVVfeXFMUHlwR1FMUlhBNXBBVFBUZkdWbDY4d2VPUnV5eVdqQzNJdnp1MzlQbkk0blI4Mng1T3BVNnI4OHBRcVJCUDczT3pmdU1ncFBEcjhiLUVsb3F0bW1oY1g2bzRuYVBLZGhFNA?oc=5",
+      "publisher": "Interfax-Ukraine",
+      "domain": "en.interfax.com.ua",
+      "publishedAt": "2026-12-29T14:22:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Law Experts Condemn Strike on Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-29T14:11:25.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Ukraine Is Buying Europe Time to Prepare for War, Drone Chief Warns",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81aEltdU5QVVZwdFRCRWtKVWZReDFUU0hySFg4ekJSb2NVaDdhR0Q0aHJGRzE2X3VjTWM2anBnTmpzTWVoS2RoNjhNWQ?oc=5",
+      "publisher": "Kyiv Post",
+      "domain": "kyivpost.com",
+      "publishedAt": "2026-12-29T14:05:10.000Z",
+      "via": "gnews"
     }
   ],
   "images": [
@@ -1577,98 +1754,134 @@
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "⚡️Romania allocates $60 million for US weapons for Ukraine through PURL mechanism.\n\n\"As a nation with a direct interest in the security of the Black Sea region, Romania has a major strategic interest in actively supporting the PURL mechanism,\" the government's statement read.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5sosiwmlk2d",
-      "postedAt": "2026-12-29T12:47:20.895Z"
+      "text": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says\n\n• Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says\n• Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5tiieog3k2u",
+      "postedAt": "2026-12-29T20:26:58.173Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "⚡️ Russian attacks kill at least 8, injure 25 across Ukraine over past day as strikes hit Sumy Oblast's energy infrastructure.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5sk3ew3js2d",
-      "postedAt": "2026-12-29T11:22:49.964Z"
+      "text": "“The mass protests that erupted from Belgrade and Paris to Tirana and New Delhi this year were all led by young people,” writes Nina L. Khrushcheva, a professor of international affairs at The New School, in this op-ed.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5thpj4pm22y",
+      "postedAt": "2026-12-29T20:13:03.975Z"
     },
     {
-      "author": "Bellingcat",
-      "handle": "bellingcat.com",
-      "text": "We're reaching the final few days of our December Daily Challenges. Have you learnt any new techniques or found something unexpected? There will be a puzzle every day on the website right up to 2027. See if you can solve them all before the year ends. challenge.bellingcat.com/december-2026",
-      "url": "https://bsky.app/profile/bellingcat.com/post/3n5savoqxpk25",
-      "postedAt": "2026-12-29T08:38:35.274Z"
-    },
-    {
-      "author": "The Kyiv Independent",
-      "handle": "kyivindependent.com",
-      "text": "These are the indicative estimates of Russia’s combat losses as of Dec. 29, according to the Armed Forces of Ukraine.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5s5ldbhqk2d",
-      "postedAt": "2026-12-29T07:39:06.465Z"
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "Ukraine and Russia will exchange some 1,400 prisoners of war on Wednesday and Thursday in Belarus — 700 soldiers from either side — in the final stage of the war’s biggest prisoner swap, President Trump said.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5tehsnltv23",
+      "postedAt": "2026-12-29T19:15:04.221Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "As 2026 draws to a close, the course of Russia's nearly five-year full-scale war against Ukraine remains uncertain. Both sides have adapted their strategies, but neither has secured a decisive advantage, leaving the outlook for 2027 uncertain.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5s4srxnh22d",
-      "postedAt": "2026-12-29T07:25:23.012Z"
+      "text": "⚡️ Ukraine, Russia to exchange 1,400 POWs on last December days, Trump says.\n\nUkraine brought home 1,002 service members in the first two exchanges on Dec. 15 and 16, conducted under the supervision of U.S. presidential envoys Jared Kushner and Steve Witkoff.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5tdi4nmgk2r",
+      "postedAt": "2026-12-29T18:57:21.050Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "⚡️Russian drone attack kills 4 civilians in Kharkiv Oblast.\n\nFour people were killed in a Russian drone attack on the town of Barvinkove in Kharkiv Oblast on Dec. 28, regional prosecutors said.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5s46hnnjk2d",
-      "postedAt": "2026-12-29T07:14:01.111Z"
+      "text": "⚡️ Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says.\n\n\"The continuation of the war for the next two years is already a foregone conclusion, and that decision has been made by the aggressor country,\" Brovdi said.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5t7qxoyns25",
+      "postedAt": "2026-12-29T17:50:42.874Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "Ukraine war latest: Putin confesses to missile incursion in call with Finnish president\n\n• Putin tells Finnish president Russian missile entered its airspace by mistake\n• 700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5r2ywuy2223",
-      "postedAt": "2026-12-28T21:20:22.270Z"
+      "text": "⚡️ 'The worst is now behind them' — Ukraine returns 25 children and teenagers from Russian-occupied territory.\n\nRussian occupation authorities use schools, youth organizations, and military training programs to indoctrinate Ukrainian children and prepare them for service in the Russian military.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5t5i5wd4c23",
+      "postedAt": "2026-12-29T17:09:59.932Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "⚡️ 3 killed after Russian drone strikes entrance to shelter in Shostka, officials say.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5qxlw5vts2m",
-      "postedAt": "2026-12-28T20:19:24.082Z"
+      "text": "Russian attacks on Zaporizhzhia are intensifying as the front line inches closer to the city, putting one of southeastern Ukraine's largest urban centers under growing pressure.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5t3k544z22l",
+      "postedAt": "2026-12-29T16:35:18.699Z"
+    },
+    {
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "By striking Cuba after U.S. forces seized Venezuela’s president, President Trump handed the Kremlin a talking point, analysts say, for continuing its war in Ukraine: If the U.S. can use force close to home in the name of security, Moscow has the same right.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5t3avu5yk24",
+      "postedAt": "2026-12-29T16:30:09.028Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "European leaders condemned the U.S. military attack on Cuba on Dec. 28, with several questioning its legality under international law. Ukraine, however, refrained from directly criticizing Washington, instead highlighting Havana's support for Russia's war against Ukraine.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5qx75jscc2m",
-      "postedAt": "2026-12-28T20:12:15.603Z"
+      "text": "⚡️ Former Russian deputy defense minister's sentence increased to 13.5 years after new bribery conviction.\n\nThe investigation alleges that top official received three bribes between 2018 and 2023 from Alexander Fomin, a co-owner of construction firm Olimpsitistroy.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5szxn4jjk2u",
+      "postedAt": "2026-12-29T16:07:04.213Z"
+    },
+    {
+      "author": "Al Jazeera English",
+      "handle": "aljazeera.com",
+      "text": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5szl5jbg42h",
+      "postedAt": "2026-12-29T16:00:05.015Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "Over the fifth year of Russia's full-scale war against Ukraine, amid worsening relations with the U.S. and bubbling domestic issues, the battlefield has been a relatively bright spot for Kyiv in 2026",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5qujvqsas2e",
-      "postedAt": "2026-12-28T19:24:35.318Z"
+      "text": "When Russia launched its full-scale invasion nearly five years ago, Ukraine relied largely on Soviet-era equipment and had spent less than a tenth as much on defense as Russia.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5syqxgxls2a",
+      "postedAt": "2026-12-29T15:45:26.397Z"
     },
     {
       "author": "The Kyiv Independent",
       "handle": "kyivindependent.com",
-      "text": "⚡️ 700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says.\n\n\"Another 700 heroes will be able to spend New Year's at home,\" said Servant of the People party head David Arakhamia on Dec. 28.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5qnncgi5s2c",
-      "postedAt": "2026-12-28T17:21:13.083Z"
-    },
-    {
-      "author": "The Kyiv Independent",
-      "handle": "kyivindependent.com",
-      "text": "From Estonia and Poland to Italy and France, Europe faces a high-stakes election year that could reshape the continent's political landscape.",
-      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5qnikwckk2m",
-      "postedAt": "2026-12-28T17:18:34.218Z"
+      "text": "⚡️ Theft case against fugitive billionaire Zhevago sent to court.\n\nIn 2023, France’s highest court rejected Ukraine's request for businessman Kostyantyn Zhevago's extradition.",
+      "url": "https://bsky.app/profile/kyivindependent.com/post/3n5sx4sko3s2z",
+      "postedAt": "2026-12-29T15:16:16.467Z"
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-29T20:45:00.000Z",
+      "category": "armed_clash",
+      "place": "Pantsir, Russia",
+      "lat": 51.0239,
+      "lon": 45.6969,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_8c4125cbdb0c2597",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-midday-day-number-1771-russia-turns-down-any-extended-ceasefire/",
+          "publisher": "politicaldog101.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T19:15:00.000Z",
+      "category": "armed_assault",
+      "place": "Novoyakovlevka, Ukraine",
+      "lat": 47.6254,
+      "lon": 35.5116,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_376ffa8a9c1c0a8d",
+      "type": "other",
+      "sources": [
+        {
+          "url": "http://www.russiaherald.com/news/279532199/how-russia-redrew-the-battlefield-in-2026",
+          "publisher": "russiaherald.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-29T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Moscow, Russia",
       "lat": 55.7522,
       "lon": 37.6156,
-      "intensity": 3,
-      "reports": 5,
-      "outlets": 5,
+      "intensity": 4,
+      "reports": 7,
+      "outlets": 7,
       "id": "evt_da1b99c571597833",
       "type": "clash",
       "sources": [
@@ -1703,6 +1916,68 @@
         {
           "url": "http://www.europesun.com/news/279531217/cornered-into-conflict-the-escalation-spiral",
           "publisher": "europesun.com"
+        },
+        {
+          "url": "https://www.dw.com/en/after-sweeping-victories-serbias-student-list-must-now-get-to-work/a-80317128",
+          "publisher": "Deutsche Welle"
+        },
+        {
+          "url": "https://www.worthynews.com/120092-russian-attacks-ukraine-new-year-ceasefire",
+          "publisher": "worthynews.com"
+        },
+        {
+          "url": "https://www.dailymail.com/sciencetech/article-16400091/russia-doomsday-radio-message-moscow.html",
+          "publisher": "dailymail.com"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/29/world/russia-ukraine-war/",
+          "publisher": "bostonglobe.com"
+        },
+        {
+          "url": "https://www.butlereagle.com/20261229/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire/",
+          "publisher": "butlereagle.com"
+        },
+        {
+          "url": "https://www.express.co.uk/news/world/2277801/russia-nato-countries-strike-war",
+          "publisher": "express.co.uk"
+        },
+        {
+          "url": "https://www.ummid.com/news/2026/12/29/india-and-the-world-2026-deals-diplomacy-and-harder-edge-to-autonomy.html",
+          "publisher": "ummid.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kyiv, Ukraine",
+      "lat": 50.4333,
+      "lon": 30.5167,
+      "intensity": 3,
+      "reports": 5,
+      "outlets": 5,
+      "id": "evt_b0d44e3cccef6416",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.butlereagle.com/20261229/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire/",
+          "publisher": "butlereagle.com"
+        },
+        {
+          "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-2-43-p-m-est/article_1df6bfea-1d36-5e0d-98b8-8e0cdb43722a.html",
+          "publisher": "hngnews.com"
+        },
+        {
+          "url": "https://www.adn.com/nation-world/2026/12/29/russia-ukraine-will-swap-more-pows-as-kyiv-warns-of-major-missile-strike-before-ceasefire/",
+          "publisher": "adn.com"
+        },
+        {
+          "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-midday-day-number-1771-russia-turns-down-any-extended-ceasefire/",
+          "publisher": "politicaldog101.com"
+        },
+        {
+          "url": "https://www.latimes.com/politics/story/2026-12-29/global-condemnation-of-cuba-strikes-leaves-trump-isolated",
+          "publisher": "latimes.com"
         }
       ]
     },
@@ -1763,7 +2038,7 @@
     {
       "at": "2026-12-29T00:00:00.000Z",
       "category": "armed_assault",
-      "place": "Kremlin, Russia",
+      "place": "Moscow, Russia",
       "lat": 55.7522,
       "lon": 37.6156,
       "intensity": 2,
@@ -1775,6 +2050,10 @@
         {
           "url": "http://www.europesun.com/news/279531217/cornered-into-conflict-the-escalation-spiral",
           "publisher": "europesun.com"
+        },
+        {
+          "url": "https://redstate.com/terichristoph/2026/12/29/trump-announces-new-years-prisoner-swap-n2211008",
+          "publisher": "redstate.com"
         }
       ]
     },
@@ -2003,68 +2282,6 @@
         {
           "url": "https://www.kyivpost.com/post/94072",
           "publisher": "Kyiv Post"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Kyiv, Ukraine",
-      "lat": 50.4333,
-      "lon": 30.5167,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_d29ebeaa235936a8",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-drones-moldova-finland-ukrainian-made-ballistic-missile-20261227.html",
-          "publisher": "inquirer.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Bryansk, Russia",
-      "lat": 53.2521,
-      "lon": 34.3717,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_94b79250c1c7a7cf",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-drones-moldova-finland-ukrainian-made-ballistic-missile-20261227.html",
-          "publisher": "inquirer.com"
-        },
-        {
-          "url": "https://www.kyivpost.com/post/94072",
-          "publisher": "Kyiv Post"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Moscow, Russia",
-      "lat": 55.7522,
-      "lon": 37.6156,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e0110391b8de99b5",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.wiltshiretimes.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-          "publisher": "wiltshiretimes.co.uk"
-        },
-        {
-          "url": "https://www.theglobeandmail.com/world/article-ukraine-russia-war-accusations-of-breaking-christmas-ceasefire/",
-          "publisher": "theglobeandmail.com"
         }
       ]
     },
@@ -3517,7 +3734,7 @@
       ]
     }
   ],
-  "sourceCount": 858,
+  "sourceCount": 876,
   "outlets": [
     {
       "name": "Kyiv Post",
@@ -3525,26 +3742,26 @@
     },
     {
       "name": "Al Jazeera",
-      "count": 27
+      "count": 33
     },
     {
       "name": "dailykos.com",
       "count": 27
     },
     {
-      "name": "newsroomamerica.com",
-      "count": 25
-    },
-    {
       "name": "aol.co.uk",
-      "count": 24
+      "count": 23
     },
     {
       "name": "Deutsche Welle",
-      "count": 22
+      "count": 23
     },
     {
       "name": "dailymail.com",
+      "count": 23
+    },
+    {
+      "name": "newsroomamerica.com",
       "count": 22
     },
     {
@@ -3554,6 +3771,10 @@
     {
       "name": "jowhar.com",
       "count": 20
+    },
+    {
+      "name": "russiaherald.com",
+      "count": 19
     },
     {
       "name": "aa.com.tr",
@@ -3568,11 +3789,15 @@
       "count": 17
     },
     {
+      "name": "hindustantimes.com",
+      "count": 16
+    },
+    {
       "name": "rightspeak.net",
       "count": 16
     },
     {
-      "name": "hindustantimes.com",
+      "name": "The Guardian",
       "count": 15
     },
     {
@@ -3620,10 +3845,6 @@
       "count": 12
     },
     {
-      "name": "euronews.com",
-      "count": 12
-    },
-    {
       "name": "sana.sy",
       "count": 11
     },
@@ -3636,7 +3857,7 @@
       "count": 10
     },
     {
-      "name": "ghanamma.com",
+      "name": "BBC News",
       "count": 10
     },
     {
@@ -3644,8 +3865,8 @@
       "count": 10
     },
     {
-      "name": "The Guardian",
-      "count": 10
+      "name": "worthynews.com",
+      "count": 9
     },
     {
       "name": "inquirer.com",
@@ -3654,6 +3875,14 @@
     {
       "name": "zerohedge.com",
       "count": 9
+    },
+    {
+      "name": "euronews.com",
+      "count": 9
+    },
+    {
+      "name": "ghanamma.com",
+      "count": 8
     },
     {
       "name": "dunyanews.tv",
@@ -3676,11 +3905,11 @@
       "count": 8
     },
     {
-      "name": "theglobeandmail.com",
+      "name": "express.co.uk",
       "count": 7
     },
     {
-      "name": "BBC News",
+      "name": "theglobeandmail.com",
       "count": 7
     },
     {
@@ -3712,7 +3941,15 @@
       "count": 7
     },
     {
-      "name": "worthynews.com",
+      "name": "France 24",
+      "count": 7
+    },
+    {
+      "name": "politicaldog101.com",
+      "count": 6
+    },
+    {
+      "name": "adn.com",
       "count": 6
     },
     {
@@ -3736,10 +3973,6 @@
       "count": 6
     },
     {
-      "name": "themoscowtimes.com",
-      "count": 6
-    },
-    {
       "name": "news.az",
       "count": 6
     },
@@ -3752,15 +3985,19 @@
       "count": 6
     },
     {
-      "name": "express.co.uk",
+      "name": "The Kyiv Independent",
       "count": 6
     },
     {
-      "name": "newdelhitimes.com",
-      "count": 5
+      "name": "UNITED24 Media",
+      "count": 6
     },
     {
-      "name": "adn.com",
+      "name": "Euronews",
+      "count": 6
+    },
+    {
+      "name": "butlereagle.com",
       "count": 5
     },
     {
@@ -3788,7 +4025,7 @@
       "count": 5
     },
     {
-      "name": "russiaherald.com",
+      "name": "themoscowtimes.com",
       "count": 5
     },
     {
@@ -3836,6 +4073,18 @@
       "count": 5
     },
     {
+      "name": "The New York Times",
+      "count": 5
+    },
+    {
+      "name": "bostonglobe.com",
+      "count": 4
+    },
+    {
+      "name": "redstate.com",
+      "count": 4
+    },
+    {
       "name": "radaronline.com",
       "count": 4
     },
@@ -3848,15 +4097,7 @@
       "count": 4
     },
     {
-      "name": "theepochtimes.com",
-      "count": 4
-    },
-    {
       "name": "the-star.co.ke",
-      "count": 4
-    },
-    {
-      "name": "wgauradio.com",
       "count": 4
     },
     {
@@ -3885,10 +4126,6 @@
     },
     {
       "name": "ibtimes.com",
-      "count": 4
-    },
-    {
-      "name": "sputnikglobe.com",
       "count": 4
     },
     {
@@ -3924,15 +4161,19 @@
       "count": 4
     },
     {
-      "name": "politicaldog101.com",
-      "count": 4
-    },
-    {
       "name": "morningstaronline.co.uk",
       "count": 4
     },
     {
-      "name": "butlereagle.com",
+      "name": "The Washington Post",
+      "count": 4
+    },
+    {
+      "name": "UN News",
+      "count": 4
+    },
+    {
+      "name": "newdelhitimes.com",
       "count": 3
     },
     {
@@ -3964,10 +4205,6 @@
       "count": 3
     },
     {
-      "name": "redstate.com",
-      "count": 3
-    },
-    {
       "name": "cadillacnews.com",
       "count": 3
     },
@@ -3976,15 +4213,19 @@
       "count": 3
     },
     {
+      "name": "theepochtimes.com",
+      "count": 3
+    },
+    {
+      "name": "wgauradio.com",
+      "count": 3
+    },
+    {
       "name": "ibtimes.co.uk",
       "count": 3
     },
     {
       "name": "viveresanbenedetto.it",
-      "count": 3
-    },
-    {
-      "name": "bostonglobe.com",
       "count": 3
     },
     {
@@ -3997,6 +4238,10 @@
     },
     {
       "name": "dailystar.co.uk",
+      "count": 3
+    },
+    {
+      "name": "sputnikglobe.com",
       "count": 3
     },
     {
@@ -4013,10 +4258,6 @@
     },
     {
       "name": "bournemouthecho.co.uk",
-      "count": 3
-    },
-    {
-      "name": "kdhnews.com",
       "count": 3
     },
     {
@@ -4044,10 +4285,6 @@
       "count": 3
     },
     {
-      "name": "panow.com",
-      "count": 3
-    },
-    {
       "name": "keyt.com",
       "count": 3
     },
@@ -4068,19 +4305,11 @@
       "count": 3
     },
     {
-      "name": "The Washington Post",
-      "count": 3
-    },
-    {
-      "name": "UN News",
-      "count": 3
-    },
-    {
-      "name": "scoopnews.in",
+      "name": "tamilguardian.com",
       "count": 2
     },
     {
-      "name": "tamilguardian.com",
+      "name": "hngnews.com",
       "count": 2
     },
     {
@@ -4105,18 +4334,6 @@
     },
     {
       "name": "thedailybeast.com",
-      "count": 2
-    },
-    {
-      "name": "arkansasonline.com",
-      "count": 2
-    },
-    {
-      "name": "alternet.org",
-      "count": 2
-    },
-    {
-      "name": "2paragraphs.com",
       "count": 2
     }
   ],
