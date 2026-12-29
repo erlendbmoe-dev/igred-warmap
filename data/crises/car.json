@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-28T20:57:58.841Z",
+  "generatedAt": "2026-12-29T03:49:17.390Z",
   "countries": [
     {
       "fips": "CT",
@@ -28,21 +28,17 @@
     20.33
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 8,
-    "prev7d": 5,
+    "last24h": 0,
+    "last7d": 6,
+    "prev7d": 7,
     "last30d": 13,
-    "change7dPct": 60,
+    "change7dPct": -14.3,
     "reported7d": 2,
     "outlets30d": 13,
     "corroborated7d": 2,
     "score": 8,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-11-29",
-        "count": 0
-      },
       {
         "date": "2026-11-30",
         "count": 0
@@ -158,10 +154,14 @@
       {
         "date": "2026-12-28",
         "count": 2
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0
       }
     ],
     "categories7d": {
-      "armed_clash": 6,
+      "armed_clash": 4,
       "armed_assault": 2
     },
     "categories30d": {
@@ -214,14 +214,14 @@
     ]
   },
   "status": {
-    "en": "8 armed incidents reported in the past seven days, 60% more than the week before, most of them in Ndjamena, Balaka and Tibesti.",
-    "nb": "8 væpnede hendelser meldt de siste sju dagene, 60 prosent flere enn uken før, flest i N'Djamena, Balaka og Tibesti."
+    "en": "6 armed incidents reported in the past seven days, most of them in Ndjamena, Balaka and Tibesti.",
+    "nb": "6 væpnede hendelser meldt de siste sju dagene, flest i N'Djamena, Balaka og Tibesti."
   },
   "summary": {
-    "en": "Boko Haram fighters attacked a Chadian patrol near the Niger border, killing 56 soldiers and wounding dozens. MINUSCA now operates with a ceiling of 12,000 troops after Lt Gen Humphrey Nyone handed over command in Birao. A collapse at a Wagner Group gold mine in the Central African Republic killed dozens of workers, expanding casualties beyond combatants. Nigeria, Cameroon, Chad and Niger have signed a 5 km cross-border pursuit pact to chase armed groups, linking regional security efforts to the CAR crisis, and the conflict produced 246 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Boko Haram-krigere angrep en tsjadisk patrulje nær Niger-grensen, og drepte 56 soldater og såret dusinvis. MINUSCA opererer nå med et tak på 12 000 soldater etter at generalløytnant Humphrey Nyone overlot kommandoen i Birao. Et sammenbrudd på en gullgruve drevet av Wagner-gruppen i Den sentralafrikanske republikk drepte dusinvis av arbeidere, og utvidet antall ofre utover kampdeltakerne. Nigeria, Kamerun, Tsjad og Niger har signert en 5 km grenseoverskridende jaktavtale for å forfølge væpnede grupper, og knytter regionale sikkerhetsinnsatser til krisen i Den sentralafrikanske republikk, og konflikten førte til 246 dødsfall i kamp i 2024, ifølge UCDP.",
+    "en": "Boko Haram fighters attacked a Chadian patrol near the Niger border, killing 56 soldiers and wounding dozens. Nigeria's President Tinubu has repeatedly expressed condolences to Chad and called for stronger regional cooperation to combat the militants. The countries of Nigeria, Cameroon, Chad and Niger have signed a 5 km cross-border pursuit pact to chase armed groups, linking their security efforts to the CAR crisis. The conflict produced 246 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Boko Haram-krigere angrep en chadisk patrulje nær Niger-grensen, og drepte 56 soldater og såret flere titalls. Nigerias president Tinubu har gjentatte ganger uttrykt kondolanser til Chad og oppfordret til sterkere regionalt samarbeid for å bekjempe militantene. Landene Nigeria, Kamerun, Chad og Niger har signert en 5 km grenseoverskridende forfølgingsavtale for å jage væpnede grupper, og knytter sikkerhetsinnsatsen til krisen i Den sentralafrikanske republikk. Konflikten førte til 246 dødsfall i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-28T20:57:58.841Z",
+    "writtenAt": "2026-12-29T03:49:17.390Z",
     "sources": [
       {
         "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -244,9 +244,24 @@
         "publisher": "Euronews.com"
       },
       {
+        "title": "Tinubu Vows Regional Cooperation After Boko Haram Kills 56 Chadian Soldiers",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3BVcU1iTzYycWFZQmZjNEI4eVY5V0F1WEV1NHRXQk41YzZWVFBOU3hJNUY5UTFvdFhNOHZ4YV9sVmxYTlZ5UE44OEpsRFNoWGxMNGNjSlJObW4wYW9nWlJDMGFiUHBTSDdsbzVFUHpsU1B6eDhyckRzWWZpT2VRNUwwSFotMDRHdEd0MHh6WTd4cmtkSC1aLWJfdjdxWTg?oc=5",
+        "publisher": "LEADERSHIP Newspapers"
+      },
+      {
+        "title": "Tinubu Condoles With Chad Over Killing Of 56 Soldiers In Boko Haram Attack",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWhUS1VoSzIzVmZXaUk5V2Y5c0RvdTBJWlRVdkM0U3V1amRGakhVQmZTMk9WbTlsTGxPVnU4b1hQT2J2SXM3LTV5c0tfNGlLSmpiSlA3VFFoaEVILUZfZGh1MnBLNmJ1VU56dUk2aXRWeTV1b0tYcWx3amxQbDNQVEE2c1FwNmpQVzU1aDhONGpYVWhZYXJ4RzRndUpGUnoyT084cFc4QkM2amljRTBIUkRMaw?oc=5",
+        "publisher": "Channels Television"
+      },
+      {
         "title": "Boko Haram attack in Chad: Can Israel turn its ties into influence in the Sahel?",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oN2s4OTRCUmY4RlA0ZE9leV9KZDdvcTVwR2lrV1Vzak9RSngtV29hTC1jV3pRVXhKb1R1TzRwamFvTXd4Wkp2Z2xnZlg3NGZFRE10UzFZamZiNlRNTEY2cGx4M1AzSE1LQm12cVRR?oc=5",
         "publisher": "Ynetnews"
+      },
+      {
+        "title": "Tinubu condoles Chad over killing of 56 soldiers by Boko Haram",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZKSzY3ZzRDbkFzOGJkYkwyaE9YXzc4M0EtbVl1aVVmZllZeW5IczdfTEdKNEJWakdYaFN1TjAxbWs1RV9jaGpWVFZxbkZpVkNOZ0pxV3dQVW5feUI3UWgwaS1paGxONDZFOHpfc0w0MXJjbkFuSVJLUzhVbFlTakZyaGJYRUtsMWllYmg4VQ?oc=5",
+        "publisher": "Peoples Gazette Nigeria"
       },
       {
         "title": "Tinubu breaks silence as Boko Haram massacres 56 Chadian soldiers",
@@ -254,19 +269,19 @@
         "publisher": "PM News Nigeria"
       },
       {
+        "title": "Tinubu condoles with Chad over killing of 56 soldiers by Boko Haram",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnhOZjF6bDBuZU44dE85a0plY1Y2cDZLWWNYbzl0SGViTGNNcjRsOXUtQlc4NEtaME43OGxFU3pMLUx4U3RXMTJmMWxkUHdPaF9BTXV5QlplVkxGd0JSSHFvU3A1V1plc01sSkRMem1jWDVTZDRfMnZ2Qm1pQ29uck5CSk5sQ2dMSlIxZ19CRU1jZnJfNktmVEJsTWhQa0FSQy1QdGY3NNIBrAFBVV95cUxObjBsWlNDNWNvWjh0c1d2YlVXblQ3YjlEcXNEWllCQXprVzFoTy0xODlhekE2cEJ3d0V5LVR5ZGJYNXdmNmdJbjUxY1RDZ1h3T0FKSmpTcGE3UFJfb1NaNWY5TjJlZXRZZXlOVU1qY25ibmFWTC04M1EybENKZ001NzVQc3lzVzREd2tVMTA1UXk4WGlhaUNmM0R3YlZuNHNlLTNtV0R3UG9aV3R3?oc=5",
+        "publisher": "Vanguard News"
+      },
+      {
         "title": "Tinubu Condoles with Chad Over Boko Haram Attack",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaE1ocHJXYUtiNFgxT1F3SEtUSXBiOGdCRlo2NmNidlFzeElkbndtckM5cXRyR2VHTE9zQlRsUHFjM0NRU1Qxa21IUTVOX2ZpRXBXTWxoNkpOSkQ4cHktSW1WREZhaV82d0JkR2tlMmJpV3had0x2bXZZZ0lBMThuQ0l6VllJX1NibV85VVl4NmFyU1pVUGhNWWg1RFVHejc3?oc=5",
         "publisher": "Nigerian NewsDirect"
       },
       {
-        "title": "Tinubu condoles with Chad over killing of 56 soldiers in Boko Haram attack",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGNteXAtall6UjM3UXdocDBWWmI5b1dxd1pZNHRWYUcyekhKTEtydk5VLTA2aVRRUFlWTGtQalVqckdNakpLeU5yNXJSNDJRWlo0XzJJMWd4TWs3LWh3SW5jZjBSSjdDSllVdzNVTWp4T2xBczNLTm1XZGFGUkh4T2NPWUtKT2l3aUl1bmVGQk5pRzdNM0VuVC1QY1M?oc=5",
-        "publisher": "Blueprint Newspapers"
-      },
-      {
-        "title": "Tinubu condoles Chad over killing of 56 soldiers by Boko Haram",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTHRoSnNMOHczWHJwZjVDd1VWMHpCS2txSVFIMUZQNDczYjFmOTNNQVVlRktPbmJwX3daUnhlanNRVzcwQ3FIOGVaREg5NmNtQk1LM0NjUGxHNzhSaDlVLWdrSEwxVEoyemlhb3dOSkFkWjNYclFpQ3R3a1o3TEVXQW9IUW11MmIyUHNMM2FBM1p1RUNQQWhpcGwyMNIBmwFBVV95cUxOTHRoSnNMOHczWHJwZjVDd1VWMHpCS2txSVFIMUZQNDczYjFmOTNNQVVlRktPbmJwX3daUnhlanNRVzcwQ3FIOGVaREg5NmNtQk1LM0NjUGxHNzhSaDlVLWdrSEwxVEoyemlhb3dOSkFkWjNYclFpQ3R3a1o3TEVXQW9IUW11MmIyUHNMM2FBM1p1RUNQQWhpcGwyMA?oc=5",
-        "publisher": "Tribune Online"
+        "title": "Tinubu seeks stronger Nigeria-Chad synergy to end terrorism",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzdHSTdYSXktOWhacEFoWHJ4WFJSWWZ0Z1FPU1BiMkZVdHdWbkFuZkMxU2pmQllxWnBFVFo2bVhJcHlqajBhdVctNEpqMnlheXppeU83WXJKUHp5WTF5bDQ2MnVyWXI4ZGxNc2JZcV81eWNWX2wySW9oV0dBNWpzQ21VOS0yWmFJczYwcVVFMGdJVEpaSENoWk9POU5pTGc?oc=5",
+        "publisher": "Business News Nigeria"
       },
       {
         "title": "Tinubu Mourns 56 Chadian Soldiers Killed In Boko Haram Attack",
@@ -282,21 +297,6 @@
         "title": "Tinubu condemns Boko Haram attack that killed 56 Chadian soldiers",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGhGUWt3Y1B5cHp0WG8xRVFjMWV3NUpLekcyZmdkWGt3LXhMZURFMFNMNURIY1k2a25tcDFGSHlfVnloeTV5SGkzRlhWT2tOdy1kWE5fMXBwb25fWFYtUF9reFlmXzBCbGxudU1WQnVYTk1HMXQ5aFFUMHN2NjhZOWowNWs3enNVY1hXVQ?oc=5",
         "publisher": "The Sun Nigeria"
-      },
-      {
-        "title": "Tinubu Condoles With Chad After Boko Haram Attack Kills 56 Soldiers",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1k1aldKQldjdXRMUVgxaXc2RG93U2lQLXpHUW5kSF9ocU5JRXNpQ1AxNzRkMWg0RWVqcUQtalRvaVdFYjNIOE1JaDRNZWJVcHRYTVFVX3lIUXZYTTQzNnFMX2FuYXJhdmJabllvR0x0aG5MS1pwSXpxekVtazJDOHFkQ2N2QktEdVU2djlIVWEtQ016cmR3eVVXSFRReWQ2N01iTkJEY0NKeHNzbnhF0gG0AUFVX3lxTE1wVS0xSTFsakNNQmFIMDVQTWZLOVdJZEZuNHdvUVlTdTlWVG9sX09ha2YyMm5CMUNyRGx0V1Qwa2kxdmFDOUJ2X1RTSGI2RF96eXRhRTJSMlZGTlJremxyOTM1NUdJN0RyQWRPdTQzakd6NWRUSjhlaXNZS1FRWUplaEZYX1VHTXl1ZEl3Ul9KQzR2YzJBVjVZdDBqdGZWaXp6MV95c0VqMFBYRlI5Y3o4YV9ZdA?oc=5",
-        "publisher": "Nigerian Voice"
-      },
-      {
-        "title": "President Tinubu Reaffirms Nigeria’s Solidarity with Chad Against Terrorism",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNejdFZzFCbk1ISHB6UmpqZm02U1l5cWhRcWxrS2FtWWxVcUZhR01GcHBRQ1Fac3RFUXlaOFdMUkNyd2xzRkJQSDFzOUNYVmliOW9wRjFIWjRlWFB5TnI3bU4zTDQxZVFfSVkyMHJIOUFUOTIwQVJKOHB0LVkzZG1jYjg3cXNwRjlmVU9MaHlsUWkzODNBVHZpWWFB?oc=5",
-        "publisher": "Voice of Nigeria"
-      },
-      {
-        "title": "PRESIDENT TINUBU CONDOLES WITH CHAD OVER KILLING OF 56 SOLDIERS BY BOKO HARAM",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVTk0YnhNcHlsbnBINVl1QXNhRHJGYXJELTEyNTREQ1VfMUM3RGp3MkVITVJDTWxOc2lrNUZaMGdIemYta1JvNmVQTnVoUy01SV9JZWVLdXJHaGJNUFFpY19WXzJFdHNqOUZpZ1IwVlN1TDhWYjNnZkpmeG1IZ3NrSV96WWhzNzJFOXRfalpEb3VZc2VuTDZOOTlmS1ljSk9HekxMUFhyVQ?oc=5",
-        "publisher": "The State House, Abuja"
       }
     ],
     "promptVersion": 6
@@ -608,6 +608,42 @@
   "headlines": [],
   "news": [
     {
+      "title": "Tinubu Vows Regional Cooperation After Boko Haram Kills 56 Chadian Soldiers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ3BVcU1iTzYycWFZQmZjNEI4eVY5V0F1WEV1NHRXQk41YzZWVFBOU3hJNUY5UTFvdFhNOHZ4YV9sVmxYTlZ5UE44OEpsRFNoWGxMNGNjSlJObW4wYW9nWlJDMGFiUHBTSDdsbzVFUHpsU1B6eDhyckRzWWZpT2VRNUwwSFotMDRHdEd0MHh6WTd4cmtkSC1aLWJfdjdxWTg?oc=5",
+      "publisher": "LEADERSHIP Newspapers",
+      "domain": "leadership.ng",
+      "publishedAt": "2026-12-29T03:45:26.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Tinubu Condoles With Chad Over Killing Of 56 Soldiers In Boko Haram Attack",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWhUS1VoSzIzVmZXaUk5V2Y5c0RvdTBJWlRVdkM0U3V1amRGakhVQmZTMk9WbTlsTGxPVnU4b1hQT2J2SXM3LTV5c0tfNGlLSmpiSlA3VFFoaEVILUZfZGh1MnBLNmJ1VU56dUk2aXRWeTV1b0tYcWx3amxQbDNQVEE2c1FwNmpQVzU1aDhONGpYVWhZYXJ4RzRndUpGUnoyT084cFc4QkM2amljRTBIUkRMaw?oc=5",
+      "publisher": "Channels Television",
+      "domain": "channelstv.com",
+      "publishedAt": "2026-12-28T22:04:11.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
+    },
+    {
       "title": "Boko Haram attack in Chad: Can Israel turn its ties into influence in the Sahel?",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oN2s4OTRCUmY4RlA0ZE9leV9KZDdvcTVwR2lrV1Vzak9RSngtV29hTC1jV3pRVXhKb1R1TzRwamFvTXd4Wkp2Z2xnZlg3NGZFRE10UzFZamZiNlRNTEY2cGx4M1AzSE1LQm12cVRR?oc=5",
       "publisher": "Ynetnews",
@@ -626,11 +662,47 @@
       }
     },
     {
+      "title": "Tinubu condoles Chad over killing of 56 soldiers by Boko Haram",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZKSzY3ZzRDbkFzOGJkYkwyaE9YXzc4M0EtbVl1aVVmZllZeW5IczdfTEdKNEJWakdYaFN1TjAxbWs1RV9jaGpWVFZxbkZpVkNOZ0pxV3dQVW5feUI3UWgwaS1paGxONDZFOHpfc0w0MXJjbkFuSVJLUzhVbFlTakZyaGJYRUtsMWllYmg4VQ?oc=5",
+      "publisher": "Peoples Gazette Nigeria",
+      "domain": "gazettengr.com",
+      "publishedAt": "2026-12-28T19:37:10.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
+    },
+    {
       "title": "Tinubu breaks silence as Boko Haram massacres 56 Chadian soldiers",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2VoU2xFTmg1MlVnNkNObFprOXpOWFhySV9JU0IyX3FpenRhV1UzcjVkdENTZUszTi1oYVVUN3R1QmUzZVQzcXJ4Q0w3MGFwVW1VXzV2UEJ1RDhVOVFjNGxaeVhEVEZWWndLU1dRem52eDc5aWVRRDB2dDdqWlctWkRvdEVRT3F2U1dseW1CTUprblpsVXJwZElHNlNQbk56Sjgxd3pB?oc=5",
       "publisher": "PM News Nigeria",
       "domain": "pmnewsnigeria.com",
       "publishedAt": "2026-12-28T19:18:31.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Tinubu condoles with Chad over killing of 56 soldiers by Boko Haram",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYnhOZjF6bDBuZU44dE85a0plY1Y2cDZLWWNYbzl0SGViTGNNcjRsOXUtQlc4NEtaME43OGxFU3pMLUx4U3RXMTJmMWxkUHdPaF9BTXV5QlplVkxGd0JSSHFvU3A1V1plc01sSkRMem1jWDVTZDRfMnZ2Qm1pQ29uck5CSk5sQ2dMSlIxZ19CRU1jZnJfNktmVEJsTWhQa0FSQy1QdGY3NNIBrAFBVV95cUxObjBsWlNDNWNvWjh0c1d2YlVXblQ3YjlEcXNEWllCQXprVzFoTy0xODlhekE2cEJ3d0V5LVR5ZGJYNXdmNmdJbjUxY1RDZ1h3T0FKSmpTcGE3UFJfb1NaNWY5TjJlZXRZZXlOVU1qY25ibmFWTC04M1EybENKZ001NzVQc3lzVzREd2tVMTA1UXk4WGlhaUNmM0R3YlZuNHNlLTNtV0R3UG9aV3R3?oc=5",
+      "publisher": "Vanguard News",
+      "domain": "vanguardngr.com",
+      "publishedAt": "2026-12-28T19:00:02.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
@@ -662,29 +734,11 @@
       }
     },
     {
-      "title": "Tinubu condoles with Chad over killing of 56 soldiers in Boko Haram attack",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGNteXAtall6UjM3UXdocDBWWmI5b1dxd1pZNHRWYUcyekhKTEtydk5VLTA2aVRRUFlWTGtQalVqckdNakpLeU5yNXJSNDJRWlo0XzJJMWd4TWs3LWh3SW5jZjBSSjdDSllVdzNVTWp4T2xBczNLTm1XZGFGUkh4T2NPWUtKT2l3aUl1bmVGQk5pRzdNM0VuVC1QY1M?oc=5",
-      "publisher": "Blueprint Newspapers",
-      "domain": "blueprint.ng",
-      "publishedAt": "2026-12-28T18:12:28.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu condoles Chad over killing of 56 soldiers by Boko Haram",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTHRoSnNMOHczWHJwZjVDd1VWMHpCS2txSVFIMUZQNDczYjFmOTNNQVVlRktPbmJwX3daUnhlanNRVzcwQ3FIOGVaREg5NmNtQk1LM0NjUGxHNzhSaDlVLWdrSEwxVEoyemlhb3dOSkFkWjNYclFpQ3R3a1o3TEVXQW9IUW11MmIyUHNMM2FBM1p1RUNQQWhpcGwyMNIBmwFBVV95cUxOTHRoSnNMOHczWHJwZjVDd1VWMHpCS2txSVFIMUZQNDczYjFmOTNNQVVlRktPbmJwX3daUnhlanNRVzcwQ3FIOGVaREg5NmNtQk1LM0NjUGxHNzhSaDlVLWdrSEwxVEoyemlhb3dOSkFkWjNYclFpQ3R3a1o3TEVXQW9IUW11MmIyUHNMM2FBM1p1RUNQQWhpcGwyMA?oc=5",
-      "publisher": "Tribune Online",
-      "domain": "tribuneonlineng.com",
-      "publishedAt": "2026-12-28T17:26:24.000Z",
+      "title": "Tinubu seeks stronger Nigeria-Chad synergy to end terrorism",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzdHSTdYSXktOWhacEFoWHJ4WFJSWWZ0Z1FPU1BiMkZVdHdWbkFuZkMxU2pmQllxWnBFVFo2bVhJcHlqajBhdVctNEpqMnlheXppeU83WXJKUHp5WTF5bDQ2MnVyWXI4ZGxNc2JZcV81eWNWX2wySW9oV0dBNWpzQ21VOS0yWmFJczYwcVVFMGdJVEpaSENoWk9POU5pTGc?oc=5",
+      "publisher": "Business News Nigeria",
+      "domain": "businessday.ng",
+      "publishedAt": "2026-12-28T18:27:32.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
@@ -796,24 +850,6 @@
       "via": "gnews"
     },
     {
-      "title": "Tinubu condoles with Chad over killing of 56 soldiers by Boko Haram",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRDVqX0taNXo2aVNjUjdfdnA0WGVVUkNlTkhwazdEZmNfSWEzMzBRZzVpM05ReldJaFNCaGVKY1czbW1mbWN1NVBONGQ5X3JKV1FCcGZ5OWVLMjJEZW9yTktTcDlJaW1DQ0pZa3l4cnhHWkN5U3pvaE9oYURqZDdtYWtTZlRNandBVXVwUkNKUm5RckZzYTlwMWFwS2ZUS0U?oc=5",
-      "publisher": "The Nation Newspaper",
-      "domain": "thenationonlineng.net",
-      "publishedAt": "2026-12-28T14:51:58.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
       "title": "Tinubu condoles with Chad as Boko Haram kills 56 soldiers",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3JQMEZaQ1BNZjFWMWc5Q0JlVWRLeGRFTW1UV3J2Y283RVBPNGJnT1JKTzZYbEhJZ0llVEtXam1iOHJoZWh0b0N2cmlUYnVRWjR1ZXVQUVJpVEY3OUVRakcwVGtDVmdjTjdoQXBiQU1JSDhPcmdENnppd2NBUE5hZi1VdTY?oc=5",
       "publisher": "Punch Newspapers",
@@ -856,27 +892,19 @@
       "via": "gnews"
     },
     {
+      "title": "Jordan condemns attack on military patrol in Chad",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVBhTzhvVHA0RG9ybTh0aFQ2X2pfWHJVNW1YbnV5M0pkTVhHZlR2QWowZlFueThiOC02S3Bsd1VyZDI2UlZsc1RjMkV5SEJUSjlTOURPYzdiR2ItSE0xb2RuTVJKSC1nNW1UbktWc09DTjJDc3R4N2w5MVByV1VEck16OThTTVZXQUdLamVnY3R1MENMWGxralluTi1pWktOVk1xRQ?oc=5",
+      "publisher": "وكالة الانباء الاردنية",
+      "domain": "petra.gov.jo",
+      "publishedAt": "2026-12-28T09:47:03.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Boko Haram Intensifies Attacks in Lake Chad Region",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqRS1SV0EyaW40cF84dEYzOVZiVHd0a1Z1NG5jZVYwaXBYdDdrbHhKcUFOQTladm9VUGFzdmpfNFF2WTFWMGl3cnNiZXFEUlgwaWRXSEw3SmtMbGVwVEp3em9nMThsbFdYNU1z?oc=5",
       "publisher": "allAfrica.com",
       "domain": "allafrica.com",
       "publishedAt": "2026-12-28T07:42:44.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "56 Chadian soldiers killed in Boko Haram raid",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JRmF0REZYM3dmeElyd29uS0g4azF5QkdXX0NmSXJJbUJzMUdROXIyVmdyRU9ZTXgtS2VvMkZSX0VkRkV5VjN3SHl2WTlSZy00RHZLOHVUOG84WkJFQUxMaXBhdUlfa2hPb29sYkJrSE5YWS1PZmdDdw?oc=5",
-      "publisher": "Daily Trust",
-      "domain": "dailytrust.com",
-      "publishedAt": "2026-12-28T05:16:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Chad says Boko Haram attack killed 56 soldiers near Niger border",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15SkRpQmllMEFmam5fOUJWQjR3MURaU3oxak9zU0VoOHhidEFyenMxYWNhN0swMkJ6emlpQWwtaldyTzZRVnFmdGNaVFBXeV9GZzFBVXNVMF9PS3NyU2tEcUppZjdyMXJfck5EUTZVUVdnSW9hZWc?oc=5",
-      "publisher": "5050 Markets Kenya",
-      "domain": "5050markets.com",
-      "publishedAt": "2026-12-28T03:43:04.000Z",
       "via": "gnews"
     },
     {
@@ -912,14 +940,6 @@
       "via": "gnews"
     },
     {
-      "title": "At least 256, including soldiers, killed in five-hour clashes in Chad",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWNGYjEyWmZiZ1lJQjJRaGJRRm5oa0dNNHl4Si1DVnRnckM0U3hLX19IRFhpcko3OWk1NXgyOEgyUUtpV3p2TnhwdDFjU3I3dFNTZUZGNjVjbnJVNnpEVjMyVlRILVY2OUNJZk9VWkNYdkJ0UzJ4RmU0SElrQi14VkhGX0ltd0YwUWl3czJUdWw0dkgtMFpNblVtbERHUQ?oc=5",
-      "publisher": "The Business Standard",
-      "domain": "tbsnews.net",
-      "publishedAt": "2026-12-27T18:59:45.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Saudi Arabia Condemns Terrorist Attack on Military Patrol in Lake Chad Border Region",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX2hGU044MnJHQU1XSFZlUHJEclBkWEpTbUFwcmltSFpaWkd6c25PVENQY0NDOUNlN05XUWhoUHk0bV9KR0puZGV3WjdmZTFpN1E3NU11T2VkRi0wRUVFQ2RPRXBmV3ZLV25GdnR4MFFxTHZqbzREY2xhbTAzSnlnZlAweEgyLUIwZzZSWWhJemhvU2VPX3BWQW1TY0JMMTVucDJNMF9Pd2R3ZUc2eEpRVnVjSEtOV1pRNkE?oc=5",
       "publisher": "ASHARQ AL-AWSAT English",
@@ -949,14 +969,6 @@
       "publisher": "IOL",
       "domain": "iol.co.za",
       "publishedAt": "2026-12-27T16:43:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Jordan condemns attack on military patrol in Chad",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVhrWTNfSi1hUHRYN1BHdDVGMG1kNFFDWVlFZWNHOGJJNDlBTUNQZ2xIUEh5ZG9PWTF3VWI2WFFQNjFJQnYwWkJwOTM3S0FQOXpWZnJQcDNFQmVRQ3JwT3RpLWxzUDNkWnpjUzMyTXk2WjZkSzBoa1RNVnBtN0VqRDJhbFM?oc=5",
-      "publisher": "وكالة الانباء الاردنية",
-      "domain": "petra.gov.jo",
-      "publishedAt": "2026-12-27T14:15:01.000Z",
       "via": "gnews"
     },
     {
@@ -1061,6 +1073,14 @@
       "publisher": "Modern Ghana",
       "domain": "modernghana.com",
       "publishedAt": "2026-12-26T19:40:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "‘Hundreds killed’ in Lake Chad battle with Boko Haram",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHVFlveVYweTJDWjZJY2FKQVpZOWVTenlUdEFKcXJGRTB3QUJRYV9FX2tkVlZQNUl5c09lSGM1TDlJSzR1LVFzVW1UdW5sS3lrMzJzWk9Bc3VMbU55WFAxVzNKUXBFUWvSAVxBVV95cUxQRjhzVjZYazA4ODc2RHFadlNjTTZhVGNsU2x4d3B2Z2xMLTZVT0VVQk1mZzROdjg1RWpWcV9aS25HVWVoQUpKM0VTNWw3SS0tNTYwU2t6LWcyeTRtZg?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2026-12-26T19:00:00.000Z",
       "via": "gnews"
     },
     {
@@ -1210,11 +1230,11 @@
       "via": "gnews"
     },
     {
-      "title": "Boko Haram Attack Kills 56 Soldiers in Chad: What We Know",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObVlQV25mS2ZXOTVabmhBTk9EdEJMVzk3eHdWS05DdWRzZnBkR2hGa0pyRXJNV09ieG9ueV9vbmVMYlFfNXVtaWtwSkpVZGhPZHVnMUt2UnczeVI3QndWcjJ4bklpR2R2SktZeHVMWm1pZjdNQm1xRzhpNFRNM28wejRiOE9PUHZVd0JPWVAtR1dPZmhoa1M3WXNB?oc=5",
-      "publisher": "Around Prague",
-      "domain": "aroundprague.cz",
-      "publishedAt": "2026-12-26T12:54:14.000Z",
+      "title": "AU condemns Boko Haram attack in Chad, calls for regional response",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjJKaUJnRHNiRXZBZFFrWkE5eV9jeFV0YVhLeF9UQ0NiSzJRSDlYdjl5aHd3ZnFmM3ZPYVhRdDZWQmRkT2lhX0F3NEpPTzNsVTdNUnRvWExfSFlreDNjNmUtdmtaQ0tXX0s1N25KZURGM0hZZXBXZzJuZ3ktU0QtMENVaXNjUXdjbjZ3T2d4TQ?oc=5",
+      "publisher": "Punch Newspapers",
+      "domain": "punchng.com",
+      "publishedAt": "2026-12-26T13:04:35.000Z",
       "via": "gnews"
     }
   ],
@@ -1431,49 +1451,13 @@
           "publisher": "internazionale.it"
         }
       ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Adre, Chad",
-      "lat": 13.4667,
-      "lon": 22.2,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_b89515120a4711ab",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://econotimes.com/UN-says-Sudan-war-threatens-to-spread-across-region-1788744",
-          "publisher": "econotimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Dabanga, Chad",
-      "lat": 12.7833,
-      "lon": 21.3,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_70f51c3db7a3cee0",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-mother-daughter-slain-in-eastern-chad-axe-attack",
-          "publisher": "dabangasudan.org"
-        }
-      ]
     }
   ],
   "sourceCount": 73,
   "outlets": [
     {
       "name": "Modern Ghana",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Middle East Eye",
@@ -1481,6 +1465,14 @@
     },
     {
       "name": "theglobeandmail.com",
+      "count": 2
+    },
+    {
+      "name": "Peoples Gazette Nigeria",
+      "count": 2
+    },
+    {
+      "name": "Punch Newspapers",
       "count": 2
     },
     {
@@ -1548,6 +1540,14 @@
       "count": 1
     },
     {
+      "name": "LEADERSHIP Newspapers",
+      "count": 1
+    },
+    {
+      "name": "Channels Television",
+      "count": 1
+    },
+    {
       "name": "Ynetnews",
       "count": 1
     },
@@ -1556,15 +1556,15 @@
       "count": 1
     },
     {
+      "name": "Vanguard News",
+      "count": 1
+    },
+    {
       "name": "Nigerian NewsDirect",
       "count": 1
     },
     {
-      "name": "Blueprint Newspapers",
-      "count": 1
-    },
-    {
-      "name": "Tribune Online",
+      "name": "Business News Nigeria",
       "count": 1
     },
     {
@@ -1592,14 +1592,6 @@
       "count": 1
     },
     {
-      "name": "The Nation Newspaper",
-      "count": 1
-    },
-    {
-      "name": "Punch Newspapers",
-      "count": 1
-    },
-    {
       "name": "DD India",
       "count": 1
     },
@@ -1608,19 +1600,11 @@
       "count": 1
     },
     {
-      "name": "Daily Trust",
-      "count": 1
-    },
-    {
-      "name": "5050 Markets Kenya",
+      "name": "وكالة الانباء الاردنية",
       "count": 1
     },
     {
       "name": "Fana News -",
-      "count": 1
-    },
-    {
-      "name": "The Business Standard",
       "count": 1
     },
     {
@@ -1637,10 +1621,6 @@
     },
     {
       "name": "IOL",
-      "count": 1
-    },
-    {
-      "name": "وكالة الانباء الاردنية",
       "count": 1
     },
     {
@@ -1665,10 +1645,6 @@
     },
     {
       "name": "Ahram Online",
-      "count": 1
-    },
-    {
-      "name": "Peoples Gazette Nigeria",
       "count": 1
     },
     {
@@ -1721,10 +1697,6 @@
     },
     {
       "name": "Euronews.com",
-      "count": 1
-    },
-    {
-      "name": "Around Prague",
       "count": 1
     }
   ],

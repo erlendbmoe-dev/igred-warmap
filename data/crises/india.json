@@ -6,7 +6,7 @@
   "region": "Asia",
   "regionNb": "Asia",
   "auto": false,
-  "generatedAt": "2026-12-28T20:57:58.841Z",
+  "generatedAt": "2026-12-29T03:49:17.390Z",
   "countries": [
     {
       "fips": "IN",
@@ -14,31 +14,27 @@
     }
   ],
   "center": [
-    77.43,
+    77.5,
     23.68
   ],
   "bbox": [
     72.83,
-    12.31,
+    12.15,
     88.37,
-    31.67
+    31.63
   ],
   "stats": {
-    "last24h": 32,
-    "last7d": 234,
-    "prev7d": 269,
-    "last30d": 790,
-    "change7dPct": -13,
-    "reported7d": 40,
-    "outlets30d": 151,
+    "last24h": 3,
+    "last7d": 204,
+    "prev7d": 288,
+    "last30d": 761,
+    "change7dPct": -29.2,
+    "reported7d": 37,
+    "outlets30d": 148,
     "corroborated7d": 20,
     "score": 80,
     "level": 5,
     "daily": [
-      {
-        "date": "2026-11-29",
-        "count": 32
-      },
       {
         "date": "2026-11-30",
         "count": 6
@@ -154,22 +150,25 @@
       {
         "date": "2026-12-28",
         "count": 32
+      },
+      {
+        "date": "2026-12-29",
+        "count": 3
       }
     ],
     "categories7d": {
-      "armed_clash": 156,
-      "armed_assault": 62,
+      "armed_clash": 136,
+      "violent_repression": 4,
+      "armed_assault": 54,
       "violent_unrest": 3,
-      "siege_blockade": 9,
-      "violent_repression": 3,
-      "aerial_strike": 1
+      "siege_blockade": 7
     },
     "categories30d": {
-      "armed_clash": 524,
-      "armed_assault": 203,
+      "armed_clash": 503,
+      "violent_repression": 13,
+      "armed_assault": 196,
       "violent_unrest": 17,
       "siege_blockade": 29,
-      "violent_repression": 14,
       "aerial_strike": 3
     },
     "hotspots": [
@@ -183,7 +182,7 @@
         "name": "Mumbai, India",
         "lat": 18.975,
         "lon": 72.8258,
-        "count": 31
+        "count": 29
       },
       {
         "name": "Bengaluru, India",
@@ -195,24 +194,24 @@
         "name": "New Delhi, India",
         "lat": 28.6,
         "lon": 77.2,
-        "count": 19
-      },
-      {
-        "name": "Uttar Pradesh, India",
-        "lat": 27.25,
-        "lon": 80.75,
-        "count": 17
-      },
-      {
-        "name": "Tamil Nadu, India",
-        "lat": 11,
-        "lon": 78,
-        "count": 17
+        "count": 18
       },
       {
         "name": "Hyderabad, India",
         "lat": 17.3753,
         "lon": 78.4744,
+        "count": 16
+      },
+      {
+        "name": "Uttar Pradesh, India",
+        "lat": 27.25,
+        "lon": 80.75,
+        "count": 16
+      },
+      {
+        "name": "Tamil Nadu, India",
+        "lat": 11,
+        "lon": 78,
         "count": 16
       },
       {
@@ -224,89 +223,89 @@
     ]
   },
   "status": {
-    "en": "234 armed incidents reported in the past seven days, most of them in Delhi, Mumbai and Bengaluru.",
-    "nb": "234 væpnede hendelser meldt de siste sju dagene, flest i Delhi, Mumbai og Bengaluru."
+    "en": "204 armed incidents reported in the past seven days, 29% fewer than the week before, most of them in Delhi, Mumbai and Bengaluru.",
+    "nb": "204 væpnede hendelser meldt de siste sju dagene, 29 prosent færre enn uken før, flest i Delhi, Mumbai og Bengaluru."
   },
   "summary": {
-    "en": "Heavy snowfall in Indian-administered Kashmir triggered avalanches that killed four soldiers and buried a seven-year-old girl, while a falling boulder caused additional casualties and disrupted highways and power supplies. In Manipur, suspected Kuki militants opened fire on vehicles in Kamjong district, killing seven Naga civilians, including four civil-society leaders, and injuring two others. Security forces later recovered an arms cache and arrested four suspected insurgents in the same district. The conflict context persists with 437 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Kraftig snøfall i den indisk-administrerte Kashmir utløste snøskred som drepte fire soldater og begravde en syv år gammel jente, mens en fallende stein forårsaket ytterligere tap og forstyrret motorveier og strømforsyninger. I Manipur åpnet antatte Kuki-militante ild mot kjøretøy i Kamjong-distrikt, og drepte syv Naga-sivile, inkludert fire samfunnsledere, og såret to andre. Sikkerhetsstyrker hentet senere inn et våpenlager og arresterte fire mistenkte opprørere i samme distrikt. Konfliktkonteksten vedvarer med 437 dødsfall knyttet til kamper i 2024, ifølge UCDP.",
+    "en": "Heavy snowfall in Indian-administered Kashmir triggered avalanches that killed four soldiers and buried a seven-year-old girl, while a falling boulder caused additional casualties and disrupted highways and power supplies. In Manipur's Kamjong district, suspected Kuki militants opened fire on vehicles, killing seven Naga civilians, including four civil-society leaders, and injuring two others. Security forces later recovered an arms cache and arrested four suspected insurgents in the same district. The conflict context persists with 437 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Kraftig snøfall i den indisk-administrerte Kashmir utløste snøskred som drepte fire soldater og begravde en syv år gammel jente, mens en fallende stein forårsaket ytterligere tap og forstyrret motorveier og strømforsyninger. I Manipur i Kamjong-distriktet åpnet antatte Kuki-militante ild mot kjøretøy, og drepte syv Naga-sivile, inkludert fire samfunnsledere, og såret to andre. Sikkerhetsstyrker hentet senere inn et våpenlager og arresterte fire mistenkte opprørere i samme distrikt. Konfliktkonteksten vedvarer med 437 dødsfall i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-28T20:57:58.841Z",
+    "writtenAt": "2026-12-29T03:49:17.390Z",
     "sources": [
+      {
+        "title": "Winter storm death toll rises to nine in held Kashmir",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2gxVVM1Z3NZa3JiWEc1Z3ExcmZIeURBUVZOeGVFdmh5X2VNb3dlSTlvd2xwYWlWdlpXcXZQVDZqbVVGSmJCdUpYZUpsZ1E0NFlzTW9pWXZvOUJKN3BLbEFDeU9tQ3M3NWpxNkhKVlpza0l4V0t3QjJ5QkJoUnlTRHFMVTdiWF9NWmRBTVRXQ0o?oc=5",
+        "publisher": "Dawn"
+      },
       {
         "title": "Seven Nagas gunned down in Manipur’s Kamjong district",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3ZYblczanNCaHl0d3h2cWhNbWU3REJTQ2pCQmN1T0Qxc083bEliZFJtYmp3QXcxMmV0T0RXbUFHSzVuQ2ZXQm9pMjNEUGdoRG5uQjR1T3FWQlQ4bXdpVExSbW96XzZfRVBJX1ZqVUM5WGc3SXBnRTlfYS1aWGVSN204TE9CdUE5R2RwdzlXYmdPMjJxcVJRckVWSWhJU1hPNE5FNE42X0hSWE12UHV1OEV30gG4AUFVX3lxTE5GRDRxaDlOVi04enoxWFRrR0pqYmNnQjhjeFlXNVcydDUtSlpEZkxEa2UwS0xUMTEzY0YyXzFWZUYtNzBSUGN0amhiWXh5am9lMGJIR1hjeHJHTU81c3lmV1RuQ1UxcHlUT2NxY2cxVzl0UXd0RHNkV1BJdEV6VTlRQ0duMlR5N256Wk1MckRZWWVFRnZzSmd0cndiYV9IcEtuNFVOT3dEZ3RSRGRTX21neDJLU2Ytcms?oc=5",
         "publisher": "The Hindu"
       },
       {
-        "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPckJybjZsZ1Zxc0h2aTh4TnBOV01fRGk4T2VxRkdCS0tEUlAxVjE2M3hLRlZfSWQzeTc4WmNJTjU4SnFjN3FXS2hEUXZrcUswVUxvdWx2N1JTeXBUOW1ubE5JbHktWUxaUjZBYy1mdXg4X2FvR2dKeTlBejZ0aTExOEw1UUJIQklUVXMw0gGLAUFVX3lxTFBtQ1hBNEM1LUpsNkVNblFpNm5ac2NxRjl0Y0t4Z0pueWNENExOdkE1clJ5c3Jyc2ZFekdRWnd1V0RMQVVEaDZvMkFERTYza2NRODVqUUdNbXcyNlk4N29qY1ZCWE9LRUNheHE2ckhqUEFpeTdGQlVuZEdmUl9KZVk2U3dja3FseWx4Rjg?oc=5",
-        "publisher": "DW.com"
+        "title": "Death toll rises to 9 after heavy rain, snow in Indian Kashmir",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenBscFo5dTRvRmRUVE9XZ01IQ2hZb3BnTEQyVTFraks1RmtqTXo4MldrN0RzR0FXN1loNlpoVjZvMDBza2pic1pzMnlXXzZTVG5XTkFJUGhrMlN6RlJsLVJxbDlJMjFJQld4NGVPcFN0YjVaeENPSjhQMG5VbGstRE91aWsxZldJSjR0RUdMRkpGalVmanZyTnNGZjl4M0dBS0dXNGlXbjBTb01j?oc=5",
+        "publisher": "France 24"
       },
       {
-        "title": "Manipur CM Biren Singh condemns Kamjong attack killing seven",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3daQllpZlNTVDFQZ1FBV01VYnBHMVMzbFJMZ1JWN0h5cVlYUlNwSFBFYVB3ZTAwckFUbHQ0VFozMGdON1o4Q2ZFOTFaYXFRMGx3ZjdCY1NCYnY5NU1sWUVtRUgxY3VWdU1uajNYZktoZEczRUxVNkpEN3VlNnlhTkFyckkxa3AwcHlDN2lGbE1QYk9BOEp2SA?oc=5",
-        "publisher": "The News Mill"
+        "title": "Seven killed in Manipur ambush reportedly conducting surveillance mission: Police",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdl82U25BeHA4Um90Y1o3RVQ0dVM5NXZCSEx2UU5UQXM1RU5FZjY5NmYwQzFVQWJDWE5TWm9zdnROYkpOazhkdnlPLXdic0xGaTd4S1c2M2RlalpGMFFlNzkxUVg1QUVmU1lDMTk5MHJxcjctUWwyb1M1VWJSVzRNc0NLdHd3NDB3SjR6SEoySGgyVktHM2k4a1BRLThZbVdycEZzZGROOFZGMnJfZmRiWXUzYkM3Vy1lQkRaTUEzd2JCZkhYRDM2XzRUYjRZOUpBZ1NMdzktMjcybGtNRVE?oc=5",
+        "publisher": "ANI News"
       },
       {
-        "title": "Bodies of 4 soldiers, 2 civilians killed in avalanches retrieved",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFVOaXR2SHVmdzgteDZPVU5mVWlZR051bEE4aDMwbDV3MDJ1cmpNOWo1QTltRDlVZzBwd2ktV2xEazBkUWZFWnpwYnRBTktOcUtMeWpuQ3BPdEhCY0duSlJGTGh0SkpWdlY0blRpQTBPa1M1OXQxQlpseXBWa0pmd2pCc1ptTDFZdWJ5M1Y5ajB3eHlkeEx5YVBtM3FVQl9rb2N4dC1tWQ?oc=5",
-        "publisher": "thekashmirimages.com"
+        "title": "Manipur Violence: 7 Nagas shot dead by suspected militants in Kamjong, 1 injured; probe underway",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNXzZhbW9LVUxPazNTVGo3QUMzcGlDU004TXdSRE9rMzl2ZWJXblZ1MVFEV1E4dFowMnhoTkRweVRCMDhoTzl5NXhPRlY0WGhGUERWLTctOTNwaTNwc0NrYU42YmdMVXJEUXBTUldMcXl6TkNMUU5CQ3NPbkw4WUdNWk81NkFudDFuRnYwWEh1amt2VEdKTEREMkh4aWlLUU1LN203OU12bC1jbkNnWG1oMFNtMHZvT0JPZHFYRE4yaWVzaG1sdjU1QklKeF9JWXhZZDl1bnBB?oc=5",
+        "publisher": "DNA India"
       },
       {
-        "title": "Death toll rises to 9 after heavy rain, snow in Kashmir",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPanpiNlVxanZ1MUhfaUp0MTBkVGNnbVVlVzIyUmFTRzFiUGp2T01xN0EzdWkwcmNTYnFxaDhZSl9ob1ZTcDlvdnNkTUkyekkxYnQtMVNySUIxdkJScGs0NnVSMlRwYjl1dHV0Q2M4N2dqMlNxUGd1aThRTjdBX2djQVdWQjZuQWRleUlaNTM2WmoyZndTZnVISXhxamZxeGtLSVgxSzY2M051VzRHNmdHclFydUlXWW5vX2JvbFNUSzdzcUR2SzJ5d3cwOA?oc=5",
-        "publisher": "Free Malaysia Today"
+        "title": "4 Indian Soldiers Killed in Kashmir Avalanche; 18 Lives Lost in Four Days",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNTJad3cwU2lfTk1oWTU2akxlaHdVUnlQODlHQ0ktMFZXOFNFQmhHaFBIZmoxZG81cXR3TlYydTFHOUpzbUYxY0NDNHpWZDN6SVAtdmUtam5qYmxrWGdV?oc=5",
+        "publisher": "RTV News"
       },
       {
-        "title": "Bodies of 4 soldiers killed in avalanche found; Kashmir death toll rises to 18",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ0dKZWdJUlJSUGNqYkc2MkZ1RHdJVDVKa1RMWjRLZnF3UEtaRmZ0YVBWbGxJMTN5czRFUjl3S3pOakpvaFNXcDZWeC1xajVQX3UwM1RGejJoTTFCVC03WUItdlotdFJFdWdKbUY3ZHZEckJ0cy1qUkw4a0dYTlZVZjN2YmpCaFFSR204VFhYTUpHQmdteFo0OFNBcEMySm9tUFk4RlZ0LXVmVGpDa3N0bEZSd25NQmhVN0xpeTc3SFJRS1lUTWVFVmlvLWNFSXhpaGQ1QkVMR2cwTmE2blHSAeMBQVVfeXFMTl9xSVVlVmhTT0YtSXh4blJ0WTk2VHFFMm1QbFA3TTNyR1UyZzNIR1RseHExNWpjY3ZmVTFIejlnaWxndHZaN0RRdThUd2NiR21LWVZTcG1VQm45a3k0TGdRejE4Z2dhcTdWc3NCX09vc1Y5WV9hajVLbzJSTUNUMldPNmZSX2hjbEpvODNPWEhsd2pmUXM1OW1DNkxaNXpFalQ4Wk1sUHZ1MG13R0tIY2k1WGdLcXZtY2tQZXk1bzR1SVItTmczejhUNHZZejVlZXhuZnBZdEwwdmd4cDJfWk01X00?oc=5",
-        "publisher": "The Times of India"
+        "title": "Seven killed in fresh violence in India's Manipur State",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFdiTTQ2UElOYVRuQUpCQm01RjhqMXJ3NGt2b2hUTXMtNUtoM24yX21kVmtXcDN2bloxTFp6ZHFUZm4xbDk3QmxsSWdKY1Z0dmt2cnUzbkxQRURINlk4WnJRd3FwSFRkV0dEWEU2ZmxFMFdKVEpwOXJEUl9tMVlkMW55SkR0a0pFVlhib0o5UVplY29PZG5vTkl3NA?oc=5",
+        "publisher": "Bangladesh Post"
       },
       {
-        "title": "Seven Killed in Militant Attack in Manipur",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0hoNnhfYk9uOFlJb0lLZ3liWmRXbTk4M0ZleU03ellta0VKY3dnQTNmbVFPY2l2YU5mOVdQWF9rZWJILU1UNmgwWUUzMVNxcjRzd05aMHpHUU1GM3hYMlBCZUpHbFRLT3FOSG1xR0Z6a1pWMTRiVk9ZakpiekZqblZQM0hpdTVocW9YNDVZazdiaW_SAZgBQVVfeXFMTk52cEEtU3NFbUMwM3B5ZjZTc2J3WTZ0VXBVUURSUW4tcUN1d1VfS3RNMnEtYVlrS2ZkX0RfTG55UFVwQ3VMZTdfaUZKcE4wbTVzMjlZWFJrVFd0cktoWDBXbzVrZTNndUVoVXBVVHJmVEtfQm5NTVRTbUdYNkp0ZWExV0N1Ni11RmRvczN1RllzTm5jTFNJS3E?oc=5",
-        "publisher": "Deccan Chronicle"
+        "title": "7 killed in armed group attack in India’s Manipur",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43SHpsZGQ4akpSVzM0Rk4yTG1wLU9hZ0hUS2ZORThqbWtvMWJ2Qk8wVURqRjJUNU56SFRtSmpIdUYyS1VqV0FTaVlreTljX1dIbzVVSHBpU0ptSUlWME9XdEpzZXdOaVQxMXA0?oc=5",
+        "publisher": "Banglanews24"
       },
       {
-        "title": "7 Nagas killed as suspected militants open fire on vehicles in Manipur's Kamjong",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTFB0aFo1WDMzeXRmSExkM0ZBS1lWTEVfejluQTZWaGtxVmNiNlkzRzB6SS1ORmtybTlLRmdKQzkzYnhCV0x1R3p5SzYwZkw2eUhhVllzdXFlYXR3Z0hwdHZwMHJtUXNsX1dUNG00OVpBR0tqYXhLc1FJLXBqRldjUGNPVU1acVd5WTlHQlVPaWtEZS1ZVFdEMGlIZkp3N1czVGFaNTRSVWVwYmZfN2pxSUh3c0E5QUhjMk1tN1owaUQtR0JmT0VZUmpKbnNiLXh0OGZocVZuM2x4MUE2TVVaZ3FDN1NYZ9IB6wFBVV95cUxOcHJpNWdfQk45QXIwZTMydnAweEdJY0xZSVhYVWQ3VW5nZ1ctZVBiRkhuZFlJbF9lMTlzTHZVZFpiVThnc3JNZkp1b1U0cEN2QnJJckhVOGNMTXdVWnR2bk14Tlljc0tsanpOclV5aU1DdG12SllNcWhWMXFIMkpienZYY3g3MXE5TWZPcHp3aHhsNmhXZUxqdXh1UkZGdlZhQ1FPamZKZGluWTRpZUZOQWtKUWYxVTFaeTBma0NiZWxmM0NRUFVvUjBueXBsVkVpMVRKcWlDeGRRMzVVU2lBcnRNSWdaZFpGemVB?oc=5",
-        "publisher": "India Today"
+        "title": "7 Naga Men Killed, One Injured As Suspected Militants Open Fire On Vehicles In Manipur's Kamjong",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTExZa2QtM2FRLVVPODl0c1M4eXZjNG5lUDJiemNrb0c5S1pjYmdyd09zaWlINmRqYUpGMDVjUDBRdjRmSExFZkxPN1dndHd4UkQ0UFZKQzZUOXBlWFFwSG9lRndkbU5CUHpEV1YxSzNvUjJxOUlWZHNPMEJNbTBNaWdxY1FjbWFEZEo0c2VrTGMzWktBeEk2SHdsZG1xYmJvdDFwU1hJR1dpZ0dmMlFkeUdzZ3YxQXZmX3NOX1JjWXdRWjQ0SVVzbVVOYjhDZFhIRHBtdlpvTjFXNkhRc1J0TVRXYzZVSzjSAewBQVVfeXFMTi1ZU09GbHFNeGs1V2xINk1QOElETGlMN1hneG13UkRMZHlfYmNSMGVPRTJBUzBfSjZNckoyY1pfSllFbXdrWWEtaEp4SDJKTDRtN285c0tkUU5YdWpFX3FQTGxPalZFZDlNbS1GTUM2LVlmSC1vM3N6SHhBSHh6azFlaFlOTXNJclFSczNsQUhnWHhMMk1weWN3SlRfdFhMUGtPODVTTXFhNDI1OThCUXZaVjZtemx2Tlh6R29QOVRjT1JSdkpENGtwSWYtRVBCREhlRkdGUldlQ1ZRaUtyeVQ1V1Z4VWlEQ3Mwcko?oc=5",
+        "publisher": "News18"
       },
       {
-        "title": "Civil society leaders among 7 Naga men killed in Manipur ambush",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR043RmVKbFhHZFJFRVc2RUhBZi1NelhWVGpScTZaLVRZUElDZTk2VGFMWVozMlNodXMycWlnSlEzS2pkX1NQYmFPWTFPa0I4cGlQR3FiRnhISHVaRnF5aFd6NkVEVVdNbG95elJURU9YWEszWjZUNHk3QzZiejk3anpwb2ZybGFhTGZ0VlpYR3NTNTB5R2FHTWJPRlJ5UENGTjdJMjQ2WWhlQWpyX3RWRWprdF9DYjY0dEJKU2Rn0gHEAUFVX3lxTE5sbTZfRXRNMkM0X1JTbUZUTUlHZEdTd1JxRFdacnJGR3FfNmFmdXg3ZXFUcnlILTRoS0JRUkU2aG9WUk5XeG05cnplQ0MwM0ZZaElaQktYdWl1R284NWd5YWpWcnhwbXhVWkxJYXBHUXJsMGV1MTI3VTZJMVI1Qm9vNEJNcWVUU2dpR3lwUDhyMEFkbUhTdGRqY01CaE11XzRabDBuTlJnMVlkdzBnWjd3WkVGbHV1Mmh4ajJ5LWM1YWpfams?oc=5",
-        "publisher": "The Indian Express"
+        "title": "7 killed in suspected militant attack in India’s Manipur",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPUkdaODBkQmFVa3lSNUx2cW84N2p3NnJVaTlObWZhcVZlekZGbGJiZGZfRURNbVJjX3lIeFJYXzJudEozeUV3RUs3SXNHZDY2blc0S1ZCZFNFazBsNEZtd1ZsckRxQQ?oc=5",
+        "publisher": "Jagonews24"
       },
       {
-        "title": "Manipur attack: 7 Naga community members killed in Kamjong",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3JGTGt3Ym0yTmhZSHdjSVB1Um55S2hxTnFZcWZDZ2RFdXVNTnM0ZGwwZWczRTg1NGJDYnlkdFZaX1Z3T2dHbHR1MHJGTUZoeE1uT3VxVGhDMENfQVhSUTBpQ3hYSjlXZ1JteVdMeGFtd1VJVDdjcHJqbERwalUtUFhlSHdtRGhSQURRalM2QWZYU1ZYYkNpd1l0S1B2eW81OVM3T1BOVlg4bWZEWlZsWVpFd9IBuAFBVV95cUxNYVVDOGtjREtFQkJTWXdzb08yQjNGT0MyNXFBRzNTRkd1WVNwMlpiaHg2aEZKZHB3R0x6Zjk3QmI4X1lrTHV4OVQ5eTJMcXgxOS1tcllILTlOZGEwN2JOXzVSSW1qenlQeHFqSmRfZms4QV9MelFNdHh0NkdtMGNTUVdUVE5UcEpSeXVRQ3psSXZpUDg4M2hEM1BtN2FGNV9iVGI3MnNPVXJzMXUtMGJfWlFWTEFkZFps?oc=5",
-        "publisher": "Mathrubhumi English"
+        "title": "Manipur: Seven Nagas killed in suspected militant attack in Kamjong",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnk0UVNvT0gtUUJ5TVp3cWNLYzBYUUc0YklpU2l1TkdlSDdTSkRIdWQ5TzVEVTV4b1pDUHJlbWJ6S0J6cUwzRlAxTW9lRDFPWlFTZmRIWXByUDNtMUVScWJHRDJpSFJoT0MxV3pMZllYOGpRRnNPVWVBQndvdEdCemE5bExvajVqRGZHNFRPQWVFR2NPcEZ6MUs2TFI2WkdI0gGmAUFVX3lxTFAwX2R0R0hJTmJaVjVFcHlDbmNTZnRWZU5TNzZ4TkduWi15RlM5Ym40RUt4bGhsN042VmxrU2V0MjNaeXlRN2lLQ1QxTXhRZlI4bjI3bmM0eFA5M0xJUU9oSVItdG9zb0Y5YzJfN3ZUY202UktZMjFEdHNScW5MNXczdy1fa1cxSzRuc3EwalZYTkdKS3pORHI2QUhoeGhlbFZBZlhTSkE?oc=5",
+        "publisher": "Scroll.in"
       },
       {
-        "title": "Seven Naga civilians, including 4 CSO leaders, killed in suspected Kuki militant ambush in Manipur",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSnNyRU1QbWkxSUNINm5wckY3eHkyYjJOTzFYTm1NY2lnVHMzYTBIYUh4VHE5eE1jNjFtLWpyUTJacVZkQWJRXzhodGxEdnhTR2ZrTDJmbVU5Sk1MRHRKbEhMdVJ1N3VOemFTeldkN2xfM0x6MmVfTkVEencxc2Z5LWZvVnlhR3dTLURPRzRscXU0Mmt4Umw4di1QZXBVQUhITXBIQUU1OXNRb2pucWtXVkt5bkRDN3lqYlh2c1d3MFkzU0hjVFVGTVVkOGVxNm1Kcno4UE9vMXFLQTdrMmJlctIB5gFBVV95cUxOM3Zhd0dod3JYRHVxQnNadllaVS11cTNSbjdycll1S1dhT0lDUVdLM3lVaVNrNXJEa1NvV0wwNDM3ZU04cHoxc0x3Z2F4TlRtazNwdDA0d05zZDV4NklmMlB6OGJyRnRQQ0lUX25KVV9zcG5xYjNFbjU1SUU1VHJOLWxlZmF3dXFMZE5yVXpqVDFxRkp6SWlMMzE5MktrdFJnM2hsWEJOUUMwQzFGUXJuZFVIMjNqaC15a3hxNlpoMnc1c0ZjQ2hCNlF0aThhTDNNZFVFQ09VREkyS3ROU2t4RkM4RFd6QQ?oc=5",
-        "publisher": "The Statesman"
+        "title": "Seven Naga Civilians Killed in Suspected Militant Attack in Manipur’s Kamjong",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XVHZYSlVLNU9qa2xjZEc3VVpaZGl2ZERGam5hR0o0cVpRTjZRbTRJbXlwMFNYc2cwU1Rj?oc=5",
+        "publisher": "Howl.Link"
       },
       {
-        "title": "7 From Naga Community Killed In Ambush In Manipur's Kamjong, 2 Injured",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ19DakpUYXZtY0tOcGc4MzlRY1BlOTV5LW01TUhOTE94eVB3MkRDeWpLaXV0eXl1bDdOaDh2WnBKbjhkWHVLTWVNYzMwbTAwM2RVcGd1MXFSR1hKTnpGc3hXOXVGVlBiT2ZHVVNvSl9OMVhMTE9fM21RakpwUUNka3VvR3F0bXBMUmdWdndZTFY4bEpmQ1NSWkl0bkFKZUxEVUgxMllmWTljb0dheWfSAbYBQVVfeXFMTVl6ajJsbmNGS0VoQjcyU0E4MzNwNVFnV3NtTHRCR1pnc1Fra1hsUk84SmkxVkZNZ1hjLVZ6N082dEFSVkJydnJhdktkRFg1MU9vTlh3ZGRuRE1lVHB5UGxpbUpFYk1Sa1ladk5ZeXU3ZDFwM1Q0T3JHbm5SZlZTWk1oR1FYVmNNOW5JNHk3Wm53RjgzaFB6VU5JSHV4WDU4M0RRUUdJdmZNaUQ5OEdjeG1rdFFMUWc?oc=5",
-        "publisher": "NDTV"
+        "title": "7 killed in attack on civilians in Manipur",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53STFRR1pCc2tKSzhra0M5ak45TXhpeV9wRnNyQUc0Um1YcUgxbDdLTDlSZG1xbWZ0VktNcTNWa19JbU9vTjNfaHU3VTlGTXBhemZtUG94V21YMVlLNGVUNG1zZFdnSDFRVEhUakdUNzdmZEc1U1VV?oc=5",
+        "publisher": "Nagaland Post"
       },
       {
-        "title": "7 Naga Civilians Killed in Ambush in Manipur's Kamjong",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZjZoWE5TWTFYNGstcEVJMnk4b2NKR2ZFMWRkZ3NnWHUwNG1SLVlEalM2XzZfUDM1b2MzbjlQMjBnLUJjNDFDQnBydnRORFJzM3VaLVBxZDBDN3E1S2Ftc1ZjWVgzN19CUEo2TzgtSm45TDFFYy1mVjI2My1uVVkxTThSSDQzdDNOVlNySXdNaTVhRldjOVoxM3BsMXNhS1lf0gGgAUFVX3lxTE5mNmhYTlNZMVg0ay1wRUkyeThvY0pHZkUxZGRnc2dYdTA0bVItWURqUzZfNl9QMzVvYzNuOVAyMGctQmM0MUNCcHJ2dE5EUnMzdVotUHFkMEM3cTVLYW1zVmNZWDM3X0JQSjZPOC1KbjlMMUVjLWZWMjYzLW5VWTFNOFJINDN0M05WU3JJd01pNWFGV2M5WjEzcGwxc2FLWV8?oc=5",
-        "publisher": "Pratidin Time"
-      },
-      {
-        "title": "7 Nagas killed in militant attack in Manipur's Kamjong",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVBOVzhORUFLX1pocE03WGxKWmEtRHhRclp5ZDRHa2FOZUl6RktJeGdTRmhKN24wbEVBQzlsTGdWVUw2Ymd2VlBNNG9RdWJqR3pTR0dxTkh5WkpoazhhcS12dVlfT3hSdFdmU05HT0FKY3ZUbGFQU2dCNGFKRDlVUk9UeEZ2REZQMzBLT3k4N2NGVWU5SW9KQ2FJZmt0TklTMnZPUUdkZ9IBtAFBVV95cUxQMWl0OUF2al9FSWpYdm5FMExvUml4V3hPMlJNYmQ2WFA2ZUVxYVppYXBqdmEzR2xSX0lwRDc1LVZXRXZkd00wQndzdmJfMXg1eS03OTV0OTl5MnJ2M0J1eS1laGg5STZxc1kzMk1KQ2RqZ1VOOTJ2STMtRG1VY05JeUxjQ2VWU1dyODFqVzFIajczaFllYlVCU1BFbEZrSUJyXzNuanZYMHJkdEx4QUhLeEZiX08?oc=5",
+        "title": "Four soldiers killed as LoC post swept by avalanche",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaVM3X183dktMc2picHl1c0w2bVJNeEI3NWl4RGdrQndhUVM4V1dmN1IzZm1Tb2R5cnBKNllIZjloRmNPMWZsTWVlVlBfU1BwRmp5SWJLQ3BTVjVTNUZ2dE11dGJJN2d1cHc2X2pDUTlpOWZhRWNocGg4NTMxRlhuQUR3NUxaMTVHUlIwWXJWVnJtTWp4T3BITnFuR0pkZGU2NjBPSdIBsgFBVV95cUxQNXRxbGQ0SDRQSFRQQ0pNSzM5TnNrNjB0WVZ6bUFSbVd3TEFZQlE4M1BhTVk5akVDZ0hldW5zRU1sX0xETFRPSFg2UEo1Z08tcDBnYktkSDVLZlhJYzdyMkd0T0tTLVg1YXZXdnlYdG9BYmZrdWYxMm52VDhtYkpRM1J4b3owUE8xdXFqSFBJTzFja2JvYmsyQVhYM2JOM2tRcE9ZY1F3TzBtSFlzS0Y5ZEdn?oc=5",
         "publisher": "The New Indian Express"
       },
       {
-        "title": "Kuki Zo Council urges EC to defer Manipur polls until peace, security return",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ1RhU1F5QWFEbjZUbU4yT0NhRDlLWXE1eTRDbW51VjlTdHk1YXhQN0NKR2FnMjUySkNhZktKSlB2RnhkRmRkTktfVUNuT0FEZnAtcFJVbXZ0dS11SDRkcUlZcXY4c0RMYTQ2Q01VeUpuSThlaE80a0hMMDJQR0h4eTFkamtUUEktYjcycTJxLWcweXE3azc4Vi1WN2N6V19GQWtrb001MlJCM2p2SldFZXdCRGtyUnVGczlNX3hqMHFUWnVFRTBnUTgzeDZDQmRkelRmUmxuaTNTeDdQWnhKQWQ0dGlVU1Zqa29nSzZBQnZ5X2kwMEZRTEdNaVZFVkpQ0gGGAkFVX3lxTE1OVkdDVFFabEJtQ1BXdXFweDBLb1hLTE10cjZPbXZ1VDh3LThmOExVQV95NGhxRTlKSGhHX2tvN2xoOU1QNENIZXN4dHFGbUh0bGRqTnpxb0dicmMwWXVuNUlueGxLaGRzTHM1cndZdE4tNWh5dTlMT3h6X09SalNmLWFJei0tUURVTGJqVkIxd3R0dHowa2stc1h1U0xpc3Q5dkdIYmtXNUkwX0tQa3p4OVJpTXFMTkZMZTYyMjM4OHBMLUF1SnhTUEo2UWItS2paT1BiRDNtNXhJYlM1STh1RTRZcTktRjJKWHhWclU5Q0VNUlcxc19LQ1piaDY3U1B5Vmh0SVE?oc=5",
-        "publisher": "The Economic Times"
+        "title": "Seven Naga community members shot dead in suspected militant attack in Manipur",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWhGcy1CdS1ybXdFNzFUa05hdzVvRWxmRXdtRmh4YUZYR1dqRlR6TW1LRERzSU84NlRDSWtjSzZLc1pSVUktVDZvUkVWQ1pqVG9tNDlZTG1HbHZwejh2QXA2dm9WTzdSOG1YX0RqNlBCci1Fd3lIa0ZCQWg4TGtjSWpMWFFMcjlhSWx2M2l0Rk9oTWRhTWdQSHJCSlZWNS1kSmo4b3JSRUpSdUoxdVNxWWRXbG0xZVBxR1BaalJfa1Zlc3FQWW5BS0hQZw?oc=5",
+        "publisher": "The Federal"
       }
     ],
     "promptVersion": 6
@@ -513,27 +512,27 @@
   "headlines": [],
   "news": [
     {
-      "title": "Manipur CM Biren Singh condemns Kamjong attack killing seven",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3daQllpZlNTVDFQZ1FBV01VYnBHMVMzbFJMZ1JWN0h5cVlYUlNwSFBFYVB3ZTAwckFUbHQ0VFozMGdON1o4Q2ZFOTFaYXFRMGx3ZjdCY1NCYnY5NU1sWUVtRUgxY3VWdU1uajNYZktoZEczRUxVNkpEN3VlNnlhTkFyckkxa3AwcHlDN2lGbE1QYk9BOEp2SA?oc=5",
-      "publisher": "The News Mill",
-      "domain": "thenewsmill.com",
-      "publishedAt": "2026-12-28T19:32:19.000Z",
+      "title": "Seven killed in Manipur ambush reportedly conducting surveillance mission: Police",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdl82U25BeHA4Um90Y1o3RVQ0dVM5NXZCSEx2UU5UQXM1RU5FZjY5NmYwQzFVQWJDWE5TWm9zdnROYkpOazhkdnlPLXdic0xGaTd4S1c2M2RlalpGMFFlNzkxUVg1QUVmU1lDMTk5MHJxcjctUWwyb1M1VWJSVzRNc0NLdHd3NDB3SjR6SEoySGgyVktHM2k4a1BRLThZbVdycEZzZGROOFZGMnJfZmRiWXUzYkM3Vy1lQkRaTUEzd2JCZkhYRDM2XzRUYjRZOUpBZ1NMdzktMjcybGtNRVE?oc=5",
+      "publisher": "ANI News",
+      "domain": "aninews.in",
+      "publishedAt": "2026-12-29T03:44:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Bodies of 4 soldiers, 2 civilians killed in avalanches retrieved",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFVOaXR2SHVmdzgteDZPVU5mVWlZR051bEE4aDMwbDV3MDJ1cmpNOWo1QTltRDlVZzBwd2ktV2xEazBkUWZFWnpwYnRBTktOcUtMeWpuQ3BPdEhCY0duSlJGTGh0SkpWdlY0blRpQTBPa1M1OXQxQlpseXBWa0pmd2pCc1ptTDFZdWJ5M1Y5ajB3eHlkeEx5YVBtM3FVQl9rb2N4dC1tWQ?oc=5",
-      "publisher": "thekashmirimages.com",
-      "domain": "thekashmirimages.com",
-      "publishedAt": "2026-12-28T19:16:48.000Z",
+      "title": "Manipur Violence: 7 Nagas shot dead by suspected militants in Kamjong, 1 injured; probe underway",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNXzZhbW9LVUxPazNTVGo3QUMzcGlDU004TXdSRE9rMzl2ZWJXblZ1MVFEV1E4dFowMnhoTkRweVRCMDhoTzl5NXhPRlY0WGhGUERWLTctOTNwaTNwc0NrYU42YmdMVXJEUXBTUldMcXl6TkNMUU5CQ3NPbkw4WUdNWk81NkFudDFuRnYwWEh1amt2VEdKTEREMkh4aWlLUU1LN203OU12bC1jbkNnWG1oMFNtMHZvT0JPZHFYRE4yaWVzaG1sdjU1QklKeF9JWXhZZDl1bnBB?oc=5",
+      "publisher": "DNA India",
+      "domain": "dnaindia.com",
+      "publishedAt": "2026-12-29T03:29:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Death toll rises to 9 after heavy rain, snow in Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPanpiNlVxanZ1MUhfaUp0MTBkVGNnbVVlVzIyUmFTRzFiUGp2T01xN0EzdWkwcmNTYnFxaDhZSl9ob1ZTcDlvdnNkTUkyekkxYnQtMVNySUIxdkJScGs0NnVSMlRwYjl1dHV0Q2M4N2dqMlNxUGd1aThRTjdBX2djQVdWQjZuQWRleUlaNTM2WmoyZndTZnVISXhxamZxeGtLSVgxSzY2M051VzRHNmdHclFydUlXWW5vX2JvbFNUSzdzcUR2SzJ5d3cwOA?oc=5",
-      "publisher": "Free Malaysia Today",
-      "domain": "freemalaysiatoday.com",
-      "publishedAt": "2026-12-28T19:06:45.000Z",
+      "title": "Winter storm death toll rises to nine in held Kashmir",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2gxVVM1Z3NZa3JiWEc1Z3ExcmZIeURBUVZOeGVFdmh5X2VNb3dlSTlvd2xwYWlWdlpXcXZQVDZqbVVGSmJCdUpYZUpsZ1E0NFlzTW9pWXZvOUJKN3BLbEFDeU9tQ3M3NWpxNkhKVlpza0l4V0t3QjJ5QkJoUnlTRHFMVTdiWF9NWmRBTVRXQ0o?oc=5",
+      "publisher": "Dawn",
+      "domain": "dawn.com",
+      "publishedAt": "2026-12-29T03:26:07.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
@@ -545,6 +544,202 @@
         "subject": "Kashmir",
         "kind": "place"
       }
+    },
+    {
+      "title": "4 Indian Soldiers Killed in Kashmir Avalanche; 18 Lives Lost in Four Days",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNTJad3cwU2lfTk1oWTU2akxlaHdVUnlQODlHQ0ktMFZXOFNFQmhHaFBIZmoxZG81cXR3TlYydTFHOUpzbUYxY0NDNHpWZDN6SVAtdmUtam5qYmxrWGdV?oc=5",
+      "publisher": "RTV News",
+      "domain": "rtvonline.com",
+      "publishedAt": "2026-12-29T03:11:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Seven killed in fresh violence in India's Manipur State",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbFdiTTQ2UElOYVRuQUpCQm01RjhqMXJ3NGt2b2hUTXMtNUtoM24yX21kVmtXcDN2bloxTFp6ZHFUZm4xbDk3QmxsSWdKY1Z0dmt2cnUzbkxQRURINlk4WnJRd3FwSFRkV0dEWEU2ZmxFMFdKVEpwOXJEUl9tMVlkMW55SkR0a0pFVlhib0o5UVplY29PZG5vTkl3NA?oc=5",
+      "publisher": "Bangladesh Post",
+      "domain": "bangladeshpost.net",
+      "publishedAt": "2026-12-29T03:06:43.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "7 killed in armed group attack in India’s Manipur",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43SHpsZGQ4akpSVzM0Rk4yTG1wLU9hZ0hUS2ZORThqbWtvMWJ2Qk8wVURqRjJUNU56SFRtSmpIdUYyS1VqV0FTaVlreTljX1dIbzVVSHBpU0ptSUlWME9XdEpzZXdOaVQxMXA0?oc=5",
+      "publisher": "Banglanews24",
+      "domain": "en.banglanews24.com",
+      "publishedAt": "2026-12-29T03:03:26.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "7 Naga Men Killed, One Injured As Suspected Militants Open Fire On Vehicles In Manipur's Kamjong",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTExZa2QtM2FRLVVPODl0c1M4eXZjNG5lUDJiemNrb0c5S1pjYmdyd09zaWlINmRqYUpGMDVjUDBRdjRmSExFZkxPN1dndHd4UkQ0UFZKQzZUOXBlWFFwSG9lRndkbU5CUHpEV1YxSzNvUjJxOUlWZHNPMEJNbTBNaWdxY1FjbWFEZEo0c2VrTGMzWktBeEk2SHdsZG1xYmJvdDFwU1hJR1dpZ0dmMlFkeUdzZ3YxQXZmX3NOX1JjWXdRWjQ0SVVzbVVOYjhDZFhIRHBtdlpvTjFXNkhRc1J0TVRXYzZVSzjSAewBQVVfeXFMTi1ZU09GbHFNeGs1V2xINk1QOElETGlMN1hneG13UkRMZHlfYmNSMGVPRTJBUzBfSjZNckoyY1pfSllFbXdrWWEtaEp4SDJKTDRtN285c0tkUU5YdWpFX3FQTGxPalZFZDlNbS1GTUM2LVlmSC1vM3N6SHhBSHh6azFlaFlOTXNJclFSczNsQUhnWHhMMk1weWN3SlRfdFhMUGtPODVTTXFhNDI1OThCUXZaVjZtemx2Tlh6R29QOVRjT1JSdkpENGtwSWYtRVBCREhlRkdGUldlQ1ZRaUtyeVQ1V1Z4VWlEQ3Mwcko?oc=5",
+      "publisher": "News18",
+      "domain": "news18.com",
+      "publishedAt": "2026-12-29T02:56:58.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "7 killed in suspected militant attack in India’s Manipur",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPUkdaODBkQmFVa3lSNUx2cW84N2p3NnJVaTlObWZhcVZlekZGbGJiZGZfRURNbVJjX3lIeFJYXzJudEozeUV3RUs3SXNHZDY2blc0S1ZCZFNFazBsNEZtd1ZsckRxQQ?oc=5",
+      "publisher": "Jagonews24",
+      "domain": "jagonews24.com",
+      "publishedAt": "2026-12-29T02:53:33.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Manipur: Seven Nagas killed in suspected militant attack in Kamjong",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnk0UVNvT0gtUUJ5TVp3cWNLYzBYUUc0YklpU2l1TkdlSDdTSkRIdWQ5TzVEVTV4b1pDUHJlbWJ6S0J6cUwzRlAxTW9lRDFPWlFTZmRIWXByUDNtMUVScWJHRDJpSFJoT0MxV3pMZllYOGpRRnNPVWVBQndvdEdCemE5bExvajVqRGZHNFRPQWVFR2NPcEZ6MUs2TFI2WkdI0gGmAUFVX3lxTFAwX2R0R0hJTmJaVjVFcHlDbmNTZnRWZU5TNzZ4TkduWi15RlM5Ym40RUt4bGhsN042VmxrU2V0MjNaeXlRN2lLQ1QxTXhRZlI4bjI3bmM0eFA5M0xJUU9oSVItdG9zb0Y5YzJfN3ZUY202UktZMjFEdHNScW5MNXczdy1fa1cxSzRuc3EwalZYTkdKS3pORHI2QUhoeGhlbFZBZlhTSkE?oc=5",
+      "publisher": "Scroll.in",
+      "domain": "scroll.in",
+      "publishedAt": "2026-12-29T02:41:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Seven Naga Civilians Killed in Suspected Militant Attack in Manipur’s Kamjong",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XVHZYSlVLNU9qa2xjZEc3VVpaZGl2ZERGam5hR0o0cVpRTjZRbTRJbXlwMFNYc2cwU1Rj?oc=5",
+      "publisher": "Howl.Link",
+      "domain": "t.co",
+      "publishedAt": "2026-12-29T02:35:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "7 killed in attack on civilians in Manipur",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53STFRR1pCc2tKSzhra0M5ak45TXhpeV9wRnNyQUc0Um1YcUgxbDdLTDlSZG1xbWZ0VktNcTNWa19JbU9vTjNfaHU3VTlGTXBhemZtUG94V21YMVlLNGVUNG1zZFdnSDFRVEhUakdUNzdmZEc1U1VV?oc=5",
+      "publisher": "Nagaland Post",
+      "domain": "nagalandpost.com",
+      "publishedAt": "2026-12-29T02:33:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Four soldiers killed as LoC post swept by avalanche",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaVM3X183dktMc2picHl1c0w2bVJNeEI3NWl4RGdrQndhUVM4V1dmN1IzZm1Tb2R5cnBKNllIZjloRmNPMWZsTWVlVlBfU1BwRmp5SWJLQ3BTVjVTNUZ2dE11dGJJN2d1cHc2X2pDUTlpOWZhRWNocGg4NTMxRlhuQUR3NUxaMTVHUlIwWXJWVnJtTWp4T3BITnFuR0pkZGU2NjBPSdIBsgFBVV95cUxQNXRxbGQ0SDRQSFRQQ0pNSzM5TnNrNjB0WVZ6bUFSbVd3TEFZQlE4M1BhTVk5akVDZ0hldW5zRU1sX0xETFRPSFg2UEo1Z08tcDBnYktkSDVLZlhJYzdyMkd0T0tTLVg1YXZXdnlYdG9BYmZrdWYxMm52VDhtYkpRM1J4b3owUE8xdXFqSFBJTzFja2JvYmsyQVhYM2JOM2tRcE9ZY1F3TzBtSFlzS0Y5ZEdn?oc=5",
+      "publisher": "The New Indian Express",
+      "domain": "newindianexpress.com",
+      "publishedAt": "2026-12-29T02:13:50.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Seven Naga community members shot dead in suspected militant attack in Manipur",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWhGcy1CdS1ybXdFNzFUa05hdzVvRWxmRXdtRmh4YUZYR1dqRlR6TW1LRERzSU84NlRDSWtjSzZLc1pSVUktVDZvUkVWQ1pqVG9tNDlZTG1HbHZwejh2QXA2dm9WTzdSOG1YX0RqNlBCci1Fd3lIa0ZCQWg4TGtjSWpMWFFMcjlhSWx2M2l0Rk9oTWRhTWdQSHJCSlZWNS1kSmo4b3JSRUpSdUoxdVNxWWRXbG0xZVBxR1BaalJfa1Zlc3FQWW5BS0hQZw?oc=5",
+      "publisher": "The Federal",
+      "domain": "thefederal.com",
+      "publishedAt": "2026-12-29T01:52:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Manipur Violence: Seven killed, One Injured As Suspected Militants Fire On Vehicles In Kamjong",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGtMN1U0NUE0X3RteHMxazhEWFhXNTk4eFdpX2YtU2FWd0c4ZXktSHFGTlhldV9nYXNXWDNxc2tFbXB0RzNnNmozdUVwWUdSeWZ0SEdtNExwcU1tTGRlcjVvMm94dGV3Uld6U05Ddm9TaWhXaW5aTFVBU09WT3l4Y1VsZF9MZ3ZnS29tcW9IeXBISXgxYUVPT3pDekZQa0pfZVI3ZlFnTXo2bnhSNDNKdFZkYS04MElOb251RFRSbGR5VTZyMzQxcWRCcHRoOEU?oc=5",
+      "publisher": "NDTV Profit",
+      "domain": "ndtvprofit.com",
+      "publishedAt": "2026-12-29T01:08:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Four soldiers die in fresh avalanche in Kupwara, heavy snowfall cuts off Kashmir villages",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSjJYQWVPVHN6MXNnQWpWZ3hOaktrcUM2a0pGMmVfZjlONEYwQ3RfRU1NbnFUb1pmelJnbW1DbjR3ZWxOVDNEY293UXR3RHFXdzlJNm5zTHpPSGh6OGdISkRMUXRzSzVGSDJTeVNyN28temJqekw5bVIzUWxnaGRlekpocGswLUw0S2NFMGZ0OTZUQzRrMmY2YXlfeHNVVElFTGJMdzgyUmpDQlU4VDkyeGdzVXBRaXVwVEV1Z3RNdUNxbUMzd3l5M0c3aEVFbTBXcnVBV3hHN1VLWGhzVk1v0gHkAUFVX3lxTFBXTVd4alhhUnBPeE1XUVdQWEt5dndyYXhfaEZodUdFME54Z25EYUp0Z2JDQktjT2tmbDNnMkg0b01FYnFabG51eHZ3SW5CaFNxWEpjZDA1d2hGd1MwRmFFT3Bmam1Sc1FpcEh5N2xZelJTTVVEUWZ4WDZnQ2JLUEpkR0dZLTFRNWpuRDVyUW5OYW1PZTNYRHNsY1lDVUd5UzlxOUxtSWV3MXYxeWk2S0VuSlVqWVE2MHc2ZE4xYjduVHZBRXphVjNrWHVZOGNTYTBlSDE4RE1mQVdVSVoxUjdSQ29idw?oc=5",
+      "publisher": "Telegraph India",
+      "domain": "telegraphindia.com",
+      "publishedAt": "2026-12-29T01:00:56.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
+        "license": "Public domain",
+        "subject": "Kashmir",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Zero Local Terrorist Recruitment Reflects Public Trust: LG",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaTBQMmQtaGtqdzZsaXNTak5JVWp0V3BNcVgtMHR1Y1hhb1pjVjdRaDN6SEVOWWRyMjRlRXpwNS1kaDFGcmZBYnp4S0trZWU2SE1CMFdmVjY1eXJFZXVlVDJMQnV6VHRiaEJnNjBDUGpfa0l0ZGlvdlVNNGhXWHJBX1YycVc5VEFzLXNJNURkWWJrV2JkT2UxV3E2N2FUdw?oc=5",
+      "publisher": "Kashmir Observer",
+      "domain": "kashmirobserver.net",
+      "publishedAt": "2026-12-29T00:46:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "What is behind Manipur state shooting?",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRUJJd3hha3dEOF9WSkJ2Z09SUkZiOXpmNnRfTmRCLXkyNDk4Mno5Q0xrS0NwdDlxYVFFbVVnQllYV1lzSjNaY3BFVkFma1RzZTJrV0dtb25SYm1MTWVraE9uNjdlS3pvZGc?oc=5",
+      "publisher": "Latest news from Azerbaijan",
+      "domain": "news.az",
+      "publishedAt": "2026-12-29T00:31:36.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Kuki-Zo council urges ECI to defer Manipur polls, cites security concerns",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDI1RlNvSVZ6bzd0c2Z6VE5aZVc0NnUxcUlfSHo0YzJPMGtpYzdobjNMRFFMeTRCRGp6RVRMVC1YbXB6S0NHSFJPeU1vMTVoVVdtR01uTlFhaG8zbzhfSmh1WXdibGZkSUVvQThrcEQtcmVHZ1VPaEZpT091WllQVkpHdFdJSTZEX01wOXlpMExmQkhPNmVKT2F3a2NXYUUtVllhRDNnNk1WUnA5SVJFb2RUeHBOazJTaDNWLVVmT0lyUlNLMWhyS2hCODd5Ri1GUHl4RS1tbjBxZlFJQ2xidV9B0gHnAUFVX3lxTE1GRnRjNXZHQnFsQ25RbXZYazdIaFU5V2tPOTUtQllKUGxfOFFWUW1DZTdfMlpHbG1CcFVPUXRtaHlEUW9rX1F4eWlxUTdLWlBXMkFHRnlOa1FTc2I1ZnhRMVhiZ3VidnphZWxta3ozbmJnMEhfc3FoWVcxV3dOa3pjZ1JVUHlHVmE4Um5FUUVHY1BQZnBYMU50eHhvS09mOEtUTXNQMS1iM1pUMGZoampWZHAxUmhmQ2ktY1gwT0RVN2ZaeS10NmplRmdvNkN4dmJNUUNPTWk0aV9fQkM1TDJqOEpQckdCSQ?oc=5",
+      "publisher": "The Times of India",
+      "domain": "timesofindia.indiatimes.com",
+      "publishedAt": "2026-12-29T00:24:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Two extortion suspects held in Manipur",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jU2N0VDdwZ0RBVzhBS3cyVEE2a1Fka1o1RVVoYW4zZ1NaVDlDSHdBUnZKSEJ1c1VyQzVyaGFjR0dQaWJDdTRuNFpPTHhsMWZFUjYxMUhnTUlHb3JCM0hLWXFfbzhJdjU3MGlITlFUYmllQ21z?oc=5",
+      "publisher": "Brighter Kashmir",
+      "domain": "brighterkashmir.com",
+      "publishedAt": "2026-12-28T22:41:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "4 soldiers killed in avalanche in Machil",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5razYzcGNnaVgwa1ZwNmpRRVl0aDdCTF9kRmJuLVlSblQxZXdyWVIzLWpVWGo3aEczd0Z4ajZJRXF0XzNHWlRGR3lUczAxdXh0SDFJby12QnJZMkJDUnU3VlRuYUNDazZUSmRCR1FMdEZQMUVjNnlr?oc=5",
+      "publisher": "Brighter Kashmir",
+      "domain": "brighterkashmir.com",
+      "publishedAt": "2026-12-28T22:09:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "4 soldiers die after avalanche hits LoC in Jammu and Kashmir's Kupwara",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlFmMG5DR0NwVUE3VlhYOGlKaV9qQWJvRVNlclhjcFVzTGpVOEhISGxYNzN3SU5Cd3RSY1VSU0I2dE1vbDBYUzVyU3dxX0F0bm4zQWFCaXVxZ09jNzhNMWJvVU41OEdaa25NdlQzcjhzQlNHSnRaSm5iZ29qYWthTms3bFlmQV92R001MjBudXJZZ3NzOVhpQUU3RG5YUk5jYUdWNzRNQmdMeDBNU1FYTHlPRDNDTk01U0JvM3lfRldFNERIWm9KclNB0gHPAUFVX3lxTFBTOXpfVkprQkJEcWFpRlJFcFA2S0IxNHRfVzVELVNyb0xjWVVZOUwzdHVqQzk1bVp2WG1sby1QcG0tM3ZmQmlPS21WQld2c1BucVRWMk1qaU5qS0lvZkNsb3VkTjBPc055TVl4aVQxc1JDRVlHUEhZcU5WcG1hMTN5ejBRSVQwbkx2YXpSajJXN2xtTDJILUUxVnVqVUF3eEM5c3EyakhlaTd3cjJKaFRPcG5xRk1JOXhBcUpCbDk1WGcxVFBvLXFWSzEwZUJ5WQ?oc=5",
+      "publisher": "India Today",
+      "domain": "indiatoday.in",
+      "publishedAt": "2026-12-28T21:21:15.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hari_niwas.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hari_niwas.jpg/330px-Hari_niwas.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hari_niwas.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Imviiku",
+        "license": "CC BY-SA 4.0",
+        "subject": "Jammu",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Bodies of 4 soldiers, 2 civilians killed in avalanches retrieved",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFVOaXR2SHVmdzgteDZPVU5mVWlZR051bEE4aDMwbDV3MDJ1cmpNOWo1QTltRDlVZzBwd2ktV2xEazBkUWZFWnpwYnRBTktOcUtMeWpuQ3BPdEhCY0duSlJGTGh0SkpWdlY0blRpQTBPa1M1OXQxQlpseXBWa0pmd2pCc1ptTDFZdWJ5M1Y5ajB3eHlkeEx5YVBtM3FVQl9rb2N4dC1tWQ?oc=5",
+      "publisher": "The Kashmir Images Newspaper",
+      "domain": "thekashmirimages.com",
+      "publishedAt": "2026-12-28T20:11:20.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Manipur CM Biren Singh condemns Kamjong attack killing seven",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3daQllpZlNTVDFQZ1FBV01VYnBHMVMzbFJMZ1JWN0h5cVlYUlNwSFBFYVB3ZTAwckFUbHQ0VFozMGdON1o4Q2ZFOTFaYXFRMGx3ZjdCY1NCYnY5NU1sWUVtRUgxY3VWdU1uajNYZktoZEczRUxVNkpEN3VlNnlhTkFyckkxa3AwcHlDN2lGbE1QYk9BOEp2SA?oc=5",
+      "publisher": "The News Mill",
+      "domain": "thenewsmill.com",
+      "publishedAt": "2026-12-28T19:32:19.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Seven killed in Manipur's Kamjong; Former CM Biren Singh says \"deeply anguished by loss of civilian lives\"",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd0c1a2lXUnF3cms3TEx1dzNOOVh1RGlNR1dIQlRyZ1M3ZzExd0hnc3I0OWE2N3pyVVIwMTdLUjZ2bW00bmt6Ni1neTdTaElVdW9PTkxOclVwVHpkS0FlY0dkcE1oREZZZVdJTTIzS2lSaEVWRTZXZGoyS2pRWUtHR3VrYkNWTzR0VHg4bzNIWG9PQkNYN0ZLa3RoRFVFUXhkS1BncV9KT3pCV3NwaXZ5eFV5bUJaV0g0eE1PamFsTjB1c2tjNDFQbEtlZHZQT0VDYUR1M1BGN1FjVXpCX3kwam1iWmRGM1FLd2RRWUF1S2hOQQ?oc=5",
+      "publisher": "ANI News",
+      "domain": "aninews.in",
+      "publishedAt": "2026-12-28T19:27:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "4 army soldiers killed as massive avalanche hits forward post in Kashmir's Kupwara",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd282QUF2TjlnOTFyNFg1dlM4eWh4X0NINVo2OUV0cFFfRjZHbl9ITWh6OUNKakpYa0ZXYzlNczhTT0FqLVpjMV82REhFTHNzTk13Wk1hWXlMVTZldnlyMWVsYWFXbkdCaU52RktkdGZjc0ZtbVI3dG56MGJqdHFFSDFRVDJacjExS093dGtTdzkwZ1U5Y052bFFCUi1BWVQ5X1QwT2ZZeGxjVFBSQXhLUTRmUEhXVHltTnB4SzEyaDF4QQ?oc=5",
+      "publisher": "Indiablooms",
+      "domain": "indiablooms.com",
+      "publishedAt": "2026-12-28T19:24:43.000Z",
+      "via": "gnews"
     },
     {
       "title": "Bodies of 4 soldiers killed in avalanche found; Kashmir death toll rises to 18",
@@ -589,14 +784,6 @@
       "via": "gnews"
     },
     {
-      "title": "Manipur attack: 7 Naga community members killed in Kamjong",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3JGTGt3Ym0yTmhZSHdjSVB1Um55S2hxTnFZcWZDZ2RFdXVNTnM0ZGwwZWczRTg1NGJDYnlkdFZaX1Z3T2dHbHR1MHJGTUZoeE1uT3VxVGhDMENfQVhSUTBpQ3hYSjlXZ1JteVdMeGFtd1VJVDdjcHJqbERwalUtUFhlSHdtRGhSQURRalM2QWZYU1ZYYkNpd1l0S1B2eW81OVM3T1BOVlg4bWZEWlZsWVpFd9IBuAFBVV95cUxNYVVDOGtjREtFQkJTWXdzb08yQjNGT0MyNXFBRzNTRkd1WVNwMlpiaHg2aEZKZHB3R0x6Zjk3QmI4X1lrTHV4OVQ5eTJMcXgxOS1tcllILTlOZGEwN2JOXzVSSW1qenlQeHFqSmRfZms4QV9MelFNdHh0NkdtMGNTUVdUVE5UcEpSeXVRQ3psSXZpUDg4M2hEM1BtN2FGNV9iVGI3MnNPVXJzMXUtMGJfWlFWTEFkZFps?oc=5",
-      "publisher": "Mathrubhumi English",
-      "domain": "english.mathrubhumi.com",
-      "publishedAt": "2026-12-28T17:57:58.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Seven Naga civilians, including 4 CSO leaders, killed in suspected Kuki militant ambush in Manipur",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSnNyRU1QbWkxSUNINm5wckY3eHkyYjJOTzFYTm1NY2lnVHMzYTBIYUh4VHE5eE1jNjFtLWpyUTJacVZkQWJRXzhodGxEdnhTR2ZrTDJmbVU5Sk1MRHRKbEhMdVJ1N3VOemFTeldkN2xfM0x6MmVfTkVEencxc2Z5LWZvVnlhR3dTLURPRzRscXU0Mmt4Umw4di1QZXBVQUhITXBIQUU1OXNRb2pucWtXVkt5bkRDN3lqYlh2c1d3MFkzU0hjVFVGTVVkOGVxNm1Kcno4UE9vMXFLQTdrMmJlctIB5gFBVV95cUxOM3Zhd0dod3JYRHVxQnNadllaVS11cTNSbjdycll1S1dhT0lDUVdLM3lVaVNrNXJEa1NvV0wwNDM3ZU04cHoxc0x3Z2F4TlRtazNwdDA0d05zZDV4NklmMlB6OGJyRnRQQ0lUX25KVV9zcG5xYjNFbjU1SUU1VHJOLWxlZmF3dXFMZE5yVXpqVDFxRkp6SWlMMzE5MktrdFJnM2hsWEJOUUMwQzFGUXJuZFVIMjNqaC15a3hxNlpoMnc1c0ZjQ2hCNlF0aThhTDNNZFVFQ09VREkyS3ROU2t4RkM4RFd6QQ?oc=5",
       "publisher": "The Statesman",
@@ -629,11 +816,19 @@
       "via": "gnews"
     },
     {
-      "title": "7 Nagas killed in militant attack in Manipur's Kamjong",
+      "title": "Seven Nagas killed as militants carry out ambush attack in Manipur's Kamjong",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVBOVzhORUFLX1pocE03WGxKWmEtRHhRclp5ZDRHa2FOZUl6RktJeGdTRmhKN24wbEVBQzlsTGdWVUw2Ymd2VlBNNG9RdWJqR3pTR0dxTkh5WkpoazhhcS12dVlfT3hSdFdmU05HT0FKY3ZUbGFQU2dCNGFKRDlVUk9UeEZ2REZQMzBLT3k4N2NGVWU5SW9KQ2FJZmt0TklTMnZPUUdkZ9IBtAFBVV95cUxQMWl0OUF2al9FSWpYdm5FMExvUml4V3hPMlJNYmQ2WFA2ZUVxYVppYXBqdmEzR2xSX0lwRDc1LVZXRXZkd00wQndzdmJfMXg1eS03OTV0OTl5MnJ2M0J1eS1laGg5STZxc1kzMk1KQ2RqZ1VOOTJ2STMtRG1VY05JeUxjQ2VWU1dyODFqVzFIajczaFllYlVCU1BFbEZrSUJyXzNuanZYMHJkdEx4QUhLeEZiX08?oc=5",
       "publisher": "The New Indian Express",
       "domain": "newindianexpress.com",
       "publishedAt": "2026-12-28T17:23:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "7 Nagas killed, 2 injured in Manipur attack: Officials | India News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWGV1SGpkS0tiMVlGOGh0ZTUtVFA3bTJuWGJXdGdGM3p0NnFGdXNzRHg0ZEVpWWRROEtnUHl5S0wxd1JYa0x2X2lySmFHWkpPeXBQNjJnVkE0Y3p3OGl6aVpsUXFwRDlyVjRxaktHaERPM2pDMTVvdlBBTXhma2tkbXVDaW9Od1Z5ZkptWTlaejRPLWZHbEJ1LVlSWGR6NGVTbXRFYzM1UjVYOGpyN3V1LS01VzRoNTNkbWlrM3BUWGZkTjRDc0FQSzctXzlEZ9IB0wFBVV95cUxOYWJ3VEVENFBFSXRSOFBfeWE1dFNNQkh5WVd2WjZlWklySlphNXJtc29fWXBmOWhGRzl4OExfaHFaR1JPZGhwTVlJWVZiLUlfUlNmY0RSeHRBSjM1RV9vRHVMLWxoVm1NaVJ4dlJFWmpSSXgyci11LWxYY0EybTJGczlTOGF6dldwU3Y2LTdORE1QMHpuMkU2a3ZBTHFWc2hzSkFYRXoySVlvTGdzWDYtcEdzSmVOU1hzTDYyRnNzcGp0VWFibU10NVhFdDRNWnhxYjJn?oc=5",
+      "publisher": "Hindustan Times",
+      "domain": "hindustantimes.com",
+      "publishedAt": "2026-12-28T17:11:24.000Z",
       "via": "gnews"
     },
     {
@@ -658,6 +853,14 @@
       "publisher": "Only Kashmir",
       "domain": "onlykashmir.in",
       "publishedAt": "2026-12-28T16:53:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Seven Naga community members killed in Manipur militant attack",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEk5TWhyS2hORFNiTmljQjdxSk1uRmxaMWtzdm5NSG9HRFlhNnZ4ejA4dnd1aW9VMTRabGRFZmY1X1VlY2JtYnBja2FzQ1g3TmNXTXFjSm8zdGdrZGU0TGlIS2gzbk5hT1kyNDBPVjk1M1dzblZvVlZrdnYwTTJaVEhmQW5JcHRHUzhpUDdDYi1EZURJZzdfZVJ6QlZNNnA3eG85ekh30gGoAUFVX3lxTE5RNkF0OUlCSFEtZ25JNTBOUW9wMTBZaE82eG5PR1Q0NWZlTjhIQ3NiOF9ReWZhTkRValczcFZaY2ZOOVhfckY4ZDhNMUlHSW9XT0VMMUUtblJCV056cGhNb1hyN0lBQjMtWjJkQURWUENSdWJJVVBkQXZucmY3c1o5c0dtRkNfbGdrbzBtbHJXTEJyckpjSVYzXzVlQy1uMW9ldkJ6Ym5vVA?oc=5",
+      "publisher": "Rediff.com",
+      "domain": "rediff.com",
+      "publishedAt": "2026-12-28T16:37:43.000Z",
       "via": "gnews"
     },
     {
@@ -687,15 +890,25 @@
       }
     },
     {
-      "title": "Kuki-Zo Council urges EC seeking deferment of Manipur polls untill peace return",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUxjQ1pIeVVXUlh4ZklrNG14M1FmcU40YkU5M3NyNmtMODE5Z183bk00b1JtUVhZUk5SNHRqSThacjVaVEZmMF9yUnptd2FQb2pKMTdkRndvLWU3cEJQaDdremtOWlR5UlcyTzJBNzR0dHhxTzRXMEpLSk4tOWtuTDhfVnFPUFkzdFRfX0hUSkZ6ZjBEdkh0TmozS1FYRE9iUzMwQjRGM19OMVhUYU5wbV9teTVKWjVObVdMMGhNZEI?oc=5",
-      "publisher": "www.indiagazette.com",
-      "domain": "indiagazette.com",
-      "publishedAt": "2026-12-28T15:59:00.000Z",
-      "via": "gnews"
+      "title": "Snow and rain toll in Jammu and Kashmir rises to 11 as seven remain missing after avalanche",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXk1Z0lRcWVtUVJzWE41NGdVSDI3Z3pOTXFVNlR5SEFyNWwtNVdlUDItYlQ5WFZBeVhkcnNxc3lEbkRxZzN6cFlrbVplT3JzS0hnZ3oyX1NWQXBkRFIzdEJycDctbVl5NTNuOXVSRE1fakRmMllNcHdKNGwzTEYwN0xrQmo4WjdrU0R2U3cyc2tlT3BiVjYzTGltcGNOUEV1c0xwMWsxVGw5UURCdnZSZEhFRGlPR1Nv?oc=5",
+      "publisher": "Goa Chronicle",
+      "domain": "goachronicle.com",
+      "publishedAt": "2026-12-28T15:59:42.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hari_niwas.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hari_niwas.jpg/330px-Hari_niwas.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hari_niwas.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Imviiku",
+        "license": "CC BY-SA 4.0",
+        "subject": "Jammu",
+        "kind": "place"
+      }
     },
     {
-      "title": "Zero local terrorist recruitment reflects success of Whole-of-Govt approach: LG Sinha",
+      "title": "Zero local terrorist recruitment reflects success of Whole-of-Govt approach: LG Sinha | KNO",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa0xic3JXVmxVYVRzbUIxMHpvSG4yZFhrQXAtemt4UFFRaTVjNlRzdmVCZ2Z2UVIwRU5XS3lMcGtBLTV3Mm15djNidlBrMERldUwyRV9veEIteGk2UXJ4N3RRM0FGTHJ4S3Q3NXI1UmpBWlVsQl9BdWJ3eEtLcWlJcVhhbDhybnVCcDdwbGlnM1ZGVHRieUUyX3Q1eU5DQ0hpSEltUjZQM0FESGVYVlpZaXdkbTZrS3FrUzhfQXNTMU1qdUZIZmJmX2V1TlA0WlVyck9qN2wzZ2pWNW8?oc=5",
       "publisher": "Kashmir News Observer",
       "domain": "kashmirnewsobserver.com",
@@ -852,10 +1065,10 @@
     },
     {
       "title": "Death toll rises to 9 after heavy rain, snow in Indian Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3dBMDZOd0xnN3d1dmZMWGJ4MHpmLWp4VXpuTzVObHM2SkFqdWZqQXB5ZnFqaEZGY3ZhdGQ4ZVI5N191M2FsbFg4dHlST3piQjlCUm1KSlFTeldKU1kxY1R2aTBsYVpsWWJpRkt3amJLdnQ5ekdtbHdPN0ZuX2FnQVZRcmpWc2JhVWFYNUg1Q0ZlOFZKeDhaQW95QXd2Qndu?oc=5",
-      "publisher": "CTV News",
-      "domain": "ctvnews.ca",
-      "publishedAt": "2026-12-28T12:18:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenBscFo5dTRvRmRUVE9XZ01IQ2hZb3BnTEQyVTFraks1RmtqTXo4MldrN0RzR0FXN1loNlpoVjZvMDBza2pic1pzMnlXXzZTVG5XTkFJUGhrMlN6RlJsLVJxbDlJMjFJQld4NGVPcFN0YjVaeENPSjhQMG5VbGstRE91aWsxZldJSjR0RUdMRkpGalVmanZyTnNGZjl4M0dBS0dXNGlXbjBTb01j?oc=5",
+      "publisher": "France 24",
+      "domain": "france24.com",
+      "publishedAt": "2026-12-28T11:59:40.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
@@ -885,6 +1098,24 @@
       "via": "gnews"
     },
     {
+      "title": "Kashmir avalanche death toll rises to 11",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeThhTzJXMU9kbUVEYmZRUXZQejZzNUdoemVqc21HTnp1NUZPUlY2dlJnZ0RCZUVENEI5Zm1kUTNnVWRmNWl6SFduWDNuNDM3Ykc5a3BsOFhfYzlDTFJrLUczaFBUR0xvMFh2b21QaFpEYktPWXpqUlhLR3FPZ3dWQlRR?oc=5",
+      "publisher": "Egyptian Gazette",
+      "domain": "egyptian-gazette.com",
+      "publishedAt": "2026-12-28T11:05:03.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
+        "license": "Public domain",
+        "subject": "Kashmir",
+        "kind": "place"
+      }
+    },
+    {
       "title": "Three Army Personnel Killed in Machil Avalanche, Search Underway for Fourth Missing",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWJaaDBQWnZKVV9tdGJFdVVnVHFyT3o5UDU4cGFtOWdFbWxXY3hLcmZCS0xZeEJKNDdSLVRSSEx6SGpFWF8ybWNoQmxFVTZCVjlOc2dwV0dtaE5oTG55U3RNMmw5X2pYVTh0ME92OE9tektoMjBIb2VoNm1DWjZ1bXFuTll5ZmI2UkJJaE1pSmh2NU1kYjBHbHQ5MzFtWnU1WGlXUVJKTlRNWjJ5cUlkYlNCN01yX3dNMlhz?oc=5",
       "publisher": "Kashmir Convener",
@@ -907,348 +1138,6 @@
         "author": "Nizil Shah",
         "license": "CC BY-SA 4.0",
         "subject": "Jharkhand",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Modi opens strategic railway in Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zNnhpUDBQV2lOc0lEX2daRURHMTB5V1BxYXJuVVFLSVlJS0JISzVIY3gxcjRPTU9JSU1RZ2MzLWFrMVZsQ2Q0T0xvemFxUlpfY2dieXF2U0hsdGZUS3d5TFJ1TktMUzZnQ2VEQ05zQ1psMjlK?oc=5",
-      "publisher": "New Age BD",
-      "domain": "newagebd.net",
-      "publishedAt": "2026-12-28T10:46:51.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Three Army soldiers killed in Kashmir avalanche, one missing",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0U3b05FbXcxQXVZbEVZYURXNlczN0RkcE1PdVNnRDBlSHB3bXVsVVRUcWFSRmZsclYzNnNaSE82empqQjh6bWgzWThGQzAzMkFyVkhCZ1dpVkxOYno1Y1pGdlc2STJxQUQyTG5vUWZKMEVjWXo2UXY4aWVLZm41Vk93bEFzTkJ4ZkR2cTI3bG1TZ3pxZm02MmNDeUtHUG1kaFYtaHF1WUkybkNoTW9aa0xhcWI4SnpLeDdNeQ?oc=5",
-      "publisher": "Deccan Herald",
-      "domain": "deccanherald.com",
-      "publishedAt": "2026-12-28T10:35:07.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Four Army personnel killed in Machil avalanche, third deadly incident in Kashmir in a week",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaTN1eEtscFNCYWVIckVaRHJldThBMnFPTEdGbmxobkJDRkpaRURuclk1UVNJTThfV1M2WEVxU0JhUVNZeVVHb0VNSnJwaFVGcl9weTMtVk40cUVHdmoySW9vYlhCNFJHdWV4MnVnWlhBbmtRcm10akx4NDl4bDExQTg3WldCSUxpbTNTRGdNUllvN0dBV1pQZDR1Yjc0U3VtNEp2WGhyelJnYW5QS1RSQkN0OGtFZjJ4a2RpMm5xTmJ3N0pMNVBrdzJCNEtxM2RCZVBMN0x1ZVpxUWJPbUtXSGl5YkM?oc=5",
-      "publisher": "Deccan Herald",
-      "domain": "deccanherald.com",
-      "publishedAt": "2026-12-28T10:35:07.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Bastar's Naxal-free status, BJP's civic poll sweep reflect tribal development: Kulaste",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzM3RHBMNFpFSktvMXNRdzhoLUtobXhwWXZpb2NaOUxTLWtJRmZ2N3pJTjBqMmxQOVdhbC1VT0NRdVh2WGlqRHg0SEttaTZ6dk9lZVBVaTNxWGJhakhJTjJsN2VZa2V4Y25mdGZLbWxya0tSUmxCTXhIN1hiVzA1MGtncnI4bmJiR1JmcWw1UW1yYllLRm1qTVZ0NWJoRUMxVG1XcTgtenpUN0ViT0JoMVBsQTJNZnpxX2dQaEsxWDloSGpiX3pzU05wUklRd9IB2wFBVV95cUxOVngxWXBmUGtBRGYxczlFbkJIa21HOHhyb29Va1hTXzQ2Ykp1djZfYWdrZGxjWVpmSHluMVNULXBMRUZ1cjlOeE94Rlcwb0pvbUQ3aWZrSi1zUVNOUmN5cWNFTDdCWXNlUlRsT25velMtMWc5Uk1nZWZ3SWNsYVZiU0VsMFhjeEZHMTBHd0MxWGJjQ2tQTjZiTl9ueTU3ZHA3TTJ1bV9ZUS1qMjZSanIyTFZYZ3htOUZHalppMVZzMW5aem9nelhQWkVyNmhRQklBMDVicVJBZkFfcVk?oc=5",
-      "publisher": "The New Indian Express",
-      "domain": "newindianexpress.com",
-      "publishedAt": "2026-12-28T10:12:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two farm labourers killed after touching live-wire trap laid by poachers in Chhattisgarh",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDRqU1pTLTl5amRybk40bDBBZ1RqUW5nNjNlX1U5NWFOWjZVeFhZaUZlSDloU1BfSVFvem90SFhNTW9NV09rTDlJQ3RGWDNUU1Z2V3BEUGR1UXZfTGh3NmRzN2xHamJpbmRxeWNlaVlZUjBWZ2JtX293aERIeG05eXhFdEl5dEJld0QzbWczZGlTcklycDl2ck0xTWl3OXU1bGNQaDEwNzBXTlF0Tk5NQ1lUNFBWUTE0QnNhcjhhcjXSAcYBQVVfeXFMTnhTZUxIRnJWVE9hRmRZcG1yRVh5UkxDWE5sNVRiU2wtWWE0VV8waW9ZbWlZbWtJR01XbC1xMXhGc0JFZVh4eXdZWnNLUWZueUdXZTZxYllZZmFBcjEzNUo5V29DWk4xS1RuU0I1eHBTdVUxSm9UQ1owZlRaUkdibXgyUk1aR1FHdlE2dGVrT244ODdVS2ljY2tLcy1TUFJybmppLUJXYzZOLVlXVi00eTRNcmZLRHBhS1lNTkRQeG5XeXg0OFJn?oc=5",
-      "publisher": "ThePrint",
-      "domain": "theprint.in",
-      "publishedAt": "2026-12-28T09:47:58.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bhoramdeo_Temple%2C_Kawardha.jpg/960px-Bhoramdeo_Temple%2C_Kawardha.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bhoramdeo_Temple%2C_Kawardha.jpg/330px-Bhoramdeo_Temple%2C_Kawardha.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bhoramdeo_Temple%2C_Kawardha.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Pankaj Oudhia",
-        "license": "CC BY-SA 3.0",
-        "subject": "Chhattisgarh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Avalanches Ravage Tulail Gurez: 10 Killed, Several Missing, 55 Houses Damaged; Relief Operations Launched",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX3d5T2syOS00aTdrb1ZZazAzQjBKQlFXWUs4RVJ4YmItOHYzaDQwcVc5TExySTg2ZGs0RGl3UVpyY2twT2wzdVVKbHRzRDFCVXNVWHd0TXhxczI0MjBZTm9BZ3ZfYVlEc2xkYnlyNEpFcGlNMExKenQ4bnl3b0pZZzEwTDFMLWtEMy0tTElmTDUyTXdvWFBOR1BicG9rNmh2RjNEa0ZlMVhja2VkY0lGemFyZTVadWlTcVlKc3k1R3gzOWlTOFlZMmFEelB2SE0?oc=5",
-      "publisher": "Asian Mail",
-      "domain": "asianmail.in",
-      "publishedAt": "2026-12-28T08:56:36.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "PM vows to pursue Kashmir attackers",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KbFdpZTBXMkFPNFRzcll6UFgxZGtqYnBzU2JOaWo3dzVWNDE3Y2tseTJEcWsxS1dJOTdza3BLTVNGVTRTdjN0cE5GVFlKR2FPdEkwUlBEdkJ5cXptLWRpVm8tZUU2eElVal9jVGxRWWhlNHhvNUE?oc=5",
-      "publisher": "Manila Standard",
-      "domain": "manilastandard.net",
-      "publishedAt": "2026-12-28T08:08:48.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPckJybjZsZ1Zxc0h2aTh4TnBOV01fRGk4T2VxRkdCS0tEUlAxVjE2M3hLRlZfSWQzeTc4WmNJTjU4SnFjN3FXS2hEUXZrcUswVUxvdWx2N1JTeXBUOW1ubE5JbHktWUxaUjZBYy1mdXg4X2FvR2dKeTlBejZ0aTExOEw1UUJIQklUVXMw0gGLAUFVX3lxTFBtQ1hBNEM1LUpsNkVNblFpNm5ac2NxRjl0Y0t4Z0pueWNENExOdkE1clJ5c3Jyc2ZFekdRWnd1V0RMQVVEaDZvMkFERTYza2NRODVqUUdNbXcyNlk4N29qY1ZCWE9LRUNheHE2ckhqUEFpeTdGQlVuZEdmUl9KZVk2U3dja3FseWx4Rjg?oc=5",
-      "publisher": "DW.com",
-      "domain": "dw.com",
-      "publishedAt": "2026-12-28T07:59:16.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "India Urges Citizens in Bangladesh to Avoid Protest Sites",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNFdSeER3S3czdmh0TWtIdUxjaFQ2ZDdoVnlucU01UUk4UHBLWEdfd0RpOWptc0ltTkFXekRiMTZfYTlQM3AxdjR6dndoMDVnMmZyQWV3RnJNOHRwNVU3U3FoZ0FOTGxVX3JSTGVKYUNUamZQZ2Q3Y3M5d0JKc0hfVjIwb213TXBWQTRVajlWcUU3LWplX1ZMY0ZBV2trUQ?oc=5",
-      "publisher": "Kashmir Observer",
-      "domain": "kashmirobserver.net",
-      "publishedAt": "2026-12-28T07:41:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Singjamei Women’s Group Calls for Unity, End to ‘Proxy War’ in Manipur",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdjNoSkRMNEgzV0psQmRQSm1vZ0VfQzJtZFdNa0J2Zi1GcnRGQVd1TnpWaWN6Y2FyQkUyT3k3UlRYQWpwMHdwV1ZfY185OFRDd0lkaDBXRHpCTVVvMlY5cWlYcUZ3SGZfOTZ1cDc1LTRIT2lNZUQ3dmx5Ml9qQkd5RS04bER5aENHOEdkVHViSkg5MG1acXc?oc=5",
-      "publisher": "Ukhrul Times",
-      "domain": "ukhrultimes.com",
-      "publishedAt": "2026-12-28T07:07:05.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "‘Exercise utmost caution’: India advises nationals in Bangladesh amid evolving security situation",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdUlVRnlSNU90OGZWTlM4TjJwakZQeV8wSWktVUVvU1lZdlRKMnU3b0hIWk1qLXkxbDNGVHVUbXBJSjl1eUhLTVdfTXR2SENRS090bXZueXE4WXQwMFNTR1E1ZnRudmhWbHo2ZVQ2NGV2UHc4bHpYTDRSSTN2bllBcC1DODhfcjlpbEJBVEw4czJjenA4RUNaZEVIeEhwQXRVbzhCa2xnRlQzT3I1UlNBSGxxa21jMlFIWFVLWWJNdDZFdTZJenNKRjc4RE04S211djdWd2diOHZmdTDSAeABQVVfeXFMTy1IUDMyYXRKSE93cXR3NjZsWkxOZVFuLXBCVVRiVTNHSFlzcVl4T0F1YTc0Y2JzeHdSRWVVZHUzSXBHWDVsUHRiM2tPWE9GM3k0Qi0zXzFOOVA1VnNnRmJ5ZnhoQ3Vra20wcy1RNXhpQjlZSHY3VlUwejlEZGs2N0w0aFlGZ0NvaWo1eG1ZZUpyMVlBY01mS3dBdk5BcjNVZXNERGN6T2FCMG8zdG5jV3J1Tk5XdlhOeGg1MS1Vang2anRsV21aekdsOVo4WXNwYVpVMTIxUWR2dDhpaXNGQ0w?oc=5",
-      "publisher": "Greater Kashmir",
-      "domain": "greaterkashmir.com",
-      "publishedAt": "2026-12-28T07:03:27.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Kashmir hit by heaviest snowfall in decades, at least seven killed",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaEpUODg5aHBmaWZpZ0ZoV2toTFNqQTNEUHN6UlFGRkpyb3ZuOVJVNTBhNTJOTWF0NzV2eXB1YW9taEJyUlc4NTd6RVN6SWN5UkpIRFY1dW1LV2o0OGdETjVtNVZlNzJsNDRBSGx1d3ZMZjBSNGZpay1fWWlZVTVFclpQaFFrWk4wdS1oSTlqSldiMFMtUGtXd1EyOHRWQkpQMzFF?oc=5",
-      "publisher": "Newswire",
-      "domain": "newswire.lk",
-      "publishedAt": "2026-12-28T06:17:29.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Heavy snowfall paralyses Indian-controlled Kashmir, kills at least 9",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcGNGNTlQVzRCY2dONlFBUC14d21BdHVoN2cwQVFQRWV0UjdpZkpHejJlRnFGM1hHY21UcEVYTzhmc3J4T3M3M0pNRXBlV3phVm9EZ2tPUDBXU3pINWZMVl96Sk9qNkRJc3RKYTEwOE5XSjU2dHc3RkJrNDlSdWVCNWtvOFNqV0dLR0R3anJHSVQxSXozSkt1NjBwbkdzdUhuYXNGR1g3MldNS2RqSXRv?oc=5",
-      "publisher": "The Business Standard",
-      "domain": "tbsnews.net",
-      "publishedAt": "2026-12-28T06:12:55.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "December snowfall disrupts life in Kashmir, Sonamarg, Gurez worst hit",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2JlNkNIYWk5WF8wd0RTanpHUUUzeFRENi1VMjNJRW9DV0M5TTlubU84ZVBCVF90ZnJ4bHRTZGFLSnNqRUUtSFNVdlVuMzB3eTVYV0NfSzNoSUk4QUNxQ09iMmhENVRkQTFjV0xKZnlUcnFObTE1d3oxVjByb2llanM2QlZSS1RqbXh6X3ZzLWJuMEgzNFV3ejVkYnFjMmdxTzNmTWJ0SnJCRFdBVENFMVAtbmlUTUQwbWZhbXl5bzZWS1ZGT3pIb21BeUjSAdIBQVVfeXFMTlpmamJ0NDlpVFV0aU5kTV9JSHItekZQVUozMUxTNjZ1N0hVMVlEOFdqODJSSUEwNllKeS1OOGJsam13SEdmT3pmR28zWXZEazRBX0lIOW1DdU9vaEFja0EwT18xcWhkVU5UTV9PSVMyVFItRVEzNmRjc0dQZDFIMVBadjloejlGRFNHMmVMX2Q3T1lVZE1GbHVBdWV5Mjc4M0hYdVZ4U3o3QWxJZFY4Q2o5V3VQTl9zX00wOXVrek0zNlQ4M2ZSMkRCTGR0Z3BydHpn?oc=5",
-      "publisher": "The Economic Times",
-      "domain": "m.economictimes.com",
-      "publishedAt": "2026-12-28T05:51:56.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Snowfall Brings Kashmir To A Standstill",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnB1S0UzYnQ4OHhRSnpWNWZRVUM4cjlqOFFRN19ZYTJpM2g1TlRpeUllNjZ5bWxnX2Q2NXh0Qm95dTVOZWZyb25pZmpCcGd6VG5sbVRBRkFiSlpQT1lGVnU4MXNYc2w0U3hkYW82b2ZFSE5yZFdZN1g1M2k0eGNwaXE5WkFCcUNaa0lWTjJralHSAZMBQVVfeXFMTTNJb1BiREhPdWxmUkRJY29MVmhXQzlRYVk3N0Q0Ti1ySVNKU1VFU0VWbHdXbnAyTHFuTy1vYXRtXzExb1p5MjBENW5aU0J6UGRWM25nQnA5UTN1TEJ3Sk4wODNhaXk1RXhidDVuYXphYkNEYkVyZ1BTUkN4emw2OTNBVGhpM3hVZFViOWxCT01tU0hr?oc=5",
-      "publisher": "Rediff.com",
-      "domain": "rediff.com",
-      "publishedAt": "2026-12-28T04:41:03.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Heavy snow, rain batter north India; 11 killed in Jammu and Kashmir",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2RqY010TlFmMFVXdlQ3LV9SWmFhVWN2X1U2dlZuTGhzRC1OV2QyYVh0QnJiTDAzSDN3VlY4TmE4RnFGYjlMeUlPakhuZ1dpcjhobjJMejFQYjM5NVc4XzlGNzVMM3ljRzhiSWhKMW9WVTNjemlVSGRRR1JEaG1Tbk00SDdHY1UyZ0RXcVlRVWIybGdxYWdhQUU0QzdaUnJ6QU5iQ2VmWVBmcFI0OElFcllGRXdkV2h1N3FGR3g2a0IyV2NVbG5aenl30gHPAUFVX3lxTFBJQlRNX2VnV0dxQ3Rub2JzV3hvOXpWUE94blhtejNneHF6eWZ2c1pkQjVLM3FIbmFQZ0xmTGYybmZPMFcwV0ZxdlVCTWxra0ZuOXhFSWZSejF3Ql85cjNySlIteHJ5Z3Q4UzZRMENiLVhxaC1sS0ZNbHh6ZHd2ang2bW80WjBoQ1BBQ1NzUGxuZlV5SVRXcXFfMVFoNkExMnlkajU1aWlSOTJUTDY3VlAtREVaY3l3X0NvRDZzQnQyU0hsVVhRalhPR253Zk5Ycw?oc=5",
-      "publisher": "Business Standard",
-      "domain": "business-standard.com",
-      "publishedAt": "2026-12-28T04:39:15.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Hari_niwas.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hari_niwas.jpg/330px-Hari_niwas.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Hari_niwas.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Imviiku",
-        "license": "CC BY-SA 4.0",
-        "subject": "Jammu",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Manipur Security forces recover arms cache in Churachandpur",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzB6V0t5bnhYenNtaFIwT2lmTlRaWDFNWlN4YzdSRWxJcl9mTEFSeG1ERG5RQ1pjT2E1dVJnVnZFSUtIejZSVHFkYllmbnZnZFJBMENiam11eFBUMFJGQ0REYS1KbWpvanBhdnlQaVM3UjVJazdqS0ZFQ05IMUw3dnpYMUx4cXl4NjdhN3NDUzlqclJOMFVOaG9lNzZKYVUzQ3QtamtMa2l1VXYzVmNBYk1yT0JKaDlFSGg00gHIAUFVX3lxTE1VQm1QLTNpcnNFTTY4Mjl2bHk4bGZPRUVkOGFGVXNKWUxiem5Hbk5RTTZwRjRDSTl6SDJJemdPcnVuWmRxQVhrQUlweklhYWI2a2xNWDZ1M3Ryb2NFanRBSlRSc1NJYXlrNkpuU0UxSWNfWkd6aXgyS3VYNVpwSFkxa29OVjVBMXYtSnFUZmdnS3RHSUR2Ymg4Z0FrelhIV0kzX3ptVEpiUWlERGpfQzhfYXEyRkJKTVMtOVlPRWs3WEpGdTZ4bktR?oc=5",
-      "publisher": "The Sentinel - of this Land, for its People",
-      "domain": "sentinelassam.com",
-      "publishedAt": "2026-12-28T04:28:11.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "In 2026 | Assembly siege, betting scam probe and anti-conversion law keep Chhattisgarh in spotlight",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ2hYZ1c2cXM2NU9RbkJZMTBBeENsSGQ0VnJYbDRUVlE1dDlBUWFsVlg3ZUZvQUJzR3hhbUF3X29JVmVVTGVmNTJpc2V6V3ltOGE1YW9OSmc1NlotMnp1UlIzVTIyLWNJUDRfRTZ6US1HSTRXUWtJaFBhUExBaFVqTEZ4MU5wbXB0UFRLM3VaRnlDLWRIU1FjSU1jdDgxQWl3c21LLWZ3U0UyZHdGVXZEX0RDUjdkSFVseW03amx5ZG1rYXFWbVA4a2tfTVVuQVhGVDRBN3Rnb1JFcmEzMnBLetIB7gFBVV95cUxNaG16Tjd6U0pXM0VPYkVPcDV0TGwyaEJiZ0NnaXRvelkxNV85S2R3MUZnNGw2ZkZTYTdTdnFNc2xZa2ROS0pNODhnMldxczZTc0cyUndQblVrV2VSNmQyQ3BVWUJyOUd1aENtenhPcjhHMlZxNzU1S2pTRVhYMTl4ZmtURmkxZFlzc1VvM0RmZ2JkYkk1SnY2R1JCNUZ5Y0FOYjh2MjJMY2kwREdXVE9CdFRUNGw1ejVQc09TaHRXZjJpeTREZWxRM2o1dEdCMkdIa1lpTktlUVMwbV9JSXRodXVuMEJURzZid0o3d2p3?oc=5",
-      "publisher": "The New Indian Express",
-      "domain": "newindianexpress.com",
-      "publishedAt": "2026-12-28T04:11:09.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bhoramdeo_Temple%2C_Kawardha.jpg/960px-Bhoramdeo_Temple%2C_Kawardha.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bhoramdeo_Temple%2C_Kawardha.jpg/330px-Bhoramdeo_Temple%2C_Kawardha.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bhoramdeo_Temple%2C_Kawardha.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Pankaj Oudhia",
-        "license": "CC BY-SA 3.0",
-        "subject": "Chhattisgarh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "8-year-old boy killed in lightning strike in Kathua",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObVpsTUp0REtYMnFycFVXN19WWmJwWHhXZnN3QWd1WlJ3TnVUWGx6bEVCY18zTDBWMUVpUkt2dzVaSlBWM09CTDAtYnI1RWV0aHlSdUZGaW9oMGZ1bzBDNE9UQ3ktVHZ2azhLVTFtX2Q3YUU5M3lHNUpKMXZrbVBFbzVn?oc=5",
-      "publisher": "Kashmir Independent Media Service",
-      "domain": "kimskashmir.com",
-      "publishedAt": "2026-12-28T03:40:40.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Purthu_artificial_beach.png/960px-Purthu_artificial_beach.png",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Purthu_artificial_beach.png/330px-Purthu_artificial_beach.png",
-        "url": "https://commons.wikimedia.org/wiki/File:Purthu_artificial_beach.png",
-        "credit": "Wikimedia Commons",
-        "author": "Shubham22",
-        "license": "CC BY-SA 4.0",
-        "subject": "Kathua",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Bangladesh on Edge Ahead of Sheikh Hasina’s Planned Return",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HMExhUlNLOVhVRW9yb0R5VWVKNTlVZmxXRmNlTGd1M3poS1JHVmk3a200M0xaVEVfUEJZcTdhNmJTaURWZG8zT2czQnlJbnY1ajlRb3NzRmladw?oc=5",
-      "publisher": "Kashmir Observer",
-      "domain": "kashmirobserver.net",
-      "publishedAt": "2026-12-28T02:56:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Avalanches, near-record snow isolate Kashmir, toll now at 10 | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXNsWU5yeHRLeGpUWUpQNkNIZm42RTJ2MXVZT3VMQ1ZHeFk1OGZWVTg5eTlLeWh0Q1RPdlFfeUxMbHJ4aVRQT1NvaEN2T0xtcHpTUmw2cGJ6b0prXzJzbmM4YnVzSE5IN3hRNW16NFRIRFRGWEh3YmNjQlVqTkRXYzRUMnNkZTZxMDVUbXkxejVuN0dneDRlZlpkQm1ERGZpaE9Ta0lWV2JYcEVadTJwYUI0bzNGaGU5cWUyZ1oxVXkzdHpMeG5GUFoyTE5VWlhzX3IzWmJmVnRDMWdwM2fSAeMBQVVfeXFMTUZzdGhPTThjM041ZUtyUlBudkw4VU5DYUJvOXRYbUUtMHBUY3QtRWl1Vm1JSXpzTnNuMTUtZVh5a19Uc2FsdnlLcDN4eFJJMDN3eEVuNTMxeUhHMlJULWVoMXlzVnYzZHdhRThER3ExVjBaRFVCUkdGbFpPblRjZHZSNFNtbFhDM0w0VU9GWmphaHpxSG5KT2I0djd3ZHdlSFNoUm9zWTI0bDRpT09RbEhGVTBnZlh0NjJFQkNrZzhSWWVkY0F0RWNlbVZIdUJkM1RQUGZONTZrY2NkNW0wanVRYkk?oc=5",
-      "publisher": "Hindustan Times",
-      "domain": "hindustantimes.com",
-      "publishedAt": "2026-12-28T02:11:10.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Modi campaigns in Kashmir polls after latest soldier deaths",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmh6S3FaYzdrQVdxa3RGcW9mNGkyU1loUWl3OHlsLWQ3Mk5IcEVtcVh2N3BCa1lYMXBIUGZPemEwQ3ZCc2NSTDZxZ0tBVnU2TkYtSWZfXzR2Q3VPLUNEVWFDbmVFMnNCbDlabVBvc1ljaG1EMThScVlfaEJCSE53SFBFM0FOY294dmxma2tabHR1b1hmVXc?oc=5",
-      "publisher": "New Age BD",
-      "domain": "newagebd.net",
-      "publishedAt": "2026-12-28T02:08:18.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "India: Manipur Archbishops Brave Security Risks to Ordain Two Priests",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3A5Z05fQkprNkU0dUJmNkNIWE1QSlh5eGZMZ3A3dkRVUFBHNjdCN0lsRWJ6U0NoTWVDSURnXzFCMk9uNGRLS3kxUG9QNmszaTRfNHNTRE1fYXozbjJnOVc0R01NRWFkY25KMEwtUFc2S2lDdXhMTWdwSEI5ZTJrOXI2czVFZFVsRDlTUEVDaG5NUTNjemNKZ1ZwdGJ4UjRR?oc=5",
-      "publisher": "Radio Veritas Asia",
-      "domain": "rvasia.org",
-      "publishedAt": "2026-12-28T01:02:35.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Kashmir at standstill as snowfall continues",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmhDdUljZUtLM1RUS2JReHlsWXZaaUdmcFduMXB3MW1jRGxGRUVZRy1FQ3FwOEt0QzRwUkhoMUZqdjdVM3hqNGdJOEoyc1B1UF8wZng4aEpWYi01Nmg1TC1qRFV0d2syQkpnZ2hGWnlOMUNUbFRsaWVhX3RfUFdBWWliUGdtQ3FZMDdFOHNpYjlrNmJ3?oc=5",
-      "publisher": "Rising Kashmir",
-      "domain": "risingkashmir.com",
-      "publishedAt": "2026-12-27T22:32:37.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/960px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg/330px-Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Kashmir_region._LOC_2003626427_-_showing_sub-regions_administered_by_different_countries.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "US Central Intelligence Agency (old labels removed, new added by Fowler&fowler ( talk ) 02:56, 11 April 2022 (UTC))",
-        "license": "Public domain",
-        "subject": "Kashmir",
         "kind": "place"
       }
     }
@@ -1347,6 +1236,46 @@
   "videos": [],
   "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Delhi, India",
+      "lat": 28.6667,
+      "lon": 77.2167,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_1bfb193866259c77",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+          "publisher": "BBC News"
+        },
+        {
+          "url": "https://www.hindustantimes.com/cities/delhi-news/delhi-connaught-place-to-restrict-vehicle-entry-from-7-pm-on-new-year-s-eve-101798512585288.html",
+          "publisher": "hindustantimes.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Tirunelveli, India",
+      "lat": 8.73333,
+      "lon": 77.7,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_fb5990a3bf21d788",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.theyeshivaworld.com/news/israel-news/2641803/global-terror-iran-accused-of-recruiting-pakistanis-to-target-jews-in-india-and-south-africa.html",
+          "publisher": "theyeshivaworld.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-28T00:00:00.000Z",
       "category": "armed_clash",
@@ -2058,32 +1987,6 @@
       ]
     },
     {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Bhanga, India",
-      "lat": 24.85,
-      "lon": 92.4833,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 1,
-      "id": "evt_90709b97b93dd8d0",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://openthemagazine.com/world/explained-if-sheikh-hasina-wants-to-come-home-why-is-bangladesh-asking-india-to-extradite-her",
-          "publisher": "openthemagazine.com"
-        },
-        {
-          "url": "https://openthemagazine.com/world/deadly-protests-in-bangladesh-disrupt-travel-to-21-districts-will-sheikh-hasina-return-tomorrow",
-          "publisher": "openthemagazine.com"
-        },
-        {
-          "url": "https://www.orissapost.com/bangladesh-reiterates-demand-for-hasinas-extradition-tightens-security-ahead-of-her-planned-return/",
-          "publisher": "orissapost.com"
-        }
-      ]
-    },
-    {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
       "place": "New Delhi, India",
@@ -2236,114 +2139,68 @@
           "publisher": "calcuttanews.net"
         }
       ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "New Delhi, India",
-      "lat": 28.6,
-      "lon": 77.2,
-      "intensity": 3,
-      "reports": 5,
-      "outlets": 5,
-      "id": "evt_ad0d47aae84d1840",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.moneycontrol.com/technology/2026-in-ai-a-month-by-month-look-at-the-launches-that-reached-indian-users-article-14108734.html",
-          "publisher": "moneycontrol.com"
-        },
-        {
-          "url": "https://www.tamilguardian.com/content/stop-writing-letters-eelam-tamil-fishermen-tell-vijay-act-trawlers",
-          "publisher": "tamilguardian.com"
-        },
-        {
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/grieving-families-clash-with-police-as-india-mine-recovery-enters-10th-day",
-          "publisher": "freemalaysiatoday.com"
-        },
-        {
-          "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/22/we-have-so-many-dreams-for-him-family-awaits-recovery-of-teen-injured-in-delhi-bus-crash-2",
-          "publisher": "newindianexpress.com"
-        },
-        {
-          "url": "https://www.freepressjournal.in/world/3-tankers-carrying-indian-seafarers-hit-by-projectiles-in-gulf-waters-india-closely-monitors-situation-amid-maritime-security-concerns",
-          "publisher": "freepressjournal.in"
-        },
-        {
-          "url": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/trai-removes-price-caps-on-domestic-leased-circuits-allowing-telcos-and-isps-to-set-tariffs-freely/articleshow/136960599.cms",
-          "publisher": "economictimes.indiatimes.com"
-        },
-        {
-          "url": "https://www.rediff.com/news/report/delhi-bus-crash-she-saved-a-child-but-his-mother-dies/20261222.htm",
-          "publisher": "rediff.com"
-        },
-        {
-          "url": "http://www.calcuttanews.net/news/279519222/mallikarjun-kharge-rahul-gandhi-attend-christmas-celebrations-hosted-by-indian-christian-parliamentarians-council",
-          "publisher": "calcuttanews.net"
-        }
-      ]
     }
   ],
-  "sourceCount": 832,
+  "sourceCount": 807,
   "outlets": [
-    {
-      "name": "freepressjournal.in",
-      "count": 78
-    },
     {
       "name": "prokerala.com",
       "count": 75
     },
     {
-      "name": "The Hindu",
-      "count": 65
+      "name": "freepressjournal.in",
+      "count": 74
     },
     {
       "name": "tribuneindia.com",
-      "count": 64
+      "count": 62
     },
     {
-      "name": "rediff.com",
+      "name": "The Hindu",
       "count": 61
     },
     {
+      "name": "rediff.com",
+      "count": 59
+    },
+    {
       "name": "hindustantimes.com",
-      "count": 53
+      "count": 52
     },
     {
       "name": "The Times of India",
-      "count": 47
+      "count": 38
     },
     {
       "name": "moneycontrol.com",
-      "count": 35
+      "count": 33
     },
     {
       "name": "deccanchronicle.com",
-      "count": 31
+      "count": 29
     },
     {
       "name": "news.webindia123.com",
       "count": 25
     },
     {
+      "name": "siasat.com",
+      "count": 20
+    },
+    {
       "name": "orissapost.com",
-      "count": 21
+      "count": 20
     },
     {
       "name": "dailypioneer.com",
-      "count": 21
-    },
-    {
-      "name": "economictimes.indiatimes.com",
-      "count": 21
+      "count": 20
     },
     {
       "name": "indiagazette.com",
       "count": 19
     },
     {
-      "name": "siasat.com",
+      "name": "economictimes.indiatimes.com",
       "count": 19
     },
     {
@@ -2375,10 +2232,6 @@
       "count": 12
     },
     {
-      "name": "mid-day.com",
-      "count": 11
-    },
-    {
       "name": "livelaw.in",
       "count": 11
     },
@@ -2389,6 +2242,10 @@
     {
       "name": "business-standard.com",
       "count": 10
+    },
+    {
+      "name": "mid-day.com",
+      "count": 9
     },
     {
       "name": "eurasiareview.com",
@@ -2420,10 +2277,6 @@
     },
     {
       "name": "calcuttanews.net",
-      "count": 7
-    },
-    {
-      "name": "ianslive.in",
       "count": 7
     },
     {
@@ -2463,6 +2316,10 @@
       "count": 5
     },
     {
+      "name": "ianslive.in",
+      "count": 5
+    },
+    {
       "name": "sentinelassam.com",
       "count": 5
     },
@@ -2480,10 +2337,6 @@
     },
     {
       "name": "avenuemail.in",
-      "count": 4
-    },
-    {
-      "name": "aninews.in",
       "count": 4
     },
     {
@@ -2511,12 +2364,16 @@
       "count": 3
     },
     {
-      "name": "pragativadi.com",
+      "name": "aninews.in",
       "count": 3
     },
     {
-      "name": "The New Indian Express",
+      "name": "India Today",
       "count": 3
+    },
+    {
+      "name": "theyeshivaworld.com",
+      "count": 2
     },
     {
       "name": "nepalnational.com",
@@ -2599,6 +2456,10 @@
       "count": 2
     },
     {
+      "name": "pragativadi.com",
+      "count": 2
+    },
+    {
       "name": "Arab News",
       "count": 2
     },
@@ -2607,7 +2468,19 @@
       "count": 2
     },
     {
-      "name": "India Today",
+      "name": "ANI News",
+      "count": 2
+    },
+    {
+      "name": "The New Indian Express",
+      "count": 2
+    },
+    {
+      "name": "NDTV Profit",
+      "count": 2
+    },
+    {
+      "name": "Brighter Kashmir",
       "count": 2
     },
     {
@@ -2615,36 +2488,12 @@
       "count": 2
     },
     {
-      "name": "The Economic Times",
-      "count": 2
-    },
-    {
       "name": "Kashmir News Observer",
       "count": 2
     },
     {
-      "name": "Ukhrul Times",
-      "count": 2
-    },
-    {
-      "name": "Rising Kashmir",
-      "count": 2
-    },
-    {
-      "name": "The Sentinel - of this Land, for its People",
-      "count": 2
-    },
-    {
-      "name": "New Age BD",
-      "count": 2
-    },
-    {
-      "name": "Deccan Herald",
-      "count": 2
-    },
-    {
-      "name": "Kashmir Observer",
-      "count": 2
+      "name": "BBC News",
+      "count": 1
     },
     {
       "name": "abc.net.au",
@@ -2688,10 +2537,6 @@
     },
     {
       "name": "forcechange.com",
-      "count": 1
-    },
-    {
-      "name": "theyeshivaworld.com",
       "count": 1
     },
     {
@@ -2884,6 +2729,18 @@
     },
     {
       "name": "bollyspice.com",
+      "count": 1
+    },
+    {
+      "name": "brandonsun.com",
+      "count": 1
+    },
+    {
+      "name": "koreatimes.co.kr",
+      "count": 1
+    },
+    {
+      "name": "sundaytimes.lk",
       "count": 1
     }
   ],

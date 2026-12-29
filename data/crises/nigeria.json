@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-28T20:57:58.841Z",
+  "generatedAt": "2026-12-29T03:49:17.390Z",
   "countries": [
     {
       "fips": "NI",
@@ -19,26 +19,22 @@
   ],
   "bbox": [
     3.4,
-    5.63,
+    5.75,
     13.16,
     13.03
   ],
   "stats": {
-    "last24h": 32,
-    "last7d": 188,
-    "prev7d": 163,
-    "last30d": 534,
-    "change7dPct": 15.3,
-    "reported7d": 67,
-    "outlets30d": 89,
+    "last24h": 10,
+    "last7d": 163,
+    "prev7d": 178,
+    "last30d": 537,
+    "change7dPct": -8.4,
+    "reported7d": 65,
+    "outlets30d": 88,
     "corroborated7d": 9,
     "score": 36,
     "level": 4,
     "daily": [
-      {
-        "date": "2026-11-29",
-        "count": 7
-      },
       {
         "date": "2026-11-30",
         "count": 10
@@ -154,20 +150,24 @@
       {
         "date": "2026-12-28",
         "count": 32
+      },
+      {
+        "date": "2026-12-29",
+        "count": 10
       }
     ],
     "categories7d": {
-      "armed_clash": 116,
-      "armed_assault": 58,
-      "violent_unrest": 4,
-      "aerial_strike": 3,
-      "siege_blockade": 7
+      "aerial_strike": 4,
+      "armed_clash": 103,
+      "armed_assault": 47,
+      "violent_unrest": 6,
+      "siege_blockade": 3
     },
     "categories30d": {
+      "aerial_strike": 13,
       "armed_clash": 335,
       "armed_assault": 161,
-      "violent_unrest": 7,
-      "aerial_strike": 12,
+      "violent_unrest": 9,
       "siege_blockade": 13,
       "violent_repression": 2,
       "mass_violence": 4
@@ -177,13 +177,13 @@
         "name": "Abuja, Nigeria",
         "lat": 9.08333,
         "lon": 7.53333,
-        "count": 33
+        "count": 35
       },
       {
         "name": "Lagos, Nigeria",
         "lat": 6.45306,
         "lon": 3.39583,
-        "count": 27
+        "count": 28
       },
       {
         "name": "Plateau State, Nigeria",
@@ -224,15 +224,40 @@
     ]
   },
   "status": {
-    "en": "188 armed incidents reported in the past seven days, 15% more than the week before, most of them in Abuja, Lagos and Plateau State.",
-    "nb": "188 væpnede hendelser meldt de siste sju dagene, 15 prosent flere enn uken før, flest i Abuja, Lagos og Plateau State."
+    "en": "163 armed incidents reported in the past seven days, most of them in Abuja, Lagos and Plateau State.",
+    "nb": "163 væpnede hendelser meldt de siste sju dagene, flest i Abuja, Lagos og Plateau State."
   },
   "summary": {
-    "en": "Bandits and gunmen continue to carry out lethal attacks in northwestern Nigeria, killing at least 18 people, and in Benue, where police and a council chief killed eight civilians. Separate crowd crushes during the Christmas holidays have killed dozens, with reports of at least 12, 20, 21 and more than 50 victims in northern states. Boko Haram fighters remain active near the Niger border, while bandit groups operate in Kaduna and Zamfara, targeting civilians and a hospital where a doctor was killed and four wounded. The conflict produced 1,486 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Banditter og væpnede menn fortsetter å utføre dødelige angrep i nordvestlige Nigeria, og har drept minst 18 personer, og i Benue, hvor politi og en rådmann drepte åtte sivile. Separate menneskemengde-press under juleferien har drept dusinvis, med rapporter om minst 12, 20, 21 og mer enn 50 ofre i nordlige delstater. Boko Haram-krigere er fortsatt aktive nær Niger-grensen, mens bandittgrupper opererer i Kaduna og Zamfara, og retter seg mot sivile og et sykehus hvor en lege ble drept og fire såret. Konflikten førte til 1 486 dødsfall i kamp i 2024, ifølge UCDP.",
+    "en": "Gunmen in northwestern Nigeria killed at least 21 people ahead of an election rally, including a lawmaker who was shot dead. In Benue state police and a council chief confirmed that eight civilians were killed in a fresh attack by bandits. Separate crowd crushes during the Christmas holidays caused dozens of deaths, with reports of at least 12, more than 50 and other fatalities in northern states. The conflict produced 1,486 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Våpenbærende menn i nordvestlige Nigeria drepte minst 21 personer før en valgkampanje, inkludert en lovgiver som ble skutt døde. I Benue-stat bekreftet politiet og en rådmann at åtte sivile ble drept i et nytt angrep fra banditter. Separate menneskemengde-kollaps under juleferien forårsaket dusinvis av dødsfall, med rapporter om minst 12, mer enn 50 og andre dødsfall i nordlige stater. Konflikten førte til 1 486 kamprelaterte dødsfall i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-28T20:57:58.841Z",
+    "writtenAt": "2026-12-29T03:49:17.390Z",
     "sources": [
+      {
+        "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+        "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+        "publisher": "France 24"
+      },
+      {
+        "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHQ4NTRMNW5xcU1jYllPZVpHRzVIN0lFSTEwVzQzMUdnRjlXZi1DcFRBcDBmSFNlSFg2RXdhMkRDcHEtQUkwTC04dWdPNkhYWG9HRDFyWnliX1J0dDJGdHdWYk14emJXOEpwR3EwZnFKZk5BbFJ1b3JjaDVFZWVuczZwb0Y0TjFCNURCYXgxVFF3a3BSZmI3S3F0aUdoT1otN1RsZWlsTmdKMjFqeU9YWdIBtgFBVV95cUxOQTZnbmE2MElzWkJoTzVJVEdHNlBxRDduc3ZMUjBuN2ZqNnpjam16SWtuWFlYZDJyaUVWME14MkpSZ1d3OXZZdWZ3RXp6N2ZGdDBqcGVSY3JJc214ZkpQUWRIdHh4TEhldnJBaE5kemFiWG5SY0ZFbG5UbXp3SGVONGVOelpsMm9hd1p1aXpLOFcwZ1dBa2VNcFVRQXRBTWFjNDNQUVM4eXBDdEloRmpuak1vWW9TUQ?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
+        "publisher": "Reuters"
+      },
       {
         "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFNSQWRQQWdYRDdjZHJMY2l2V1Q5RFk3bWFQUDJTZkFOel9KNFU3b1RNSTdVZDFzWlNHSndGQmdYQUNmS2V3NjlFcnpkVkdpMVVGd3F3Z2V5bUFMUVVlb0pBSlBpM293MUREajJ1QndBVXNZdDFNd2hVc0t4NTE3X0dIUmh4cS11MFhUWlBBODV3ajh0OWstN0p1bUZTWXJuQlR3Z3dmR1JpNlF4TVA0Smg5aU9vcnBzUGFraG12UVQyR0xCcEE?oc=5",
@@ -246,7 +271,7 @@
       {
         "title": "More Than 50 Killed in Stampedes Across Nigeria Over Holidays",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGs0SFpVMFBaWjgtd0hQbjFDV1RSNW5RTThNTWtlOTUtYk1KZ0lYTGZSdThoRk10ZEJGclYxOWlWVVhBMVhjTEpaNEJHVjB4YnFUVkJBRUNDb1BiNl9hOGhoYUhwRjdhb01uc1Jzc3dLR2U4b2tJTmN3YTQ3Ty0zbUVUb2RnRG5LYWZRc2x1ay1Zb1paS2dBOC1MdmdsTU1ZMmtHOEMzejdzZjJucjZSaWZn?oc=5",
-        "publisher": "Bloomberg.com"
+        "publisher": "Bloomberg"
       },
       {
         "title": "Police, council chief confirm eight killed in fresh Benue attack",
@@ -259,19 +284,19 @@
         "publisher": "Al Jazeera"
       },
       {
+        "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+        "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+        "publisher": "Euronews"
+      },
+      {
+        "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+        "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+        "publisher": "The New York Times"
+      },
+      {
         "title": "More than 50 people killed in three crushes in Nigeria",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMW5SeHRiSFlpdUhqQV9KWE9MSnJERjFlZEdoUzN0YTFIS2xxeDBpRXdBWEZzblMwbEFELXhVV0tDSWdCVFRydURLRlJoZGZHVWRvQXB6eUVHQ0c2YU1lUldoZWxjemZQQjAzQnNHWGpVMVFmaWJ2THlzR3FQYnBqVmJuRVprcjdp?oc=5",
         "publisher": "Sky News"
-      },
-      {
-        "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-        "publisher": "Reuters"
-      },
-      {
-        "title": "At least 21 people killed in crowd crush in northern Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
-        "publisher": "BBC"
       }
     ],
     "promptVersion": 6
@@ -585,8 +610,201 @@
       ]
     }
   ],
-  "headlines": [],
+  "headlines": [
+    {
+      "storyId": "story_317fe3b1a0137f5e",
+      "headline": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "lastSeenAt": "2026-12-29T02:11:39.000Z",
+      "articleCount": 5,
+      "outlets": [
+        "The New York Times",
+        "Euronews",
+        "Al Jazeera",
+        "France 24"
+      ],
+      "articles": [
+        {
+          "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-27T19:34:21.000Z"
+        },
+        {
+          "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+          "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-27T20:38:54.000Z"
+        },
+        {
+          "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-28T19:57:42.000Z"
+        },
+        {
+          "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-29T00:38:49.000Z"
+        },
+        {
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T02:11:39.000Z"
+        }
+      ]
+    }
+  ],
   "news": [
+    {
+      "title": "Zamfara, Katsina, Sokoto Govts Back Death Penalty For Bandit Informants",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT3cwYnFTeHhCcTdMUnc2bGRCTlJsR3d4d1REakVVdWd0dENlN1JWZTlLaHdEZTF0SDVEU0Z1MTlqZllaQjl0dWYtMVp5VmpNOUFyMS1JVVJIME5TVnowUUpVRHBZUExsaXAzQzl4TVk4NlBNSmZGVmxVV3h0WElMY1YwUW9sSXNqQ2k3N0w2U0NXVDI5czVv?oc=5",
+      "publisher": "LEADERSHIP Newspapers",
+      "domain": "leadership.ng",
+      "publishedAt": "2026-12-29T03:40:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen kill at least 18 in raid on village in Nigeria’s Zamfara state",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObEQ0NFV6aVkzaVZiZDJjSk82MkZzOG1aSk9SRGxvSEdMbXRyb2FIZWZHRy1ETUczSzJvd2ptaUtyblZnR0w2SmdRQmtpTDhOOXB6MjdHOWV6WnVzeGROU25JTWNqdHZ1Q2t1a01IaHFxV0NvODZtdVdZR180LWVwWEZ3RlJrR0xVTF9SVmtXLTJub2psVlF6aGNR?oc=5",
+      "publisher": "Goa Chronicle",
+      "domain": "goachronicle.com",
+      "publishedAt": "2026-12-29T03:14:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "'Bandits' kill 21 in Nigeria as government pledges improved security",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUT3BYbUE1N09VNGlURjhIVGRtNzNSVDM0M1htaGFVTmoxWTQyWW1zWnRwZEpCNGZSZmlFcS11MWhEcXlNa183c1VBLU5LV294aWFST0d2dw?oc=5",
+      "publisher": "Bangladesh Sangbad Sangstha (BSS)",
+      "domain": "bssnews.net",
+      "publishedAt": "2026-12-29T02:47:44.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-29T02:11:39.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Gunmen Kill 18 in Nigeria's Zamfara State Ahead of January Elections",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1dRQzFvVVE5bFZTNVdIZFVWZzF1VGZiN0lhUi1DdnN4X3BUZHVFbTcwWUVtZHN5TWtVSTNpa081aW5XVm9ieW9RMG1Fc2pzaEFQbmwtVWtTeDdUaUZpbGxnR2tMZHJTcEc5SlpmOGpNeWdJYWc3QmxSeUR4eUlrbWduN1JfM1pxT1VjOVk3aHRGeVRNZ0VmSzVEYTMzbkhMNlE3M0pRS1ZvWW9XMnpIOUl2c3NmdlM2WXZhZnpn?oc=5",
+      "publisher": "ClashReport",
+      "domain": "clashreport.com",
+      "publishedAt": "2026-12-29T01:27:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "21 Killed in Nigeria Gunmen Attack, Women Abducted",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVY5R2RsTkIwdXNYdlJmb3RlNHV0RjctZUNOeEZUVm5rbTY1YXdhTHlENzNrR09pSzNuZXZiSksySDBLM1d0czA2b1J5QkhCXy1QT2dRVmFacEZfWjlvNmR2RmpQYzNTbzJDM3J2TDNWS0hmcDM5dGhYS3U5VVVkRGV0alItMWNLd3pqR0l5X1FfMWNkMmNMWjNHU29FSDQzY3ZLWEdTejgxR1JUalZzVQ?oc=5",
+      "publisher": "Hamro Patro",
+      "domain": "hamropatro.com",
+      "publishedAt": "2026-12-29T01:26:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen attack Benue commissioner, shoot sister",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1cxQnZnZkx4bFVnTDFqamRLN0RjbVdYVmpzeVV5WERRZmJSdFZQWG1XdGJIVHNkYURGbXVlUFBaQTZ3YVdCd29TaXF6c1M5MlZpSndDQjVlQlNjbXVnekRtTEp6NWFxbEl4Z1RzNzZyU2g4V2M0clliVzFTbFR3eE5IQmdlR3QxcmdFLWVHLWV6LTlITzZnOXQ0NVBydVA4c2hSSnVjOTluMk5u?oc=5",
+      "publisher": "Punch Newspapers",
+      "domain": "punchng.com",
+      "publishedAt": "2026-12-29T01:26:32.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-29T00:38:49.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "1 killed, 17 injured in Plateau road crash",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4dmRQOXBkTW9vN0JucUJwQTk5MGpXMUlSXzdmbkltbGF3NHZGVEMtSUN4ZFlZemRjT3pwUFloMEtBMGpTcExSS3UtaWFmT2MzS3l6Z3Y0Y05DS21zUFd1cWplVEpxV0NkTVQ3TA?oc=5",
+      "publisher": "The Sun Nigeria",
+      "domain": "thesun.ng",
+      "publishedAt": "2026-12-29T00:35:22.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/960px-Himalaya_85.30820E_32.11063N.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/330px-Himalaya_85.30820E_32.11063N.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Himalaya_85.30820E_32.11063N.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "Public domain",
+        "subject": "Plateau",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Nigeria: gunmen on motorbikes kill at least 18 in village attack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1RMMTlBYkZySW83Ulg2Nk9pdXZZcWx0VjJyTVpJOTFRY2kwbjdHcVgtRmIzWHl3S1BPUjBJeDFtSnRhV0hHNnhwWS1hWFcyY1ZsVzRyTWVoYkhkaTFHYk1VQlZVdTNlUTN2VzRtWklabF9yLTVzOEJZaEc4aDZoMzNuRzVpVGVGb1FXOERjNnRqNEM2dTd1V3BzYl9zM1Rt?oc=5",
+      "publisher": "Cyprus Inform",
+      "domain": "kiprinform.com",
+      "publishedAt": "2026-12-28T23:41:19.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Troops Foil Terrorist Attack on Zamfara Community, Neutralise One Insurgent",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGU5UGNrXzNobHFhYjI1YzJDTmRwbldNUDNhTWt6VkhWdk92bnhERlhFUzh1SW9kODJmd3dFSTlETzg4RUxIejJPVFQwRzBBN25ub2VncHV0Q0w5Wk02a1E5YzZfT2pBWmRyTzRoQVlWQW1lMEdUd20yRWpLWmZLd1hBbE5RdHAwd1VDQ3ZpbEdTM3NrT3RRNHNacE8wX1FQZjh3eTlaQV8xajNYR0tUUXJCZzhITWR1d0VZ?oc=5",
+      "publisher": "ZAgazola",
+      "domain": "zagazola.org",
+      "publishedAt": "2026-12-28T23:07:33.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUHQ4NTRMNW5xcU1jYllPZVpHRzVIN0lFSTEwVzQzMUdnRjlXZi1DcFRBcDBmSFNlSFg2RXdhMkRDcHEtQUkwTC04dWdPNkhYWG9HRDFyWnliX1J0dDJGdHdWYk14emJXOEpwR3EwZnFKZk5BbFJ1b3JjaDVFZWVuczZwb0Y0TjFCNURCYXgxVFF3a3BSZmI3S3F0aUdoT1otN1RsZWlsTmdKMjFqeU9YWdIBtgFBVV95cUxOQTZnbmE2MElzWkJoTzVJVEdHNlBxRDduc3ZMUjBuN2ZqNnpjam16SWtuWFlYZDJyaUVWME14MkpSZ1d3OXZZdWZ3RXp6N2ZGdDBqcGVSY3JJc214ZkpQUWRIdHh4TEhldnJBaE5kemFiWG5SY0ZFbG5UbXp3SGVONGVOelpsMm9hd1p1aXpLOFcwZ1dBa2VNcFVRQXRBTWFjNDNQUVM4eXBDdEloRmpuak1vWW9TUQ?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-28T23:05:58.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "41 killed, 71 injured in Niger road crash – FRSC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR0swLU1Zc2V5SWcwOVBVYkUwR3EtYzF4d0xUeUY5RDhYT2NmTFRTX1c2dmtqNE9feXpfM2F1bzZ1RVdrMm8tY21sRGtPalpVdTFGNlZnVTFuVTk4YlNwQTBhTlJqdmFoUW1fVXRrUHd4Y2E1NC1LT2hYbXBUODdLTU1FQ0M?oc=5",
+      "publisher": "Daily Post Nigeria",
+      "domain": "dailypost.ng",
+      "publishedAt": "2026-12-28T22:28:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Troops Rescue Two Residents Injured in Suspected Fulani Herdsmen Attack in Plateau",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQODIyVEt0SXQ4Z1VVTTJJVmlsczlJaUJwZEtOdzBaeS1tbTZxUUFEZDRxSU5EN0ZrTUFpTnlFOC1xblgtRzBKcHZobGQ4RndrSk5xNXBoSU9MUFJ3VUs1ZTN4bWota3BIeGZ3Z0ZKbHJjUDc0RTgyYkF5TnlhWURJbkhUcDl2TU92YThud1YxemM3LTJtS2NjOXZzdXpLLWpOUFZSYmhiSi1UeHNDTUhUWmU0N09Xb0V6WnBpZWplaDU5aWJKZWc?oc=5",
+      "publisher": "zagazola.org",
+      "domain": "zagazola.org",
+      "publishedAt": "2026-12-28T22:11:45.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/960px-Himalaya_85.30820E_32.11063N.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/330px-Himalaya_85.30820E_32.11063N.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Himalaya_85.30820E_32.11063N.jpg",
+        "credit": "Wikimedia Commons",
+        "license": "Public domain",
+        "subject": "Plateau",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-28T21:27:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Nigerian Govt Mourn 19 Killed In Christmas Palliative Stampede",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGJJRXQ3V0lneHVndVJEdmozaGVFTzJhTXFvbWlNd0otallxVjZHN0FCZnF1Xzdac2RyZUJvZVUzZDFNYjRUd3pvMkEyUVBmeUpiNGxlZjZhdTd3NjdiTUEteE9pb1lTMkR3MVE2Z0hocHB5VW5uRUxJQmh4TUdXU1pNUkkzWUd3UWRiNm1HWVFTNzlBdldISGM2M0E?oc=5",
+      "publisher": "Heritage Times",
+      "domain": "theheritagetimes.com",
+      "publishedAt": "2026-12-28T21:19:23.000Z",
+      "via": "gnews"
+    },
     {
       "title": "Gunmen burn homes, kill at least 18 in Nigeria's Zamfara state, residents say",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2UHZfMVZfbERwR3RLd1dBeHJUYm5udk5aaHJTc3Q5NW9zR1BvakhvalpIVEFuZTVzbWRtWjktZzhnUmdxb2hVYUNMdHZ0VGZMdnk1ZTVIcTZnQ3BLYmNMX05qX29xNzc0?oc=5",
@@ -594,6 +812,14 @@
       "domain": "castanet.net",
       "publishedAt": "2026-12-28T20:12:59.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2026-12-28T19:57:42.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
       "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
@@ -628,14 +854,6 @@
       "via": "gnews"
     },
     {
-      "title": "Gunmen on motorcycles kill at least 18 in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQk5NMXNRS2x0M2M3QjVkSV9hM3I4OTJFYTUzb1JMMW03d0VkbGdtT2ctaGM1OHN5NElMR2ZZSjVPZ2hmNUU1Z2V2bXJGb21OQjFES2pZYl9oWU5nbERmS1M5N25zNUxvT084TlNpWkdJUS1GU0s3c0RUWDNMenJtNnZwSm9jVGxuYVNJeUZFT2JCZWgx?oc=5",
-      "publisher": "RNZ",
-      "domain": "rnz.co.nz",
-      "publishedAt": "2026-12-28T17:52:34.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Breaking: Fulani Jihadists Kill 10 Christians in Boxing-Day Massacre in Benue",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0JjZkRFRmlITmRzVmdjc3BQTHVoYjc4UWJGTm9haHhLZWhfZ3N2aFVZMmRUNjA3MVBmVmh2NEh5cHJYdU5WQ1piVll5YzZMemRzRzR3WG92M0NzVlJmbUNNUXpQZ1JoTlRPeHhCb3Z6UVJkcXRqZUJXMXpCaF9zOHVvUDBsd3FiNmZZbHc1RkdVRkcydHNpUGlqX1JHVkxCZDJhczdHX0QzS2VOaEI0?oc=5",
       "publisher": "Truth Nigeria",
@@ -648,7 +866,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzlGQ213c05FdFliejRCR3hWdjRMazRMZzlmcmFLNFFsUXVhX1lva0FpWlNZQldoQ3k5cmFDZjdxc0pPUUhwOVE2SEVwWWlTNENCOGhMUm1fUVRDaDNveVRGaVZ0VXk4RTBtMlFxdjN4MFV6MnNrdTN0NElLQTRqTEVxYlNkT0hmNmc?oc=5",
       "publisher": "Daily Trust",
       "domain": "dailytrust.com",
-      "publishedAt": "2026-12-28T17:15:00.000Z",
+      "publishedAt": "2026-12-28T17:16:16.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/960px-Himalaya_85.30820E_32.11063N.jpg",
@@ -704,11 +922,11 @@
       }
     },
     {
-      "title": "Gunmen attack Benue commissioner’s home, shoot sister",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM1hGTjNicGJlbWJISE9QdXFfZWY4N05qZnI2ZTAwYVJmcVRSeUlTY3ZrWHgtMXBaSVVTVzFVWnctckZRVlVjeUpiNGU0WllQRzhWeHZKNFU3TDBzQTZxZFJ0SjRBaFh1aFI3UWcxRVNwYS10aHhXTHRiTzlGWjBfNkR0VlJyWTAxa3lsdg?oc=5",
-      "publisher": "Daily Post Nigeria",
-      "domain": "dailypost.ng",
-      "publishedAt": "2026-12-28T12:32:53.000Z",
+      "title": "Benue commissioner escapes Boxing Day assassination attempt, sister shot",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY3htZ0JUclFKNnJYTWRDdEl3Q19aeDBLalBGSVVoTjdBbnU4eW9USHZLa1VlZDQ4OHR6NlpuYTR1azFDWTlDLVo5eWxMcjNCa1owTFFPLXNiNmRiY1V1M3lEblZuSHdMcE9UdEdjSXJZdUlxNkY1c1RMS21IYWYtdkU1bWhoUTdlYy1CVWcwa0x2dlo3b3BZ?oc=5",
+      "publisher": "Punch Newspapers",
+      "domain": "punchng.com",
+      "publishedAt": "2026-12-28T12:19:23.000Z",
       "via": "gnews"
     },
     {
@@ -730,7 +948,7 @@
     {
       "title": "More Than 50 Killed in Stampedes Across Nigeria Over Holidays",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGs0SFpVMFBaWjgtd0hQbjFDV1RSNW5RTThNTWtlOTUtYk1KZ0lYTGZSdThoRk10ZEJGclYxOWlWVVhBMVhjTEpaNEJHVjB4YnFUVkJBRUNDb1BiNl9hOGhoYUhwRjdhb01uc1Jzc3dLR2U4b2tJTmN3YTQ3Ty0zbUVUb2RnRG5LYWZRc2x1ay1Zb1paS2dBOC1MdmdsTU1ZMmtHOEMzejdzZjJucjZSaWZn?oc=5",
-      "publisher": "Bloomberg.com",
+      "publisher": "Bloomberg",
       "domain": "bloomberg.com",
       "publishedAt": "2026-12-28T10:31:40.000Z",
       "via": "gnews"
@@ -850,12 +1068,28 @@
       "via": "gnews"
     },
     {
+      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "publisher": "Euronews",
+      "publishedAt": "2026-12-27T20:38:54.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
       "title": "More than 3k Christians killed in Nigeria, report says",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LbWZOU01sSTg1eUFjSFNoWVdhWWJXSmVGeVhwUUxjNTZDcElBME43NTVwZjBDZ25OdEJyd1NXV0w4d3hwWWNMLU5kU0lXVUpWbzhwVlBB?oc=5",
       "publisher": "Fox News",
       "domain": "foxnews.com",
       "publishedAt": "2026-12-27T20:00:25.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-27T19:34:21.000Z",
+      "via": "feed",
+      "tier": 2
     },
     {
       "title": "BREAKING: 8 Killed In Fresh Benue Attack",
@@ -871,14 +1105,6 @@
       "publisher": "Global News",
       "domain": "globalnews.ca",
       "publishedAt": "2026-12-27T16:43:03.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Suspected militia attack Benue community",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hYjhEdVVGMWw0ek5JZ2FtZ0ZWTUJRQU9odWg1UmxKNkhLSk15NXVhZ0gxeEQ3WmZ0U1AtZENtemg3QVc4ZHpUVGw3LUdZVlFqMXliSVEwTW53NEJfVG55MllLTDRudG81Qm1vd1phaG01ZTJLbll1R9IBfkFVX3lxTE85YWcxdmZrVkJNX2lCdlpFUVl0ZjBvMGZKZFE2VUxyN2lZdktHU1l5R1p5b0FiQmhDbWQ5MW45NnJOLWZyTXRvLUp5MVZiY2pKak5JRnJ3ZDZyTzc4SjYycXBoeVQ3Yk95bEdFc2YyNkptendlY09JNWEwd1EwZw?oc=5",
-      "publisher": "Tribune Online",
-      "domain": "tribuneonlineng.com",
-      "publishedAt": "2026-12-27T16:36:36.000Z",
       "via": "gnews"
     },
     {
@@ -986,161 +1212,6 @@
       "domain": "news.sky.com",
       "publishedAt": "2026-12-27T10:18:10.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Dozens killed in Nigeria stampede | DW News",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PaXh3anRCNW1fVjBMWG80amE2ZWEtVS15VTJoVEI2TFk1dWhlaEpGUGZ5ZC1haHFBTC1JdHNYZGJOWG5OSEFsdEhtQWZURXIwRDZVQjNkRTJUcWxiSUHSAVxBVV95cUxQeC0tX3lnS2g0UUdOSC1VYTNxY1k4SERQbnk1eU1iY01HVnZrSWlHUklCanNHMVEzenZYNW54ZVM4YmxTdlBrcjlCa0JSREZCTmhNUmhPbXZYelljeA?oc=5",
-      "publisher": "Modern Ghana",
-      "domain": "modernghana.com",
-      "publishedAt": "2026-12-27T10:10:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Bandits break peace deal, kill two, abduct Zamfara residents",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFlUVXlRdFBrVzd6SEVfTXNObjI5TUdydmZmMVBTcElaT1FZbEJpWE9pOGdRemtwMG9lc3Ffd2ViSjExQWtQejdiaWtFVlFnSjFpZUhreXJ3N2ZpdGFBZElvNGNwS3A2cXc4Y21Nak0ySl9vbXJYVFc5V0M0clhiSFdfYTdpTExCcmJyWG5ucnlSb3A3NEJCdnVR?oc=5",
-      "publisher": "Daily Post Nigeria",
-      "domain": "dailypost.ng",
-      "publishedAt": "2026-12-27T07:32:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "One person killed, others abducted in fresh Southern Kaduna attack",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZjA5aHYxOW5uZGxYcmtMMlkyUHN0MTJFdk4zNVdlZnJTYnpXUnZkYlFrQTFFQmJEOXNnQ2tSUnFmUmI2ZmYzSlVNb09odXdpdjJ3YjlFNTRUZEpGNVN2bXd0SG1jejhWREZpNDJLNEMtWnBDZ2hUT0FIUFlnVjZMeWhuSXFhQkdrSnRTVzhzdlpMdVZRUDNEbkVjQlJ6VU0?oc=5",
-      "publisher": "Daily Post Nigeria",
-      "domain": "dailypost.ng",
-      "publishedAt": "2026-12-27T06:47:40.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/SK_Fest_Nok_plastic_head.jpg/960px-SK_Fest_Nok_plastic_head.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/SK_Fest_Nok_plastic_head.jpg/330px-SK_Fest_Nok_plastic_head.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:SK_Fest_Nok_plastic_head.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kambai Akau",
-        "license": "CC BY-SA 4.0",
-        "subject": "Southern Kaduna",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Dozens killed in back-to-back Christmas food stampedes in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlY0YjVqZ1VRUWFDX1JKYmp4eUdVY0dGV0NidlRJWUxfUG11QUQ2NU9wdEkxeWpLN29DREdVVEFweW5XNDBlRHQ0MG5HNWx2V1l4ZlVuNWx3N1RWTl9MV25KRG5ITkhmSnlOc0VlVlVCcE95MGdWeVVidXVTMXpoTVF6YWlPb192bnlEdlFlUnNhc2pPMVJjdjhCQXZLdDdCdmh1Vl8tbEZCUQ?oc=5",
-      "publisher": "IOL",
-      "domain": "iol.co.za",
-      "publishedAt": "2026-12-27T05:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "20 women killed in stampede at Nigeria aid event",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEJmZnBYNk54cG5DRDN0bU5pTG1LeWx5OGdvM08yUUJ5R1hzYzhaaDJZVEdMLUYzVFQ3Q3dsRXdGbUhUTjZjNXJ3enp1Rjk2MklvSzMwYThES3JWN0h0U2pKNnlMQ01iVXBpOGZBekdjUWJoT0NOVXRfaTg2ZmV2dXNMeWM1NGhHVldma1ZCTlB2Zw?oc=5",
-      "publisher": "Bangladesh Post",
-      "domain": "bangladeshpost.net",
-      "publishedAt": "2026-12-27T04:17:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRm9ZUXB6UjF0YVhkUmFDSDJ4aFJydzgzT2VyVUVCSFZ2VWZqS2R0MXdiYm5VYmQ5SlZIcGdXRTFGcjFsN3pfdnI3NVRXck9Sa2N1a0RZZlBZSGdOVWxQbGlCMnhKbmRrazBLeG9pLWR3dlctUWtsb1FVaDZGYldXZHBvMTJ3Zks2TTFDa1p6Ml9pZGVqMThUSkpodmtVcUdRM0xtbEdfSFc5VG14V3JFbl9ZTlVtdmI4cFRiMmZyQzFjaDEySWdRMmZ1ZzBJMkhGSDRXa2tNVjV0UWtyWlFzQnZSR01PWjloM0tsdDNBaVRSamZOZ2lNelc4UFhrWjlaZmYzT0pDejBSUHZmWUJFZ28tZ2E0MU5hSVVCN3JsSXFqU09ENUE?oc=5",
-      "publisher": "Dallas News",
-      "domain": "dallasnews.com",
-      "publishedAt": "2026-12-27T02:46:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmJsel8zc0hGUnJoZDVlOGk2enRDYTRwX0VPY0s4US1veWtab19nb2RUQXA5NThtWGE3aGxBOFBpMEJac0d3dlo5WnZRamtQcFVLNDRGNmhWOVNxdkdIRzZidWNUMVhPLXptTV8tYi1NQ3g5djNSOEcxU0xoVkFoY1NzMUpVdkZna1REWDdUZ1ZfWnNFSWdVY2VTV2M1eHJEU1A4VzhMb3g4UEYwQ0ktalVDWEQ4UDRvQ0lNM3lOSTdTS0ZBM2k1R0tnMVhIYWZOaENtYnF2a1Qzd0k?oc=5",
-      "publisher": "Magzter",
-      "domain": "magzter.com",
-      "publishedAt": "2026-12-27T02:30:35.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "VP Shettima revisits Plateau attack victims, says FG to begin reconstruction",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSC1lQUJTQmtxUm55aUhZaWtJTmFKM2dsWWd0d1dTNENldmhDRWdpUFgyR1BaeTlWN0Y0dHU3RmVlYUdVVXo1VHNXZ2VGNE1XMHNRdlJXb1RKUFdQYUZVN2I0SnN4Wm5mWmtIYkxGN20wcFlGYVg1VlpURVdaT0VtMlFEMjBBN2dVQVJYZjFZa1NVXzA3WWViUTluemRzOElBcW03aDlSVVB6UUdQNWNhSGtpaGM2QmVoNGgwTU5DSmRNMmRVWnYwMmdnYlY?oc=5",
-      "publisher": "Premium Times Nigeria",
-      "domain": "premiumtimesng.com",
-      "publishedAt": "2026-12-27T00:12:22.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/960px-Himalaya_85.30820E_32.11063N.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalaya_85.30820E_32.11063N.jpg/330px-Himalaya_85.30820E_32.11063N.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Himalaya_85.30820E_32.11063N.jpg",
-        "credit": "Wikimedia Commons",
-        "license": "Public domain",
-        "subject": "Plateau",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Borno CAN pleads for abducted kids’ release",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1pkLXpxeGNXMVBORUY1bzgtLXp4S0VFRTdtUjQ1TExqVS05TWozWTNLVG56VXg4RVFTZEhyZ3VLaDRIaFN3b2x4ejh1S21oNGx6dzQ0U3hFSm51UmJrbU5Gak5iX1JTRnl3ZmJBd1NMaVhhT0paZDdsVm94VFpQRWQyZG9KZ3BHQjgxMlMxODJzbGpVaU9JQXc1RS1HMmdPc3pkRV9rMXI?oc=5",
-      "publisher": "Punch Newspapers",
-      "domain": "punchng.com",
-      "publishedAt": "2026-12-26T23:33:30.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least 20 women were killed in stampede during food distribution in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGNkcVdiOXQ5TVdHNEdoLWdjSTZ6WWlmTlI5UVN4X0pqbkFqOEdhTHUyd2VmUHlaZEZBYmFIY3IwWW1kWGE0eUpFQlhLa3I3TUFMVmo3U0YzM3VtSTdzZy0zNXEzcDdaSTAxdGdjUFhuR1Z3V0ZVOElRZjl5WUpOVFlYVjcxZEdkTWYwM2cyOW1fSUV4cS1CZnA0VWhrOHlmS2xSRDZVZDhmZVVYUGdEcVB2YnBiY0k?oc=5",
-      "publisher": "CBS News",
-      "domain": "cbsnews.com",
-      "publishedAt": "2026-12-26T23:18:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-26T21:27:11.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "African Union condemns Boko Haram attack in Chad",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80cFNjMnNQX3JIeEpiNU9hQWRUTWFwZ3V3QWJmUDcxMkIxdU5IZVJiR2ZEZTE4RTFnbjg0U0pnUzRINEFaZk9VbVFnbVZ4UU9ZU3BuQ2JMbW8zMm5NTld6LUh0MXdFT0JZalZmMEVvRDF4S3pFazczN3JabGI?oc=5",
-      "publisher": "Peoples Gazette Nigeria",
-      "domain": "gazettengr.com",
-      "publishedAt": "2026-12-26T21:00:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least 21 people killed in crowd crush in northern Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpU2F1ZkJ3bmNab29Xa3Jib2h5czdKMDJtcUFtUEJVTGY5T0dEcE5PQ0VuMlhydFladEMzUU53WThFa0cxY2ZlUnl6SlVjMVprQXg4SXkxem12V2c?oc=5",
-      "publisher": "BBC",
-      "domain": "bbc.com",
-      "publishedAt": "2026-12-26T20:45:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Dozens killed in crowd crushes in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3ZKWlh1S0ozLUFBVl9tUWpWdDZYOVFicm1RbkJnSGVUOE5pS0FiZG1md1Z0Zk1TRTUyOTRwUGtMTmU5Z3dyLW9INWFEbVBQYVlsWEowS204OG1TQ3RyNHRrNm0wTmUyMWhhc3lsNVpiRTU4UkFfQk92QWwtNHU4SEVXWEQxQkw1ZXc?oc=5",
-      "publisher": "LBC",
-      "domain": "lbc.co.uk",
-      "publishedAt": "2026-12-26T20:43:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Nearly 2 dozen women killed in second Nigerian stampede",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU2syYVgwOXo2QUZMaHZ6amlOWmtoZUg4cU1zOFA1djV1VjJZSlFnSTdoU2ppN3ZxRUk5YkxxM09QVmFhMkNuWm5OSFZQa0JoZk9WTUF6a1BYeWFQZkJLSW16NzEyQWRieXo0ZElTclJ3Nmo4SlZiNkxWbkczd1RNSUY3NGlUMWdXVGEteFc3RkFmemdnQjNha0tXMA?oc=5",
-      "publisher": "irishsun.com",
-      "domain": "irishsun.com",
-      "publishedAt": "2026-12-26T20:18:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Almost 40 people killed in crushes in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZnlnWHQxZWhjaHhzaFh1NnFNcVQzZmpYaEloYndiU3hkaHBhbTRnNDNGdjNmbHd1Tm9TWVV2Sm50RFhGeGhUZmJON2xOeDNVWC14RjVJRFpsZC0tX0ItQkV4X01WLW9aYjlWWVdUVllJMTJDSWFQN045M2kzVGZKWGg2dGJ4QlFOR0lBUG05U1FGck1OaGtoMHV3Zw?oc=5",
-      "publisher": "Manx Radio Motorsport",
-      "domain": "motorsport.manxradio.com",
-      "publishedAt": "2026-12-26T19:45:14.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Dozens killed in back-to-back stampedes in Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQVVQalZzcHBTQVhEOEFxR3YxU1JEX2RXYmFGVTlfSW4zcUVWdU96b3JnVEk5Q0lNNDFQRTZIRFdXdjV1X0lLTW1xdkVxa3Y3ZVJUcFd4WUlJSkRQamlVaTljSkl3ejFiRlZxVGJDQlA3elM1RDQ1S2xaeEdiZzQwX2JTYjd6ekJ0bGVlOWNaUEFxMnY1bkY4WVpNSTB4RmR2?oc=5",
-      "publisher": "RTE.ie",
-      "domain": "rte.ie",
-      "publishedAt": "2026-12-26T19:24:45.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1236,8 +1307,164 @@
     }
   ],
   "videos": [],
-  "posts": [],
+  "posts": [
+    {
+      "author": "Al Jazeera English",
+      "handle": "aljazeera.com",
+      "text": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally https://aje.news/9y6138",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5rcauvrit2g",
+      "postedAt": "2026-12-28T23:30:04.330Z"
+    }
+  ],
   "incidents": [
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Bukkuyum, Nigeria",
+      "lat": 12.1377,
+      "lon": 5.46649,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_2ce88c0e2f90f38f",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Abuja, Nigeria",
+      "lat": 9.08333,
+      "lon": 7.53333,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_fc3e1e3853ec92d7",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.latimes.com/world-nation/story/2026-12-28/attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-lawmaker-residents-say",
+          "publisher": "latimes.com"
+        },
+        {
+          "url": "https://thesun.ng/2026-consensus-arrangement-rainbow-coalition-others-dominated-issues-in-apc/",
+          "publisher": "thesun.ng"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Bukkuyum, Nigeria",
+      "lat": 12.1377,
+      "lon": 5.46649,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a2b317d13c12ac20",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Wulgo, Nigeria",
+      "lat": 12.2822,
+      "lon": 14.187,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_0fa737e9634b4bf8",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://punchng.com/fg-defers-n312bn-defence-capital-spending-to-2027/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Wulgo, Nigeria",
+      "lat": 12.2822,
+      "lon": 14.187,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_3983b35f6d1aa451",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://punchng.com/fg-defers-n312bn-defence-capital-spending-to-2027/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Lagos, Nigeria",
+      "lat": 6.45306,
+      "lon": 3.39583,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a005975687c60017",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://punchng.com/as-tinubu-observes-annual-ritual-called-budget-presentation/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Ogun State, Nigeria",
+      "lat": 7,
+      "lon": 3.58333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_eb4150c175218e61",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://punchng.com/as-tinubu-observes-annual-ritual-called-budget-presentation/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kwara, Nigeria",
+      "lat": 12.3337,
+      "lon": 6.28493,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_cf98831ed12b8341",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://thesun.ng/2026-consensus-arrangement-rainbow-coalition-others-dominated-issues-in-apc/",
+          "publisher": "thesun.ng"
+        }
+      ]
+    },
     {
       "at": "2026-12-28T00:00:00.000Z",
       "category": "armed_clash",
@@ -1799,154 +2026,6 @@
       ]
     },
     {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Lake Chad, Nigeria",
-      "lat": 13.3285,
-      "lon": 14.1217,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e0e5c6e333284291",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://pmnewsnigeria.com/2026/12/28/tinubu-breaks-silence-as-boko-haram-massacres-56-chadian-soldiers/",
-          "publisher": "pmnewsnigeria.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Owerri, Nigeria",
-      "lat": 5.48333,
-      "lon": 7.03041,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_cc1a5e8d859b7dfb",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://pmnewsnigeria.com/2026/12/28/soyombo-ojukwu-un-seeks-to-challenge-journalists-prosecution/",
-          "publisher": "pmnewsnigeria.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Sokoto, Nigeria",
-      "lat": 13.0609,
-      "lon": 5.23902,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_df2a3abece7d12b0",
-      "type": "bomb",
-      "sources": [
-        {
-          "url": "https://punchng.com/ieds-kill-injure-3000-in-10-years-report/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Gulma, Nigeria",
-      "lat": 12.6423,
-      "lon": 4.35545,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_7838dad9291a867f",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://dailypost.ng/2026/12/27/nigerian-newspapers-10-things-you-need-to-know-sunday-morning-1798348532614/",
-          "publisher": "dailypost.ng"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Argungu, Nigeria",
-      "lat": 12.7433,
-      "lon": 4.52687,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_a1fcac2e383decef",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://dailypost.ng/2026/12/27/nigerian-newspapers-10-things-you-need-to-know-sunday-morning-1798348532614/",
-          "publisher": "dailypost.ng"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kebbi, Nigeria",
-      "lat": 12.1288,
-      "lon": 4.73509,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9d1b54a9aa3507d8",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://dailypost.ng/2026/12/27/nigerian-newspapers-10-things-you-need-to-know-sunday-morning-1798348532614/",
-          "publisher": "dailypost.ng"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kebbi State, Nigeria",
-      "lat": 11.5,
-      "lon": 4,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_8d8485eb6aefa239",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://dailypost.ng/2026/12/27/nigerian-newspapers-10-things-you-need-to-know-sunday-morning-1798348532614/",
-          "publisher": "dailypost.ng"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Lagos, Nigeria",
-      "lat": 6.45306,
-      "lon": 3.39583,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_79eaea84807fb443",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.thisdaylive.com/2026/12/27/world-fisheries-day-inside-the-daily-struggles-of-nigerias-neglected-fish-farmers/",
-          "publisher": "thisdaylive.com"
-        },
-        {
-          "url": "https://www.thisdaylive.com/2026/12/27/ndlea-intercepts-large-cocaine-shipment-in-dried-fish-arrests-safrican-with-bags-of-loud/",
-          "publisher": "thisdaylive.com"
-        }
-      ]
-    },
-    {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Lake Chad, Nigeria",
@@ -1999,15 +2078,15 @@
       ]
     }
   ],
-  "sourceCount": 439,
+  "sourceCount": 440,
   "outlets": [
     {
       "name": "The Punch",
-      "count": 89
+      "count": 92
     },
     {
       "name": "thesun.ng",
-      "count": 58
+      "count": 60
     },
     {
       "name": "Premium Times",
@@ -2030,16 +2109,16 @@
       "count": 24
     },
     {
+      "name": "ghanamma.com",
+      "count": 20
+    },
+    {
       "name": "thisdaylive.com",
       "count": 20
     },
     {
       "name": "dailypost.ng",
       "count": 19
-    },
-    {
-      "name": "ghanamma.com",
-      "count": 18
     },
     {
       "name": "nationalaccordnewspaper.com",
@@ -2051,7 +2130,7 @@
     },
     {
       "name": "leadership.ng",
-      "count": 16
+      "count": 14
     },
     {
       "name": "blueprint.ng",
@@ -2068,6 +2147,10 @@
     {
       "name": "opinionnigeria.com",
       "count": 9
+    },
+    {
+      "name": "Al Jazeera",
+      "count": 8
     },
     {
       "name": "english.news.cn",
@@ -2094,6 +2177,10 @@
       "count": 6
     },
     {
+      "name": "Punch Newspapers",
+      "count": 6
+    },
+    {
       "name": "latintimes.com",
       "count": 5
     },
@@ -2106,7 +2193,7 @@
       "count": 5
     },
     {
-      "name": "Punch Newspapers",
+      "name": "LEADERSHIP Newspapers",
       "count": 5
     },
     {
@@ -2130,7 +2217,7 @@
       "count": 4
     },
     {
-      "name": "LEADERSHIP Newspapers",
+      "name": "The Sun Nigeria",
       "count": 4
     },
     {
@@ -2163,14 +2250,6 @@
     },
     {
       "name": "Daily Trust",
-      "count": 3
-    },
-    {
-      "name": "The Sun Nigeria",
-      "count": 3
-    },
-    {
-      "name": "Daily Post Nigeria",
       "count": 3
     },
     {
@@ -2226,11 +2305,7 @@
       "count": 2
     },
     {
-      "name": "planeteafrique.com",
-      "count": 2
-    },
-    {
-      "name": "saharareporters.com",
+      "name": "France 24",
       "count": 2
     },
     {
@@ -2238,12 +2313,20 @@
       "count": 2
     },
     {
-      "name": "Premium Times Nigeria",
+      "name": "Sahara Reporters",
       "count": 2
     },
     {
-      "name": "Sahara Reporters",
+      "name": "Euronews",
       "count": 2
+    },
+    {
+      "name": "The New York Times",
+      "count": 2
+    },
+    {
+      "name": "latimes.com",
+      "count": 1
     },
     {
       "name": "theglobeandmail.com",
@@ -2386,7 +2469,43 @@
       "count": 1
     },
     {
-      "name": "allhiphop.com",
+      "name": "Goa Chronicle",
+      "count": 1
+    },
+    {
+      "name": "Bangladesh Sangbad Sangstha (BSS)",
+      "count": 1
+    },
+    {
+      "name": "ClashReport",
+      "count": 1
+    },
+    {
+      "name": "Hamro Patro",
+      "count": 1
+    },
+    {
+      "name": "Cyprus Inform",
+      "count": 1
+    },
+    {
+      "name": "ZAgazola",
+      "count": 1
+    },
+    {
+      "name": "Daily Post Nigeria",
+      "count": 1
+    },
+    {
+      "name": "zagazola.org",
+      "count": 1
+    },
+    {
+      "name": "Reuters",
+      "count": 1
+    },
+    {
+      "name": "Heritage Times",
       "count": 1
     },
     {
@@ -2406,10 +2525,6 @@
       "count": 1
     },
     {
-      "name": "RNZ",
-      "count": 1
-    },
-    {
       "name": "Truth Nigeria",
       "count": 1
     },
@@ -2422,15 +2537,15 @@
       "count": 1
     },
     {
-      "name": "Bloomberg.com",
+      "name": "Bloomberg",
+      "count": 1
+    },
+    {
+      "name": "Premium Times Nigeria",
       "count": 1
     },
     {
       "name": "The Nation Newspaper",
-      "count": 1
-    },
-    {
-      "name": "Al Jazeera",
       "count": 1
     },
     {
@@ -2439,10 +2554,6 @@
     },
     {
       "name": "Global News",
-      "count": 1
-    },
-    {
-      "name": "Tribune Online",
       "count": 1
     },
     {
@@ -2475,58 +2586,6 @@
     },
     {
       "name": "Sky News",
-      "count": 1
-    },
-    {
-      "name": "Modern Ghana",
-      "count": 1
-    },
-    {
-      "name": "IOL",
-      "count": 1
-    },
-    {
-      "name": "Bangladesh Post",
-      "count": 1
-    },
-    {
-      "name": "Dallas News",
-      "count": 1
-    },
-    {
-      "name": "Magzter",
-      "count": 1
-    },
-    {
-      "name": "CBS News",
-      "count": 1
-    },
-    {
-      "name": "Reuters",
-      "count": 1
-    },
-    {
-      "name": "Peoples Gazette Nigeria",
-      "count": 1
-    },
-    {
-      "name": "BBC",
-      "count": 1
-    },
-    {
-      "name": "LBC",
-      "count": 1
-    },
-    {
-      "name": "irishsun.com",
-      "count": 1
-    },
-    {
-      "name": "Manx Radio Motorsport",
-      "count": 1
-    },
-    {
-      "name": "RTE.ie",
       "count": 1
     }
   ],

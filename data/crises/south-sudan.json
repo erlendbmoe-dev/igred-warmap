@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-28T20:57:58.841Z",
+  "generatedAt": "2026-12-29T03:49:17.390Z",
   "countries": [
     {
       "fips": "OD",
@@ -14,7 +14,7 @@
     }
   ],
   "center": [
-    30.71,
+    31.28,
     7.16
   ],
   "bbox": [
@@ -24,21 +24,17 @@
     9.22
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 11,
-    "prev7d": 14,
-    "last30d": 31,
-    "change7dPct": -21.4,
+    "last24h": 0,
+    "last7d": 8,
+    "prev7d": 17,
+    "last30d": 30,
+    "change7dPct": -52.9,
     "reported7d": 0,
-    "outlets30d": 12,
+    "outlets30d": 11,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-29",
-        "count": 1
-      },
       {
         "date": "2026-11-30",
         "count": 1
@@ -154,16 +150,20 @@
       {
         "date": "2026-12-28",
         "count": 2
+      },
+      {
+        "date": "2026-12-29",
+        "count": 0
       }
     ],
     "categories7d": {
       "armed_assault": 1,
-      "armed_clash": 8,
+      "armed_clash": 5,
       "aerial_strike": 2
     },
     "categories30d": {
       "armed_assault": 3,
-      "armed_clash": 23,
+      "armed_clash": 22,
       "aerial_strike": 2,
       "violent_unrest": 1,
       "mass_violence": 1,
@@ -180,7 +180,7 @@
         "name": "Warrap, South Sudan",
         "lat": 8,
         "lon": 28.85,
-        "count": 4
+        "count": 3
       },
       {
         "name": "Jonglei, South Sudan",
@@ -221,8 +221,8 @@
     ]
   },
   "status": {
-    "en": "11 armed incidents reported in the past seven days, 21% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
-    "nb": "11 væpnede hendelser meldt de siste sju dagene, 21 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
+    "en": "8 armed incidents reported in the past seven days, 53% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
+    "nb": "8 væpnede hendelser meldt de siste sju dagene, 53 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
   },
   "summary": {
     "en": "Communal clashes in Warrap state have left at least 120 people dead, while MSF has suspended operations in several regions after threats of violence forced the closure of a health facility in Jonglei. Mothers in famine-affected areas are going hungry as food shortages worsen, prompting UN appeals for aid. A military helicopter crashed in Warrap while evacuating wounded, killing 15 people on board. Juba Dal factional fighting has resulted in the killing of a JCD activist in Juba. The UCDP recorded 2 battle-related deaths in 2024, according to UCDP.",
@@ -308,7 +308,10 @@
     ],
     "promptVersion": 6
   },
-  "nearestRoute": null,
+  "nearestRoute": {
+    "id": "bab-el-mandeb",
+    "distanceKm": 1451
+  },
   "ucdpFatalities": {
     "battle": {
       "total": 2,
@@ -511,7 +514,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVppQWlpOWdhdy1ibmNHeFhjYUJQRW9ZS0lNNDVpX1Q1VkdEODJ5Sk1LTm9pTVkzX0JaeVNGLV9QZVk5NHhadXhGWWZoV0w2dUh3VFg3bXpLUnNXa2J1YnV6RnV0MWpjZ0twUHlVdHpUSGhJTlg3S2R3STRyMUdrczhsV3JyOHJjZ3dxQVZiZlB6Sm1hVTFQQldpb3BoOGpkRnZxYmhBbjVsZEJjV0E?oc=5",
       "publisher": "New Age BD",
       "domain": "newagebd.net",
-      "publishedAt": "2026-12-28T16:55:20.000Z",
+      "publishedAt": "2026-12-28T18:00:00.000Z",
       "via": "gnews"
     },
     {
@@ -861,6 +864,14 @@
       "domain": "eyeradio.org",
       "publishedAt": "2026-12-26T09:12:19.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "South Sudan - Conflict, Independence, Refugees",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FeVQtSWNLOWJmX2g4emNYbUNBU1Z0YjNJN2JEb2VwaFVyb2JmTUVScU03cnRiT1BhYm5VeS1ORko4YVdWalBCdmQ3SnhZc0tjS3ZzWDZzOTdpckNzd044QzQtTzdsVVc3WUxTZU5wb0stYnpMVjdISVMzbXR2S0E?oc=5",
+      "publisher": "Britannica",
+      "domain": "britannica.com",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "via": "gnews"
     }
   ],
   "images": [
@@ -1105,60 +1116,6 @@
           "publisher": "tert.am"
         }
       ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Unity State, South Sudan",
-      "lat": 8.65,
-      "lon": 29.85,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_aa9b4460950a5ff5",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.radiotamazuj.org/en/news/article/leer-schoolgirl-defeats-teenage-pregnancy",
-          "publisher": "radiotamazuj.org"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Warrap, South Sudan",
-      "lat": 8,
-      "lon": 28.85,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_53ad921c6cd95ea0",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.newindianexpress.com/world/2026/Dec/22/south-sudan-clashes-kill-at-least-20-in-warrap-state",
-          "publisher": "newindianexpress.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Machar, South Sudan",
-      "lat": 6.79223,
-      "lon": 30.6884,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_175cd35f89fd33c7",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.newindianexpress.com/world/2026/Dec/22/south-sudan-clashes-kill-at-least-20-in-warrap-state",
-          "publisher": "newindianexpress.com"
-        }
-      ]
     }
   ],
   "sourceCount": 66,
@@ -1221,10 +1178,6 @@
     },
     {
       "name": "amnesty.org.au",
-      "count": 1
-    },
-    {
-      "name": "africanews.com",
       "count": 1
     },
     {
@@ -1337,6 +1290,10 @@
     },
     {
       "name": "Arab News",
+      "count": 1
+    },
+    {
+      "name": "Britannica",
       "count": 1
     }
   ],
