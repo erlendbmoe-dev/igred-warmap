@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-29T03:49:17.390Z",
+  "generatedAt": "2026-12-29T12:54:07.748Z",
   "countries": [
     {
       "fips": "VE",
@@ -24,16 +24,16 @@
     10.5
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 5,
+    "last24h": 3,
+    "last7d": 6,
     "prev7d": 12,
-    "last30d": 32,
-    "change7dPct": -58.3,
-    "reported7d": 1,
-    "outlets30d": 42,
-    "corroborated7d": 0,
-    "score": 0,
-    "level": 0,
+    "last30d": 33,
+    "change7dPct": -50,
+    "reported7d": 2,
+    "outlets30d": 45,
+    "corroborated7d": 1,
+    "score": 4,
+    "level": 2,
     "daily": [
       {
         "date": "2026-11-30",
@@ -153,24 +153,25 @@
       },
       {
         "date": "2026-12-29",
-        "count": 2
+        "count": 3
       }
     ],
     "categories7d": {
       "aerial_strike": 1,
-      "armed_clash": 4
+      "armed_clash": 4,
+      "armed_assault": 1
     },
     "categories30d": {
       "aerial_strike": 1,
       "armed_clash": 20,
-      "armed_assault": 11
+      "armed_assault": 12
     },
     "hotspots": [
       {
         "name": "Caracas, Venezuela",
         "lat": 10.5,
         "lon": -66.9167,
-        "count": 20
+        "count": 21
       },
       {
         "name": "Valencia, Venezuela",
@@ -211,89 +212,79 @@
     ]
   },
   "status": {
-    "en": "5 armed incidents reported in the past seven days, 58% fewer than the week before, most of them in Caracas, Valencia and Amazonas.",
-    "nb": "5 væpnede hendelser meldt de siste sju dagene, 58 prosent færre enn uken før, flest i Caracas, Valencia og Amazonas."
+    "en": "6 armed incidents reported in the past seven days, 50% fewer than the week before, most of them in Caracas, Valencia and Amazonas.",
+    "nb": "6 væpnede hendelser meldt de siste sju dagene, 50 prosent færre enn uken før, flest i Caracas, Valencia og Amazonas."
   },
   "summary": {
-    "en": "The United States is intensifying military pressure on Cuba, deploying a sea base with Black Hawk helicopters and threatening invasion while Raúl Castro faces U.S. federal charges. In Venezuela, U.S. forces captured Maduro and a study estimates the June twin earthquakes killed nearly 35,000 people, prompting a large Christmas Eve vigil for victims. The International Criminal Court issued arrest warrants for senior Venezuelan intelligence officials for torture and rape, and Delcy Rodríguez expanded a pardon freeing about 1,200 detainees. UCDP counted two battle-related deaths in 2007, according to UCDP.",
-    "nb": "USA intensiverer militærpresset på Cuba, og har etablert en sjøbase med Black Hawk-helikoptre og truer med invasjon mens Raúl Castro står overfor føderale anklager i USA. I Venezuela har amerikanske styrker fanget Maduro, og en studie anslår at de to jordskjelvene i juni drepte nesten 35 000 personer, noe som førte til en stor julevake for ofrene. Den internasjonale straffedomstolen har utstedt arrestordrer mot høytstående venezuelanske etterretningsoffiserer for tortur og voldtekt, og Delcy Rodríguez utvidet en benådning som frigjorde omtrent 1 200 innsatte. UCDP registrerte to dødsfall i kamp i 2007, ifølge UCDP.",
+    "en": "The United States has launched limited air and naval strikes against Cuba, targeting a naval shipyard in Havana and employing fighter jets, while also threatening further pressure on the island. Trump’s actions are framed as a power play in the Western Hemisphere, prompting concerns from Russia and Iran about U.S. aggression. In Venezuela, U.S. pressure has intensified since the ousting of Maduro, with ongoing political tension and U.S. actions aimed at reshaping the regime. The conflict environment remains low-level, with only 2 battle-related deaths recorded in 2007, according to UCDP.",
+    "nb": null,
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-27T15:30:15.491Z",
+    "writtenAt": "2026-12-29T12:54:07.748Z",
     "sources": [
       {
-        "title": "Cuba-US Tensions: ‘No Surrender’ Defiance As US Military Builds Presence Nearby, Could Washington Repeat Its Venezuela Operation In Havana? Explained",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQTlVjTG1sNnpZSWJuRXlYN0otZUt3eWh0RmxnaHFEVkszZW5MX2JDcnpXbmpQbjVJbXQ0T1padnlOOHFHTk9IZmUzSjdzMWQ4ZUxoVDcyVkpUeDBDVGUwY0dMNjBvcXdidDFILVZiR3J1RlBnNDBPLXlDQm5Ta2dPS3J3a1FiQll2UTcxLTd5QWRXN0laeXFYOU9aTl9CekFWTUxNU0RFcGRSSmI3WE5FRFdoV0tDbkRHcnA1R3M1a25zWGtMWUpsM1A1UTFvMkU3dGFTcGZtU2JKeTQ2bWVTdUJFSFlZOTEzQTF1YjU3N3FHOWtmQzJRRGVaNDYxMV81d1ktWXU5YTB3emVhX0theEY2QkxHWVN3cElpMGxwSThMb05mLUU0?oc=5",
-        "publisher": "The Sunday Guardian"
+        "title": "Opinion | Trump’s revenge against the neocons: imitating them",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnJPdExEbjRkaGlralZsRXFGUXFRS2JNQWNSREt4TG0yUkwxRTF1Z216S0kwZlkwRjlzaGZWNDBQTHRGeFZadThHaktqSWc5Tllqek1DRG1PRVA3dElxbS1DU1JScWVKTEFqT1lLRDFIMmhBOVBqWndCblZEaVp3aFFUTEpvMDI1?oc=5",
+        "publisher": "The Washington Post"
       },
       {
-        "title": "Venezuela earthquakes trigger widening crisis",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTlvMlFLS3dOcXlXRmV3eFdaeVFlZlJ5V0xoZkFiRGw3Zm1LX3FTa3RrWUhOWlk0SzRUUzNJeGVuMVVrTkt2bzR1ZWp3by1Bb1NybkhGbUhaRmpwWTRLVU5ENnl6OFdxM0Y2YnFvV3JXb1NuY09TUHl3S0pISzh0em1aR0s?oc=5",
-        "publisher": "DW.com"
+        "title": "Trump’s Cuba strikes prove economic warfare has its limits",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
+        "publisher": "CNN"
       },
       {
-        "title": "Why are tensions high between the US and Cuba right now?",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+        "title": "What next for Cuba’s government and could Trump’s attack backfire? What you need to know",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd09rMkNUb2s4UlVyVTl4c2J4TjlDQkdZdkRpdXNOLVoxV3NOMVM0dlFKaDJjMFd5dnNkZnlxOTk3ZS1DblBaYnFyXzlYeVl1WC0tVnJxUWh3VS1ZNE44aGUxQjJPaS05OTU5X0JOLTZfT3J3bzVfWEpIa2dTOXA3V1pTWUxoYi1JZGZBaGkxTWt4Q2xESUJWZE9zZGpmbV9i?oc=5",
+        "publisher": "The Guardian"
+      },
+      {
+        "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5",
         "publisher": "BBC"
       },
       {
-        "title": "As the US threatens Cuba, what are the possible scenarios?",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9ZZkV5R056ODZ6TEhmS2tzbVFYQk9jdWM4bTJTaXJ2NG9WeTNtTzBkOGxkRFlMTlR0dlFoMXhlLUpuc3hwM1J3NS03andNbm5DQm8zaW9PMEhUbTJkV1NINTdJamZIakhJaTZuVmFXMXJjX2NjN0dPWGE4ODF0Z05acmw2OWt5RzNkT1lRSXNaMUFyT0RRcFJuWGZ3WmfSAaQBQVVfeXFMTWlfTnZ4azlSUHFjLVEyTU1HVG93b0w4MHdETzhSeHktdFh3aWpBbjBlS2lJR3FxbThDNXFqemtXTEJucWdVdHN1aGFsWW1PNWlZanZvVnZWaUZPMkczdk1wdlQ2eXhHX1lUaFA3YUk4Ym5NSFk1cWdhcHVzdkdZTTJnUlJfM18wRm5GZXk3ZGZCWm9DNnh5RzB1eVh4UjdvS3N4eGo?oc=5",
-        "publisher": "Al Jazeera"
+        "title": "What Do Russia and Iran Have to Fear From US Strikes On Havana?",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelNLNUJyb3hFQ3FzZUwtMjJ6RlloblNwbHhDdGxBRllKNXJQbVFGZ1F2YXNlSTRveGJuZXRFNlhMUEhiZE42TmdvYnl1UVJvS2hiUHhrcVZIdVlnekRlaVJBelBtY2pneU4xY19zMHdmbi1UNnBnYm9HcUo5UFp4dtIBgwFBVV95cUxPeEdXVFR0YmotV2YzTUNXWFVVWDZYbzNMVWNER25BY0JNQU9xcWhPRTNsb1FmMUw5MUloTUpLR3lBMnlnMHNwaUp6bWJOMEJfdnlHbmlFRmp6Ui04cWRwS0h3TWtDUV9JbWVNQnFKeGZYRzRLUlhxdjJwLWliaFRjcVBvQQ?oc=5",
+        "publisher": "Radio Free Europe/Radio Liberty"
       },
       {
-        "title": "Families of Venezuelan earthquake victims hold Christmas Eve vigil",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHV4OHFONXBtRzdpcmVEUVMweFpLMWhZNEstbzhtRlB1TmNhSmg4eGVGUkUwUW5DLW9JQldwU2FlRlVwckY0U2JLRFplUWV2VlRXc2lMMUJkQ2g4M2o1Y3g5bENWc0RfWHpyTEYwSnBqRUI4RDVRUXFBUWNOZk1RS2ZicEY0cmJ4SF9BR3hNd1pROVNNQ3lZbFA2a1dJSHc1ZGt3alZQSnJRU0VXalptZjB4bw?oc=5",
-        "publisher": "France 24"
+        "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeUtDUWhaUXlxalBMVEFidlpROVI3SnZzUGRPMFEybkVNbXhIa2QwaGxrcFBvS0pXWDdhd002clFBZm1mRmRQNG93QS1YMlZBZmtmaWxhSGxFcXdZbVVCOHZNTlNoQkMtdloxVUE3eXRwamo4bUFvX3ZkWUc2Rl9LY083NEY?oc=5",
+        "publisher": "The New York Times"
       },
       {
-        "title": "Is Cuba Next? U.S. Military Activity Intensifies as Raúl Castro Faces Federal Charges",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWllGRkc4Zi1pOXJRem1aU0hKTWZWUWN2Z0FObXcxZGp6VzIyN0NJYnU3cGJMWXRmTWVOa2ZLd2ZVZ2xaQlZlTVVTUkZ3TnR2bDNfc05MUTBhenZCTXpSUFMtMkhrVHlCRG5MdFM4ZVl0a0x1VFVsX1JxcmxNM25KY0t2OFhOR19xS01VeXhqYnhJZExKS3NnQnhEREFlWVNpcVhZdw?oc=5",
-        "publisher": "USA Herald"
+        "title": "Unclear What Comes Next For Cuba’s Leaders",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTBRQUI1Q1JoS005Y3FKYTJwNFNETnVSaHJ5emxSdUdVdGN4V0pXdVVSbmJkMWx2X3dSZm5TTkhCcUVFUHVzbEstRnUzVHptZE05OFJiR3lPUVlHbjN4bVBEU3FWUzBLMGVLQzNIem1DMTcxRW82UHN2Yno5VkZMOVZxWUc1dkN0REE?oc=5",
+        "publisher": "The New York Times"
       },
       {
-        "title": "As Trump considers military intervention, the rocky US-Cuba relationship comes into focus",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzh1QlZraGFNRjBrNUc3eWlVTmNVYzZpWjNtcHNPTW9CYW81MHdndldkLXpsM01CaGpwblVNcTByZ2dfMVNhejN5anhpTnBwbDVVb3RmYUk5MHZMc0lkYWZaQmdiM3hwa3JSWFlUYy12UmE3MHRTZVJQVFBuZ2NSODNPUFhmUWNTcDRKMWtBS1M2M0lMdjFzVFd3OXFGWUhxcTVtTnd0TUx6UjdsMXF5QmpqVkxreXIxVHBDMUpBT2hocm8?oc=5",
-        "publisher": "KSL"
+        "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3Jwc0dTQ1FtZ2d5dS1pVVRqbFJmQzdUUGlCRmVvVEw5VVN2N2RHQ2tGS016M05HaFhTN1V0UXlYMzkzcnp3NklXY1ZOWWhTZUNMTXU2SUs0NDNkR1RwR3lwMTFCQkJzNlpjVnhJQ3k1M2RmajQ2cHRYTFdWX3JUbU9Ea2RsUzVzTjRneXVfX0ZXa2duMHJfYURn?oc=5",
+        "publisher": "The New York Times"
       },
       {
-        "title": "US Captures Maduro as Global Conflicts Escalate in 2026",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GWVdvVWpXaVN5MlNFNXNBWERfSzRrT0NXUWdZS1ZCVzk2MUE3X1ZNZmY3V3lZN0wzdHhEUzdyQXJqU09vYmhxUzg2dmhRNmJON3BnSm5LbkhGVUFSWDBiVjMwOGJwcFl3Q3c?oc=5",
-        "publisher": "bsinews.id"
+        "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzd5X3Q0RndRc3FQMHBWbndjWTdTNml5ZEJxQlVUdGFxeldPWWsxUG0xMjBEUnBidHlZdDZTaHlIOFBybmx0aWo3bmQ1dnZqMG5oVWtyb19MZ1Z2UDRRSE9Kb1IzSzYyc3N2SWhVTlBlZDBhUEstODNwaUdBcTNzSGRySGhGTFRHZHh0dXJRblR0cktIVXZnTll6RzBCeUhqb3djbGllVXpRZWJzbmlfZllMb0dIZ3N0bXk4TUR1ZTdsRG11djJuLVlHMi1mZTV3VmJnYzQ4bnc?oc=5",
+        "publisher": "The Guardian"
       },
       {
-        "title": "How Cuba’s Military Is Preparing For A Potential U.S. Invasion",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2RPWnpnWkNOZjdheFZuWWN6Q1MyajFmczlZTHE2a3JrMDdhU0NQdjhTTlhMTnBYZHFHRWhBTndSZEctZ0VhbElwaWdBZDNFekhFTGZ5WnB5Rl8ySHp2Rm45RGpuZ3FFS3FmWGV6dVpRZzd2bld0bDB6RTVhaXF6Uk82ZC1RWWg4SDAxelVjYTBjWmF1b3E0WGhSVmdvVGpsQzNMRDR4WQ?oc=5",
-        "publisher": "Forbes"
+        "title": "Sri Lanka 'strongly objects' to US strike on Cuba, its ally at the UN",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU0tYd0doUTJRTy1VMnFLOWZ2QnpacTVzdVB0MnI5bHY0R0hTSkstN0l1WWwtTEFIOTZBZVFkMXZHMDUzNzVwdjFndVNLLXFTcWJGVl91WXRGVkU4QWY0THhrYUlQeEY4bnpTdTl1UUFINnFJa1FlOS1ZU3hwNU1ZWWZXQkRwUWYzYVBtM2hMZmJ2M25vRnc?oc=5",
+        "publisher": "Tamil Guardian"
       },
       {
-        "title": "Top news headlines of 2026 month-by-month",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJWXBpMW5lQlo2WUNUcmlqWjhVd2ozTEN6NzZiWlMwc0tzR0NoMlU5Z0tNT0FaMG5VbjdBNkloREdRa2tOUEtJeldLWUNSRnRJMjlQMjdxNVZvYkFIeHlSbTRkSVM5TzNXTW5wTDZDZFJSUEEteWdJQ1Btbw?oc=5",
-        "publisher": "CBS News"
+        "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnd5RTI2U1dmS05OQ01VdGlpYkxUcjRpcm4xZFJwT0w1NmdrRTFOOFpfVXd4UEpDSm1ycDQySHV4MVFmT1BORS16VjZ0NUJ4WTV6el83bkZPNHJKVG1XS0NFWjA2VHBCd1BiWUd1eUZfbmJoQ2pxRnJ3M280ZnZHcl9wTFppWDA2ekdKNkpEUU1Oa3ByRjlFLTdfWVI5WkF4b2NfNEhHbTlFQzR4ZkRDRHZQX2xhaXFxdThZ?oc=5",
+        "publisher": "Reuters"
       },
       {
-        "title": "Pro-Trump Influencer Sees 'Signal' in Trump's Christmas Eve Photos, Adds 'Something Feels Off' About Cuba",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGVlSi00SlNiaEhROHlTZkVISXVtenpGWHBKUU1INFBhZHJQNWU5Zi1zNmFIY0hKUkZ4RzhMT0lOemZTWE1Yb1RMeVloTHRSZV9nR2ZRbTZWZGU3YmZCRkR6SWsxTTl0QVJFVEJ1YnE1TEVfckZvN3poa3FRUjMxNzFfdkgwSFh6Q3U3Vkd2dw?oc=5",
-        "publisher": "International Business Times UK"
+        "title": "Cuba attack: Countries US strike since Donald Trump become president",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZeGQ0Zi1oT3pRMk9GSzJqSkhNRF91OEhXTUdXOUhwZEc4cHFSa0Y1SWVacVEzSERsVnFpU1dBaFMwOFpQTEQwMUM0OVhXV2xYR2E3X0hFQVktYU1YSGfSAWNBVV95cUxOdEpVSl9UOHdjYmYzdDV0SlNpbDYyYktkZHdqZ3hmUDhpel90ZzQ1WThpYnRyQXpYQzloQU1jRnRqdnlTcllQUkxiZDZXLXBQLWdoT2lzT0llLXNKU2ZXNUtRODQ?oc=5",
+        "publisher": "BBC"
       },
       {
-        "title": "Cuban President Vows No Surrender Amid U.S. Military Threats",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMXZxazh0T0dTeng0QjlVR3BVUm1OVUJsMzlsT1dHbWZ0UGdhclZQeDBWQ1BNOGN5b0FvNGdzNDI3WG5zNWxmSjM5Qy0tOXRFUHZhZ3lmamlrczRNc1dCSW9pMjdIMmtWMjlsM2h3R0R5bmtScEhvX1hBTzVQZFctS2h1d2I?oc=5",
-        "publisher": "조선일보"
-      },
-      {
-        "title": "How US Military Buildup Near Cuba Compares to Venezuela Operations",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1ZZQ0hucUpuYVlEZVdBVS1lM1FONGJaTHhaR3dHS2JrN081Z2tTeFNRUmJma2tBUHFncDdRSUotcG1sa2ZTeDl3Tk9lbjBhQl9VS2pzQTRkR1RlUGdsaFlqeE1YNUZWbzhRTlBYSGE1RVZGT3hIVmdRaFAwRmo1dm55OHEwd09UYVJ2b3M0Zng3OUZleVBLQTE2VzlKQTlZOHc?oc=5",
-        "publisher": "Newsweek"
-      },
-      {
-        "title": "After Nearly 8 Years in Jail a Retired Venezuelan Military Official Adjusts to New Life of Freedom",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDlhamxuZHlvWF9WMnpsWXJsS0d5VDBLUGdQVEZBb3lXNVNtVExUUGhtLUtxejBWVXhqS0hxSzBhek5WM2xodHJjOEp3YUJFS2IwOVB4dkdvekRkbmxTVjlZVEhjaTVZbHZYY1ZwVzV3am1zUnNoYWM0V1dwSE4wSzBBRTJfRU53VzYtTEs0emZhc0x4UnIzTV9ETzlSbFIxTm5Jd1Rwem5DZ0h2TFkyOUphSUUyZkFQaU4zdXlSSUpKMU1ZdjY2LQ?oc=5",
-        "publisher": "Military.com"
-      },
-      {
-        "title": "Maduro's capture to Strait of Hormuz crisis: 10 events that defined 2026",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc21vTUIyV2Q5N2RHenpTdk1mNlhiTXFPdk9hRnlrMmtISDZFdnNQRC1nT1pNVkh1OWdyM2NTMzBoZkFlYlNTdU9tNW10RmRlSGlMT2tNVG5ReEpSdXFESFV1NHpRTFEtaUJyY2FOVm9xdkxZTDV3d2Z2MU5MRk1uMXA3enJYVUpkOUxsaQ?oc=5",
-        "publisher": "Onmanorama"
+        "title": "U.S. Fighter Jets Strike Naval Shipyard in Port of Havana",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcExsWHV0VWRreXozYlVDVGduYXk0N3BENUJsU0duYWFBc2xReXZ2SWdybE9QNG9uekREMU1fWHQxMWxGd2pTTVlZcTlDZXBxdkZydG9fZVZPWWwxMkJrbXZWMUdnT1NoUVRRTVYzT0Rmd1NYdFBlaWlLV0gyV0lpWEFQZUFpNjUxMWk2bkhibndVZTV6Q3VIRjNVRWN1UQ?oc=5",
+        "publisher": "Global Guardian"
       }
     ],
     "promptVersion": 6
@@ -482,6 +473,206 @@
   "headlines": [],
   "news": [
     {
+      "title": "Opinion | Trump’s revenge against the neocons: imitating them",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnJPdExEbjRkaGlralZsRXFGUXFRS2JNQWNSREt4TG0yUkwxRTF1Z216S0kwZlkwRjlzaGZWNDBQTHRGeFZadThHaktqSWc5Tllqek1DRG1PRVA3dElxbS1DU1JScWVKTEFqT1lLRDFIMmhBOVBqWndCblZEaVp3aFFUTEpvMDI1?oc=5",
+      "publisher": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "publishedAt": "2026-12-29T12:19:05.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Here's what the Cuba strike means for your 401(k)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2RvVGp5UWRQRG0zUHVRNVhpRWxJTlpVSlVUd2VVelFUQTk1UGZsRnF4cXdaMXBLQ2VvVnRKNkhMNUVCTnBiSXJiZ2FwN2JJMHFwQVY3OXlhYTdXUjZhZS00dHRkd1hQcGJkcjl5VEh4eC04dl9MLVR4aTExV0VCYlJkYTVJT3I1UGtvY0t1NjQxMVk4SGNhRXExUGZhRUxtV3Jkem9Zd2tIS21kdEtrWTJfMm96cjVMTlBEVnY4ZGpGd2tsN2RMTm1SZERjWDRP?oc=5",
+      "publisher": "USA Today",
+      "domain": "usatoday.com",
+      "publishedAt": "2026-12-29T11:26:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVcyeDljMDI4Q1lYSFNsbE54LUZMNkdYOHM5cU9oQnhwRVBoa1VPdmtvN0VSc29fNTBGTmZjXzN6Tlcya0dkUU1EOGZwTmRCWG9nbUZINDZSSHFaQy1SWV9VSkhGZ2ZEOW10TG1NSW9FX29tZnJ0ckUtTWNoM0JkcHpSbTA0S0pGLUhxVg?oc=5",
+      "publisher": "Yahoo News Singapore",
+      "domain": "sg.news.yahoo.com",
+      "publishedAt": "2026-12-29T11:08:05.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png/330px-Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png",
+        "url": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_official_portrait_(cropped_2).png",
+        "credit": "Wikimedia Commons",
+        "author": "Presidency of Bolivarian Republic of Venezuela",
+        "license": "Public domain",
+        "subject": "Nicolás Maduro",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "How Cuba’s Military Defenses Compare with Venezuela, Iran After US Strikes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdzhqZU1Kbk9XZXVpWEVTeXVtVldzaUpZdm9rWHpzU0F5cmhVNUhSSlpKSmdNUi16RnNJcXFpNTBveGtpX1hTZXVIRE9KMS1uQjFMdjBjUWpJVE9wczZRb016MlAyaVNFQ1ZuelFFZUhsdlJzaWpKRTlMOW53aGsxZWZ5SVdvczhZZ3c?oc=5",
+      "publisher": "Newsweek",
+      "domain": "newsweek.com",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Will Trump capture Raúl Castro like Maduro? 95-year-old Cuban leader reportedly tells family to kill him",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONWoyZzBPS2JycTdlOFl6VFhWX2h0enFmOGw2VkxPa21MWFNfZTVtSzhYcUZEemctZ0ZEdUJaUXBFQm1CWFhLVzVWV2tUSWRKb2luYzA0UFp5dGFZOEcyWGc3N0tYQzJodlZxclJ5TWtIaWp4OUs4Tnl0ZWF6SFdBcUYyN0dBVGMxOVlydTRQOTBJeFIyekhNWTEwZ2Y3bmJoMzZrcDN5cl96X3k5Y0RlMGdJTUU1QTJuV29XbTEzQW93VTlYV3ZXUVM5bWZmQ2hDWUlXdUl1Z1BkeVJJbEVJVDJiU1JmX2tVOGJBa3g3RnNISTdZbGFpYkQwNGFFVmM2RmdiM3VaazExZk0xLVUxeS1ZR2jSAZoCQVVfeXFMTUpFOVNXWmIzVGpzZHBLSkZNdXl3aHdlSEFpQkdlOWo2OWlSRzRGbUt1ZkJCWC1YaDF5cEJTbTdSMjRVTGpxTFZCMThQTWJzTVVNRkRwUy1xbkx5dTdicUx3c25HQ2hCYkZLV3BlZ3dJNFMtejhpR1hDSXN4ZXBlQmc0QkJMTV9GUHFLakNIQUtVLWxBYU4xaWxqbTBQOUlxb3lpUUtacGdrX2tYX0VWbHNoMHVlMEVfZlJRa3dhTTZWR1B5WG1XYlppT3FvQVRFWWdncURJWUhDaFc4R29ob1h4RjNqQTNZaDRaRGZyWERweFp2dk1KV1JFd2RsNEhYY2JvR3ZuVXZtTmtldlB3SThXaF90aE0wZ0dn?oc=5",
+      "publisher": "The Economic Times",
+      "domain": "m.economictimes.com",
+      "publishedAt": "2026-12-29T10:47:35.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82ZGpxaW9UdlBXMDNDRjRWQWsxSkE0MnFBa2pua0RTaGx3V2cySkZVWHMyamhxLUxqX3NCbndac0cyN2JIVjF0V0wtX2lFVFMxZjdxQk54U0EyNU82X1FhbFZIU00ybVJHODVEZFBxNjdLUQ?oc=5",
+      "publisher": "Axios",
+      "domain": "axios.com",
+      "publishedAt": "2026-12-29T10:29:58.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Before the Cuba Strike, the US Followed the Same Playbook It Used in Panama and Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEhZaWt5WldZczh5THlBUmtFWFMwVTJvdzJpVmJndm1oR1pLSWtmUjN2Z252UUNtUENYc3liX21wQVZzTkpBWEE2UG1YNDItN2VBTjBNYXM3WnFvcVloZFU5Wk41YmM0Yy1SN2lXZEUzSDdYc0x5UkprRGMzanlNRVNYSV9lT1FQTXJ2LUlhaWp2RlQ3MlFIZnU0ZDI0dUxPWExFUGNUSF90c0tVaDcwQmE4QQ?oc=5",
+      "publisher": "Military.com",
+      "domain": "military.com",
+      "publishedAt": "2026-12-29T10:01:20.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US attack ushers in a period of uncertainty for the Cuban regime",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYnBKOTF4U2ZRV1g4ODlUSkk3WWFISHNKWDM4VkpkRHplVnNxM3ozME5ORFhFU3pSbmI2RzI0VTdyUnFabWlZeGw5ZGhTMWtIRlRJdzNhNWhYbEJ4UHRWQWVFRUNLRk1TcU42SnJEM2hYZXlvTkh1UWRHS2pfTDZuWlF5cXpjS01jSWdQVWtCZkx6LVhOU01ZTmJfR0ZOSlBKTkpjQ196Ym5SRmQzdkN5SnI4ZzhHSzQybEJvZnFn0gHSAUFVX3lxTE8ySTNTUHVZLVBqT2JYalJZeWZGVUlDYl9CQldmTkx3NGVZbUM4b1pNbVJ4YVNYb2txYmhURENtYWVHUUUwQkN6RnV6N0JrZW5jZDJhZ0VaYjJGNU9QYXp5aWZZblJuZHl4V3NYMDZNV0x4UUN0RVFadEhBeW8yZG5XclNKYVZXeFFXZFFfTUZCVjNTYmI3SDl4MnlZUVROMlVVbWpaTFV2XzVtUUl0M09ZTHRkbE5VUklDcVhZVkY0alVBdDdxaHZzQ1g2b1ZLYkxpUQ?oc=5",
+      "publisher": "EL PAÍS English",
+      "domain": "english.elpais.com",
+      "publishedAt": "2026-12-29T09:38:52.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "C Raja Mohan writes | Strike on Cuba is Trump’s warning to China and Russia",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamR4c29Jc3FYRHF4eF8tdGVCN1MxclI3RE5FRmd4ajktTFJIZGpzS0x0M1VPZnZRcVZZRXk5b2NleU56LXIzb01lTmE4SExRVkZYZXk0MkMxdHd2QUFRQThpdW1saWc4YzJJZ3djUFpBWFJ6bUFLM0phN0xGWVdELVBZUUFNcm1TS0p5UVZQaUVRa3FJbjJBc0c3OEtIcVF2UHVsazJGOEw4T2pNcTFxYS16X19lSlk5eXhzdkFyakRNYlE3dG84bjcxUUTSAdMBQVVfeXFMTjFXT1ZBYzZlSlRPNVZOSEtnWFpXNlg1ZE0wSmpKREVQM3ZjMGRqZFhWZUtjenhMZUdUVUFxX2h3NXNrcEtKLVp0Rll0X1NTT1RVbHVaWWhVTFhlbkpseUQ3ODJPTmdZM3FTR3A2d1dDSUstcjBNNkVaS0pVNG16ajZJNW41Ymh3U1J2WHB3RU9UZ0lERW13eFdiWHNtS0dNZG8taWt6SVE5TXVEVkZkdWNBSGdJZzJlb2VYX1BpRnhiT1dOeFpLWXJ0UGlReWhjUGFwRQ?oc=5",
+      "publisher": "The Indian Express",
+      "domain": "indianexpress.com",
+      "publishedAt": "2026-12-29T09:36:23.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "U.S. Strike on Cuba Caps Year of Sanctions That Failed to Topple Regimes",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CUTRTQ0FQVm9KS3V4Q1F6Y0FreGJoNGVkT3oyWVA4VVBIS3RNY2hfN2hHNE16cXlwS3ZCc25GLW9DWkNQa3RSNzVneExHWFVPLWxpSmVIMTF0bWRuMlNKMUhpTzd5eWFWSlRaM0QweFoyc1V5Rmc?oc=5",
+      "publisher": "BigGo Finance",
+      "domain": "finance.biggo.com",
+      "publishedAt": "2026-12-29T09:25:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump’s Cuba strikes prove economic warfare has its limits",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXhfU1cyTzJqbzdoanpUbnQtWG5yUE0tVXgxOG80UDVJdENvOGNFT0JzcThsVmRFQ05KUnJqa1pvbjI1SDJEZmt1aXZzckZQQUxqSkFFckNoZWpXeXNZOGxuYmsyUVppaG1RZUlhNHpoS3RKcXdRZzBMZjNXLW9keDZHWGRLalZ4NG5VQ1NYOE10T0RMOHZZ?oc=5",
+      "publisher": "CNN",
+      "domain": "cnn.com",
+      "publishedAt": "2026-12-29T09:00:21.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "What next for Cuba’s government and could Trump’s attack backfire? What you need to know",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd09rMkNUb2s4UlVyVTl4c2J4TjlDQkdZdkRpdXNOLVoxV3NOMVM0dlFKaDJjMFd5dnNkZnlxOTk3ZS1DblBaYnFyXzlYeVl1WC0tVnJxUWh3VS1ZNE44aGUxQjJPaS05OTU5X0JOLTZfT3J3bzVfWEpIa2dTOXA3V1pTWUxoYi1JZGZBaGkxTWt4Q2xESUJWZE9zZGpmbV9i?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2026-12-29T08:10:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Global Outrage over US Bombing of Cuba, Venezuela Silent",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFqQ2p3a2VxMVN4NWpIMXRWSVhScWxrd1VUaGUtQ19SQUJoMzl1TWlkck5qZGszNFlnTFRtWk04amRVNXZGT1pQdG9RUzBtUUNjSFZ0aERHMF9VeFdnWXRGV1JObmtORndnRkJFa29ZSmxkWThkUnYyNDIxYjVhUkd1YkpOMnR5cFg5cUd4VjdXdmpz?oc=5",
+      "publisher": "Venezuelanalysis",
+      "domain": "venezuelanalysis.com",
+      "publishedAt": "2026-12-29T05:44:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump’s attack on Cuba gives other great powers cover to violate sovereignty",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY2tmRWFFQjBzSG5qLWFJMXRHN0piWW8zS1hqLWdJVkpzVXJONS1xYWJvVGJVUmNTQzUxNW1tLTg0VFhjWGRReERtSjRaQS11VW5PNnJvY29MNGxnSm5NYjRaNWJiOUNDaDhuY28zMHJQc05lZ1hZQVM0WC0wdkJsM09XbXZiSEVQalFNeXZIYVV2V2FObE0wdDVHaVJZUlZGaUFUVnRBZ0lkSWJRNVl3RDk0N0ZiUFdlN0FMX3RZb0RnZ2PSAcoBQVVfeXFMT3k5dGwyWk5WaGxUT29KSTNEZXpaazlTWjQ5QU40cWl5ZHBfRWljc0NMNTdXSjNMdFZXVmJCellUdmVQd1hlUVFRQnVQbHA4dS02YjZ2blUybjhGSVYwZzctR3lVOC1LbFMyeHAwZk80dXdQelNwYkJ3bTBlMlpnenFKbl9yMnFURkFjUTVtLWgyVldlRGlDT0JHRjZqaE9yYW5LR2J3NXdlOGlKSFF2aFdPQ3ZZTjBhRXo4bXZGY2VfUmRPbnowSlZZdw?oc=5",
+      "publisher": "The Indian Express",
+      "domain": "indianexpress.com",
+      "publishedAt": "2026-12-29T05:04:27.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Here We Are Again: Cuba",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96bGxVSFdQMG1pVVBvWXFpVG9leVhZRjFzNVFtM3RBbEFFeDVCTjJQT1V5ZzBDam5uYzNfUTZmVmhvbGQwSEJ1S3FKb0x4OHIyR0t3SDRXa01uRDhIaGdPSWRtUlIyZG8?oc=5",
+      "publisher": "Civil Discourse with Joyce Vance",
+      "domain": "joycevance.substack.com",
+      "publishedAt": "2026-12-29T03:56:40.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5",
       "publisher": "BBC",
@@ -518,19 +709,11 @@
       }
     },
     {
-      "title": "Value of UK weapon exports to the United States increased by 60% in year leading up to US attacks on Cuba and Venezuela",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdGF6aTJ5Z2xhRy1jcGJTY3oydUxPS21RQ2tGdUZGZGxXUGVybTJXYUVVYVlSdEtsRWdPNHhVZFdHZDIyelNJRWR5SDV5d0JwNFBHclhLRHZNZkZxUGZrWkFZN1Q1S0NmY1YzQ0xWd3RvaDhjSmNYUThKMUROa0UwX1NMaWNVdVVxV192dThCVHZOWWRTWng0OVpwbkx1b3RmMWM1SWlkNVNDRzM2VVJRaWNfOG1GRjc3OGZvbHNjeHBBWkdQTkhsZ1NBem5rVlQwVHA5N3R5anM?oc=5",
-      "publisher": "CAAT UK",
-      "domain": "caat.org.uk",
-      "publishedAt": "2026-12-29T01:21:20.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Thousands Protest US Military Attack in Havana",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUG1QSEJ0Ujd2X080Q0R1aTJ3a044cmdGX1lHMXI1MzJMdWllZ1BqTXM3TmV6dWc2YTRQZkZqSU5jTDE4VkRvVW83SVNWa3B4cXZiemU3Nm1IQk1IREQ1R18xa2N4S1poaVpkSXlIQk5iamttWmsxOXdtVFFpZF9jT2xzZ0dKWlhWaGo3Nm51OHc4NTBKdWRJbkN0eEo3SzhvQTlhOC1WRjZTcE5yYUVLS1U1MnUwR0x3WGhHdF9OdXlQZw?oc=5",
       "publisher": "Ratopati",
       "domain": "english.ratopati.com",
-      "publishedAt": "2026-12-29T01:21:12.000Z",
+      "publishedAt": "2026-12-29T01:23:29.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
@@ -544,21 +727,29 @@
       }
     },
     {
-      "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeUtDUWhaUXlxalBMVEFidlpROVI3SnZzUGRPMFEybkVNbXhIa2QwaGxrcFBvS0pXWDdhd002clFBZm1mRmRQNG93QS1YMlZBZmtmaWxhSGxFcXdZbVVCOHZNTlNoQkMtdloxVUE3eXRwamo4bUFvX3ZkWUc2Rl9LY083NEY?oc=5",
-      "publisher": "The New York Times",
-      "domain": "nytimes.com",
-      "publishedAt": "2026-12-29T00:05:54.000Z",
+      "title": "Value of UK weapon exports to the United States increased by 60% in year leading up to US attacks on Cuba and Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdGF6aTJ5Z2xhRy1jcGJTY3oydUxPS21RQ2tGdUZGZGxXUGVybTJXYUVVYVlSdEtsRWdPNHhVZFdHZDIyelNJRWR5SDV5d0JwNFBHclhLRHZNZkZxUGZrWkFZN1Q1S0NmY1YzQ0xWd3RvaDhjSmNYUThKMUROa0UwX1NMaWNVdVVxV192dThCVHZOWWRTWng0OVpwbkx1b3RmMWM1SWlkNVNDRzM2VVJRaWNfOG1GRjc3OGZvbHNjeHBBWkdQTkhsZ1NBem5rVlQwVHA5N3R5anM?oc=5",
+      "publisher": "CAAT UK",
+      "domain": "caat.org.uk",
+      "publishedAt": "2026-12-29T01:21:20.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "What Do Russia and Iran Have to Fear From US Strikes On Havana?",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelNLNUJyb3hFQ3FzZUwtMjJ6RlloblNwbHhDdGxBRllKNXJQbVFGZ1F2YXNlSTRveGJuZXRFNlhMUEhiZE42TmdvYnl1UVJvS2hiUHhrcVZIdVlnekRlaVJBelBtY2pneU4xY19zMHdmbi1UNnBnYm9HcUo5UFp4dtIBgwFBVV95cUxPeEdXVFR0YmotV2YzTUNXWFVVWDZYbzNMVWNER25BY0JNQU9xcWhPRTNsb1FmMUw5MUloTUpLR3lBMnlnMHNwaUp6bWJOMEJfdnlHbmlFRmp6Ui04cWRwS0h3TWtDUV9JbWVNQnFKeGZYRzRLUlhxdjJwLWliaFRjcVBvQQ?oc=5",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "domain": "rferl.org",
+      "publishedAt": "2026-12-28T23:58:00.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/960px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
         "credit": "Wikimedia Commons",
-        "author": "U.S. Department of State",
-        "license": "Public domain",
-        "subject": "Marco Rubio",
-        "kind": "person"
+        "author": "RenaatPeeters",
+        "license": "CC BY-SA 4.0",
+        "subject": "Havana",
+        "kind": "place"
       }
     },
     {
@@ -578,6 +769,32 @@
         "subject": "Donald Trump",
         "kind": "person"
       }
+    },
+    {
+      "title": "As Trump announces attack in Havana, the rocky US-Cuba relationship comes into focus",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwbUVid0JkS283SElXTk1BajAtcHZHckNVZmluZTg2dTFIWm10dXhmbjF4dFh3WTlkd3hMc3NyN0VWbU5jZ1Y5eVlOajV4ODA1M1dHMnZrZEo4aFVkc0lPYkxpOGdGQQ?oc=5",
+      "publisher": "WSVN",
+      "domain": "wsvn.com",
+      "publishedAt": "2026-12-28T23:03:42.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Is the US attack on Cuba legal?",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oM3J1b2p4WWZ0RmNhdHNlMmV3QVZhb0pLeVlLaGVTOGNha05xTHRGYWEtYjBjbDNoaXFBQ2tiOVlMcTd3VnpESjhnNGplc1J3dXFraElNV1pyVzg5cDJQOTVkNVZBbm9vSUxiNmxBa25DbDVGb1hHeQ?oc=5",
+      "publisher": "Daily Sun",
+      "domain": "daily-sun.com",
+      "publishedAt": "2026-12-28T23:02:36.000Z",
+      "via": "gnews"
     },
     {
       "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
@@ -632,58 +849,6 @@
       "via": "gnews"
     },
     {
-      "title": "Trump’s Cuba strikes: The 5 scenarios for what happens next",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVlY1SzJfeGpNR1lwbHRBbHlmWGZRemhWY0t3dmZkWnJHNmx6SmhWb1ZUZXYxMkJuNHlEYWZhY1FFRk1DcEwtbGVDQkplMWhBckJPbWJsMkFFR2VyM1FNLVdMQ1ZZbkFMeHpmZnA0QUVGODdjUjNEYXZEZUdQb0JkX2Z2M3M3ZTRNTms4NkpocXJqSVp3OFFVcGFlZ0g0OFFUTzRFbl9SU2ZFQlJMQTc5M3dMT00zNXhyaUE?oc=5",
-      "publisher": "The Independent",
-      "domain": "independent.co.uk",
-      "publishedAt": "2026-12-28T22:21:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Mayor Zohran Mamdani condemns Trump administration’s Cuba strike as an ‘act of war’",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS09lX1l6MU16bjVNVjhCNnZOalpseDBGZWFiTmxSTjExeWp0VS1ZZ3M4V1NwellyNWJVMWtaYnZ1WW43T0oyTXlYTHlPVGhEdFdqeUhabEp5aU84REJ4SE5NNWRYbUliVGdhS3ZGUm1nRGRtc3dSZDV1a2txZ2RWMnZvVWsxbDQ2M0RVdUdBYUFPeW5faEU2T1dLWE5WbkdUYWo4aXY4ODJBX052RGRRdjZoMXlFOTMwZmVJ?oc=5",
-      "publisher": "New York Post",
-      "domain": "nypost.com",
-      "publishedAt": "2026-12-28T22:08:22.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "DW News. . How is Washington reacting to the US military action against? DW Correspondent Janelle Dumalaon takes a closer look at the political fallout and what could happen next. #dwnews #USstrikeonCuba",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWi15VHZscE1kTHBaYnMwRmI2RzBhdmUxemlEVVlOMml6SDVPYVR0cTFsRWVpXzhHTmxkV3VHQ0tUMS02NWU1TUREY0NSV3QzVlVqdmtxVHhONzZORXdtdndzQmZFYzZOQXlFc29HeTRqUEZWRnh4ck5DT05PQTdWWFJCWGNyN3pCY3Jzb3lEcTU5UGdXaFdIek1ONXRoYmRocDlGdGNmTFhuTWw4NDNMejF4NV9jLXNTcDRuWFVfcGcwM3FySEF6Y0lSQ1pIVEI1bnFQZWdlNGIyZ2ZHSk81eHh3?oc=5",
-      "publisher": "Facebook",
-      "domain": "facebook.com",
-      "publishedAt": "2026-12-28T22:05:05.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Venezuelan opposition leader Machado supports US actions in Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXBpYmZobEUxR3Y2V2prLVlaSzFfRm9HMGVNZEVTd2FLckFTQURWV1lxSXlQcXdvWTVPQ0p6aUE0b3N6S3FFQUsyTUtFb1hseGFkWXE1eVFlUGVsVlpuM09HV3pYYnlQQ3A4VEpGa01QcTQwMFNzNGhWYXhGQ0lXdEdTUFB0dy12YVZRZlMtTnNTODJyc1dqMklnY3RQMm1Jb2lfOEN2SHlVN0ZydXBSRG1xdzBwWElVM3h3SFRsYVlSQQ?oc=5",
-      "publisher": "Free Malaysia Today",
-      "domain": "freemalaysiatoday.com",
-      "publishedAt": "2026-12-28T22:00:44.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Trump Revives Monroe Doctrine With Cuba Strike to Check China and Russia",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkxJTDN2OFByYk9hSWs5aEFoTGNqZGpEWGcyQzVlZkw1ekczTUkyd0hweE5uRUplVl9McEFyWGVpRG1KQkROazVjZEFxU1cyRTktVmY5OUZnak85YzNzbnFmQkZHY0U2eFVBNWNNQXJGTjNrMkZ0TjdxV0hicGdHVDYwYzk?oc=5",
       "publisher": "조선일보",
@@ -702,20 +867,22 @@
       }
     },
     {
-      "title": "Here's what the Cuba strike means for your 401(k)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN2RvVGp5UWRQRG0zUHVRNVhpRWxJTlpVSlVUd2VVelFUQTk1UGZsRnF4cXdaMXBLQ2VvVnRKNkhMNUVCTnBiSXJiZ2FwN2JJMHFwQVY3OXlhYTdXUjZhZS00dHRkd1hQcGJkcjl5VEh4eC04dl9MLVR4aTExV0VCYlJkYTVJT3I1UGtvY0t1NjQxMVk4SGNhRXExUGZhRUxtV3Jkem9Zd2tIS21kdEtrWTJfMm96cjVMTlBEVnY4ZGpGd2tsN2RMTm1SZERjWDRP?oc=5",
-      "publisher": "USA Today",
-      "domain": "usatoday.com",
-      "publishedAt": "2026-12-28T21:53:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "From Venezuela to Cuba : How Markets Reacted to US Military Offensives in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkxOaXNrY3YzZXNsOWtUa2QzakVIb2xNZGszU1oxdmFNRUdubGhXS2I3cGNyX1huYTVQVzJ1Uk9WUHVpdTJoWllKVnRpTUxNc01UdzNyd1ZtME1FVDZzQ1NPeTMxVncxWW5tY1RIend2X2k0Y2ZueFFzWVhlQ3F3Q0lsMmgtVWRubkh0aVUyRmZuaGJrVFNRdUJfcFc0MjQzNkM5LUpEM1E2YWNkUjdJOWJ2b2dJSlZXRHo3VmZ1WDdUYl9JYlN4cw?oc=5",
-      "publisher": "marketscreener.com",
-      "domain": "marketscreener.com",
-      "publishedAt": "2026-12-28T21:40:20.000Z",
-      "via": "gnews"
+      "title": "Marco Rubio’s Goal of Remaking Cuba Is Tested by U.S. Strikes",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeUtDUWhaUXlxalBMVEFidlpROVI3SnZzUGRPMFEybkVNbXhIa2QwaGxrcFBvS0pXWDdhd002clFBZm1mRmRQNG93QS1YMlZBZmtmaWxhSGxFcXdZbVVCOHZNTlNoQkMtdloxVUE3eXRwamo4bUFvX3ZkWUc2Rl9LY083NEY?oc=5",
+      "publisher": "The New York Times",
+      "domain": "nytimes.com",
+      "publishedAt": "2026-12-28T21:23:12.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/960px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg/330px-Official_portrait_of_Secretary_Marco_Rubio_%28cropped%29%282%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "U.S. Department of State",
+        "license": "Public domain",
+        "subject": "Marco Rubio",
+        "kind": "person"
+      }
     },
     {
       "title": "What to Make of the U.S. Strike on Cuba",
@@ -770,6 +937,14 @@
       }
     },
     {
+      "title": "US keeping combat aircraft in the skies after strike on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZTHlGcF9faUVnSjFBcnc5dm5uVmloemE5MUJjVUxyVGVvTmdTZzh5djVqTEc0c19Ealk2SW9JOEdIa3VWeWhHSFpHR2NuOGdoMVZoNkNObW4xRS1VN1liZUpJVWdGTGNnMU4xUEtR?oc=5",
+      "publisher": "Task & Purpose",
+      "domain": "taskandpurpose.com",
+      "publishedAt": "2026-12-28T20:39:42.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "World Leaders Widely Criticize U.S. Strikes on Cuba",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RTEE2NHdMOFJCRHZETjZ3dkR0aWZFbk9rRXdXSkpEWlU1U2hGVi02b2d5S2syWGdWaEg3R2NXZ183VWNUc1VjbkdXWUJBQmYzaHJ4amxxd2pHYnpIc3JleWJqVUs0TGlLZEgybDA4ZlkyLTcxci1yUg?oc=5",
       "publisher": "NOTUS",
@@ -822,24 +997,6 @@
       "via": "gnews"
     },
     {
-      "title": "What Cuba Has That Venezuela Doesn’t as Trump Launches Strikes",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lZ2dOdktkOUo3WTFoMUZneTdKek14TW5LQ05pLVp6QVpkZXROVXh5cjRjTVV4TWtYbWNvTVBfNGM2S3AzVEFBUDFGbGZvZUZ5ZnRSUmZEeEtRcHhwZlRwakVWY1dKM2h4ZWNkb01zYXpFbjhibnNXNWZpa25wYzA?oc=5",
-      "publisher": "Newsweek",
-      "domain": "newsweek.com",
-      "publishedAt": "2026-12-28T19:10:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
       "title": "On Cuba, what is Trump’s end goal?",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRJcEQtWGV5Y21iN1ZvV1Q1N09KVGlNM1ZscU52NzZ0YWtYc05rRDNMWHFaa1F1NmVxSkJBdzNuRjJoMHM5YmhzM1M4akVZUUZXekxnS21wOGZvTXJCVzk2WkVLYXVoOU5Ea0IzWGh0TC1pdnNJc3ZrUzNlZzh6MQ?oc=5",
       "publisher": "Atlantic Council",
@@ -863,6 +1020,24 @@
       "publisher": "Gulf News",
       "domain": "gulfnews.com",
       "publishedAt": "2026-12-28T18:53:11.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump’s Cuba Strikes and the Perils of Unilateral Military Action",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CYi1iVXNJQzMtV0FJaHdtREVPWTVlU1FreEpVNDdIQnY2TGtlOTJfUC15SmtNYkdSOFVPVVZfSzB6dTBsOFdES0NRUFJxdFpKd1F6RmREZTZXbnNzTmRqbDZDaFBBTkVlalBLc1Ntbkh6dmUxMWJ5c3BWQkJGeVk?oc=5",
+      "publisher": "National Review",
+      "domain": "nationalreview.com",
+      "publishedAt": "2026-12-28T18:44:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -942,7 +1117,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85cDkwWTVwamtmYm1mbS12WGg2cHlQYUJZSjd2U0hCY3A0dkZNYkdSUzBuWDhuTmJDMGI3c2hWMmZTSXNBSjR0dU1NM3lvZ3dhT2IwVXhXR1ZCQVFhRmc1a1pzMXdqQURUa21OLQ?oc=5",
       "publisher": "Axios",
       "domain": "axios.com",
-      "publishedAt": "2026-12-28T17:42:13.000Z",
+      "publishedAt": "2026-12-28T17:43:26.000Z",
       "via": "gnews"
     },
     {
@@ -1016,24 +1191,6 @@
       "via": "gnews"
     },
     {
-      "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDZGSnBJV0EyUGZ5V2Nmb0JRUGJZSksyNlNhUmlMNUlLUmxzWHVLTzdGSU1DbVNTUFR2bmhRa0gyUmpFNV9lOThSb1pjWklCc2NLX3Nld0FzZVItdTVVTDRRMlotRHJ1SGZTRkRlSXpGb2FpWjJHYTE5ckZNcnRrMHdycS1QMmh2VnBERlcxUlhLdk5Jc3Q2MFdKanloWnNERkFKVFp3?oc=5",
-      "publisher": "The Guardian",
-      "domain": "theguardian.com",
-      "publishedAt": "2026-12-28T17:00:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
       "title": "From Africa to Latin America, Trump has ordered US military strikes in 9 countries since returning to office",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSE56c29xaDB4WVpHQWcwLVR5azJlXzhxZlBQOUthVERmd1JLTEZSWjZXYURTMkFqRTJ2VVZZZlNnWDNJbUhxWkN6ZWdXTmdnbDFwcUgzZTJGZm41NGJQT2tXMW9SUU1DUHBNSHMxM2hhUTI1STZWeG81TWY0SVBqMmdrZXk3N0s2MGc3RVBpUXlSZ3FtalpPdzdIOERZQ1BNeWVmNUhvbGNsOUJSdVRKYlZfQ2dIRzA0ODdJb2EyVXc3OTNxQWs2RHBwUVNSdUcwMGRIaA?oc=5",
       "publisher": "Business Insider Africa",
@@ -1088,24 +1245,6 @@
       }
     },
     {
-      "title": "Trump's Military Strike on Cuba Draws Congressional Opposition",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3NnhqdGZMcDlQcjByLU5McEFYQ2tDZF9LZ3VJSzdDVWVqd1Jha2psRUF5ZWtKNjlSNXRsai1KakhQYTA1SzhIOERlekVGLTNoTDdRU09USUNyM3lfdzV0Qkhvcm5oVW1BLWJUUmFXQ3RrTnJlOVE?oc=5",
-      "publisher": "Legis1",
-      "domain": "legis1.com",
-      "publishedAt": "2026-12-28T16:31:37.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
       "title": "8 Nights of Key West Airspace Warnings Preceded US F-35 Strikes on Cuba, Mirroring Maduro Raid",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUV6dDJwbkN2OVF1RnVzeXNlMFczZXp6WnY1YjVLbTVjRW5fSTdDWkJqTkhrXzVTMTM1Q092N1o2VWdETVp3c2w3cUlyTy12NHdzSVhTX1hEcEQ2Y2U0NVNNVEZSaVdHQXB6T0pRZGZMTml5aC1mcXVtdGZIQzRoOXZZNXJybVZyS1hHN29PTXVLdDIzVml5cmR2ZEdJS19mUU1lb0FDYlpieEFwM3lSMVU1Tnc3Wk5HblE?oc=5",
       "publisher": "Military.com",
@@ -1124,6 +1263,24 @@
       }
     },
     {
+      "title": "U.S. Fighter Jets Strike Naval Shipyard in Port of Havana",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcExsWHV0VWRreXozYlVDVGduYXk0N3BENUJsU0duYWFBc2xReXZ2SWdybE9QNG9uekREMU1fWHQxMWxGd2pTTVlZcTlDZXBxdkZydG9fZVZPWWwxMkJrbXZWMUdnT1NoUVRRTVYzT0Rmd1NYdFBlaWlLV0gyV0lpWEFQZUFpNjUxMWk2bkhibndVZTV6Q3VIRjNVRWN1UQ?oc=5",
+      "publisher": "Global Guardian",
+      "domain": "globalguardian.com",
+      "publishedAt": "2026-12-28T16:11:39.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "RenaatPeeters",
+        "license": "CC BY-SA 4.0",
+        "subject": "Havana",
+        "kind": "place"
+      }
+    },
+    {
       "title": "U.S. strikes on Havana follow decades of military force in the region",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaENiVjZCaDk4Q1lQR0owNURHbVNwekdrOFExNkgyZC1WU2s2amI1cXJxd1Q0RnJ3NTRVMjlSV2Q5bkgwNDI0YWQwbG15dHRPMzNKWkRsN05xYTFMdnZDT284TDFjU2I4dWRfVFhtdXJkUmFfcENwVjA3ZW9zQjZDTEptQWM?oc=5",
       "publisher": "qz.com",
@@ -1139,42 +1296,6 @@
         "license": "CC BY-SA 4.0",
         "subject": "Havana",
         "kind": "place"
-      }
-    },
-    {
-      "title": "The U.S. strike on Havana followed two years of pressure on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXVGT19CTGNBdGlvWThEd0JpeG4wck9mVXI5dFdMSUV2V1lYekJ1SF9CTmJsd2JCNXhtNDE1dkhZcDN0MnZmSjRNVkNFelRmSXpJT3AxeXRPX1JSSlRaS0tsd2pGeGpiZFJSajg3cFlvNkMxX1RLTWxWWmtkd3FGQWtTbURlT0RoRFNpUQ?oc=5",
-      "publisher": "qz.com",
-      "domain": "qz.com",
-      "publishedAt": "2026-12-28T16:00:02.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "RenaatPeeters",
-        "license": "CC BY-SA 4.0",
-        "subject": "Havana",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Trump Announces Precision Strike on Cuba, Claims Weapons Destroyed",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EZHpxOHVSWTY5b0dxMUlKQ0VuSmIyNHpOeTJKZ0s3VGFJVHozZXVvOGhtampWV1J1akMxRW9KTXZuSTlycWUtalFONVkwanQzM1JORmUyTzJvLUlrUTc1ZFpB?oc=5",
-      "publisher": "Forth.News",
-      "domain": "forth.news",
-      "publishedAt": "2026-12-28T15:38:02.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
       }
     },
     {
@@ -1220,166 +1341,6 @@
       "domain": "news.cgtn.com",
       "publishedAt": "2026-12-28T15:05:38.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Trump compares his attack on Cuba to Venezuela and Iran and says \"Iran is in its final period ... if they're not smart we'll end it very quickly\"",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYMHZUME16TGJ0Y2VRd0k3ZzF5UjFhUms3Q3hhdlNSNngtcGFhbGk0UzNkakVOOFY0TzB2eVRwcjZxOXFueG1lX3RoUUVKeVVpRFYtUDVPb0xwVmtUWWF6Zm9SRjAtWTQ?oc=5",
-      "publisher": "X",
-      "domain": "x.com",
-      "publishedAt": "2026-12-28T15:04:36.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump’s Pressure Campaign Against Cuba: Key Events Since Maduro’s Removal",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmVJa3RvVU9ySEt0b2QyY3YwcWlmcnBqMmZ2X1QwTDBXZ1czUGN3eTVyZVhKTVA1TTFUdDJOZURiRm5vMHZZbkoxRHRSZldDMloxQjZtd3QyTEI0T1RoTmhsVFA4alhfNDk5ZUVxaTN0VHZ0LUNJREM5MElSUFBrOFZFZDJPY29rc0RaWkhqTzNNQ0IzV1hVYkV0WkJCMnh6SU94M3ZHNkxGVVY5THc?oc=5",
-      "publisher": "Modern Diplomacy",
-      "domain": "moderndiplomacy.eu",
-      "publishedAt": "2026-12-28T15:03:26.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump says US launches 'precision' strike against Cuba",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcGRKTGtPbGkwWlcxNWVETTN6LVJUU1JNS1BpRkpfelducHFwbFdJc2tNX0ZsektPelcxYTdJS3hZaUdTSlFpbW1GMDB0TEZ4RUszcnY1NWZtMm5RNG9ZZUV6UDQ3V01CZ1R4bEJ4SXd2ZjZLMHFoeXQtTWo3cjhJYWxlbVpCZTJZR040bDJyZFJKWTRFX3lIRA?oc=5",
-      "publisher": "Naharnet",
-      "domain": "m.naharnet.com",
-      "publishedAt": "2026-12-28T14:51:01.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Donald Trump creates new political firestorm with attack on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMklKbnZQdXdvSng0S2JhSnFzUHB4TnVFZEtOQWZONjJJTlYxcnlOZjhJek5OZU11ZTFNLVBoR3VhcGE3cGtmZEZwb3gwNVpLYm44R0JacHdaRUNCLUR6ME5sNlludElIelFYUTFPcFp0LUM4T1dIOHk3cFJ1YVMtS3NpY0t2N3JiUExfNG5xbU8xZlVLSGc?oc=5",
-      "publisher": "The Hill",
-      "domain": "thehill.com",
-      "publishedAt": "2026-12-28T14:51:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Inside the U.S. strike on Cuba: The Venezuelan connection and Iran’s drones",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT2tKMmhabXgyWkVBZW9XbHdTeXB6dVNOaGVNTk9QZFVzcXpsX04wTzFzNEYtaXJGb0pGVDNyVTluM2J0ZEQ3X2FnVmZxVzRDeEZnLW1MNDNLd2NsblNMMkhENS1fX0NxdF9Gdms2U1Z1eTBlMkVDNmlkUnNwdy1RckdfcW9fTVQ5REdkTElaOFnSAZABQVVfeXFMTkRIb05GUWpHTHRlY3dzd2RtZ2FtMUloZE4xTXV2Rnd1c3Z1Zzg5Y0puQ05fdWdOUzlwSXNNdjkwemd4aUpiTV9CbjlISVRyVXpxZ1lTVVYza3pqS1JVZ25ncy1ibXNRSFBTWXptbDBTOGxnLUZqVEl2c1F2aFFZWGhad1pqMDV5Ni02NEUxTDdj?oc=5",
-      "publisher": "Miami Herald",
-      "domain": "miamiherald.com",
-      "publishedAt": "2026-12-28T14:45:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN01EOVhBTDhTOWswb0V1ZWp4M0xBYmVQWE02elpZM21PQ2ZKT3cwbWNEeG1ZU0N4QzFJaUhwWngxc21VMW1JVlk2ejZKWTY4bUZLUEdadmxRaUhPbkVEQWxscmVJQWk3QjlDMnE0bTRhMlUyZlNwRnI2Nl9XVWw1SEYzLU53UG9xVktNQUxIa0VvZjBiTFBIS1RBaW05NHhKY3BYUXMyUkxTMDl4VTBj0gG0AUFVX3lxTE1Hd0xWR01zMnJLa0pyYlhhQWd6VFRicldpckNNemY1NDh3YzU2R1lWM2VTRll4Rms5RlVtOEp6QVBGVWoxeFRHMU1DTkNFZWdVd3J2YzBJN056QWlndEtuRU0xMkRCYVFENXRnRHEtS0tZem9FeXdSUEd3VkVJZzl4NjJJWGhhUEZzVmgzS0hqWkVQdklWNDRfWU1JLU5HZE9TbmN2Q3hUTlVDRjJJd3BvZmhuXw?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-28T14:36:32.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "WATCH: Trump holds news conference after U.S. military strike on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUp0ZDdGdGpNWHgzMXk2c1hRMWQyRUlmTUI4eEZfTFA1RzlZak1HeU4xajBTUUduVDFBOFR4aWpaU1hwUENTS0JpdV9BNGdfclZRMGp6dTlDVEFYNUJmZnh3cVlmMHJEUklvWVRxQmVITjdOQ3Y3WUE0NWZLbUlZVnVxYlRZMUNvTm16VEhpVlVsZzZwdjNmcEdfTkVvMTFfek5mRnhTU21IR00w?oc=5",
-      "publisher": "PBS",
-      "domain": "pbs.org",
-      "publishedAt": "2026-12-28T14:27:24.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "How Washington Used Maduro’s Removal to Escalate Pressure on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qeVVJMTV0djhTVkhWdnBuQUxUMk5jWTUyZW5kejhSZU5wdkduT3ZnNm5BNjlhM3hTbU5JYzZKSEUtR2t0elZCQWc0RVg4N19r?oc=5",
-      "publisher": "شبكة يافا الإخبارية",
-      "domain": "yaffaps.com",
-      "publishedAt": "2026-12-28T13:42:30.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png/330px-Nicol%C3%A1s_Maduro_official_portrait_%28cropped_2%29.png",
-        "url": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_official_portrait_(cropped_2).png",
-        "credit": "Wikimedia Commons",
-        "author": "Presidency of Bolivarian Republic of Venezuela",
-        "license": "Public domain",
-        "subject": "Nicolás Maduro",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "List of countries Trump has ordered military strikes on since returning to power",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVdfcTBJSVlrTXZWT2c2eERfeURLZUVYX3dPWkdHek5YMl9MWFg1V2l5bWcyWTFUOVhmUjV6NjlJTVRYTi1LMkNCY3ZjT0NyZzZjd2p1NUlseUFsMTdkZDcxMzhhUDNUTFlnN2hENjFzUXphZUVCSjU0VzVqZWIzbi1mQ2NiZFk0N2hEQ2FlNmtLanNUWGY4dFNxeC0xdTFjM3VPNktmUkUtbTR6NlEzRjdoUmpyWWhi?oc=5",
-      "publisher": "People Daily",
-      "domain": "peopledaily.digital",
-      "publishedAt": "2026-12-28T13:25:48.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Us Military Strikes On Cuba: Hellfire on Havana: After Venezuela and Iran, Trump turns his guns on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZnZ2UXcwTlh0MTdvREc3TE5vRzNDaGxMXy1rRjdmVkg5X05KWVZVWlJkVTkyRDVta0dxSXpwdWpjdnpGYXk2cUVNXzZHQUpkeEZKME1wZFpZU2p3bjlOc2J6eVoxeVo5QnBxM0VJWlpNS2t3RmdYZ1ZuNjhYLVg0YXNpZThONllyeUYyUWFRd3hFejFzeURMaVdsNXFJVWp1QlFfeHMxYXYyUmMzbjc1VnpESW5JSjIyaHZjWHBXc01JM0cyQmRqeDgySmI5S2tGT3czRlg5WWdHWUU?oc=5",
-      "publisher": "The Times of India",
-      "domain": "timesofindia.indiatimes.com",
-      "publishedAt": "2026-12-28T13:16:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "RenaatPeeters",
-        "license": "CC BY-SA 4.0",
-        "subject": "Havana",
-        "kind": "place"
-      }
     }
   ],
   "images": [
@@ -1475,7 +1436,29 @@
     }
   ],
   "videos": [],
-  "posts": [],
+  "posts": [
+    {
+      "author": "Reuters",
+      "handle": "reuters.com",
+      "text": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts reut.rs/4anqfKg",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5smyyfwje24",
+      "postedAt": "2026-12-29T12:15:10.000Z"
+    },
+    {
+      "author": "Reuters",
+      "handle": "reuters.com",
+      "text": "Nearly a year after US forces seized President Nicolas Maduro, Trump-connected officials, lobbyists and investors hold sway over Venezuela's oil fields and contracts, while ordinary Venezuelans wait for relief reut.rs/49JNrSQ",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5smcozw5s2s",
+      "postedAt": "2026-12-29T12:02:42.938Z"
+    },
+    {
+      "author": "Reuters",
+      "handle": "reuters.com",
+      "text": "Inside the Trump circle’s scramble for the spoils of Venezuela reut.rs/3WYmyHX",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5skrdmf242q",
+      "postedAt": "2026-12-29T11:35:06.000Z"
+    }
+  ],
   "incidents": [
     {
       "at": "2026-12-29T00:00:00.000Z",
@@ -1502,14 +1485,40 @@
       "lat": 10.5,
       "lon": -66.9167,
       "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
+      "reports": 2,
+      "outlets": 2,
       "id": "evt_f3ad256219bbb9e8",
       "type": "clash",
       "sources": [
         {
           "url": "https://www.adn.com/nation-world/2026/12/28/cuba-could-be-the-next-venezuela-trump-warns-but-its-a-vastly-different-foe/",
           "publisher": "adn.com"
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/29/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place",
+          "publisher": "thestar.com.my"
+        },
+        {
+          "url": "https://www.moneycontrol.com/world/what-prompted-donald-trump-to-order-attack-on-cuba-his-blood-is-up-article-14113164.html",
+          "publisher": "moneycontrol.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Caracas, Venezuela",
+      "lat": 10.5,
+      "lon": -66.9167,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_14af40ae57d0327e",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://whbl.com/2026/12/29/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place/",
+          "publisher": "whbl.com"
         }
       ]
     },
@@ -1572,7 +1581,7 @@
       ]
     }
   ],
-  "sourceCount": 104,
+  "sourceCount": 110,
   "outlets": [
     {
       "name": "hngn.com",
@@ -1581,10 +1590,6 @@
     {
       "name": "The New York Times",
       "count": 3
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 2
     },
     {
       "name": "huffingtonpost.co.uk",
@@ -1603,6 +1608,22 @@
       "count": 2
     },
     {
+      "name": "Axios",
+      "count": 2
+    },
+    {
+      "name": "Military.com",
+      "count": 2
+    },
+    {
+      "name": "The Indian Express",
+      "count": 2
+    },
+    {
+      "name": "The Guardian",
+      "count": 2
+    },
+    {
       "name": "BBC",
       "count": 2
     },
@@ -1611,19 +1632,23 @@
       "count": 2
     },
     {
-      "name": "New York Post",
-      "count": 2
-    },
-    {
-      "name": "The Guardian",
-      "count": 2
-    },
-    {
-      "name": "qz.com",
-      "count": 2
+      "name": "Al Jazeera",
+      "count": 1
     },
     {
       "name": "adn.com",
+      "count": 1
+    },
+    {
+      "name": "thestar.com.my",
+      "count": 1
+    },
+    {
+      "name": "moneycontrol.com",
+      "count": 1
+    },
+    {
+      "name": "whbl.com",
       "count": 1
     },
     {
@@ -1767,11 +1792,47 @@
       "count": 1
     },
     {
-      "name": "SMH.com.au",
+      "name": "The Washington Post",
       "count": 1
     },
     {
-      "name": "CAAT UK",
+      "name": "USA Today",
+      "count": 1
+    },
+    {
+      "name": "Yahoo News Singapore",
+      "count": 1
+    },
+    {
+      "name": "Newsweek",
+      "count": 1
+    },
+    {
+      "name": "The Economic Times",
+      "count": 1
+    },
+    {
+      "name": "EL PAÍS English",
+      "count": 1
+    },
+    {
+      "name": "BigGo Finance",
+      "count": 1
+    },
+    {
+      "name": "CNN",
+      "count": 1
+    },
+    {
+      "name": "Venezuelanalysis",
+      "count": 1
+    },
+    {
+      "name": "Civil Discourse with Joyce Vance",
+      "count": 1
+    },
+    {
+      "name": "SMH.com.au",
       "count": 1
     },
     {
@@ -1779,7 +1840,23 @@
       "count": 1
     },
     {
+      "name": "CAAT UK",
+      "count": 1
+    },
+    {
+      "name": "Radio Free Europe/Radio Liberty",
+      "count": 1
+    },
+    {
       "name": "The New Yorker",
+      "count": 1
+    },
+    {
+      "name": "WSVN",
+      "count": 1
+    },
+    {
+      "name": "Daily Sun",
       "count": 1
     },
     {
@@ -1795,31 +1872,19 @@
       "count": 1
     },
     {
-      "name": "The Independent",
-      "count": 1
-    },
-    {
-      "name": "Facebook",
-      "count": 1
-    },
-    {
-      "name": "Free Malaysia Today",
-      "count": 1
-    },
-    {
       "name": "조선일보",
       "count": 1
     },
     {
-      "name": "USA Today",
-      "count": 1
-    },
-    {
-      "name": "marketscreener.com",
+      "name": "New York Post",
       "count": 1
     },
     {
       "name": "The New Republic",
+      "count": 1
+    },
+    {
+      "name": "Task & Purpose",
       "count": 1
     },
     {
@@ -1835,15 +1900,15 @@
       "count": 1
     },
     {
-      "name": "Newsweek",
-      "count": 1
-    },
-    {
       "name": "Atlantic Council",
       "count": 1
     },
     {
       "name": "Gulf News",
+      "count": 1
+    },
+    {
+      "name": "National Review",
       "count": 1
     },
     {
@@ -1856,10 +1921,6 @@
     },
     {
       "name": "Reuters",
-      "count": 1
-    },
-    {
-      "name": "Axios",
       "count": 1
     },
     {
@@ -1891,15 +1952,11 @@
       "count": 1
     },
     {
-      "name": "Legis1",
+      "name": "Global Guardian",
       "count": 1
     },
     {
-      "name": "Military.com",
-      "count": 1
-    },
-    {
-      "name": "Forth.News",
+      "name": "qz.com",
       "count": 1
     },
     {
@@ -1912,42 +1969,6 @@
     },
     {
       "name": "CGTN",
-      "count": 1
-    },
-    {
-      "name": "X",
-      "count": 1
-    },
-    {
-      "name": "Modern Diplomacy",
-      "count": 1
-    },
-    {
-      "name": "Naharnet",
-      "count": 1
-    },
-    {
-      "name": "The Hill",
-      "count": 1
-    },
-    {
-      "name": "Miami Herald",
-      "count": 1
-    },
-    {
-      "name": "PBS",
-      "count": 1
-    },
-    {
-      "name": "شبكة يافا الإخبارية",
-      "count": 1
-    },
-    {
-      "name": "People Daily",
-      "count": 1
-    },
-    {
-      "name": "The Times of India",
       "count": 1
     }
   ],

@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-29T03:49:17.390Z",
+  "generatedAt": "2026-12-29T12:54:07.748Z",
   "countries": [
     {
       "fips": "OD",
@@ -24,16 +24,16 @@
     9.22
   ],
   "stats": {
-    "last24h": 0,
+    "last24h": 1,
     "last7d": 8,
-    "prev7d": 17,
-    "last30d": 30,
-    "change7dPct": -52.9,
-    "reported7d": 0,
-    "outlets30d": 11,
-    "corroborated7d": 0,
-    "score": 0,
-    "level": 0,
+    "prev7d": 18,
+    "last30d": 31,
+    "change7dPct": -55.6,
+    "reported7d": 1,
+    "outlets30d": 13,
+    "corroborated7d": 1,
+    "score": 4,
+    "level": 2,
     "daily": [
       {
         "date": "2026-11-30",
@@ -153,17 +153,17 @@
       },
       {
         "date": "2026-12-29",
-        "count": 0
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_assault": 1,
       "armed_clash": 5,
+      "armed_assault": 1,
       "aerial_strike": 2
     },
     "categories30d": {
+      "armed_clash": 23,
       "armed_assault": 3,
-      "armed_clash": 22,
       "aerial_strike": 2,
       "violent_unrest": 1,
       "mass_violence": 1,
@@ -189,6 +189,12 @@
         "count": 3
       },
       {
+        "name": "Pibor, South Sudan",
+        "lat": 8.43333,
+        "lon": 33.2167,
+        "count": 2
+      },
+      {
         "name": "Western Equatoria State, South Sudan",
         "lat": 5.4,
         "lon": 28.4,
@@ -211,99 +217,63 @@
         "lat": 7.15533,
         "lon": 31.3552,
         "count": 1
-      },
-      {
-        "name": "Tonj, South Sudan",
-        "lat": 7.27369,
-        "lon": 28.6822,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "8 armed incidents reported in the past seven days, 53% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
-    "nb": "8 væpnede hendelser meldt de siste sju dagene, 53 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
+    "en": "8 armed incidents reported in the past seven days, 56% fewer than the week before, most of them in Juba, Warrap and Jonglei.",
+    "nb": "8 væpnede hendelser meldt de siste sju dagene, 56 prosent færre enn uken før, flest i Juba, Warrap og Jonglei."
   },
   "summary": {
-    "en": "Communal clashes in Warrap state have left at least 120 people dead, while MSF has suspended operations in several regions after threats of violence forced the closure of a health facility in Jonglei. Mothers in famine-affected areas are going hungry as food shortages worsen, prompting UN appeals for aid. A military helicopter crashed in Warrap while evacuating wounded, killing 15 people on board. Juba Dal factional fighting has resulted in the killing of a JCD activist in Juba. The UCDP recorded 2 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Kommunale sammenstøt i Warrap-stat har ført til minst 120 døde, mens MSF har suspendert operasjoner i flere regioner etter trusler om vold som tvang stengingen av en helseinstitusjon i Jonglei. Mødre i sultrammede områder går sultne ettersom matmangelen forverres, noe som får FN til å be om hjelp. Et militært helikopter styrtet i Warrap mens det evakuerte sårede, og 15 personer ombord ble drept. Factional kamp i Juba Dal har resultert i drapet på en JCD-aktivist i Juba. UCDP registrerte 2 dødsfall i kamp i 2024, ifølge UCDP.",
+    "en": "Communal clashes in Warrap state have killed at least 120 people and forced MSF to suspend operations in several regions after threats led to the closure of a health facility in Jonglei. Mothers in famine-affected areas are going hungry, prompting UN appeals for aid. A military helicopter crashed while evacuating wounded in Warrap, killing 15 people on board. JCD activist was killed in Juba during factional fighting by Juba Dal forces. The UCDP recorded 2 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Kommunale sammenstøt i Warrap-stat har drept minst 120 personer og tvunget MSF til å stanse operasjoner i flere regioner etter trusler som førte til at en helseinstitusjon i Jonglei ble stengt. Mødre i sultrammede områder går sultne, noe som får FN til å be om hjelp. Et militærhelikopter styrtet mens det evakuerte sårede i Warrap, og 15 personer om bord ble drept. En JCD-aktivist ble drept i Juba under fraksjonskamper av Juba Dal-styrkene. UCDP registrerte to dødsfall i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-28T20:57:58.841Z",
+    "writtenAt": "2026-12-29T12:54:07.748Z",
     "sources": [
+      {
+        "title": "South Sudan - Refugee Population - Maban - 30 November 2026",
+        "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-maban-30-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
+      },
       {
         "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
         "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
         "publisher": "UN News"
       },
       {
-        "title": "Doctors Without Borders suspends operations in South Sudan region",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVppQWlpOWdhdy1ibmNHeFhjYUJQRW9ZS0lNNDVpX1Q1VkdEODJ5Sk1LTm9pTVkzX0JaeVNGLV9QZVk5NHhadXhGWWZoV0w2dUh3VFg3bXpLUnNXa2J1YnV6RnV0MWpjZ0twUHlVdHpUSGhJTlg3S2R3STRyMUdrczhsV3JyOHJjZ3dxQVZiZlB6Sm1hVTFQQldpb3BoOGpkRnZxYmhBbjVsZEJjV0E?oc=5",
-        "publisher": "New Age BD"
+        "title": "UNHCR South Sudan: Refugees and Asylum-seekers - Persons with Specific Needs (November 2026)",
+        "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-refugees-and-asylum-seekers-persons-specific-needs-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "Threat of clashes forces closure of MSF health facility in Jonglei",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmlOajE2Nm0xemtUdFdoQV9ZczJoZDE0SFBXSFFPZzREUnpXTVNfLTFZYnNzOVhONk5BeElJOGxTUDBPYzZPemkxcF9sSU9iSlNGVHpZZWNFOWYtUXFTRlIwX1ZSWnVZaXBJN1luZVBxYkpMTUxrd3pQRk9PNXNNcDNnR2c0V1dtVVVvUGRKSWw0QWh3b2RaWkJXR0xxUmpqbmZB?oc=5",
-        "publisher": "The Radio Community"
+        "title": "UNHCR South Sudan - New Arrivals Population Tracking - Sudan Situation",
+        "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-new-arrivals-population-tracking-sudan-situation",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "MSF suspends operations in South Sudan as escalating violence forces residents to flee",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVVMNENXb0ZxNzJRcGJJMWhLdGRWdzN0SUVQYjdPYTVCSEktQlA4Wkt1WTg0Q0tuX1ZPUFJrZjNfOW1VcnRYRTg5OGlXdzJRWWUwYy1yZzAxSUhoeGdWTm1yYmVNYjR4a1A4ZV9vcnF6Z3Z0VDhueVBFOGMtSEVVUGN0VEFIWmhDY0hDRVhsTVVqcGc5dTFKV2tDNkl5QlVtbHF5a2hIWk9qWlY0QzdSVWgxcWo0OEdmS1VsTy1IY1QxVjjSAcgBQVVfeXFMTXZwTWl1cVlISC1aSGFCRENRaExLc3FPSlZuQjE5VmF1U091VHN4d0lmOXFqME54T3AwbVpQNVFZazVreGZCTHlCMFpCVFFSUVlNNXVWcE1XemVwSGFha3loQWwweFhmMU5SOTRua1QwOXJTeFkzbEZVLTNteHdWcldOaHZrVmU3LXI4Z2dIelNXd0ZPXzUzN1hqOWlVaFRBaXQzMUEtOTQ3Y0I1Y21McmdRZ0VEWFhOdm1NTEZUalVjOHdPX1Bya2w?oc=5",
-        "publisher": "Africanews"
+        "title": "South Sudan - Refugees, Returnees and IDP Map - 30 November 2026",
+        "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugees-returnees-and-idp-map-30-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "At least 120 killed in four days of communal clashes in South Sudan’s Warrap state",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkU1Q0ptUlQ1X1dHQk9PTUxhVWR5aGdqd2FFbmphOU02REFJcHk3VFdURF9RM1AxVzlqdHJJeGs2bEh3ZDhxM3JKN1M4OHBPakZtdFVaVWJILVNCTmZhTVpPbkNuZDZoZkJLeld6QkVNckNWekdCVDNZSTRpdDY0dmxFWjRRa3BLa2lDeTdVQ01rTTh3TFpaSVZScllBRktsSW1zZFJhNzJvbDZYcmRvcEN6dnprNnVxYVRhX9IBvAFBVV95cUxQdkU1Q0ptUlQ1X1dHQk9PTUxhVWR5aGdqd2FFbmphOU02REFJcHk3VFdURF9RM1AxVzlqdHJJeGs2bEh3ZDhxM3JKN1M4OHBPakZtdFVaVWJILVNCTmZhTVpPbkNuZDZoZkJLeld6QkVNckNWekdCVDNZSTRpdDY0dmxFWjRRa3BLa2lDeTdVQ01rTTh3TFpaSVZScllBRktsSW1zZFJhNzJvbDZYcmRvcEN6dnprNnVxYVRhXw?oc=5",
-        "publisher": "Social News XYZ"
+        "title": "South Sudan - Refugee Population in Wedwil - 30 November 2026",
+        "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-wedwil-30-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "Clashes in South Sudan claim at least 120 lives — Anadolu Agency",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHU2U0hQblF3cWVzZHFPUGZDTjJKSTNCT1Z1Mi0xMmRkc1hvX2dvS3BMUDl3eVpjZmc2OWU0VnFWaXVFU2ZPN3JyQzZMYVlKRzVtY0dhZENXdVBDcmRVUjM1dDYyQVZ4cnYtek95ZUlLZXRkUmZaQ0hsQmZCaFlDb2VFRjRSV2VUWlRFQ0hxT29USkVmTGhTZzE1SG1fX2VMSlJQM1hNQ0ZvOE5vYVA2UQ?oc=5",
-        "publisher": "UA.NEWS"
+        "title": "South Sudan - Refugee Population - Jamjang - 30 November 2026",
+        "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-jamjang-30-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "At least 120 killed in four days of communal violence in South Sudan",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnZfZDNtdWtPY3o1RVByQWFxbmUzaTJXMlRCQWZEUUZUWDV3LW13Um14N1MwRkEyS09WSVhaemhMNnZBRkVoaF9xbG94QVREMHcyeWZyZVVxT1NUdXJGMk1ObXB4S2gydS1pVWFsNzZhd2xRVXp2ZkNpWDhWVFg1eXNYY0pCODlNTE5tQ1ItWkxMdW1OSWFzUlNmWkRDUVF0ejVneDNCWQ?oc=5",
-        "publisher": "Operativ Məlumat Mərkəzi"
+        "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
+        "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "Communal Clashes Leave 120 Dead in South Sudan's Warrap State",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEdQWFVQRlVLeDd3dTJmV1Y1RnBtem9rYXNqcGJQSmF2dklrQmZWVmUyS2ozN0xCOGNoWkxTaGV6b19aTElvZ2x0Mk9RNTFPN1RzTHRvM0kwLV9FOFlmanN5THV5UTdrdXhZMjJNV2FEY1VRWmVpM04tdFJfQUcwNmhaS0szSVQydVFnUVJxelhsRGZza0R3dWRUejNaRzTSAa8BQVVfeXFMTUxURXdmTnRqUXlhb05pWjlBUk9pQV9EQmY1X2wtU2xXNmxvVXFPa2ttUi1tamN1Qmt3NXMtLVNsYWp4Q1pqOFNZYlEyNGV1NDlrNWZLUk1WNVJ2S3FnZWloWXJETm9BN044N21vWWZvT2RoU0g1bDd1RkZwTXFhUTRQNHB3bmFTMDQ0WDF0N2R3S3lBS3R6RUFDT3Ntd1JEOFRIQkFYaUk5ZFlDLWk0UQ?oc=5",
-        "publisher": "US Muslims"
-      },
-      {
-        "title": "Juba Dal leader killed in Barishal over establishing supremacy",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03bUV2N1RCcENvT0htdmYwSGhKMlhUNkxrSzE1a1pPX2V1aFhHS1EzUW55YkpfM2o4YlVlZzVLX0JhUW1vcDRDSjlsYlZpMEpMSFNjdEpFcWpLU2pHOVBRNWRVc0laUGJ1THhueFM2aVhSUQ?oc=5",
-        "publisher": "New Age BD"
-      },
-      {
-        "title": "Military helicopter crashes in South Sudan, killing 15 people",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0YtMm00b3dUV3J3LXRxZWNzY3NTYWM5cUZ0bDE1NExoYlB3VnBSOXUwMlk0MkNrQlF3cVlZWTctM0tqRmhzZm1jZEF5SGw5bVhBTFRYMmxFRnRmRjVzZkVINkNONHhTVUd3YUctbGxRcG91YUpZRHRUbVFQeExNN19fa09aaDk4YjJ1X1FOdUtjMHdRempTQVhzald4MEU?oc=5",
-        "publisher": "Zamin.uz"
-      },
-      {
-        "title": "South Sudan Says 16 Security Personnel Killed in Military Helicopter Crash",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGRnczBpT3JsWjFjbl9LZ0N2OWFwX1ZHWmV0cktJZGw2ZFBkZHNCT2ZFdkxNNk90RG85TmpCdFZ3RTRDWFhrQjNkQ0VpankxNGtadVNCVnV0eDMxcmRsQlNkaURWZm42OWxCbjRfV1F5ZWlfaURrd05QSnlGbTZfcG5vd2lVdVdMN1E4LWhKaVpKT01URl9WOU1fYTlDYU1IeHpvNlJwcTVsRVVoc2JFdnVpNA?oc=5",
-        "publisher": "The Defense Post"
-      },
-      {
-        "title": "JCD activist killed in Ctg Juba Dal factional clash",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FteTlfRnZRLWp1UWZnanNsYXVwRGNUX0JLdS1CZXFDXzB4ZzZia2UwVWlEeldSNTluU2diV0dxbElkNlAydTZhTTFZNEh2ZGZLdjVpNmlQSzNFN0tvR1c2bFRlSVFidmtxN3hablpGZy1sSjllYThDMFRRaFA2Qm5VYS1ZRnIwbXhweHdQdU5SMFBYNzVlcTNR?oc=5",
-        "publisher": "New Age BD"
-      },
-      {
-        "title": "All 15 On Board Killed as Military Helicopter Explodes Mid-Air in South Sudan",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUNXSUVVeDRkZlYxbk4xcVJHNWxDbjZibmpBQnF1MjlRcUJ5NUFtTi1DU2JzUkloTlFiWlYwWWFYZ1o4eFQ4U3NQaU1DLWNEN3hpTXIyc0pLeFBIT2VfQ2FzUTV5Y0ZMWk5pU01EWUZGd3d1Z2VJWHBNQjFsdzhuMG5GODZXYkZMa0MxSWpGSGtmQW9VeHpmVWdUVmw?oc=5",
-        "publisher": "MM News"
-      },
-      {
-        "title": "Violence affects S Sudan imports",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DUll6TnFWQTczTWxVa29JYmJvTE5ibTNSQTNMWlFlVmZRSGhGTThwd0szWTBMcjZENW9ZeDBLSFlIQ3AyUVBISE91UDNFbm9ZNk1hTHMwZmM3VjhCeklGU0JB0gFnQVVfeXFMT3dkWkdTUFVxdk41OUFpeHh3VERrU2tjdlZfSkZRVWRIRzBOVFpmWWlzd0hFN3g1LTYwMGFsRlNHQXJrMTJWUlVNWkctVnVTR3NuV3BONmNidld0MUpKLWJsLVVES29FTQ?oc=5",
-        "publisher": "Eye Radio"
-      },
-      {
-        "title": "UN allocates $6 million to violence-torn Pibor",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zcmdRaTU3OGdJTnhrZXIwaGVTNEtHYUk5VzZCWnNKLXl2SHZGcmZMMjVLN2ZDLVJWS3VCVncwSldrTWVkS2JfYjF0d0RaWTYzN2Q3cF9TX0Vhdkljd3JNQkhIYkR4T2w2MUREdnZn0gFzQVVfeXFMTnF2cGhyNzIwcWJraFFxalF4akFkREVFN2lTMXBaeEg2VDlfQ0JYYWhnRW1kZ1BlWm91TTJ2enJyWi1EUVQyS3FoR3V6RjhXbVFMM09SbVFWVE5ESkFyZzhCUWxRSEhnZnlSRkgxOVQtMHJRYw?oc=5",
-        "publisher": "Eye Radio"
+        "title": "South Sudan - Refugee Population in Upper Nile State - 30 November 2026",
+        "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-upper-nile-state-30-november-2026",
+        "publisher": "ReliefWeb (OCHA)"
       }
     ],
     "promptVersion": 6
@@ -488,6 +458,67 @@
   ],
   "headlines": [
     {
+      "storyId": "story_91152c8fb0090680",
+      "headline": "South Sudan - Refugee Population - Maban - 30 November 2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-maban-30-november-2026",
+      "lastSeenAt": "2026-12-29T11:03:32.000Z",
+      "articleCount": 8,
+      "outlets": [
+        "ReliefWeb (OCHA)"
+      ],
+      "articles": [
+        {
+          "title": "South Sudan - Refugee Population - Maban - 30 November 2026",
+          "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-maban-30-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T10:03:11.000Z"
+        },
+        {
+          "title": "South Sudan - Refugee Population in Upper Nile State - 30 November 2026",
+          "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-upper-nile-state-30-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T10:03:20.000Z"
+        },
+        {
+          "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
+          "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T10:03:28.000Z"
+        },
+        {
+          "title": "South Sudan - Refugee Population - Jamjang - 30 November 2026",
+          "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-jamjang-30-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T10:03:36.000Z"
+        },
+        {
+          "title": "South Sudan - Refugee Population in Wedwil - 30 November 2026",
+          "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-wedwil-30-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T10:03:48.000Z"
+        },
+        {
+          "title": "South Sudan - Refugees, Returnees and IDP Map - 30 November 2026",
+          "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugees-returnees-and-idp-map-30-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T11:03:11.000Z"
+        },
+        {
+          "title": "UNHCR South Sudan - New Arrivals Population Tracking - Sudan Situation",
+          "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-new-arrivals-population-tracking-sudan-situation",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T11:03:22.000Z"
+        },
+        {
+          "title": "UNHCR South Sudan: Refugees and Asylum-seekers - Persons with Specific Needs (November 2026)",
+          "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-refugees-and-asylum-seekers-persons-specific-needs-november-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-29T11:03:32.000Z"
+        }
+      ]
+    },
+    {
       "storyId": "story_bc5f4fa0c2360b7a",
       "edition": "2026-12-28",
       "headline": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
@@ -510,11 +541,133 @@
   ],
   "news": [
     {
-      "title": "Doctors Without Borders suspends operations in South Sudan region",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVppQWlpOWdhdy1ibmNHeFhjYUJQRW9ZS0lNNDVpX1Q1VkdEODJ5Sk1LTm9pTVkzX0JaeVNGLV9QZVk5NHhadXhGWWZoV0w2dUh3VFg3bXpLUnNXa2J1YnV6RnV0MWpjZ0twUHlVdHpUSGhJTlg3S2R3STRyMUdrczhsV3JyOHJjZ3dxQVZiZlB6Sm1hVTFQQldpb3BoOGpkRnZxYmhBbjVsZEJjV0E?oc=5",
-      "publisher": "New Age BD",
-      "domain": "newagebd.net",
-      "publishedAt": "2026-12-28T18:00:00.000Z",
+      "title": "South Sudan: 120 killed in communal clashes in Warrap State",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQmxQQkZmcmd3Wm9ORUMtQm5WMTV3OWYzZV9BaWk2TmVFNGo5QVhLNTFRUFYxb0VUcUZmWkdpWjNRemRyc0hBWXZLZGFCcEpUQ29pV2NrclRxLTVOUmU4ZWdrc3pDZDNBc3J3elEwdXJaX3FNeDRNR0J4M0N3MTJkRTdLUll1QmlKd1V6cER3SkZtMWlialhPOHNfUQ?oc=5",
+      "publisher": "Medafrica Times",
+      "domain": "medafricatimes.com",
+      "publishedAt": "2026-12-29T12:36:27.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "End-of-year heart attack warning: What does it mean for South Sudan?",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWtacXkzSEYzT18tbGJtSnhaUnllMW9FQXhvNzVnek5TVGNlUURycDViTzFpdFhTVGlaenI3a3JBdlBjdkJkdjdrQ0FYUzlueXp6QzJvVGtOV1VuajA1Z1BQLUFpYnJZNndOQTJnYkhLbmZhQmJCbURabVAxUXEyNzAzVTY2d1NYZEFtYjAwemxGUdIBlwFBVV95cUxPOWVIZjNGMnM5STBfd3Q2NU9hUWw2Wk5CYWw4WHJ1UDIzdzZhc2o1b2xDblBRNTYzZEx5TGVxN2stRHhrY3ZGWjVDWlowVG04bDVSQmZCR3MxaUZ4Ui1Ma2poVUs4bEcwYmVHY291WHA1TDhmdTllMGdiNVpfdzdhNVVEQThzR1h2ckxPNUdRLWNYQjNudGpJ?oc=5",
+      "publisher": "Eye Radio",
+      "domain": "eyeradio.org",
+      "publishedAt": "2026-12-29T11:43:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "MSF temporarily closes clinics in South Sudan after armed attacks",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkhzYzlYV3BHNHplZ18xWjZlYWM2VkZlenlqUE94ck5kNTN6STV4SUgyS1M4RHI5ZkNEX1JDbFpQMnBBc1cxQl9rcEY2bVlaQkZqSGxyb0RGaUl3ZDZqbjg2Unk5QlhSd2ZESUxrdXMwRWlqRWpOcnByVThWR2pOVFNnN2lVM193c1VURV9YRXR3U0l2RHJvUnl3?oc=5",
+      "publisher": "The Mighty 790 KFGO",
+      "domain": "kfgo.com",
+      "publishedAt": "2026-12-29T11:31:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UNHCR South Sudan: Refugees and Asylum-seekers - Persons with Specific Needs (November 2026)",
+      "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-refugees-and-asylum-seekers-persons-specific-needs-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T11:03:32.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "UNHCR South Sudan - New Arrivals Population Tracking - Sudan Situation",
+      "url": "https://reliefweb.int/report/south-sudan/unhcr-south-sudan-new-arrivals-population-tracking-sudan-situation",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T11:03:22.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "South Sudan - Refugees, Returnees and IDP Map - 30 November 2026",
+      "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugees-returnees-and-idp-map-30-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T11:03:11.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "Civil society accuses ‘Kiir’s friends’ of fueling Tonj violence",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbExMa1N4emFPVjYwT1NHUWpEUDBPSVJqX2daclhGaF82MUl2LVp0MGVxSGlqblcza1NDUXg5el9ORl9FWDN2bVM4SFBtUGYzV0F2UVZvdERBczFGTDg5TGtYTDVJbEZxSDNwbDAwM0RkbERfZ19RYXJsUm4tYmlfUzFnX3lHcWJQXzVYTG11c3VFZw?oc=5",
+      "publisher": "Sudans Post",
+      "domain": "sudanspost.com",
+      "publishedAt": "2026-12-29T10:13:03.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tonj_Catholic_Church.JPG/960px-Tonj_Catholic_Church.JPG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tonj_Catholic_Church.JPG/330px-Tonj_Catholic_Church.JPG",
+        "url": "https://commons.wikimedia.org/wiki/File:Tonj_Catholic_Church.JPG",
+        "credit": "Wikimedia Commons",
+        "author": "Ernst Ulz",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tonj",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "South Sudan - Refugee Population in Wedwil - 30 November 2026",
+      "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-wedwil-30-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T10:03:48.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "South Sudan - Refugee Population - Jamjang - 30 November 2026",
+      "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-jamjang-30-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T10:03:36.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "UNHCR RBWCA - Democratic Republic of the Congo Refugees Situation - November 2026",
+      "url": "https://reliefweb.int/map/democratic-republic-congo/unhcr-rbwca-democratic-republic-congo-refugees-situation-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T10:03:28.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "South Sudan - Refugee Population in Upper Nile State - 30 November 2026",
+      "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-upper-nile-state-30-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T10:03:20.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "South Sudan - Refugee Population - Maban - 30 November 2026",
+      "url": "https://reliefweb.int/map/south-sudan/south-sudan-refugee-population-maban-30-november-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-29T10:03:11.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "MSF suspends operations in conflict-hit South Sudan region",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmExVGNSaHpKOVVnMExaeVVwNXBQejFNMHk4S1Q1MnNzM2YxU3RpS2FubFYwam5MX3RuOU95c3F5MUQ4NU5HcF9tZGd1RTkybHhncG5JQklCTms1dnVlaTg0YkRFdHdBZEJXSVgwb25XVkhjclNPNk02cnZjWWlqN0hGOHIxT01Bd0E?oc=5",
+      "publisher": "Daily Trust",
+      "domain": "dailytrust.com",
+      "publishedAt": "2026-12-29T07:34:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Armed Jonglei youth withdraw as GPAA reports huge losses",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNODJjSlp3d091c0dlTVVCcUZaVnBZRmNoR0ZQbGE4Q09iUmRUdldmODAwS1N5QUFWUDNRTm03eEE1QnRHY1ZtZ0hlbUQ1ZnhfRVY0OVpJYVk1SFFtQ0dLNGE2VEgzOWoxcXE2N2dBb0dVbkEzYTVWWE5LRDRORjM1dFZMZHhNNEp5Q1VVT2ZlSnB5X0pHeW9yYkNIUGJHNDBzZnpv?oc=5",
+      "publisher": "Radio Tamazuj",
+      "domain": "radiotamazuj.org",
+      "publishedAt": "2026-12-29T07:19:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Daily_Brief: MSF suspends operations in #South_Sudan’s #Jonglei State amid threats of armed clashes",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0bXZ5THQzVkFoRGdrV1N0NWZPNmdFc3UydXRpUTA0NG5iUDdVNFpwRzM1NFlsYlRjRktfMUNjVjJ6dEoxZHNzS1dJOWFjNGk1NHc?oc=5",
+      "publisher": "Addis Standard",
+      "domain": "addisstandard.com",
+      "publishedAt": "2026-12-29T05:23:13.000Z",
       "via": "gnews"
     },
     {
@@ -542,6 +695,24 @@
       "via": "gnews"
     },
     {
+      "title": "Pibor authorities report 1,004 killed in 10 days of Gumuruk clashes",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVjZjbEtKc280ZDRuU3pZRFBrdWtuM0ZzMExrMGw0N0JBb2dWck52SGlHRGlaOEhROVpUQVZUSW85bC1ISHVCUGo3cXhKNllBMzFyOGRkOUk0Nkl0WExhV1RaQllWOF9TTHZyNmpVeC1nY0VuRGc4eGFMRUotZ0hVQXRxUVFOazJxM3pTQmdld2lKT0E2UWQtUnBn?oc=5",
+      "publisher": "Sudans Post",
+      "domain": "sudanspost.com",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Pibor_Post%2C_South_Sudan_-_panoramio_%285%29.jpg/960px-Pibor_Post%2C_South_Sudan_-_panoramio_%285%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Pibor_Post%2C_South_Sudan_-_panoramio_%285%29.jpg/330px-Pibor_Post%2C_South_Sudan_-_panoramio_%285%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Pibor_Post%2C_South_Sudan_-_panoramio_(5).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Олег Сокол",
+        "license": "CC BY-SA 3.0",
+        "subject": "Pibor",
+        "kind": "place"
+      }
+    },
+    {
       "title": "Clashes in South Sudan claim at least 120 lives — Anadolu Agency",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaHU2U0hQblF3cWVzZHFPUGZDTjJKSTNCT1Z1Mi0xMmRkc1hvX2dvS3BMUDl3eVpjZmc2OWU0VnFWaXVFU2ZPN3JyQzZMYVlKRzVtY0dhZENXdVBDcmRVUjM1dDYyQVZ4cnYtek95ZUlLZXRkUmZaQ0hsQmZCaFlDb2VFRjRSV2VUWlRFQ0hxT29USkVmTGhTZzE1SG1fX2VMSlJQM1hNQ0ZvOE5vYVA2UQ?oc=5",
       "publisher": "UA.NEWS",
@@ -558,11 +729,11 @@
       "via": "gnews"
     },
     {
-      "title": "Communal Clashes Leave 120 Dead in South Sudan's Warrap State",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEdQWFVQRlVLeDd3dTJmV1Y1RnBtem9rYXNqcGJQSmF2dklrQmZWVmUyS2ozN0xCOGNoWkxTaGV6b19aTElvZ2x0Mk9RNTFPN1RzTHRvM0kwLV9FOFlmanN5THV5UTdrdXhZMjJNV2FEY1VRWmVpM04tdFJfQUcwNmhaS0szSVQydVFnUVJxelhsRGZza0R3dWRUejNaRzTSAa8BQVVfeXFMTUxURXdmTnRqUXlhb05pWjlBUk9pQV9EQmY1X2wtU2xXNmxvVXFPa2ttUi1tamN1Qmt3NXMtLVNsYWp4Q1pqOFNZYlEyNGV1NDlrNWZLUk1WNVJ2S3FnZWloWXJETm9BN044N21vWWZvT2RoU0g1bDd1RkZwTXFhUTRQNHB3bmFTMDQ0WDF0N2R3S3lBS3R6RUFDT3Ntd1JEOFRIQkFYaUk5ZFlDLWk0UQ?oc=5",
-      "publisher": "US Muslims",
-      "domain": "usmuslims.com",
-      "publishedAt": "2026-12-27T19:17:00.000Z",
+      "title": "Communal clashes leave 120 dead in South Sudan's Warrap state",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHJBV0dwajZCSF95ZWYtWlRCdGd5RzVWYjQ4VW1RUjFoLXg4Qi1TZzBIT2FPVGoxazd0Y3lnbUpmd2FOVVc3bVo2ZU9XUkVndWFlZk9iNEtCa1J6NjM1Rnp4NUw4QXVtS2ZLc2tOT0Qwem9fRzZiRjVheENWWWlWNk9SMy03a0xUUHhyNFV5M1VTbEY4bUtRRXpLQ3RXZ281U2c?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-27T19:28:30.000Z",
       "via": "gnews"
     },
     {
@@ -582,6 +753,14 @@
         "subject": "Barisal",
         "kind": "place"
       }
+    },
+    {
+      "title": "Uganda defends military deployment in South Sudan",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xYldOYThuTnlGNXRBUnFBNWUwLVNyemtQX3BPVDNrelF1NC1YaVVKNWVsSVpXSU1zQldTZ3VNRUhtbEpoWmhsNm9jSTQ1OHRRZXRyS3dFXzhKZnd6WnVadUZPVGlnTDdYVmRaR1h3Wk0yVkdRcnBvX1JVZ9IBgAFBVV95cUxOT2ZMbUFZbkoxX1BaVDhPOGREbUo5SDRfVnpfNDVYYVczdTVGMldkbUpOdmJ1SHMxR2FVcE4wNTJqZTFCRlB0Ty1VeVVlckkxX1ptSDk4VjZCYkZnVDlaRXhyQ2ZLaTc1VVRtS283eHlqTDZTQkVJdUVBNThsTmFaOA?oc=5",
+      "publisher": "Eye Radio",
+      "domain": "eyeradio.org",
+      "publishedAt": "2026-12-27T15:24:13.000Z",
+      "via": "gnews"
     },
     {
       "title": "Military helicopter crashes in South Sudan, killing 15 people",
@@ -605,6 +784,14 @@
       "publisher": "New Age BD",
       "domain": "newagebd.net",
       "publishedAt": "2026-12-27T13:35:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Military helicopter crash in South Sudan kills 15",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtQXR0bHM1VXNXc216WC1VUzlweXdiak14amx5YnNKSDhDWmVlMVBDbWdKbERPT1hxZW0yX25CTEJJbnF1bzFMNVl0SzFvS2tHZUVjZkxIQkZJLWtYTUM5amxCeFgyN1ZUQmR5Z040bzNEeHRPN3c?oc=5",
+      "publisher": "Daily Times Of Bangladesh",
+      "domain": "tob.news",
+      "publishedAt": "2026-12-27T13:25:45.000Z",
       "via": "gnews"
     },
     {
@@ -690,14 +877,6 @@
       "via": "gnews"
     },
     {
-      "title": "South Sudan army helicopter explodes in midair after emergency landing, killing all 15 on board",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZzIwd0N4bkx5QXFJWXdXa3N3WWduT3JMY1RSLUZUNEdfYTZCREZzbXhFQkU0OThvUTI1dDBsQ0JtMXFub1pkX2N4NzlqaXV6V1N5clcya3UxenAyUVNkd0pMUVcwZllwRm1OeEZlR0NjVWlPa3BDOWJvYnBrQ0RZZ0Q4bFBTTzhwLXZQODVXWF9yWWdwZmJQdHBkN1c4QTlhSHRHbjh3aFY1cmRvY1R1cnkwazRYSlhVOGtJcUxWLTBPMlVOTzhQZkdCaE9uZ9IBzgFBVV95cUxOZzIwd0N4bkx5QXFJWXdXa3N3WWduT3JMY1RSLUZUNEdfYTZCREZzbXhFQkU0OThvUTI1dDBsQ0JtMXFub1pkX2N4NzlqaXV6V1N5clcya3UxenAyUVNkd0pMUVcwZllwRm1OeEZlR0NjVWlPa3BDOWJvYnBrQ0RZZ0Q4bFBTTzhwLXZQODVXWF9yWWdwZmJQdHBkN1c4QTlhSHRHbjh3aFY1cmRvY1R1cnkwazRYSlhVOGtJcUxWLTBPMlVOTzhQZkdCaE9uZw?oc=5",
-      "publisher": "Social News XYZ",
-      "domain": "socialnews.xyz",
-      "publishedAt": "2026-12-26T23:32:57.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "15 People Killed in Military Helicopter Crash in South Sudan",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVlMNVh4dE1FVy03UFoxMFRBV240T0JfSlNvZUNHODk3c3ZQSXJlSWtnUGRncXY0M2R4OVVyWWRkSkhGNGF3cFBMRXZSdFpUdWVNMll3amJudnVETk50X0MyYjhfWFoyQV8xSzlZdlVha2FyMTcxaGF2UlR6TjNGNmRiUFZBbFdQcTBRVHVmVW1OcHBlbTAwcm9jTm5aZVk?oc=5",
       "publisher": "Fana News -",
@@ -746,19 +925,19 @@
       "via": "gnews"
     },
     {
-      "title": "15 killed in military helicopter crash in South Sudan",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SUzJzUTlVOFF0YW9ZbGExMzVaOUtHX1VHR25nbk5UbEgxUTJGenJlVS0tVHBpamdNLXFhQmcwTXRoMXc4eDRjRFVhR2VIM2VSd1k0eDhjRVBFdk1Mdlc4Q3Rzc0xfblA2WkVPckVybG9kX0llV3NoV2YzUGtSejA?oc=5",
-      "publisher": "Latest news from Azerbaijan",
-      "domain": "news.az",
-      "publishedAt": "2026-12-26T15:29:56.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "South Sudan: Military helicopter crash kills 15 people.",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVJidWNFZldaNkc1cURwTXVJa2FtNmlrQ3pjbVBpeGZHV1lJbzdyN3JpUy11NGFOUWVfY096OXFPNVI1OXZxMGZ4T2VOY1ZIcGs4YUVWV1FTNVF4SUVDVTdHOElSTldWVFdQdnpmd2NNS3BaV2Y5eFN3eVgxOFNzVHY4bkNtVkQ4ZkwwdQ?oc=5",
       "publisher": "Vietnam.vn",
       "domain": "vietnam.vn",
       "publishedAt": "2026-12-26T15:18:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "15 Killed in Military Helicopter Crash in South Sudan",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CRzgzR1puWnlYVDQ2bDZ2Z21hYkNmNFpsenNEZTNtWk55TlVFQzVMWGE3UTdiVWxteVctalR3Yk9hLV96ZUt1Rl92YjhnTXJX?oc=5",
+      "publisher": "شبكة يافا الإخبارية",
+      "domain": "yaffaps.com",
+      "publishedAt": "2026-12-26T15:04:52.000Z",
       "via": "gnews"
     },
     {
@@ -786,14 +965,6 @@
       "via": "gnews"
     },
     {
-      "title": "15 killed as military helicopter explodes mid-air in South Sudan",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OMVg5WVpHeHpBa3JfelJJN1plUlNmOHhqblA4UEtSSDA5Wi0zVVJVMzdhS2lpcFRsS1JKYVptWm9BMFJpVExkWTF3?oc=5",
-      "publisher": "Daily Observer",
-      "domain": "observerbd.com",
-      "publishedAt": "2026-12-26T13:38:41.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Fifteen people killed in military helicopter crash in South Sudan",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVjg0dE1kYW1jam1kZGNaUkxmNXF2dWFiVi1kZlVoZlBXSUpNTmludXd1UnlSY0xWaV9DQUUxS3lWSGVJTEVlMDBLN2liU1UtWTE0NUw5TndZSWFiV1lpTnlMa0pjMUV0XzhHeEM5NjczZDg0VW1XbDRSQWxFc2RYQnkyZ3lNdzF4NkRxZTZ5Z2I3TGQtVW04MV9WTTNZNXVrU0hwa2FSc3hrVDNT?oc=5",
       "publisher": "1News.az",
@@ -807,70 +978,6 @@
       "publisher": "Türkiye Today",
       "domain": "turkiyetoday.com",
       "publishedAt": "2026-12-26T13:29:38.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Military helicopter crash in South Sudan kills 15",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFhBQ1Z2ZDFzR19xWlhzUDk1WkpXNjNVb1F6U0FPNnhDRW9JYzU3U1dUa2hUOHBwVHdBdmdUTFRjS3VOT1dyYUhPY3dyRXFsR0VIX3NYY01KQ2FrU3hpMjNkTGo5dG5JMDJfMTFxSWhBT3VORWJLSkNrWnBFQnFaa2VPVWY2YmY0LS1IMk1UYlV2dw?oc=5",
-      "publisher": "Arab News",
-      "domain": "arabnews.com",
-      "publishedAt": "2026-12-26T13:26:27.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Int’l community discouraged by latest fighting – US",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qQl92UDNPZ2JkVjB3UG9CMV8yX1pCTHMzWWs3X1k2X0lhQ3JJTWtxYzhqZ0RDX3k5WWZPNGUzMjVrcDZWcjdhZFR0V2RvclZsZVZtdC1IeTBCVm5YT3FWUVM2UHB4V05Fd0NLenFBdlU2UdIBd0FVX3lxTFA0OXNlQzUzZVNyU1lKb01RMmc0OHJkOTJpN2xGSUVkTFNjUE0zSVdNeHVZSXhQQ1FBNXRsSnZob3F1amtITzlSdDdZekxJckEtVHM3ZGJBQkVzdUJLbnJIeTczcFJib1U5azZILUpFSi1kbEFlLUhr?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T12:16:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Armed men kill 4 civilians in a Juba-Bor road attack",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93QVZNclR6eUdNMWF3TjNYZC0wWEVfZXg2SFF5b3R2RGFMd0dmeFlWOHdHTXZFTFRUYXBSbkpjT3hYX205QURCM1ZFRzdRSU1rc3B6amxTUndSYlcyVm5JaEYtUXVEUGFXaEtjN0RmS2U5MGpXT1JkRdIBfkFVX3lxTE04SWFpRERRbXBqZGhneGgwQTllOVUyRGViXzVicW1NdjFFMjFReDlFejVnd1pYcEFhWkJDcHpFX0hRQUNDcXJjWXBVZjRodUFMd0ZlczkzUzF6LUlHaS1DTi1VWDdFNXBkNGZOanE2Wm5LRVZrR0YxQU1nQmJBQQ?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T12:08:25.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "15 killed in SSPDF helicopter crash in Warrap – Maj. Gen. Lul Ruai",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc01leUFfTFpZdTFXeHktRHRlaVUtZHE5b1pCbXFMWldTTjI3TFZkN3F1R1dRUFZBbzBaU29GeFpYQTE1czRTUEYzWFhpcnZDdkU4ckxNY3FxcUdPOUx2Yjh2SmpoWEhwUEh2YjRNajlvNXpkRElLUFNEd2JGRVNxcDg4UEF4UTFTdm5ZQdIBkgFBVV95cUxOWC1MUERsSThzUGdpTGxkUTlWbGJ4SWtxMk5yU2QyRTVyX0ZVOUR2Sy1VZGhFWWEzWEp6S2hSMnQ4eHJuaGRpWmpxTzZOUWRjTXdfd1RWbEFtT1A2Rm0xYmpCT1NrUnYzcDh4SEF4Wk1LZzNhdkhka0FRcjA1RmEwdURIeGRCY19KYWJnUHlFclVpQQ?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T11:40:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "SSPDF says 40 soldiers killed in recent Abiemnhom attack",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSWU1aHY0djI3djRvd19XTjZadHNmVGxUeUxzNWtKcVU1SGM2d05ja2k2N3ZSR1dDOUNoWkoxaEQ2X2w3RkllOF82elpRYmFKUUVlczNDaGlpQUZIbVJMRjlveTNGYXA1ekxJcFZJM0UyV2lrQzRGTG5HMkoxMUF2aWpQbHnSAYoBQVVfeXFMT2U2LUQ2SU5Zb2p6bnhRVTROSzhzUXJPbUtxVEJRRS1RaVRJdDdNSzBBYWdBNGRPUkRPOGVvRGhnNk9ZYXpTSFFwRFBrUDIycXExU0xTYzRQWDl0NGpDNmVlZVdxYkZXeU5lbXV6Q2x5MHNSRFlIc2FIa1NzbXNFS2dBMlZKbTBNUVVR?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T11:38:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US Embassy condemns recent attacks on aid workers",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04Q1ZHYXhtS2h2RGNKX1B3MTZxeGQtNk1kMk5fN0Fka0dadnR1a2djaERoWDh6cEYyRGRPd2xBVHhlUENPbVlqY1NpdkJmV1luUHRRa0NVeU00MTZiRVVzdmxydHdXZEVXLW9yYjl5LWVSYlVkbG5ZWEZRc9IBgAFBVV95cUxQUHhnZHJKdTRmMG9ydDhIWGFRQVcyU3Q5U2ZocUpSNFJYVWhNNUxGaUNRMUhvVHpHdWg1OWg4Mmx2VW9mOVI4TWJaeXlrck9jbUhCMlpGT1dZNjRGdkc4eVo2cHRRZFJJSFRlbEZSaXo5VGF0d2kxSFkxQWtzeGo2cA?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T09:12:42.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Jonglei official: We are unable to arrest “wild, heavily armed” raiders",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjZZaWZNTHRhcjhTWFB0enk3LU5lOUFFM1dDZ3NlNDlaa3BIaWJkSThkWjBjcHJWaVVacmlEbl9mc1FRaEVvSWlJNHlTMDNHdExrMnBJcUh3ZG5XYzhEc3JlbjJTb0dNTmZPYjBzQjVoai1xUTR5X2JIS0lVcDRMRWtYWGVTQTM3TGpKb3VVdUtod0XSAZgBQVVfeXFMUHFfdVlpeDljX29RU1hZWnZocm5LODZMbEhma2J5WklidGYyY0xlTzNOVUtfY1dIZmJ3a2stQVBjc010bC1CdkliLVRMdW9HcUJveDZad3Brc3dDbFBrN3pVSDlZdGcxRk52V1NvWE1ZQ1djVnZEN2hVM3E1N2pZX09paUVjUzdDNWNYeVRldTk5N3hRcmN0YVk?oc=5",
-      "publisher": "Eye Radio",
-      "domain": "eyeradio.org",
-      "publishedAt": "2026-12-26T09:12:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "South Sudan - Conflict, Independence, Refugees",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FeVQtSWNLOWJmX2g4emNYbUNBU1Z0YjNJN2JEb2VwaFVyb2JmTUVScU03cnRiT1BhYm5VeS1ORko4YVdWalBCdmQ3SnhZc0tjS3ZzWDZzOTdpckNzd044QzQtTzdsVVc3WUxTZU5wb0stYnpMVjdISVMzbXR2S0E?oc=5",
-      "publisher": "Britannica",
-      "domain": "britannica.com",
-      "publishedAt": "2026-12-26T08:00:00.000Z",
       "via": "gnews"
     }
   ],
@@ -969,6 +1076,28 @@
   "videos": [],
   "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Pibor, South Sudan",
+      "lat": 8.43333,
+      "lon": 33.2167,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_c9d331a61bbaa26a",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.arabnews.com/world/msf-temporarily-closes-clinics-in-south-sudan-after-armed-attacks-3018146",
+          "publisher": "Arab News"
+        },
+        {
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-29-msf-shuts-clinics-in-south-sudan-after-armed-attacks/",
+          "publisher": "timeslive.co.za"
+        }
+      ]
+    },
     {
       "at": "2026-12-28T00:00:00.000Z",
       "category": "armed_assault",
@@ -1098,39 +1227,25 @@
           "publisher": "eyeradio.org"
         }
       ]
-    },
-    {
-      "at": "2026-12-22T11:15:00.000Z",
-      "category": "armed_clash",
-      "place": "Akobo, South Sudan",
-      "lat": 7.78775,
-      "lon": 33.005,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_1c89e2e694c8ba5b",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://tert.am/en/news/2026/12/22/South%20Sudan/4294925",
-          "publisher": "tert.am"
-        }
-      ]
     }
   ],
-  "sourceCount": 66,
+  "sourceCount": 75,
   "outlets": [
+    {
+      "name": "ReliefWeb (OCHA)",
+      "count": 16
+    },
     {
       "name": "radiotamazuj.org",
       "count": 8
     },
     {
-      "name": "Eye Radio",
-      "count": 8
-    },
-    {
       "name": "eyeradio.org",
       "count": 6
+    },
+    {
+      "name": "Eye Radio",
+      "count": 4
     },
     {
       "name": "allafrica.com",
@@ -1145,10 +1260,6 @@
       "count": 3
     },
     {
-      "name": "New Age BD",
-      "count": 3
-    },
-    {
       "name": "kenya-today.com",
       "count": 2
     },
@@ -1157,12 +1268,24 @@
       "count": 2
     },
     {
-      "name": "Social News XYZ",
+      "name": "Sudans Post",
+      "count": 2
+    },
+    {
+      "name": "New Age BD",
       "count": 2
     },
     {
       "name": "UN News",
       "count": 2
+    },
+    {
+      "name": "Arab News",
+      "count": 1
+    },
+    {
+      "name": "timeslive.co.za",
+      "count": 1
     },
     {
       "name": "idahostatejournal.com",
@@ -1181,11 +1304,35 @@
       "count": 1
     },
     {
+      "name": "Medafrica Times",
+      "count": 1
+    },
+    {
+      "name": "The Mighty 790 KFGO",
+      "count": 1
+    },
+    {
+      "name": "Daily Trust",
+      "count": 1
+    },
+    {
+      "name": "Radio Tamazuj",
+      "count": 1
+    },
+    {
+      "name": "Addis Standard",
+      "count": 1
+    },
+    {
       "name": "The Radio Community",
       "count": 1
     },
     {
       "name": "Africanews",
+      "count": 1
+    },
+    {
+      "name": "Social News XYZ",
       "count": 1
     },
     {
@@ -1197,7 +1344,7 @@
       "count": 1
     },
     {
-      "name": "US Muslims",
+      "name": "Anadolu Ajansı",
       "count": 1
     },
     {
@@ -1206,6 +1353,10 @@
     },
     {
       "name": "The Defense Post",
+      "count": 1
+    },
+    {
+      "name": "Daily Times Of Bangladesh",
       "count": 1
     },
     {
@@ -1257,11 +1408,11 @@
       "count": 1
     },
     {
-      "name": "Latest news from Azerbaijan",
+      "name": "Vietnam.vn",
       "count": 1
     },
     {
-      "name": "Vietnam.vn",
+      "name": "شبكة يافا الإخبارية",
       "count": 1
     },
     {
@@ -1277,23 +1428,11 @@
       "count": 1
     },
     {
-      "name": "Daily Observer",
-      "count": 1
-    },
-    {
       "name": "1News.az",
       "count": 1
     },
     {
       "name": "Türkiye Today",
-      "count": 1
-    },
-    {
-      "name": "Arab News",
-      "count": 1
-    },
-    {
-      "name": "Britannica",
       "count": 1
     }
   ],

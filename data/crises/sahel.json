@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-29T03:49:17.390Z",
+  "generatedAt": "2026-12-29T12:54:07.748Z",
   "countries": [
     {
       "fips": "ML",
@@ -22,8 +22,8 @@
     }
   ],
   "center": [
-    2.12,
-    13.37
+    2.86,
+    13.43
   ],
   "bbox": [
     -8.12,
@@ -32,13 +32,13 @@
     18.74
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 10,
+    "last24h": 2,
+    "last7d": 12,
     "prev7d": 13,
-    "last30d": 25,
-    "change7dPct": -23.1,
+    "last30d": 27,
+    "change7dPct": -7.7,
     "reported7d": 4,
-    "outlets30d": 17,
+    "outlets30d": 18,
     "corroborated7d": 1,
     "score": 4,
     "level": 2,
@@ -161,16 +161,16 @@
       },
       {
         "date": "2026-12-29",
-        "count": 0
+        "count": 2
       }
     ],
     "categories7d": {
-      "armed_clash": 6,
-      "armed_assault": 4
+      "armed_assault": 5,
+      "armed_clash": 7
     },
     "categories30d": {
-      "armed_clash": 14,
-      "armed_assault": 11
+      "armed_assault": 12,
+      "armed_clash": 15
     },
     "hotspots": [
       {
@@ -198,6 +198,12 @@
         "count": 3
       },
       {
+        "name": "Bangi, Niger",
+        "lat": 13.6741,
+        "lon": 6.17546,
+        "count": 2
+      },
+      {
         "name": "Malam Fatori, Niger",
         "lat": 13.6734,
         "lon": 13.3388,
@@ -214,24 +220,18 @@
         "lat": 18.7369,
         "lon": 7.38528,
         "count": 1
-      },
-      {
-        "name": "Yanfolila, Mali",
-        "lat": 11.1833,
-        "lon": -8.15,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "10 armed incidents reported in the past seven days, 23% fewer than the week before, most of them in Bamako, Diffa and Niamey.",
-    "nb": "10 væpnede hendelser meldt de siste sju dagene, 23 prosent færre enn uken før, flest i Bamako, Diffa og Niamey."
+    "en": "12 armed incidents reported in the past seven days, most of them in Bamako, Diffa and Niamey.",
+    "nb": "12 væpnede hendelser meldt de siste sju dagene, flest i Bamako, Diffa og Niamey."
   },
   "summary": {
-    "en": "Boko Haram militants crossed from Niger into Chad, killing 56 Chadian soldiers and wounding 145 before retreating back into Niger. The same wave of violence also killed 13 gendarmes in northern Burkina Faso, extending the insurgency across the Lake Chad region. Mahamid Arabs have accused the Niger junta of ethnic persecution, linking the broader crisis to humanitarian hardship. Police rescued 21 kidnapped children in Zamfara, showing insecurity beyond the battlefield. The conflict continues to drive high mortality, with 4,159 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Boko Haram-militante krysset fra Niger inn i Tsjad, drepte 56 tsjadiske soldater og såret 145 før de trakk seg tilbake til Niger. Den samme bølgen av vold drepte også 13 gendarmer i nordlige Burkina Faso, og utvidet opprøret over Lake Chad-regionen. Mahamid-arabere har anklaget Niger-juntaen for etnisk forfølgelse, og knyttet den bredere krisen til humanitær nød. Politiet reddet 21 kidnappede barn i Zamfara, noe som viser usikkerhet utenfor slagmarkene. Konflikten fortsetter å forårsake høy dødelighet, med 4 159 dødsfall i kamp i 2024, ifølge UCDP.",
+    "en": "Boko Haram militants crossed from Niger into Chad, killing 56 Chadian soldiers and wounding 145 before retreating into Niger. The same wave of violence also killed 13 gendarmes in northern Burkina Faso, extending the insurgency across the Lake Chad region. Mahamid Arabs have accused the Niger junta of ethnic persecution, linking the broader crisis to humanitarian hardship. Police rescued 21 kidnapped children in Zamfara, showing insecurity beyond the battlefield. The conflict continues to drive high mortality, with 4,159 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Boko Haram-militante krysset fra Niger inn i Tsjad, drepte 56 tsjadiske soldater og såret 145 før de trakk seg tilbake til Niger. Den samme bølgen av vold drepte også 13 gendarmeristyrker i nordlige Burkina Faso, og utvidet opprøret over Lake Chad-regionen. Mahamid-arabere har anklaget Niger-juntaen for etnisk forfølgelse, og knyttet den bredere krisen til humanitær nød. Politiet reddet 21 kidnappede barn i Zamfara, noe som viser usikkerhet utenfor slagmarken. Konflikten fortsetter å forårsake høy dødelighet, med 4 159 kamprelaterte dødsfall i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-29T03:49:17.390Z",
+    "writtenAt": "2026-12-29T12:54:07.748Z",
     "sources": [
       {
         "title": "Tension in Chad, Niger as Boko Haram kills 56 soldiers, injures 145",
@@ -244,9 +244,59 @@
         "publisher": "BBC"
       },
       {
-        "title": "Chad says 56 soldiers killed in Boko Haram attack",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
-        "publisher": "Al Jazeera"
+        "title": "41 killed, 71 injured as truck carrying 112 passengers crashes on highway in Nigeria's Niger state | World News",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM0hJRUxvcGlldEhFTkJFWHl3dUkxbUMydXVKbEN0SEZqRGQyQ3MwUG1wU1JTWUNOVnhJN01sbnBGQkUybF9PWDJRdGtyOVRqUzZZaDFSVVEyNmlPZzNMZ05iUGNqVEhyNGhmTzdJWGE4U1VBMjdBRkhmWVpqRXJpZ1c1cW0tM3VkTUxEbVlvQWlKZUVzcDgzWGpmQ2V0blJ6N2xMTU1fX3BXRjJENXZVMjNRZ3QtWDBEUUtLUTRlLVpnMlJyeVlHV2RoU2JRd05FN3Y3RE5haFlEei1HR1RvdTlFV2VVOEtTMTE1dko1RUrSAfYBQVVfeXFMT0RoVTFvaHlrUFNjV3NrSnBNQS1NV21Xalp2NUpJVlF0X1V2bzkydnBoVkk3NWt1Y2QyWHp5X1ZBMGNnLVFxNkJMNnBDTHFCb08tb1FyVUg3LUVVUVMtMnBtb2pUa2xEQ2syZE1OeWQzWUJsSzVlVHJ3eEUzZkVndjFKbWtGQmNSUTlqdTAwY2Y4cF9QYXhTb3JPWHd6eDRHTmRwWnJnWno0ZTB2ek0wQ2tuM2hXNm9tSG1PLWJZR1BJLUZMSDVWRmV6NDZBOGE1c3VYR2xCWnNqN0dmYjQwYkM0RC1GVEFwYVRYbkY5c051YkFERFRn?oc=5",
+        "publisher": "Hindustan Times"
+      },
+      {
+        "title": "Illegal oil bunkering era over in Niger Delta, says PINL",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVzBUVUdFa0dJNFpxSWNnMi1yVUxaU1Azc2swSUtSQWNCSUV6cnJZRkwwa3ZkeXBzVVFGZ2xQUjlJcnAzUUVpU1dFQkdPdnN3STNOVWttdkxPMzR5akJTVUpFd0lyUzFyVGNmQWVJQ2Z3U2xTc2ppbm9hZjVnLVIzcTUtSUlpTjFnVGpzQ1NtZ08zQUdwdGs3bXhVRQ?oc=5",
+        "publisher": "Head Topics"
+      },
+      {
+        "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWtZanRqUnRwZlBjVEdXTXR3cXFQZ1p4dnV2MUtUaS1sbmg0ejhHLVJCVjdxUGpMUlY0Z1hFYjdJV25VamNwWGxNcWo4U1Rwc0FZNFdtSG9sUFZKNjNlOTZxWGRsZEFXWnNzbFdDN21WdXBNUi11SmE5RFNiTDR6cTlicGFMTXpvTHB6LVhRdXNfUkJKVG5TMdIBlwFBVV95cUxPYlZRNlQ3LU5ZVGNnUFNsU2FXdm1NbmJ4TnBMWm80YXZ0TFd5TnpzU3BERTJ6M0RpT0pleWY5bU1XY3BoM0lRbzJuX2djYXFYMjBLMjhjSnBQWlh1UXZuTlJON3N4RGVwanRNX3FYNmswc0RHQ29vOTFLZW5lWXF2N0U1Qmo2RFhIU3RXd2pEZ3h3enVhMjVB?oc=5",
+        "publisher": "Modern Ghana"
+      },
+      {
+        "title": "41 killed, 71 injured in Niger articulated truck accident",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2RfZ25PVGFiME43dm5jUXNvWXM3UUFVVmItY1c3UTdjWTFRaXduYVNLQW1nemhCUUc3d0dFSnBHU3QtQ3lOMmdjN2hWd1FyRXhWMWhOTVZfSnFYNnY1b2pveU8xVGJzZXBDVnZOZ0k2LUF6ZGxsZVhKRnBlT0tYdGNlWUI?oc=5",
+        "publisher": "Chronicle NG"
+      },
+      {
+        "title": "41 killed, 71 injured in Niger road crash – FRSC",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVdQczlWeDd4N28yQnZKWlZRaDdqOWpjcXgwQVZTUXVhTUFFNXI2UlhhREFXbGI2Smp3d0xXTF9Ea19PdkM4bncwLXdpMkxFUTFTMWpGVlZFVk5Pay01bjBMNU5hbUVXTFp1MG1YT3NxM0oxMHp2VkdCRFBoaVl6QWdBNVZEUQ?oc=5",
+        "publisher": "21st CENTURY CHRONICLE"
+      },
+      {
+        "title": "Dozens killed, scores injured in Niger trailer crash",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjJoR0dXUHRiVXNYSmdiZ2tjZVU0eF9mbWxpNW9NNjMzODZrcHVhV0ZEV0xRMTZ3d1U4WXBMZ2FZQW04Wmw5VWZuSkRNVHdSZk1vWVJNbVhhSEg3NktfNHU4RUZKXzhsNnU1MHduOHluUFprSTRYY3A4aE5zWGUteDVDal9lMTdTbTI2ZXhfNDBCekxKWGJ4N2djWUQwSjF0Z0NIcE9XOG5jLThTdWRKdFZXT2V0cnA4?oc=5",
+        "publisher": "Premium Times Nigeria"
+      },
+      {
+        "title": "41 Killed, 71 Injured In Niger State Truck Crash",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTLWt4VWotRnZ2dTVnRFgxc2U0V3cwQ2U4c1hQQVM3alNJNE9lMl85dXZHSEpfWnQ1T29teHh6dHNVNWxmdTI1WjZDbUhJWDRoM29JX0x5c2drRzNLY3lXQ3ZTSzVQS0VUTGVzeTRfYmI5LUFGbU1wMA?oc=5",
+        "publisher": "Arise News"
+      },
+      {
+        "title": "Nigerian president Tinubu condoles Chad after Boko Haram attack kills 56 soldiers",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdkRTT0hEOVhzdEQ1UV90MUpUUjh2eTcxcS1ia1BpTkRFWExnbEcwVjcwWGFvZjh1NEM1bWtvbklvei1kUDR0eTNfMVBkN2dVdk45RkhIQkJpbGZRWjJBU3ZjQmlaajVRY3paWGhsRjN1VDhRcDVUaFhJNmVnNnVmM0lONGFaUE5rWHBkbmZaOGNDZlBUYzQtVG1ZS0dQQ2lWb2tyMGJvWWdOSnpieTAtdTl5blpFdUFMM1lKUW96cnRvZFHSAcgBQVVfeXFMTUx6TTdwN1B2MG1VdFd1NWdPbHd3WUlLbWt0RWNCY2xHd2NXeHJkWDN0MWNNWDF1MHpqLTFQZWs2clQ2alJhLWNndThtNDdOR1VqaVJ6RlJHOGw4RXhUbk9YUmhqLWtCOGFYemZxSThObzVyaWNMUVAtN242bkNQdFAyZGVyS080a0NXZmxxc3hOVXBBNjdPZ2FiZjNSbUx1VWpaVlFFZVR2OE5CaG5OalUxYl9IajlQcTlWNWlrcU9IOGNvSDhuR2k?oc=5",
+        "publisher": "WION"
+      },
+      {
+        "title": "The Sahel, Nile and Red Sea Terror Corridor and the urgency of Sudanese Peace",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVEhjVDBVMzN1V0xEYlladEVfSzNuUGhPSzlVNnZPbXBHQ2ZKQmJsY2pUMzMxVGFtcXFSeTJDSzVrR243eWdhaGtUeUdIWjg5ZmJiTWM4UE5zY0YxVjVSbE9KdG1zNUxvLXY5NlZYX1FpN1lUWUZCYlZnX19nRXczRXJZY0g2ZnAtUmx4MmFqN3gyV21VWWIzU0FVX0duc1BtOGhLMFJsWHZMWEtzek5vTQ?oc=5",
+        "publisher": "horn review"
+      },
+      {
+        "title": "41 killed, 71 injured as trailer crashes in Niger",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zTHVNYlZjYUM4UTFYTmh0X3ZJcm1SRnVFLXZuazJ6Sm42U1l1OWJFZjU5VW80Q0NYMkxUbnFoN0YwdHQ3NFJTc0hRSG96ZWxkbGlYYWN4aXpwN0xkaktfcUFKYlN2LU13OExYZm5iY2VaZWh5UllkeG82Zk4?oc=5",
+        "publisher": "Daily Trust"
+      },
+      {
+        "title": "Chad says 56 soldiers were killed and 145 wounded in a five-hour Boko Haram clash near the Niger border",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaW95YVEzT2NWUDJBclA0ZTdHbDM0dTV6el9ydnBtcm9Na2h1b24yQ3AtWFhFR2FGYWplVTdobnhJbm1EOFFRang2aDkwSHNoMTVwMTF2bGlZcElzdlA3UUxONHdzSU5iU3U5aTlGYlBWVVlNYkNXVXhDdHB0UFJtR1BBX3hTWEV5MlNGZA?oc=5",
+        "publisher": "Latin Times"
       },
       {
         "title": "ShafDB approves $30m housing finance facility for 3 African countries",
@@ -254,59 +304,9 @@
         "publisher": "Tribune Online"
       },
       {
-        "title": "41 killed, 71 injured in Niger road crash – FRSC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR0swLU1Zc2V5SWcwOVBVYkUwR3EtYzF4d0xUeUY5RDhYT2NmTFRTX1c2dmtqNE9feXpfM2F1bzZ1RVdrMm8tY21sRGtPalpVdTFGNlZnVTFuVTk4YlNwQTBhTlJqdmFoUW1fVXRrUHd4Y2E1NC1LT2hYbXBUODdLTU1FQ0M?oc=5",
-        "publisher": "Daily Post Nigeria"
-      },
-      {
         "title": "Mahamid Arabs Accuse Niger Junta Of Ethnic Persecution, Face Homelessness, Hunger In Yobe",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUp3MTBNeVZpWUhZWk90OUU4T3oxT0NkaUU0V01zcXdna3BTZi1XM2NIMllmR0pjT1dZUFJYX25oUGtNUDlIdUlCLVpXQ0hWY3ZHWklkR2tPeFZrRXJTNlE2NXZQWEdsZlpYU0VJZ00xOE9jWVdvaTd0TU83NElwX0tRVU56SzVVZldKYjg3bmhvZ245bHBnbHJvUzZTdkwyamp1SVp1Y2pYd1Ffa2N3?oc=5",
         "publisher": "LEADERSHIP Newspapers"
-      },
-      {
-        "title": "Boko Haram attack in Chad: Can Israel turn its ties into influence in the Sahel?",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oN2s4OTRCUmY4RlA0ZE9leV9KZDdvcTVwR2lrV1Vzak9RSngtV29hTC1jV3pRVXhKb1R1TzRwamFvTXd4Wkp2Z2xnZlg3NGZFRE10UzFZamZiNlRNTEY2cGx4M1AzSE1LQm12cVRR?oc=5",
-        "publisher": "Ynetnews"
-      },
-      {
-        "title": "African Union calls for immediate end to hostilities along Ethiopia-Sudan border",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUc0NUgwZFotS3BwTnRJU19GVFhDWWZNbk1wdjZxXzRoMjRuMzZOQ2JrNXNtQmptNHZJNWIxSVE5RnRLVGo0Um5YdHBKaVpPbXF2aGhha1E4N3ZtbTk1d01EWDdmOTdFZ0ptdmNlYTVld2kyejhQa1VYYjFqM0RDdWdUMko5cmR3TldEaktjdnFvMEJiTWR5NURn?oc=5",
-        "publisher": "Maliweb"
-      },
-      {
-        "title": "NYT: Ukraine Backed Rebels With Al-Qaeda Ties in Mali",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVdRU1JxbXVkY3NmQ2tUcVQwTmNndlA1RVhiOGpLNWRwaHdobEttMWFvNG1zZVdoUWotY3NOb19zcUJvc0pxY1p3end6SC10NUxNakU4bnp4TUFubTNMVTRKRGdvZWZfZGRvbFlCVXlBbGVRNUttbzlWMVFCZWkxaHdOOVRTLV9IZW5kMGxhY1FfNktxQjl5cQ?oc=5",
-        "publisher": "Военное дело"
-      },
-      {
-        "title": "Stepping Toward Security",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wdm5qdk10MHAzeUIya1JBd1FUcDJyQ2R5MFRDVHF6SkpCemNvSDJ2aThqRkVDT2lsR3h6Y0tFM2YyZ2lFakRrTFE4aUZuY2tyYmRHWDVMMExzbVp2SzhRZngyRlN5VDgwaGc?oc=5",
-        "publisher": "Africa Defense Forum"
-      },
-      {
-        "title": "Ukraine supplies al-Qaeda-linked rebels in Mali with drones, training, intelligence - report",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdzM0bWhobFVubTg4Mkk1bS1oa184b2JoTkk5emxpR1pUSW1lTFpjdjVlSUhkNllUTXpmSnlsMEMzbFpOMHRJOEdpbkZYMlhLWFNqMlRMams4dGRhZ1BjZW9KczBxVkNIYnFuZDBQM2Z1eEk3R05YQWlIZ1NvZW1nMXQ3Sm1wT2xncEE?oc=5",
-        "publisher": "The Jerusalem Post"
-      },
-      {
-        "title": "Malian Armed Forces and Russian Africa Corps strike terrorist bases in two regions",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0Uza1VucTIwZWoxdy14QXZJWjFpQ3NHX1NZTkxFTTFEd3ZhcThWMEF5MTdwdVVQdTJ1cEhpbHFZbVRTcDFyQk1wRC1xdlJiTDhBaFhpNXh0MW0wMm9LWjZ5NDgwdG1fRnlNZ253ejBQLTBudTdEejFJd1ktLXBEaVB4VXJEZFBRZmRDZFh4clk0bXlWZHhyaFgyMEVWOXQ3YUZoa3d0RjRSY3hOT3dKc1F3?oc=5",
-        "publisher": "Maliweb"
-      },
-      {
-        "title": "Boko Haram kills 56 Chadian soldiers",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14OW1RSTdnWTNBMnZLYVhZLW15TjFvbER6OXNDSVljSGZCVGpjOGM4WkVpSHplVXMzamRKZmkxQWxGX044MmhrdWo3WklfZG1Gd014NE1vZUZkd2N6OGNCNTNkcS1Gc0F2NUNzWV85VWRINWdJa053OG5VWUR5TTTSAYQBQVVfeXFMTXh3V2RrU1F3MUZwOE4tblJDSzUyVHA5T2xJMmY4SjROZWxjR3p6Wl9lR3RYOUJuTkRhazhFRkpaSzBkclBsYjBWdElvaURDczMxX3R1RldZNENvNUVfRUpFNmxjUXRpUUVGMFdKRG9vMXhqZlg0UFJESC1MdU9CbGhDME9w?oc=5",
-        "publisher": "RT International"
-      },
-      {
-        "title": "13 gendarmes killed in northern Burkina Faso",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPczhTbHl2aTJzemJNSGpfbXBQQ1J4eEdhc25LYUVHNUFUcTJqTjMtNVREN0JfLW1MZnpieFpLUC14dVpRZjMwdi1xbDVYamF3TlZPbnJvOGJIX1hQdmRrZTlfcmt6dmtJNlJhS2xTSnVFUzZ1YjRyYUhjanVnV0ZfTFpB?oc=5",
-        "publisher": "Manila Standard"
-      },
-      {
-        "title": "Boko Haram Intensifies Attacks in Lake Chad Region",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqRS1SV0EyaW40cF84dEYzOVZiVHd0a1Z1NG5jZVYwaXBYdDdrbHhKcUFOQTladm9VUGFzdmpfNFF2WTFWMGl3cnNiZXFEUlgwaWRXSEw3SmtMbGVwVEp3em9nMThsbFdYNU1z?oc=5",
-        "publisher": "allAfrica.com"
       }
     ],
     "promptVersion": 6
@@ -722,19 +722,129 @@
   "headlines": [],
   "news": [
     {
+      "title": "41 killed, 71 injured as truck carrying 112 passengers crashes on highway in Nigeria's Niger state | World News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM0hJRUxvcGlldEhFTkJFWHl3dUkxbUMydXVKbEN0SEZqRGQyQ3MwUG1wU1JTWUNOVnhJN01sbnBGQkUybF9PWDJRdGtyOVRqUzZZaDFSVVEyNmlPZzNMZ05iUGNqVEhyNGhmTzdJWGE4U1VBMjdBRkhmWVpqRXJpZ1c1cW0tM3VkTUxEbVlvQWlKZUVzcDgzWGpmQ2V0blJ6N2xMTU1fX3BXRjJENXZVMjNRZ3QtWDBEUUtLUTRlLVpnMlJyeVlHV2RoU2JRd05FN3Y3RE5haFlEei1HR1RvdTlFV2VVOEtTMTE1dko1RUrSAfYBQVVfeXFMT0RoVTFvaHlrUFNjV3NrSnBNQS1NV21Xalp2NUpJVlF0X1V2bzkydnBoVkk3NWt1Y2QyWHp5X1ZBMGNnLVFxNkJMNnBDTHFCb08tb1FyVUg3LUVVUVMtMnBtb2pUa2xEQ2syZE1OeWQzWUJsSzVlVHJ3eEUzZkVndjFKbWtGQmNSUTlqdTAwY2Y4cF9QYXhTb3JPWHd6eDRHTmRwWnJnWno0ZTB2ek0wQ2tuM2hXNm9tSG1PLWJZR1BJLUZMSDVWRmV6NDZBOGE1c3VYR2xCWnNqN0dmYjQwYkM0RC1GVEFwYVRYbkY5c051YkFERFRn?oc=5",
+      "publisher": "Hindustan Times",
+      "domain": "hindustantimes.com",
+      "publishedAt": "2026-12-29T11:23:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Illegal oil bunkering era over in Niger Delta, says PINL",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVzBUVUdFa0dJNFpxSWNnMi1yVUxaU1Azc2swSUtSQWNCSUV6cnJZRkwwa3ZkeXBzVVFGZ2xQUjlJcnAzUUVpU1dFQkdPdnN3STNOVWttdkxPMzR5akJTVUpFd0lyUzFyVGNmQWVJQ2Z3U2xTc2ppbm9hZjVnLVIzcTUtSUlpTjFnVGpzQ1NtZ08zQUdwdGs3bXhVRQ?oc=5",
+      "publisher": "Head Topics",
+      "domain": "ng.headtopics.com",
+      "publishedAt": "2026-12-29T11:23:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NigerDeltaStates.png/960px-NigerDeltaStates.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NigerDeltaStates.png/330px-NigerDeltaStates.png",
+        "url": "https://commons.wikimedia.org/wiki/File:NigerDeltaStates.png",
+        "credit": "Wikimedia Commons",
+        "author": "Gozar at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "subject": "Niger Delta",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWtZanRqUnRwZlBjVEdXTXR3cXFQZ1p4dnV2MUtUaS1sbmg0ejhHLVJCVjdxUGpMUlY0Z1hFYjdJV25VamNwWGxNcWo4U1Rwc0FZNFdtSG9sUFZKNjNlOTZxWGRsZEFXWnNzbFdDN21WdXBNUi11SmE5RFNiTDR6cTlicGFMTXpvTHB6LVhRdXNfUkJKVG5TMdIBlwFBVV95cUxPYlZRNlQ3LU5ZVGNnUFNsU2FXdm1NbmJ4TnBMWm80YXZ0TFd5TnpzU3BERTJ6M0RpT0pleWY5bU1XY3BoM0lRbzJuX2djYXFYMjBLMjhjSnBQWlh1UXZuTlJON3N4RGVwanRNX3FYNmswc0RHQ29vOTFLZW5lWXF2N0U1Qmo2RFhIU3RXd2pEZ3h3enVhMjVB?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2026-12-29T11:06:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "41 killed, 71 injured in Niger articulated truck accident",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2RfZ25PVGFiME43dm5jUXNvWXM3UUFVVmItY1c3UTdjWTFRaXduYVNLQW1nemhCUUc3d0dFSnBHU3QtQ3lOMmdjN2hWd1FyRXhWMWhOTVZfSnFYNnY1b2pveU8xVGJzZXBDVnZOZ0k2LUF6ZGxsZVhKRnBlT0tYdGNlWUI?oc=5",
+      "publisher": "Chronicle NG",
+      "domain": "chronicle.ng",
+      "publishedAt": "2026-12-29T10:53:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "41 killed, 71 injured in Niger road crash – FRSC",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVdQczlWeDd4N28yQnZKWlZRaDdqOWpjcXgwQVZTUXVhTUFFNXI2UlhhREFXbGI2Smp3d0xXTF9Ea19PdkM4bncwLXdpMkxFUTFTMWpGVlZFVk5Pay01bjBMNU5hbUVXTFp1MG1YT3NxM0oxMHp2VkdCRFBoaVl6QWdBNVZEUQ?oc=5",
+      "publisher": "21st CENTURY CHRONICLE",
+      "domain": "21stcenturychronicle.com",
+      "publishedAt": "2026-12-29T10:23:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Dozens killed, scores injured in Niger trailer crash",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjJoR0dXUHRiVXNYSmdiZ2tjZVU0eF9mbWxpNW9NNjMzODZrcHVhV0ZEV0xRMTZ3d1U4WXBMZ2FZQW04Wmw5VWZuSkRNVHdSZk1vWVJNbVhhSEg3NktfNHU4RUZKXzhsNnU1MHduOHluUFprSTRYY3A4aE5zWGUteDVDal9lMTdTbTI2ZXhfNDBCekxKWGJ4N2djWUQwSjF0Z0NIcE9XOG5jLThTdWRKdFZXT2V0cnA4?oc=5",
+      "publisher": "Premium Times Nigeria",
+      "domain": "premiumtimesng.com",
+      "publishedAt": "2026-12-29T09:13:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "41 Killed, 71 Injured In Niger State Truck Crash",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTLWt4VWotRnZ2dTVnRFgxc2U0V3cwQ2U4c1hQQVM3alNJNE9lMl85dXZHSEpfWnQ1T29teHh6dHNVNWxmdTI1WjZDbUhJWDRoM29JX0x5c2drRzNLY3lXQ3ZTSzVQS0VUTGVzeTRfYmI5LUFGbU1wMA?oc=5",
+      "publisher": "Arise News",
+      "domain": "arise.tv",
+      "publishedAt": "2026-12-29T09:09:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Nigerian president Tinubu condoles Chad after Boko Haram attack kills 56 soldiers",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdkRTT0hEOVhzdEQ1UV90MUpUUjh2eTcxcS1ia1BpTkRFWExnbEcwVjcwWGFvZjh1NEM1bWtvbklvei1kUDR0eTNfMVBkN2dVdk45RkhIQkJpbGZRWjJBU3ZjQmlaajVRY3paWGhsRjN1VDhRcDVUaFhJNmVnNnVmM0lONGFaUE5rWHBkbmZaOGNDZlBUYzQtVG1ZS0dQQ2lWb2tyMGJvWWdOSnpieTAtdTl5blpFdUFMM1lKUW96cnRvZFHSAcgBQVVfeXFMTUx6TTdwN1B2MG1VdFd1NWdPbHd3WUlLbWt0RWNCY2xHd2NXeHJkWDN0MWNNWDF1MHpqLTFQZWs2clQ2alJhLWNndThtNDdOR1VqaVJ6RlJHOGw4RXhUbk9YUmhqLWtCOGFYemZxSThObzVyaWNMUVAtN242bkNQdFAyZGVyS080a0NXZmxxc3hOVXBBNjdPZ2FiZjNSbUx1VWpaVlFFZVR2OE5CaG5OalUxYl9IajlQcTlWNWlrcU9IOGNvSDhuR2k?oc=5",
+      "publisher": "WION",
+      "domain": "wionews.com",
+      "publishedAt": "2026-12-29T08:59:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "The Sahel, Nile and Red Sea Terror Corridor and the urgency of Sudanese Peace",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVEhjVDBVMzN1V0xEYlladEVfSzNuUGhPSzlVNnZPbXBHQ2ZKQmJsY2pUMzMxVGFtcXFSeTJDSzVrR243eWdhaGtUeUdIWjg5ZmJiTWM4UE5zY0YxVjVSbE9KdG1zNUxvLXY5NlZYX1FpN1lUWUZCYlZnX19nRXczRXJZY0g2ZnAtUmx4MmFqN3gyV21VWWIzU0FVX0duc1BtOGhLMFJsWHZMWEtzek5vTQ?oc=5",
+      "publisher": "horn review",
+      "domain": "hornreview.org",
+      "publishedAt": "2026-12-29T08:05:23.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/960px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/330px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Adam Jones, Ph.D.",
+        "license": "CC BY-SA 3.0",
+        "subject": "Sahel",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "41 killed, 71 injured as trailer crashes in Niger",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zTHVNYlZjYUM4UTFYTmh0X3ZJcm1SRnVFLXZuazJ6Sm42U1l1OWJFZjU5VW80Q0NYMkxUbnFoN0YwdHQ3NFJTc0hRSG96ZWxkbGlYYWN4aXpwN0xkaktfcUFKYlN2LU13OExYZm5iY2VaZWh5UllkeG82Zk4?oc=5",
+      "publisher": "Daily Trust",
+      "domain": "dailytrust.com",
+      "publishedAt": "2026-12-29T05:46:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Chad says 56 soldiers were killed and 145 wounded in a five-hour Boko Haram clash near the Niger border",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaW95YVEzT2NWUDJBclA0ZTdHbDM0dTV6el9ydnBtcm9Na2h1b24yQ3AtWFhFR2FGYWplVTdobnhJbm1EOFFRang2aDkwSHNoMTVwMTF2bGlZcElzdlA3UUxONHdzSU5iU3U5aTlGYlBWVVlNYkNXVXhDdHB0UFJtR1BBX3hTWEV5MlNGZA?oc=5",
+      "publisher": "Latin Times",
+      "domain": "latintimes.com",
+      "publishedAt": "2026-12-29T05:00:19.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "ShafDB approves $30m housing finance facility for 3 African countries",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV2tHemxrN0lSQkdnNm41aW95d191WlpDcENuWFM1bTVvY2V1cHZTYWNraWxUbk9sVnRtcW5yM1N6clhMS08teC1xbmZOWUZOR3VTTHE1VnhPNmxfRHU1aHk1OVlYd2JMVHNHMV9uRTd6a1ZtTjdnVGI2YzBHeFk2WGpJa2pESzNxLUxGS09qRjIwdTNXRzA0bHZYYi1yUQ?oc=5",
       "publisher": "Tribune Online",
       "domain": "tribuneonlineng.com",
       "publishedAt": "2026-12-29T00:40:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "41 killed, 71 injured in Niger road crash – FRSC",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR0swLU1Zc2V5SWcwOVBVYkUwR3EtYzF4d0xUeUY5RDhYT2NmTFRTX1c2dmtqNE9feXpfM2F1bzZ1RVdrMm8tY21sRGtPalpVdTFGNlZnVTFuVTk4YlNwQTBhTlJqdmFoUW1fVXRrUHd4Y2E1NC1LT2hYbXBUODdLTU1FQ0M?oc=5",
-      "publisher": "Daily Post Nigeria",
-      "domain": "dailypost.ng",
-      "publishedAt": "2026-12-28T22:28:01.000Z",
       "via": "gnews"
     },
     {
@@ -770,6 +880,24 @@
       "domain": "maliweb.net",
       "publishedAt": "2026-12-28T17:48:26.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Burkina Faso pledges more troops and road works to besieged Djibo",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52SWxuNUd4WGxQUEg5bFBnTW1BclNRcWM4Z3VCNTZQZjlSWGdNTW50NTJQR3JpbU10YXVicmtCYUxkTjllVXZ1TXVjZVFlb1RkTk5LNGFlT3VudlVsdmItS0MxOFZ0RVNlNTNSMm1SRQ?oc=5",
+      "publisher": "DNE Africa",
+      "domain": "africa.dailynewsegypt.com",
+      "publishedAt": "2026-12-28T17:33:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Acacia_laeta_ms_2460.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Acacia_laeta_ms_2460.jpg/330px-Acacia_laeta_ms_2460.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Acacia_laeta_ms_2460.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Marco Schmidt [1]",
+        "license": "CC BY-SA 3.0",
+        "subject": "Djibo",
+        "kind": "place"
+      }
     },
     {
       "title": "NYT: Ukraine Backed Rebels With Al-Qaeda Ties in Mali",
@@ -870,7 +998,7 @@
     {
       "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ29MNDFkM0RTRjJYSEVpUDhfeWk1MENBSGgxQlJXYnFSdGotYjNIQ3lIb1B6MWpVS19hazN1YmdQbnFqeVNEUmYtM1FXZzZ5aTNLMXZNSmhuaTQ0cmZOSGgtRlpIN08wQ0lkQmZpS18yVEhIb3JNSFV5anZzSG5mdkVyZV9HdU93dHZVcDB6cnFUdw?oc=5",
-      "publisher": "maliweb",
+      "publisher": "Maliweb",
       "domain": "maliweb.net",
       "publishedAt": "2026-12-27T09:46:27.000Z",
       "via": "gnews"
@@ -889,14 +1017,6 @@
       "publisher": "The Defence Blog",
       "domain": "defence-blog.com",
       "publishedAt": "2026-12-27T09:25:40.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram militants who killed 56 fled to Niger: Chad President",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXhUcVVrZGRhbWlyWG0wa1RpOXpDTExPaWk0TnZTclVYelpuTUxOUnFuckctQkhyb2kxTHZQTkFiNkNBWXFkc1lWeVUtaHJfQkZSdHc1WmMxV3htaWdqbzhkdk5JSXJpRE03U0dsaG02T0RkUHl1ZVhIZVE0WWQ2T05FRGxLU3dKcTNsaWRYMEd4M1Jkd1VaenRyV0JNZURzYWZWSmxaV2h0aW1jRlVHbkdSWHB2dw?oc=5",
-      "publisher": "Channel Africa",
-      "domain": "channelafrica.co.za",
-      "publishedAt": "2026-12-27T06:39:59.000Z",
       "via": "gnews"
     },
     {
@@ -963,14 +1083,6 @@
       "publisher": "GhanaWeb",
       "domain": "ghanaweb.com",
       "publishedAt": "2026-12-26T16:50:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "56 Chadian Soldiers Killed in Boko Haram Attack",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lcU5lbUZHX3phQ180cDhrM2R4alpyYlo2UnNZQVRGWWxIM18yZDRKcFVYSV9RVk5tYnBYRmtTMV9KX2hsajhyOENWcVowcnlsdWJwTUlxZEs1R0RDdHI5aXNWSQ?oc=5",
-      "publisher": "informeia.com",
-      "domain": "informeia.com",
-      "publishedAt": "2026-12-26T16:32:28.000Z",
       "via": "gnews"
     },
     {
@@ -1054,11 +1166,11 @@
       "via": "gnews"
     },
     {
-      "title": "Chad Says Boko Haram Fighters Fled to Niger After Attack That Killed 56 Soldiers",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczJpMFE2WXJmR3J4Z1NXMHRjZFJPUHNWQ0tJM1FaNk42SmhhTFVNS040Y2tXZS1nbDdULVMtdkZsbzJzV3R1QWZuQjh1cXdwU0VqOEhLTUFURVNQWXRhdWRVVnVEMTd3dDhxNjRLam5DNFJ0TGthLWNOUUJkU1E3QVVxREw4YnM3VVV0RjB6ZTNRNWdBLUpkcENn?oc=5",
-      "publisher": "gadget.qoo10.co.id",
-      "domain": "gadget.qoo10.co.id",
-      "publishedAt": "2026-12-26T13:57:45.000Z",
+      "title": "Boko Haram kills 56 soldiers in Chad: army",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdi1xMzJuU1FnXzlEQ19JUmhkeVBHbk9OT3NJdE9wakl5aWt4TnRiNVp3RlBJU3R0LXA0clYyV3FrRmx4d0tHLThPakt1c3FkeEtCbEF4QV9STkxySG9BTmRzcUVWcGpsNHBBZzlhWjh6eUYyRnNBcG5haGxTVzZNTFZoem1qdjFI?oc=5",
+      "publisher": "Tehran Times",
+      "domain": "tehrantimes.com",
+      "publishedAt": "2026-12-26T14:13:52.000Z",
       "via": "gnews"
     },
     {
@@ -1086,150 +1198,6 @@
         "subject": "Sahel",
         "kind": "place"
       }
-    },
-    {
-      "title": "Boko Haram Kills 56 Chadian Soldiers In Cross-Border Attack",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaEJvVVpmc1dLWF9ZUUxLR3pTQTFlXzQ1VHVRQVRlal96QmJ1XzVKd3p6Zm0tanYtNzBKS1hubzljcHU2SGNpbTUyb3M4cUtrZnBGeE9POE5zOXlIODBrUno5QzhVc2pGU0RHSWt0ZXg0MFBzNDNHSExPWVhVZEhUS3R0ZU9JTWwzTUxB?oc=5",
-      "publisher": "The Whistler Newspaper",
-      "domain": "thewhistler.ng",
-      "publishedAt": "2026-12-26T12:15:29.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Five Hours of Hell: Boko Haram Leaves 56 Chadian Soldiers Dead Near Niger",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGhweF9DOTlydWZVdlNoSi0xYWZBdE1wWGx6d1FFNmxDZ25tNDhCWUhZN0RyUUxsYWZ3YlNoTTRDVk02Zm9jUi04R3ZJQ2FCczg1X3oyd1B2NV9PUVBzYThqRVpnX2VraEgwRHFPdktEbGYyME1SNjRMSkJqdkxpN1VpMm5ia21RT1VBMGd6U0x6Z3ZkUWtaUE1kbEhxWUFj?oc=5",
-      "publisher": "Uzalendo News",
-      "domain": "uzalendonews.co.ke",
-      "publishedAt": "2026-12-26T12:13:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "What happened in Chad? Boko Haram attack kills 56 soldiers near the Niger border",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWklYcXRnNkk5MkdLZGVvdlJNbWlRTU5FdEpuMnEwbGJLb0hSbW1lZWRBU1YzM1F2TWMtWExudkdReFVwb0U2UWVWbDZXMHZFVjFOZWNvSm5HbEtyaVFUdl9LQTJWQjdQUHFYelBTcE4tM25leDVTcUJoQ0xHdVZpNGs2cm9IYVA4TG92Yl9vQmQzcEt0VjlMSXRWcEZMWC1XRGlSZ2kyN1pKaEljRG9SZVEteDR4OXowem9V?oc=5",
-      "publisher": "Nacionale",
-      "domain": "nacionale.com",
-      "publishedAt": "2026-12-26T11:23:46.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MQVFtZUVadDhlZzF6bXpyMW1fQmRXRHVLZ19ITVhUNUZGREZ4dzZMTlZIalE0bWxscnRRRVN2U0Fib3d1R3pRLTFWZTNjSHNoRVZMeERCeE5CUHNmOW1EaGhaVEszUmVWU01ObXktZw?oc=5",
-      "publisher": "CBC",
-      "domain": "cbc.ca",
-      "publishedAt": "2026-12-26T10:52:29.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram Attack Near Niger Border Kills 56 Chadian Soldiers",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEtmNjh6anotUEpkVl9ob2x3NV80dFRjLUdycWlqb0todEQyQ2dVT2pINjd0VGs2d1NmRmE0dl9fTzliX3M3dE5hMV85N0xJWWp5aG1CbWtCcXlSei1rS01mZjdGcGV6S3ZDTFJYdkxlMFZST1RTOVMyUkRaQkE1WjNyMWQtUQ?oc=5",
-      "publisher": "gadget.qoo10.co.id",
-      "domain": "gadget.qoo10.co.id",
-      "publishedAt": "2026-12-26T10:48:31.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram Kills 56 Chadian Soldiers in Lake Chad Attack",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ia2tzbGdJQXhwR2tGVjBqUTdFLWpiT0xnc29IWGgweGdxaVp0WGl0a2kteVdIc0JSTWU0XzdTWXZnaEl5bTdUUnVqQUhuSlljU1hYenZpdWZJcFRaTzdSM3dOYlFvYzFRb1dRVXpaaw?oc=5",
-      "publisher": "Demokratis.co.id",
-      "domain": "demokratis.co.id",
-      "publishedAt": "2026-12-26T10:46:18.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram Attack Leaves Chadian Soldiers Dead in Lake Chad Region",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5YcXM4SHRMVjZOY0tRN2ZNQnRDUVZ1M0MzaElyVGR6S05BQVJLeGF0YmF0SGhpZU9QOUxr?oc=5",
-      "publisher": "Howl.link",
-      "domain": "t.co",
-      "publishedAt": "2026-12-26T10:04:21.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram kills 56 Chadian soldiers in Christmas Eve attack near Niger border",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVI2LTF3b2RvRVNDVkc0c242cmdrMXR3UF9RQS0zbTYzMm0zazNoOG9WbVl0YkRoUXFUdkNzcUpocWllRk1ZWENUZVZqbzdCVEoxdDcxbHdJTVBDSjFZOWM4OUR4UVRiLWZ5ckRXcVA4M24tX1hzMWdEb0w5SHBSMw?oc=5",
-      "publisher": "3News",
-      "domain": "3news.com",
-      "publishedAt": "2026-12-26T10:02:28.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram Kills 56 Chadian soldiers near Niger border in deadly attack as Jihadist violence escalates in the region",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNelVhc1RSR3RmdFA4NFhKWWEtNkZTSUl0Yk5rNENlczVvYmRHaHljTWhKb3g1NTdZNzAtemJSTjBoRFk5QUJEUWZQakJ0LVJsR0VTUS1uX25malVqUll0Y3hpM0ZSRW8yQ0Y1WW1qZ3ZEQXFDSWk5Sl9HUnp0NF9Pejh0bXhpTzRwQjFMa1JEaWdSVnBBckNDT2VscTNfdWFWbHZlcnVpTzZJb25leV9WSE0zV0owald2cFRqcW1KdXJsaDI3M1FzTk5NN3J2bEVDQ2JVOFQ2RQ?oc=5",
-      "publisher": "The Pamphlet",
-      "domain": "thepamphlet.in",
-      "publishedAt": "2026-12-26T09:33:29.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-26T09:30:18.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaDZjTjJaOFEyNXhPUEJLY0s2dUlGWXFEMVNuOFZrTkxXYVp2SG5DYVZ6S0N2UFlaOFNHbXF0aWh4OVhTSWpaaVJlTm13RllyQllXU0plWTNDaG1jQ2U2cnAwVGQzTVdMMm9ncURBUmRUU2JrTk5aYnhWSFpKQ2hHdTU3dnVfbW55ZGVEaHhYMkJ4NUl2MHc?oc=5",
-      "publisher": "gadget.qoo10.co.id",
-      "domain": "gadget.qoo10.co.id",
-      "publishedAt": "2026-12-26T09:24:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Troops rescue 25 kidnap victims, kill four terrorists in Niger",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1JXb0dxY2s1RWRZeExqWnFnWG1oRzk0UjAxLTZ4NnVPQURFSjZXQk9ISWJneUxBVHh3ZkhSRXJPMHFvUnhoV05peGtKdGdOWE9HV0lFMDRFSEwtTGc0TTlXbXp6ZlBJNDFxa3RxR2MtYVN4SjU0cWxxQV9PM0JFeS1pSDQzSEZ0N3Vra2o1UktlOEIzN0tyMUl30gGfAUFVX3lxTFBBakVaWTMxVWZVQnFrZGlwcWV1RUZCRWJRb2doRk5ONmlqbVpobVdrbzNWZ2QwczJLcEJJeGxKODllYUhmb01yMGZURHdaWHZEdTRYY1l2RW5uT3BiQU9YX3ZzTVdsemZxZHB0NXk5YmFMbkpSZjBnZnB1T05KTVd2eVBvaTV5TkVlbmdNY2ZGSjBzRnFlUndHeG53U1gyRQ?oc=5",
-      "publisher": "The Nation Newspaper",
-      "domain": "thenationonlineng.net",
-      "publishedAt": "2026-12-26T09:12:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGlZNEZfREF2ME5NVi1OXzlreEotLTY4djZyWWdmeHVMZ1BpNUJOVGVpTFIyanBfYmNVLVJ0Z3VxRmlJLWRCSktPZW9DWEJpZldlR3RRaERwVXpSamZjWXV0OWVwMDhObEo4YTExMUJQckpmZ3RNUW5NNVJacTdXemd0UThDQUNaWVd2UEtpZWFfRGgtZFJXU1BVanJjVGkzSjAzZDVrck42cXV3bFpGb0dZR2JGRnc?oc=5",
-      "publisher": "Newswav",
-      "domain": "newswav.com",
-      "publishedAt": "2026-12-26T09:03:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Chad army says Boko Haram attack killed 56 soldiers",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FY1liMXdJcnZoSktTVEcydlFwRlFwRmFRX1Q1SU0zaG43WGdMNlVKZkNzQUZuRGxOdmFKZTk0VElmRlgwUGpfVGlxeTl5ZWxYMHJnOEViVkpoUWJzSU1yZG1fVk5CTG5vLUZHeVB6d24?oc=5",
-      "publisher": "5050 Markets Kenya",
-      "domain": "5050markets.com",
-      "publishedAt": "2026-12-26T08:52:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Chad: Boko Haram Kills 56 Chadian Soldiers in Lake Chad Ambush",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01NlViNnhhQjJUNHM0QkJXeGpOMXhGR3ZycWIxT3I3dVlackFJWmt2Snh6R0tyNlZjSTFCQ3d1Q1ZqVVBmbmVaQ19MTWpjVWxjOURjcjV1Mm1sWjA?oc=5",
-      "publisher": "allAfrica.com",
-      "domain": "allafrica.com",
-      "publishedAt": "2026-12-26T08:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram attack on Chadian military patrol kills 56 soldiers, says army",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlY5V2tqaFFSOVp4YlFQbGlZRkhiU2VUdlMwbGlCYUNpcEpKdnpCQjJRSnR1R2laLTM2aHhET1ZnSTNXaGVWcEUweHFZRXRqR1ZqejJOcl9NdVRJTWM2d1lUMHJfcmpGOFhzcWd5ak81UVJuUzJaRWpoZXFmckRsbjk3ZjhxaXUzd2dSYy1lTkVXS1YxMDRXUnpiMW1GMnAxRmMtdEJhM1NhQ2tzcnRtNkd0X0xkZnh6MGhGTTN3cE5zU2FieTNKSmhVN3c?oc=5",
-      "publisher": "Free Malaysia Today",
-      "domain": "freemalaysiatoday.com",
-      "publishedAt": "2026-12-26T07:25:40.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "African Union urges coordinated regional response after attack in Chad",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93SjBpazkwTzlQVENIVGEwQy05c0xHOG9aSnlBUnlMeTVfUm9tMnM1VEZhWVlwaFFMNE9HWFlCVlMtMGloWVU5aUJHY1Z0V21rSDczeHhUUDY0VTQtMHNla0NZcDVvT0dUU2o5SGNrd2FENzZodGZWUUxR?oc=5",
-      "publisher": "Antigua News",
-      "domain": "antigua.news",
-      "publishedAt": "2026-12-26T07:05:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram attack kills 56 Chadian soldiers near Niger border",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmYxOTFzS09aYjNoUUozYVhBZ0JJSmkxOGpuc2xQSkloNGVhYkVrLXdBVy1RdDNpbjBTYl95SlNyV1FaclBTSnBwVmhvc1hJUmllVDFMc1lmNExETGduX3ZJOExuUE05OHRoOWFaaXVGMlBhNkZtLU1pTURxb3h3aFYxcmJTM0JnWjdPbEFGM2NhMGFJaWNFUTZJSFEwQ21NXzhKblhaOVlVQQ?oc=5",
-      "publisher": "NewsBytes",
-      "domain": "newsbytesapp.com",
-      "publishedAt": "2026-12-26T07:00:26.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -1327,6 +1295,42 @@
   "videos": [],
   "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Bangi, Niger",
+      "lat": 13.6741,
+      "lon": 6.17546,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_55ef2fa6d0122ec7",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
+          "publisher": "nationalaccordnewspaper.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Bangi, Niger",
+      "lat": 13.6741,
+      "lon": 6.17546,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_8007adc9ca098c0c",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
+          "publisher": "nationalaccordnewspaper.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-28T00:00:00.000Z",
       "category": "armed_clash",
@@ -1516,7 +1520,7 @@
       ]
     }
   ],
-  "sourceCount": 79,
+  "sourceCount": 71,
   "outlets": [
     {
       "name": "The Jerusalem Post",
@@ -1531,12 +1535,12 @@
       "count": 3
     },
     {
-      "name": "5050 Markets Kenya",
+      "name": "Maliweb",
       "count": 3
     },
     {
-      "name": "gadget.qoo10.co.id",
-      "count": 3
+      "name": "nationalaccordnewspaper.com",
+      "count": 2
     },
     {
       "name": "Premium Times",
@@ -1571,11 +1575,19 @@
       "count": 2
     },
     {
-      "name": "Maliweb",
+      "name": "Modern Ghana",
       "count": 2
     },
     {
-      "name": "allAfrica.com",
+      "name": "Chronicle NG",
+      "count": 2
+    },
+    {
+      "name": "DNE Africa",
+      "count": 2
+    },
+    {
+      "name": "5050 Markets Kenya",
       "count": 2
     },
     {
@@ -1611,11 +1623,43 @@
       "count": 1
     },
     {
-      "name": "Tribune Online",
+      "name": "Hindustan Times",
       "count": 1
     },
     {
-      "name": "Daily Post Nigeria",
+      "name": "Head Topics",
+      "count": 1
+    },
+    {
+      "name": "21st CENTURY CHRONICLE",
+      "count": 1
+    },
+    {
+      "name": "Premium Times Nigeria",
+      "count": 1
+    },
+    {
+      "name": "Arise News",
+      "count": 1
+    },
+    {
+      "name": "WION",
+      "count": 1
+    },
+    {
+      "name": "horn review",
+      "count": 1
+    },
+    {
+      "name": "Daily Trust",
+      "count": 1
+    },
+    {
+      "name": "Latin Times",
+      "count": 1
+    },
+    {
+      "name": "Tribune Online",
       "count": 1
     },
     {
@@ -1643,7 +1687,7 @@
       "count": 1
     },
     {
-      "name": "Chronicle NG",
+      "name": "allAfrica.com",
       "count": 1
     },
     {
@@ -1651,15 +1695,7 @@
       "count": 1
     },
     {
-      "name": "Modern Ghana",
-      "count": 1
-    },
-    {
       "name": "TVC News",
-      "count": 1
-    },
-    {
-      "name": "maliweb",
       "count": 1
     },
     {
@@ -1668,10 +1704,6 @@
     },
     {
       "name": "The Defence Blog",
-      "count": 1
-    },
-    {
-      "name": "Channel Africa",
       "count": 1
     },
     {
@@ -1684,10 +1716,6 @@
     },
     {
       "name": "Anadolu Ajansı",
-      "count": 1
-    },
-    {
-      "name": "informeia.com",
       "count": 1
     },
     {
@@ -1707,10 +1735,6 @@
       "count": 1
     },
     {
-      "name": "DNE Africa",
-      "count": 1
-    },
-    {
       "name": "Dosya Haber",
       "count": 1
     },
@@ -1723,67 +1747,15 @@
       "count": 1
     },
     {
+      "name": "Tehran Times",
+      "count": 1
+    },
+    {
       "name": "Gazeta Express",
       "count": 1
     },
     {
       "name": "Military Africa",
-      "count": 1
-    },
-    {
-      "name": "The Whistler Newspaper",
-      "count": 1
-    },
-    {
-      "name": "Uzalendo News",
-      "count": 1
-    },
-    {
-      "name": "Nacionale",
-      "count": 1
-    },
-    {
-      "name": "CBC",
-      "count": 1
-    },
-    {
-      "name": "Demokratis.co.id",
-      "count": 1
-    },
-    {
-      "name": "Howl.link",
-      "count": 1
-    },
-    {
-      "name": "3News",
-      "count": 1
-    },
-    {
-      "name": "The Pamphlet",
-      "count": 1
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 1
-    },
-    {
-      "name": "The Nation Newspaper",
-      "count": 1
-    },
-    {
-      "name": "Newswav",
-      "count": 1
-    },
-    {
-      "name": "Free Malaysia Today",
-      "count": 1
-    },
-    {
-      "name": "Antigua News",
-      "count": 1
-    },
-    {
-      "name": "NewsBytes",
       "count": 1
     }
   ],

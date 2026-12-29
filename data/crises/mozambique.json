@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-29T03:49:17.390Z",
+  "generatedAt": "2026-12-29T12:54:07.748Z",
   "countries": [
     {
       "fips": "MZ",
@@ -24,16 +24,16 @@
     -10.71
   ],
   "stats": {
-    "last24h": 5,
-    "last7d": 8,
+    "last24h": 9,
+    "last7d": 12,
     "prev7d": 9,
-    "last30d": 21,
-    "change7dPct": -11.1,
-    "reported7d": 0,
-    "outlets30d": 10,
-    "corroborated7d": 0,
-    "score": 0,
-    "level": 0,
+    "last30d": 25,
+    "change7dPct": 33.3,
+    "reported7d": 1,
+    "outlets30d": 16,
+    "corroborated7d": 1,
+    "score": 4,
+    "level": 2,
     "daily": [
       {
         "date": "2026-11-30",
@@ -153,16 +153,18 @@
       },
       {
         "date": "2026-12-29",
-        "count": 5
+        "count": 9
       }
     ],
     "categories7d": {
-      "armed_assault": 4,
-      "armed_clash": 4
+      "armed_assault": 6,
+      "armed_clash": 5,
+      "aerial_strike": 1
     },
     "categories30d": {
-      "armed_assault": 10,
-      "armed_clash": 10,
+      "armed_assault": 12,
+      "armed_clash": 11,
+      "aerial_strike": 1,
       "siege_blockade": 1
     },
     "hotspots": [
@@ -170,7 +172,7 @@
         "name": "Cabo Delgado, Mozambique",
         "lat": -10.7067,
         "lon": 40.6328,
-        "count": 7
+        "count": 8
       },
       {
         "name": "Niassa, Mozambique",
@@ -182,7 +184,7 @@
         "name": "Manlia, Mozambique",
         "lat": -13.8061,
         "lon": 37.915,
-        "count": 2
+        "count": 3
       },
       {
         "name": "Valoi, Mozambique",
@@ -203,24 +205,107 @@
         "count": 2
       },
       {
-        "name": "Rovuma, Mozambique",
-        "lat": -20.5122,
-        "lon": 33.7031,
+        "name": "Naunde, Mozambique",
+        "lat": -12.1686,
+        "lon": 40.4786,
         "count": 1
       },
       {
-        "name": "Muipite, Mozambique",
-        "lat": -16.7489,
-        "lon": 37.9725,
+        "name": "Lichinga, Mozambique",
+        "lat": -13.3128,
+        "lon": 35.2406,
         "count": 1
       }
     ]
   },
   "status": {
-    "en": "8 armed incidents reported in the past seven days, most of them in Cabo Delgado, Niassa and Manlia.",
-    "nb": "8 væpnede hendelser meldt de siste sju dagene, flest i Cabo Delgado, Niassa og Manlia."
+    "en": "12 armed incidents reported in the past seven days, 33% more than the week before, most of them in Cabo Delgado, Niassa and Manlia.",
+    "nb": "12 væpnede hendelser meldt de siste sju dagene, 33 prosent flere enn uken før, flest i Cabo Delgado, Niassa og Manlia."
   },
-  "summary": null,
+  "summary": {
+    "en": "Jihadist gunmen attacked a church in northern Mozambique, abducting and beheading at least 34 Christians during prayers. The assault is linked to ISIS or ISIS-linked militants, according to multiple reports. The Mozambican army is now targeting village defenders as jihadist threats to the gas boom intensify, and a government commission is probing clashes between troops and the Naparama militia. A bishop confirmed the beheadings, and the navy received its first frigate, a retired Chinese Type 053H3. 151 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Jihadistiske bevæpnede menn angrep en kirke i Nord-Mozambique, og bortførte og halshogde minst 34 kristne under bønn. Angrepet knyttes til IS eller IS-tilknyttede militante, ifølge flere rapporter. Den mozambikanske hæren retter nå inn mot landsbyforsvarere ettersom jihadisttruslene mot gassboomen intensiveres, og en regjeringskommisjon etterforsker sammenstøt mellom tropper og Naparama-militsen. En biskop bekreftet halshoggene, og marinen mottok sitt første fregatt, en pensjonert kinesisk Type 053H3. 151 dødsfall i kamp i 2024, ifølge UCDP.",
+    "model": "groq/openai/gpt-oss-120b",
+    "writtenAt": "2026-12-29T12:54:07.748Z",
+    "sources": [
+      {
+        "title": "At least 34 people abducted after Mozambique church attack found beheaded",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzdjT20zWWtvM2hFQ0tsUTFSTDVQajhKODZLMmozWGMtbG1IdkhLdGtySVNaX0ZBb1FhYVJrYkNHUXljQm5WWXNXdzFTRHlOY01UaG5UOHJVQ2FaUmpuUUxxdi05S0Q1OVJ2Q3Y3VHNRZ0g5YUhQcTBqMXRObkVXaXI1TW9ydU1jdWkzQ3FuVGtxbTRLZ2JJN3hB?oc=5",
+        "publisher": "Latest news from Azerbaijan"
+      },
+      {
+        "title": "At least 34 people killed in an armed raid on a church in northern Mozambique—a deadly attack on Christmas Day",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOXhmM1pfZWFyUmlPenE4b05BRUVmSlJweVV2b1FPQzZyVERQUUNCNUlGSjYwWHlSckpYLXJOa3RMS2c2VHFlMmxVWVh4X2l2aFl5Vl9KazhiVFRfNjBoMmlTOE50S2FnSVQ4cFVSbXNQTkh0bm5OTUd2UVRNc3BfUUNTaFNIQ1lYa2hpdF8zb2RYVWlGY0luLUFFS3dEVmFsZnBJNXNjd1c5VjdlY09yMmpXZWctVjlZVXU4VldJc09ZRG1PQm5jckVTTFFSUWx1RXpMZTBDeTZ1QVBHUXVTNE5weTdsNTQ5aE5ma1d6SU5JUk9iMC1STmNB?oc=5",
+        "publisher": "صوت الإمارات"
+      },
+      {
+        "title": "At least 34 abducted in Mozambique church attack found beheaded",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbER3MERJbG5fWmV1cUlScHZJckluMDVOcEV1SXQzYXNabzBGZTVyNENlaFFBQzB6TEhKaHYwaXA2SWhCaTI0aDU1VEVQOGpULVBwSDZfN2tTMVhES0pMOUxqc2ZDQkJSY2laRzc4NXR5OVU5akpxbHhybGlsSks2MTBTckJLNE9wczVHMzhvWEk3dzlHbDNvZHJyUWQtVGJl?oc=5",
+        "publisher": "Operativ Məlumat Mərkəzi"
+      },
+      {
+        "title": "At least 34 people abducted from church found dead in Mozambique",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3JsaXM0TXNTWm9nUENrWTdPLWRWUWpBT2hSVEVZdGVLelZWWnhDdWJ6MXVVRmd1VWlfN0lSY05UNVJVYWpMRlNMY2tocEE1N1NCUDFqbGFhanREU0Iya2Q4QzdISk5mY3Qwc3lSSVhrU3pkSnp1NkVwTjhIdHZoV04xSWt6dllWQzJJNTJzVXNUb05rWnBMWFJTd3hvU05Kb3c?oc=5",
+        "publisher": "Anadolu Ajansı"
+      },
+      {
+        "title": "Horror as 34 Christians beheaded in Mozambique after armed men swarm church during prayers",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHNKbXJnamhOMjNFemtybllkQjlKa1FaZXVoNkp6X05IM2xtWTc3RE05Y24ybHk3WFVkOWh4aWpyWTVSVmIzVkpPTVR3MVI0M2dIbEpVb0R0SXMzQ2tzN3NzaTV1dWVBUlo0ejBEYk1BbzVpbGtHV29SUHFnS1pFMS16NnNJYjhwOHNMWHFtNA?oc=5",
+        "publisher": "AOL.co.uk"
+      },
+      {
+        "title": "Church of Greece condemns attack on Christians in Mozambique and persecution in the Middle East",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTndFTVJReGJQQWJMNm1RdllaZ2JrUFRZSVJ1endybVktUk1CVlBBMWRTR01lSUE1S09yTFoxMFVZTXAxQnNybHF4N2pvZDZRMDZqMTlIU3hZUjJVX0YwLXVzZFRUV2c0VDBnNFNwRlhYM0w3WXZ3QUg5QnNRSWF6S2libHJqVkxiYlI4V3VhS0tlbGlGOU4xUlBBSUM5NHJOQnZPNkpfVlZlOVhfWGRrYk1nY1lkbHltQ1Yyc2l0Yw?oc=5",
+        "publisher": "Orthodox Times"
+      },
+      {
+        "title": "At least 34 Christians beheaded by jihadists in Mozambique",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlM3TVpvNWw0VkFiTkY3WW1lWlhTT1hzVjVua2M1ckFpRDE5OGFWY29LYzlkclZaa0c4NlhETV9HRVpva2RzQVVMZ19TVXBxallYVnFRTHBnTDJlUFFOQnY0aW1Ic2pnQjNVcUhJd0trWm1qRENhR2JVUVowMDJXcFBJRnJ6YjJfUThaLXFmb0pXYXhwSjFWelFB?oc=5",
+        "publisher": "www.christiantoday.com"
+      },
+      {
+        "title": "Mozambique: 34 Christians reportedly beheaded after church attack",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYjVpMy0wQ0I0bVlYWlA3Nzh2aGZZT1U2RkhhTUpLYnJhT2lYakU4eF8xbUVxT21rTUdnVnBLbWdLLXQ4Z3oyeDNBS3o3WUplSXlsbXFJQnEyZDZzdHBYTWRsdUtmakpUM0hINkktaEttQXM2UzhseEJXdmdvRWNjVUM3Nm0?oc=5",
+        "publisher": "Cape Town ETC"
+      },
+      {
+        "title": "Greece condemns terrorist attack targeting Christians in Mozambique",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHRQRGVCQVFlSkNUZjY0WENyME9YTHAyeTExSGJjUV9mOXZIS3pIcXR5VE9EZDVzQlpCWnV5Y0xDb255NUNTSkVXUzU3d0VldnF4Vnpjbm8za3duYU12VnFfVEo4c01YYjlfdS1Mb0pnQURFWTkyS1FoWGhzc2tJdzRFWXdYcTFYZFNwaTJFY0pKM2NYbWV5LVJ3?oc=5",
+        "publisher": "Orthodox Times"
+      },
+      {
+        "title": "Suspected ISIS-linked militants attack Mozambique church service, beheading 34 men",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3VTbllDR2tEdGRoUWc5UmZMQ0t5eEVLbXZBMU5KLTZMcHhleUhENW5PV0pLS0RBSnIycWE1M3ZwWFBmWG5YQ1ZpN09wTDFFS21vYm54Uml4TGdrWERzVHlaLTZTcFpOUGxnSnJ4NUhDR0dCalNFYmpWOTU2NzZPZ3N4NlFwcXIzWUU1NG1wM1Q0SGRxUjRtc2tlRUhPOXdGamNLNXoyNG0tbVhQNk9YdkljTExDVC1VMENiZGY1NDlhZUhM?oc=5",
+        "publisher": "NewsBytes"
+      },
+      {
+        "title": "Gunmen kill at least 34 in Mozambique church attack, Catholic charity says",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uVnluTEF4aWpGdHdTekhnenBqM1VGSGNMY2F2RTZSc3ppREZVWVBQd3I1Qi1HZFNVNTM2RDc2NlJyVWlZX0lUZEVCMlZ6b2I3b0QxaWMtb3Q?oc=5",
+        "publisher": "TRT World"
+      },
+      {
+        "title": "Renewed violence in northern Mozambique claims dozens of lives and drives thousands to flee",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHhjSzViQkJacTNCdTNMZDdkNHpuWGZnNnM5LWc2SHNIUjVac1VTUWJzeXVJM1Z6WDZUWjhFa1NwZ3hZa215VnpORi1PdGQzQVU2S1ljX2wwazc1WkZGdDRwTFM1eWdwWUNhQ1BKQTNhWVctMnVJeGs2eU9vOWJVSEZZaFRvMjlpYVE2bGszZ2RFTDBsaEswZm1BOElIMTRidGFyYXlKcHRldDdmOERBX0I1YllLa3NaQS1IZWFzYjRSQ0VoWGFXMg?oc=5",
+        "publisher": "Medafrica Times"
+      },
+      {
+        "title": "At least 34 killed in IS attack on church in northern Mozambique",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSS16Z3puamhEamQ2cFh3dmFDTG9uN09aRk1UVWY5TFpsQXFHZy1Sc0kxelJpQmQtTVJ2Z0U5TmdOSU90MlBJTC1qclBKaEd5bGZsSk9LM3VvUlJsenZaUHJCUkVaMWpvUnAzS1UtbzhzUmpsZHVwS29DOGhtOGgwTlFTR24zQk9LZ2g3Si03Q19aQng5bFJiRVpnY0JvRXQ1UzlUSURjWFhLTUtlS0dHcFN3N0lfM0pNQjA0R01hOEhJa0ZKMHZYWmp3Zk5pLUpwRG42Q1d3VlNwb1U1LVlR0gHkAUFVX3lxTE16Mkt4VmxIRENKU3daYld0cTk2MUIyVWQ5cU9hRlFVcjVSZHFSbXVkaWFFS1JfZGR2UXlTbXc0TmlLZXhNM081U0NWUVlYUE52QktMMXItbzVqSk9vaFVQdEloZzlVeW1sdVVNUDZMc1p1R2NKZ0ZNNi12NE1nRHhnMEIwaG4zNFhweWV6NDBiRWZCaGhzSExFd2tBcGktNUMxX25ROTVGelFGWlhvaXRaUnFVYkJ2RmhWZ1o3dkU2SjR0LXl2SHlFVGhtVWVSM3M2TnNUUnk4SjU3ZHFUQWc0QkxsQQ?oc=5",
+        "publisher": "The Times of India"
+      },
+      {
+        "title": "34 killed in church attack in northern Mozambique",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jV3V1Ni1LWFRybTNMSG54aW15ZzZKUkVweVlVcnluQmd6OTZrWV9ZcU9CRTY1Uk9RU0RvdmxnQ1JWb19zRTl0cEpR?oc=5",
+        "publisher": "Daily Observer"
+      },
+      {
+        "title": "ISIS suspected in Mozambique church attack, at least 34 people killed",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmpraUpxT1NjbXZzWFRqZG1KMnRucmY4RUd3QUV3OTAwXzU2VWlhU3B6bVZvT1JTYVgtZVNrZ1h4dURfeEh6WjJWMmNvWjlKNG9YM0ViWmxwaHBXeUkzQUJmOFE1UXVhMEJ4VkNublRVbzZYNW9pUlktVC14VUd5WlF6anJ6UW50cVJGR2xQaGpHUQ?oc=5",
+        "publisher": "The Arab Weekly"
+      }
+    ],
+    "promptVersion": 6
+  },
   "nearestRoute": null,
   "ucdpFatalities": {
     "battle": {
@@ -423,6 +508,306 @@
   "headlines": [],
   "news": [
     {
+      "title": "At least 34 people abducted after Mozambique church attack found beheaded",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzdjT20zWWtvM2hFQ0tsUTFSTDVQajhKODZLMmozWGMtbG1IdkhLdGtySVNaX0ZBb1FhYVJrYkNHUXljQm5WWXNXdzFTRHlOY01UaG5UOHJVQ2FaUmpuUUxxdi05S0Q1OVJ2Q3Y3VHNRZ0g5YUhQcTBqMXRObkVXaXI1TW9ydU1jdWkzQ3FuVGtxbTRLZ2JJN3hB?oc=5",
+      "publisher": "Latest news from Azerbaijan",
+      "domain": "news.az",
+      "publishedAt": "2026-12-29T12:57:20.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 people killed in an armed raid on a church in northern Mozambique—a deadly attack on Christmas Day",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOXhmM1pfZWFyUmlPenE4b05BRUVmSlJweVV2b1FPQzZyVERQUUNCNUlGSjYwWHlSckpYLXJOa3RMS2c2VHFlMmxVWVh4X2l2aFl5Vl9KazhiVFRfNjBoMmlTOE50S2FnSVQ4cFVSbXNQTkh0bm5OTUd2UVRNc3BfUUNTaFNIQ1lYa2hpdF8zb2RYVWlGY0luLUFFS3dEVmFsZnBJNXNjd1c5VjdlY09yMmpXZWctVjlZVXU4VldJc09ZRG1PQm5jckVTTFFSUWx1RXpMZTBDeTZ1QVBHUXVTNE5weTdsNTQ5aE5ma1d6SU5JUk9iMC1STmNB?oc=5",
+      "publisher": "صوت الإمارات",
+      "domain": "voiceofemirates.com",
+      "publishedAt": "2026-12-29T12:46:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 abducted in Mozambique church attack found beheaded",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbER3MERJbG5fWmV1cUlScHZJckluMDVOcEV1SXQzYXNabzBGZTVyNENlaFFBQzB6TEhKaHYwaXA2SWhCaTI0aDU1VEVQOGpULVBwSDZfN2tTMVhES0pMOUxqc2ZDQkJSY2laRzc4NXR5OVU5akpxbHhybGlsSks2MTBTckJLNE9wczVHMzhvWEk3dzlHbDNvZHJyUWQtVGJl?oc=5",
+      "publisher": "Operativ Məlumat Mərkəzi",
+      "domain": "operativmm.az",
+      "publishedAt": "2026-12-29T12:37:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 people abducted from church found dead in Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3JsaXM0TXNTWm9nUENrWTdPLWRWUWpBT2hSVEVZdGVLelZWWnhDdWJ6MXVVRmd1VWlfN0lSY05UNVJVYWpMRlNMY2tocEE1N1NCUDFqbGFhanREU0Iya2Q4QzdISk5mY3Qwc3lSSVhrU3pkSnp1NkVwTjhIdHZoV04xSWt6dllWQzJJNTJzVXNUb05rWnBMWFJTd3hvU05Kb3c?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-29T12:32:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Horror as 34 Christians beheaded in Mozambique after armed men swarm church during prayers",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHNKbXJnamhOMjNFemtybllkQjlKa1FaZXVoNkp6X05IM2xtWTc3RE05Y24ybHk3WFVkOWh4aWpyWTVSVmIzVkpPTVR3MVI0M2dIbEpVb0R0SXMzQ2tzN3NzaTV1dWVBUlo0ejBEYk1BbzVpbGtHV29SUHFnS1pFMS16NnNJYjhwOHNMWHFtNA?oc=5",
+      "publisher": "AOL.co.uk",
+      "domain": "aol.co.uk",
+      "publishedAt": "2026-12-29T12:29:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Church of Greece condemns attack on Christians in Mozambique and persecution in the Middle East",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTndFTVJReGJQQWJMNm1RdllaZ2JrUFRZSVJ1endybVktUk1CVlBBMWRTR01lSUE1S09yTFoxMFVZTXAxQnNybHF4N2pvZDZRMDZqMTlIU3hZUjJVX0YwLXVzZFRUV2c0VDBnNFNwRlhYM0w3WXZ3QUg5QnNRSWF6S2libHJqVkxiYlI4V3VhS0tlbGlGOU4xUlBBSUM5NHJOQnZPNkpfVlZlOVhfWGRrYk1nY1lkbHltQ1Yyc2l0Yw?oc=5",
+      "publisher": "Orthodox Times",
+      "domain": "orthodoxtimes.com",
+      "publishedAt": "2026-12-29T12:18:22.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 Christians beheaded by jihadists in Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlM3TVpvNWw0VkFiTkY3WW1lWlhTT1hzVjVua2M1ckFpRDE5OGFWY29LYzlkclZaa0c4NlhETV9HRVpva2RzQVVMZ19TVXBxallYVnFRTHBnTDJlUFFOQnY0aW1Ic2pnQjNVcUhJd0trWm1qRENhR2JVUVowMDJXcFBJRnJ6YjJfUThaLXFmb0pXYXhwSjFWelFB?oc=5",
+      "publisher": "www.christiantoday.com",
+      "domain": "christiantoday.com",
+      "publishedAt": "2026-12-29T12:08:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Mozambique: 34 Christians reportedly beheaded after church attack",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYjVpMy0wQ0I0bVlYWlA3Nzh2aGZZT1U2RkhhTUpLYnJhT2lYakU4eF8xbUVxT21rTUdnVnBLbWdLLXQ4Z3oyeDNBS3o3WUplSXlsbXFJQnEyZDZzdHBYTWRsdUtmakpUM0hINkktaEttQXM2UzhseEJXdmdvRWNjVUM3Nm0?oc=5",
+      "publisher": "Cape Town ETC",
+      "domain": "capetownetc.com",
+      "publishedAt": "2026-12-29T12:00:08.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Greece condemns terrorist attack targeting Christians in Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHRQRGVCQVFlSkNUZjY0WENyME9YTHAyeTExSGJjUV9mOXZIS3pIcXR5VE9EZDVzQlpCWnV5Y0xDb255NUNTSkVXUzU3d0VldnF4Vnpjbm8za3duYU12VnFfVEo4c01YYjlfdS1Mb0pnQURFWTkyS1FoWGhzc2tJdzRFWXdYcTFYZFNwaTJFY0pKM2NYbWV5LVJ3?oc=5",
+      "publisher": "Orthodox Times",
+      "domain": "orthodoxtimes.com",
+      "publishedAt": "2026-12-29T11:59:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Suspected ISIS-linked militants attack Mozambique church service, beheading 34 men",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3VTbllDR2tEdGRoUWc5UmZMQ0t5eEVLbXZBMU5KLTZMcHhleUhENW5PV0pLS0RBSnIycWE1M3ZwWFBmWG5YQ1ZpN09wTDFFS21vYm54Uml4TGdrWERzVHlaLTZTcFpOUGxnSnJ4NUhDR0dCalNFYmpWOTU2NzZPZ3N4NlFwcXIzWUU1NG1wM1Q0SGRxUjRtc2tlRUhPOXdGamNLNXoyNG0tbVhQNk9YdkljTExDVC1VMENiZGY1NDlhZUhM?oc=5",
+      "publisher": "NewsBytes",
+      "domain": "newsbytesapp.com",
+      "publishedAt": "2026-12-29T11:57:58.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen kill at least 34 in Mozambique church attack, Catholic charity says",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uVnluTEF4aWpGdHdTekhnenBqM1VGSGNMY2F2RTZSc3ppREZVWVBQd3I1Qi1HZFNVNTM2RDc2NlJyVWlZX0lUZEVCMlZ6b2I3b0QxaWMtb3Q?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2026-12-29T11:35:53.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Renewed violence in northern Mozambique claims dozens of lives and drives thousands to flee",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaHhjSzViQkJacTNCdTNMZDdkNHpuWGZnNnM5LWc2SHNIUjVac1VTUWJzeXVJM1Z6WDZUWjhFa1NwZ3hZa215VnpORi1PdGQzQVU2S1ljX2wwazc1WkZGdDRwTFM1eWdwWUNhQ1BKQTNhWVctMnVJeGs2eU9vOWJVSEZZaFRvMjlpYVE2bGszZ2RFTDBsaEswZm1BOElIMTRidGFyYXlKcHRldDdmOERBX0I1YllLa3NaQS1IZWFzYjRSQ0VoWGFXMg?oc=5",
+      "publisher": "Medafrica Times",
+      "domain": "medafricatimes.com",
+      "publishedAt": "2026-12-29T11:31:08.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 killed in IS attack on church in northern Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSS16Z3puamhEamQ2cFh3dmFDTG9uN09aRk1UVWY5TFpsQXFHZy1Sc0kxelJpQmQtTVJ2Z0U5TmdOSU90MlBJTC1qclBKaEd5bGZsSk9LM3VvUlJsenZaUHJCUkVaMWpvUnAzS1UtbzhzUmpsZHVwS29DOGhtOGgwTlFTR24zQk9LZ2g3Si03Q19aQng5bFJiRVpnY0JvRXQ1UzlUSURjWFhLTUtlS0dHcFN3N0lfM0pNQjA0R01hOEhJa0ZKMHZYWmp3Zk5pLUpwRG42Q1d3VlNwb1U1LVlR0gHkAUFVX3lxTE16Mkt4VmxIRENKU3daYld0cTk2MUIyVWQ5cU9hRlFVcjVSZHFSbXVkaWFFS1JfZGR2UXlTbXc0TmlLZXhNM081U0NWUVlYUE52QktMMXItbzVqSk9vaFVQdEloZzlVeW1sdVVNUDZMc1p1R2NKZ0ZNNi12NE1nRHhnMEIwaG4zNFhweWV6NDBiRWZCaGhzSExFd2tBcGktNUMxX25ROTVGelFGWlhvaXRaUnFVYkJ2RmhWZ1o3dkU2SjR0LXl2SHlFVGhtVWVSM3M2TnNUUnk4SjU3ZHFUQWc0QkxsQQ?oc=5",
+      "publisher": "The Times of India",
+      "domain": "timesofindia.indiatimes.com",
+      "publishedAt": "2026-12-29T11:27:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "34 killed in church attack in northern Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jV3V1Ni1LWFRybTNMSG54aW15ZzZKUkVweVlVcnluQmd6OTZrWV9ZcU9CRTY1Uk9RU0RvdmxnQ1JWb19zRTl0cEpR?oc=5",
+      "publisher": "Daily Observer",
+      "domain": "observerbd.com",
+      "publishedAt": "2026-12-29T11:21:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "ISIS suspected in Mozambique church attack, at least 34 people killed",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmpraUpxT1NjbXZzWFRqZG1KMnRucmY4RUd3QUV3OTAwXzU2VWlhU3B6bVZvT1JTYVgtZVNrZ1h4dURfeEh6WjJWMmNvWjlKNG9YM0ViWmxwaHBXeUkzQUJmOFE1UXVhMEJ4VkNublRVbzZYNW9pUlktVC14VUd5WlF6anJ6UW50cVJGR2xQaGpHUQ?oc=5",
+      "publisher": "The Arab Weekly",
+      "domain": "thearabweekly.com",
+      "publishedAt": "2026-12-29T11:20:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 dead after gunmen attack church in Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnBZdGZQd0czQ09MUWNNVnJlX0tYZ0Q4cV9JZDlwdldBaklQcFBQbEFvaGo4TjBuYS1BMjFCcHJwVmtJRlFrZnNOdS00TTFhQkZiXzB2OU9jcEJFbTc4eWJNVmQzT0dvS2JEZDhxQjAxb2JLUEtjc2N1UUUyb1pqTl8teDN1RzQybWJ3Sm01TWdEempfeUV3Mmk0dThWQQ?oc=5",
+      "publisher": "JFeed",
+      "domain": "jfeed.com",
+      "publishedAt": "2026-12-29T11:20:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 killed after gunmen storm church in Mozambique's Niassa province | World News",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVmRiVEVKeWZibUphSkFEdEZDdFlfbDNPT1FRNkFNUC1MbEdYdnF3TXFuNFlEQUlrWVVBQ0Z6MTB1Vm5PQlQ4RHo4c0h0U094UnlqY2NnTHdydkZqQlhRNVA0ckNYSkU0LTA1dTZlMjJZbmRMaXlvTDJrM05tT0dTTkdjM1U2STNVX0U5ZXJPTDBjSHZHeDM3elVjWWVMRFBiWk9hMHRuUHZ4eHFlV3JnOGttNEZQZVpPRXg1cW9hQVJRNnE2bVdCSk9GM2F5OGl1YTVDV1VqdDBpYm5lZTBJWHZLYXRTRk5GeDJKdkpqc3F3UdIB9wFBVV95cUxPc0V2Qm1CZmQ3NFRhbzJLbGRxUHNmWlhROUxXSF8tZW51SXhkRXBnUjJGbmU2NUF3VkhKc0x6ZWFQamlpYVF4Z281b2VnUHdpQ2hMVWxpcy15NzN0aWVBUzJMUDg2OEZUTWhYVXhSampoajVWdlIzQTNucS1Nc3lCWHdlQ290NFJ1ZzE1SUpMWnJLU2hPNEd1VFRpeU9uSHA5TWJkUnRLbENOMGtxR2VqdVJPY1pWOXBtUXBrU0hGeU1rM1NJUkx4TlZQMTBUMUtsSDVaMXhVZU1xajNnX1J1NkhIMU9oSERRTndCWHU2SVVBNnZ1YmhV?oc=5",
+      "publisher": "Hindustan Times",
+      "domain": "hindustantimes.com",
+      "publishedAt": "2026-12-29T11:19:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 Christians beheaded in Mozambique after attack on church",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjloWkJ1Rmo2dTNqaWNxUENqTy15dXlFbFdtMnhNTERHbklmUHJOQXExY2ZQbUZaazdKYjdvWkVtUWZ2SUpMc2pyX1VRS09EVTNCdkxjanNoM0lnMEpTT2ppeExyekljTXllSlBCRm0zMlhmSzhZNWMxWi1VNGFwRFJBUjBIbVRPaGM2MXJsWU03UVdTXzJxWkl0b2djZlhkcm52YWJxS0Foc0FVbVdFaDM5OUY?oc=5",
+      "publisher": "Crux: Covering all things Catholic",
+      "domain": "cruxnow.com",
+      "publishedAt": "2026-12-29T11:10:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLWdSOG12WWZGbDFkWUx4MXMwUjNjWllSLXZxRE40WGdXNjBwRGFuNTUwMGdZVlpOLVFPc2I0NS0xaTJfYl9DeE1DNkFTTXJqM0V5Mnc5NTZWWm02bS13WVF1M3lYZHV3NS1vMmN0U3BUSEhwMlJzV0RkNWdXR01adHNKN29rSDZmOFBXaHZPdEd5anU4M1l2LWtqQUhIVm5ZNWM5QkU1SDlGQjZnOGktMUlqdXdBQ3VPekxUbEFsNEtZUEZycElhWnoxTTJiek9uMVl4MDlzd3pMckVM?oc=5",
+      "publisher": "Internazionale",
+      "domain": "internazionale.it",
+      "publishedAt": "2026-12-29T10:30:19.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Bishop says 34 men taken from Mozambique church were found beheaded",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHNOYVA2VUZ1aFhhQkdVS29hM18yUm15aTB0elY2UEtBdWJZdVhpc1hPU29uVWktQ1FBQmV5TEozRUlYeUNoU0NoVWNwaEhtYjVfaU85OGgycG8zM2wyZk40OVR3dWZKcUVFTS1oS2hBVmNNT2tmcE1ka3M4b1J3TzNzcHlmWmFjS2dHbUVmTkozcEowODZ1ZlFkQnk?oc=5",
+      "publisher": "Periskopi",
+      "domain": "periskopi.com",
+      "publishedAt": "2026-12-29T10:15:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Mozambique: More than 30 Christians killed in attack on Manlia community",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHVIQkNTU2VBT2ZweTJRTHIzM1h4d05lLVBmeld1R2RTblNSa3ZyNGFNX0hySkF1d19PSVRVYU94akZWTnNfcno0cGFIYVJGR0g2WGZQdHlZbzlRUUlrREw2ai00a2dUNTVBa3BhYzVaTkh5ck10bDBQbGNCQ3N0WmU5cFZySHJYZEdzQmpSTDRwNTlsRGU3TGVvSGNxdUEzcTlwNGxIQWlla2FseHZYNzJ3Yldfdw?oc=5",
+      "publisher": "Herald Malaysia Online",
+      "domain": "heraldmalaysia.com",
+      "publishedAt": "2026-12-29T10:11:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Attacks kill 34 Christians in Mozambique, 56 Chad troops",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1RZNXpKNlBvQjJkZmV1S2NaV3V5VXlGdWJQNEY4TllhYTljLWJKVXlnT1o2c056YU1DdDlETmNOMHVGbE5ITUtlUHVOVXoxRkNpYmxxVkppa1E2Ui02Vm4yOEQwMkZrd2NFdDlHUmw1TVBHN2VzNHp4OVdBWWFvT2dCbkVaaGVjOC1paGtqZ0pzZ1hxTllR?oc=5",
+      "publisher": "News Today",
+      "domain": "newstodaynet.com",
+      "publishedAt": "2026-12-29T10:04:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Militants Behead 34 Christians in Northern Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uQ1R3eVg5NXJaMm8xQ09hSkV3MmFTdnlkOFdSamJ6NmxTTURibXNLZi1jcFcwSW1WWVZaZy1xOF9CcUJ3Z1otVEwtSkRTdXF1N3pwaE9OWld6RGVzMjJKRDA0OFAxRFE1N09Nc1A5VGh1cUZsNWwxbnpB?oc=5",
+      "publisher": "BeritaJejaring.co.id",
+      "domain": "beritajejaring.co.id",
+      "publishedAt": "2026-12-29T10:03:55.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen killed eight at Mozambique market on Christmas Day, police say",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaTlUQXl6UDZOVl9NQi1kanFMaW1KNGNpSnBkYWNlb3ZhQmE1S3VrRlk5N2g2VlpMeFNzTnQtRlVLcWMyUzhDdldRN2s1R0xLZDVaQmp6YW8zRDFOZHhqT1NkQ3p6MTRsZ00wcmdyNDdVazlyZFFLNGxzaG8wSm52cHJ4ZzVHVlltMlZXSlNweW5iQWFwLS00MQ?oc=5",
+      "publisher": "Antigua News",
+      "domain": "antigua.news",
+      "publishedAt": "2026-12-29T10:02:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "The massacre of Christians in Mozambique: 34 men beheaded by jihadists after being abducted from church",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOem92ZVJkWE5WNzhTSU1ET2NpS1NESkk0MkU0dTgzdW5aVFlpVGU5Nk4zd280Vm54LUMyMjIxQzZ5STdJUVJIWXNsWTNyLXAxOHE3dEZUUHBkcFB6VFdPZlRmZHoyazFTUnI3X0RIQUVKVlE0alVrUXdsOVMtTXg1UDl0T28xZjNrd0pfV1Ayb055VDNYTDktTWZqT1Y0Q3NGSUl3UzB6d2FoMW5NdENJZF9HM1RqT1pHVXBCY0E5VExUaTRaOGxEYUl2VHdJNkgxOUkza3EzWW9keVBsX0RrZWw4ODgxYnpYS1BBVFpNRnEtdER3cnpn?oc=5",
+      "publisher": "la Repubblica",
+      "domain": "repubblica.it",
+      "publishedAt": "2026-12-29T09:59:41.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 feared dead in Mozambique church attack",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlRWlTTUxNSm9xWTFpZFdDMDNQMzkxQVpDWDR4bEZTVFE2azNoazNjamxsUW1xM1hDRzN0Z3UtTzJlYkhVS29faHFIaWczdEVMOWllRV9IdXFyRlVKX1N1Q3FydE1QMndOcVpQR2UwYVYydnd1cE4xRWQzeEQ?oc=5",
+      "publisher": "APAnews - Agence de Presse Africaine",
+      "domain": "apanews.net",
+      "publishedAt": "2026-12-29T09:47:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 34 Christians are beheaded while taking part in prayer",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeXgxUVZFWC1QM0Y4S1ZaR3B4a2V3aXppUFhFRWdrTi1hX2hoeWg1XzBmTnl4Yk9ra1VfdXRuYnE1VFhkXzZEV3piZVdjMUV4YXJVT3RiQndPT0ZqazcxWmpfaUxaRGdZTWxuSmZWT2o4SmktT1J2aTJpdlgyY1lJZE9tTlBRM2hJc1FSa2JBa2Z1NnQyN2ltRmtQMU5NdDVDVGlOanRyRkpfNS14VU1QYTBsa0dJYWo0c3R2SXhlUk04TDJWQVN1bDNySU1RQVJUcWlpWTZ0TlVfUXVxbEs3cQ?oc=5",
+      "publisher": "Daily Mail",
+      "domain": "dailymail.com",
+      "publishedAt": "2026-12-29T09:46:10.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Mozambique Insurgency: Gunmen Kill Eight, Including Four Security Personnel, In Cabo Delgado Market Attack",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQanN1UnNpcTZEYy16MmhpNjd2cmdMM2trZ1FFd0hWc0EwQkEzLVQxenVWSnJvRE9BRm1MM2dsZkJRTHR0NGpOaHA5UVQzWTY1cFFsc1JDWENZelJzcmxIN2hDQ1JUcklVN2REZDNXMFExMHNIM2JITFBZdW1nNnpaYTU3MWZidzhLVTZHSTZZbzZsVnA1TzliVXNaT2hnLWhXaDVpZUJFaFRKRzROd0xIWlo2bGxlR1FqQzEtVnNzRUtIZTQ?oc=5",
+      "publisher": "Arise News",
+      "domain": "arise.tv",
+      "publishedAt": "2026-12-29T08:39:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Police confirm 42 killed in two attacks in northern Mozambique, including Christmas Day market shooting",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc2lNV2ZCbkJ6VFROeW11VkRyX05wXzh0bUFacmZyUTd6dWZSbGJ6YzFrdGRhc0txZzdsWlJuanJ4S2M2eHhjbUJBVFFrdnQ2d2ExdUhHY0FiTVJaZlpGRkttRS13VDA5c0pYaDRyZ0Iwbi1pMTNqME5NNG91eVJ4SVhmQUl1c2RvWWczc3djMFNQTlBPUnc4THRIUmN1am51enJ2eWVRTlctazNyOHBtSmJJYjczNDktUGRwUlgzRWtGTWt3cDRxX0FQYk9fRUVXaVU2R0c3eTHSAdgBQVVfeXFMUHNpTVdmQm5CelRUTnltdVZEcl9OcF84dG1BWnJmclE3enVmUmxiemMxa3RkYXNLcWc3bFpSbmpyeEtjNnh4Y21CQVRRa3Z0NndhMXVIR2NBYk1SWmZaRkZLbUUtd1QwOXNKWGg0cmdCMG4taTEzajBOTTRvdXlSeElYZkFJdXNkb1lnM3N3YzBTUE5QT1J3OEx0SFJjdWpudXpydnllUU5XLWszcjhwbUpiSWI3MzQ5LVBkcFJYM0VrRk1rd3A0cV9BUGJPX0VFV2lVNkdHN3kx?oc=5",
+      "publisher": "Social News XYZ",
+      "domain": "socialnews.xyz",
+      "publishedAt": "2026-12-29T07:36:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gunmen kill at least eight at a market in Mozambique, days after 34 died in a chapel raid",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSXN1cXlnRm05N2FIb1p6Z1RJZWVHNEI3WHJuQzFIZVFWamJ1ai1EeFpwY1o5NEFoemxUZG1wUHhRekFXS3htcnFrWl9FSUNUeVVHSHBqWjB3T0daT3hQQUc4eGNRX2FEMFJJeFhEUGgwVlhkT0wwYkJxLTFzZDhjTF9GRFE?oc=5",
+      "publisher": "3News",
+      "domain": "3news.com",
+      "publishedAt": "2026-12-29T06:54:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Greece Condemns Beheading of 34 Christians in Mozambique Church Attack",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbEt1dWF4eTU0MnE5cFotRGhaNmRUeGxFN1dPOVV0b0FHMXFycGlJLVZhUl9vS2hDQ3R4RndJMFVVUFUwMFE4MlBVdTFKcWpqMlRmWW8xVFhLTUVtbTNnX3ZKbVhUOC1MdGRVdF90TFZUYW9UZ044WmhFbDZ2U1N0Tmd0NzdORzE3RnZMSWpOb09lUHQtbTBBRA?oc=5",
+      "publisher": "Greek City Times",
+      "domain": "greekcitytimes.com",
+      "publishedAt": "2026-12-29T06:19:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Mozambique: Two fishermen killed and 550 homes affected by windstorm in Gaza province",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkxNZVJoZ1JKTW42dmc5TGNLek15ZC1uQkFLWDVCWFUyWjBfdTRVdnVfV3BfOE1YTWtkQmNiNHpPR2d5R2FITlBkTWlkbnVrZlhoTjBIMlVhQ3hzUDVTR3g1SVZxRlo0MFA5aUZZY2pXOHNTWllsaUowUTk5cnQxb0VsRGQyVkd3czRFLThPMERrQkFWY3NkXzIyOF9BTl9TVnYxSEo1a1RiZkZPUi15MXo5RkRrRi03UVQw?oc=5",
+      "publisher": "Club of Mozambique",
+      "domain": "clubofmozambique.com",
+      "publishedAt": "2026-12-29T05:57:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Cuban doctors in Timor-Leste and Mozambique condemn US attack on Havana",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ19vZklNbWVDV25weTFtU2tYdG5pSklWeEpwX08yRXdzWFQtcmdGYkFEVDhDVU9KSFk1YUhxQjg3bTVNYUt1RlBVMEc2RGtkVTJmNEQtaW04ZF9qR0JUSENYRjZ4V21hak9qTUUtY1MwdUVPV19MRUM3RmMzTVo0SDVkWUtBZ1A2Z1NVRTFLV1Exd0E2NGxndjhIa25VNC11U2NBano1MGR1UQ?oc=5",
+      "publisher": "Club of Mozambique",
+      "domain": "clubofmozambique.com",
+      "publishedAt": "2026-12-29T05:51:12.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/960px-DJI_0197_crp_wiki.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/330px-DJI_0197_crp_wiki.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "RenaatPeeters",
+        "license": "CC BY-SA 4.0",
+        "subject": "Havana",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Mozambique Church Leaders Report 34 Christians Beheaded in Niassa",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iN094UEFUNndDRVhUNDZ3VnY0dmZ4LXVTYlRTWU5qbWpOVTdpZ1MyLVhTeVBNTE9qWVNPaXExbnNONTZiTGNJSTA2c1ZYSFBKQm5rTEpWQ05kd1FaT0NqcHJXdndqckFqRXRHWW5XYVF6cjA?oc=5",
+      "publisher": "Demokratis.co.id",
+      "domain": "demokratis.co.id",
+      "publishedAt": "2026-12-29T04:57:37.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg/960px-A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg/330px-A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Jcornelius",
+        "license": "CC BY-SA 4.0",
+        "subject": "Niassa Province",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Militants Behead 34 Kidnapped Christians in Northern Mozambique",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CdUpGUGVhVWxOSjAxUC1fQXp6SDN6dmlVbFB4QnlMU0ZkN0lIdnNyNkd6cmoyUzRlcGZGd09ISzNkeUZXakdMRV9BTzlYZVdwVHZXb3RJa2labmx6UGthelVmOVVIeF90ZWZoUXVB?oc=5",
+      "publisher": "Peradaban.id",
+      "domain": "peradaban.id",
+      "publishedAt": "2026-12-29T03:44:55.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Islamists behead 34 Christians in Mozambique church; Boko Haram kills 56 Chadian troops in clash near Niger border",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTUxLZW9KMTNfVHFNNUFoUzJrUElmX192M0NKZVpBbkNpMmRXUVlZN1NJSjJxYzFjSmZPNF8xUTJ4elFKdEhDbjFHaWdyY2hiNWQwZy1ZT1NyN1JyQXFFa3psMFY3MEpSeHhMUm96ellDNWJDMi1kNXZlWktlcmdMNkRmSHoyb0JMTlQzb0xxdW9FTDVZTlVxNUhxZ2wzS1JRMXR0OXdmZzV1a0VpdE9Xa3BDcVVTdkJvMjRibG5XbWtYTnZHTk83U2lDeHBsUHBCRjQxeGxPWUZGQ05aNVUxRmFuXzFiWkhQZ1RCUzBCNEFYcjRxOHVxcnVhZl_SAYICQVVfeXFMTnk2OVJWYlByTm9DRHBMOWxaU1NUWi1wZXZ0R1FZT3lvNDZZOVlNbVRTa1RiR21rWFhfOC1aakIzTENZZW5BbTRTZWN4dzI2Q3A3elFNQjVLamZtMi1UNUFVRWh5RGIzMFhQNFhRd0tqZnlfUXdiZ29pTlc0Tl9rdVNVTGhjZmZ1cGFOQVNZNWxqbTZRd3REbTd1OHp6NVRxV25JX2pwOElWZ1FhQ1phNHV1ZVUzRENiQjhtd3laOWJuTm9LV1loRm8xdmp2TzR1emVmZjhDQmItRFZiaFZGT3VrbUdTREtqRm45cTNkcklFVG5wTlNWcTduQ2hiN3pMTmtB?oc=5",
       "publisher": "Organiser",
@@ -452,6 +837,14 @@
       "publisher": "EWTN News",
       "domain": "ewtnnews.com",
       "publishedAt": "2026-12-28T21:30:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "In Mozambique, Christians beheaded, kidnapped before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmdPLXJDTHNOUV9mckM2UWpxci1KMk5QSzBZRHRRRjJCNXp1QzRuck9ab2Zxc3gxYW9RUDZKV01mN3RScUN3M2R6UFJlYUpJRm95dXNYbVozWGFadjBxcmJwV2lDREJ0ZXcxckVvbFV5eDJfQ2U3b0t3cUtjNWNGRHF1dndlYWdlWFludXBhWmJNbjVzQXF4QmcydHJPN2RO?oc=5",
+      "publisher": "trentonmonitor.com",
+      "domain": "trentonmonitor.com",
+      "publishedAt": "2026-12-28T19:37:35.000Z",
       "via": "gnews"
     },
     {
@@ -487,22 +880,6 @@
       "via": "gnews"
     },
     {
-      "title": "In Mozambique, Christians beheaded, kidnapped before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSkFPc2RoMURNYnktc0dIc0JWQkp3QURWWVJXVGRVR2tZSjJQNllkWVNoU1BsdXM3RnFTdUw2eDY0ZjFaZ19lY3lpZzFfMFR1blhBVEd2VTFlN1ZJWXIzV3BPd0RiNW1CWFkyNklqQ01JVHU4SERGZml0UXFJd2k5NVI0TWVJMUxDQkRxTjVB?oc=5",
-      "publisher": "OSV News",
-      "domain": "osvnews.com",
-      "publishedAt": "2026-12-28T18:00:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Mozambique Christmas Attack",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXFZVUxKMjlfdVFrVjd4R0doek1TRUZpSTBxWU9SNFN2MmZlS3hKTzZqejBUVU5ldGhWcmVKd0tjWmszR2U4OWFmNmY4OHJlQjNpbWRMLWEtSG1qZUtzQTZDRTR6TlpKY090UUVSN1BFS0tLTmsteExRaGdldlhxX0lneGx3RlJLWThjZHF0bjZ0RnM?oc=5",
-      "publisher": "Washington Times",
-      "domain": "washingtontimes.com",
-      "publishedAt": "2026-12-28T16:43:21.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Jihadists Behead 34 Christians in Brutal Mozambique Chapel Raid",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck1MbFhJSEdBTHcxVW9WSmlhREpubTZ3MVRjRnp0cWEya0pHY0FCMmFUZExaLVI0QVdUOXVtNUpuUUc2NXFyUmxFM19QV2U4T1BCSW51Y2NuWlBDVDVYNUQtcVY4Vm9SN0lCVXhDSWNHbFVod2w3NXNGSjZ2M09ZUnRRb1RSaFVtVnBNUFFaZ0c?oc=5",
       "publisher": "newsfire.gr",
@@ -512,10 +889,10 @@
     },
     {
       "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
-      "publisher": "AP News",
-      "domain": "apnews.com",
-      "publishedAt": "2026-12-28T15:11:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSU9UMkg3dkRQc0JmUkRqVEZYZi1QYklnQjRNMzR0bEx4RVJVY3JPT3B3QmQ4THJSOGo3dW1zbHdOMWMxOHRVaXlySDYwYk9aYllDN3lGdjRBMlRRdF9tVnFOV2lFbmlnUTV0TGZnUGg0bXNYS2NtY2o4bUxPcTljV3pNbUpwLVMxc2E1d0N3d1pILVBzMmFTejhoVFZ2NDkxLTVac2xkYU1JWXhQNTdBWHdwdjZxR01MQTdlWi03ZGFISUdONjBGV3lTekptSTFNVjVmMTdkYW1TSTR6azh5Z1lZN01rSHpoaENJcTAyNWFYaDRHWnBJYk1Rcw?oc=5",
+      "publisher": "Idaho State Journal",
+      "domain": "idahostatejournal.com",
+      "publishedAt": "2026-12-28T15:11:56.000Z",
       "via": "gnews"
     },
     {
@@ -599,6 +976,22 @@
       "via": "gnews"
     },
     {
+      "title": "| Seymour Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFpIUENOTGE2X2laTWE5SC1MbFctTW93d243RVpHbGoxNi1YR1dfTVctNlNQbTk1eDl6aXJERGpvXzd2WnpoZUlnS2xfOHZQaXh4aHhNRkNWSE1mM3V4ZU1FT21sOEh5VlZwT1BjcnRnaUNxcU11eW1FQUsyTm8ya1RBeVE2bUNjV3VseHZFVGVySnd2Q2h6QVRR?oc=5",
+      "publisher": "Seymour Telegraph",
+      "domain": "seymourtelegraph.com.au",
+      "publishedAt": "2026-12-28T12:57:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "| Shepparton News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1JLRFVyS1oxUXROeXZZYl9zT05ERmJFOEtBNzZ6UGhxVllfb0F6bGdaNDRaTnpYV0tGNE1oX1psM2djdTk2RW0xRlJsMUkzb2xfVEFKVEpwSTZnTXprOGx0UG1EVmZKWEhRR0ZfdmFHN3I5b3lfNXhxUlV2VmJkd0xGUGlXMkt1czliR0hzdlo?oc=5",
+      "publisher": "Shepparton News",
+      "domain": "sheppnews.com.au",
+      "publishedAt": "2026-12-28T12:57:00.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "| Kyabram Free Press",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFFMalRmZjdvUUdJQlc3Q3prR2RjejNURTNja0lyVlFLUE4xOTFtdUdXckVoZHl0ZHZ6bExnYVp3V0JLZ3VmZmVKYktycU44U1l2UDFXZFlPal9vYTRrZ2JfaVJrUzlVdHo0TXpqRmdTQXJlM21tTHZDQTdjQUZTU0tnRUwzUDh1V0VJWmV0bnA1OHc?oc=5",
       "publisher": "Kyabram Free Press",
@@ -607,231 +1000,11 @@
       "via": "gnews"
     },
     {
-      "title": "Tajani condemns 'barbaric jihadist attack in Mozambique'",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZDE5dnhqZ3NROEo4b2hHRnpPeHRwbHo2YXJzN1Zjd2lEYjJUUnlCZjI5NnhsaW5HeGpodEhReGxIMTB2U2pwd0c5UG5ZcHF6RTI3cTktVm84ajBXZnJubmpwWTlhalR2a0NfTXdSUGMyOTN1Q0NnczdJbTBfdXU3NFVuUW4yLTNUbHVzemJqMi1JUFRTY1I3WU1HcmxzdkFDNEhZUHU0dmxPcUpEY1NsYkMxcmczSnQ3ZkpzUVlJaXZuZW85U08yV29tSDVFX3pGc1VETzMySdIB3AFBVV95cUxOckRGSklIaWk3ZHRDWjNGZjRjUWZ3endtbVJ2cnZSWHYzNDZIcVVkSDRFZDk1US1LZ0dGT2g2bVBFVDN2NGw2Uk5OY0o5ZWVMcDlXbVd2VG1jWWx2ZElMMnFTWFIzRmpJSWdEbnhjX1hEOWQtcGZic0hqd2xkNEFtN0ZhSklLZW93dGlhYU15clZ6eU1JaDFxMEdGR08xWENPaE5MaWx2Y3doUmVLZ3hGb1JJRTlEVmV2NnhVbmFpd2h6eDB5NUlRM09TVFRwVi1qdUdJX082b3lEcVk0?oc=5",
-      "publisher": "ANSA",
-      "domain": "ansa.it",
-      "publishedAt": "2026-12-28T12:29:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Violence in Mozambique: 34 Christians beheaded",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMm4yMzBaeXJjTkVPSjE0Um50b3duMmI5MEpZNTltYXctcmJBMXBYSW9WTVNDa2JRNG1oVFBILU9DX0FhbkhuUzluYnA5R1poUFlkbUlZNFNrN3U1bmNuYmhqS09sRlY2bXZjWlZEYXlkRzdqSEhERkRnd2N0OXBTMEdXZEx0ODVTWlJBaHlR?oc=5",
-      "publisher": "Il Sole 24 ORE",
-      "domain": "en.ilsole24ore.com",
-      "publishedAt": "2026-12-28T11:47:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Mbuyiseni Ndlozi calls on SADC to act after reported church attack in Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXhld1FoRWVFbG9nYUJZcnlmdS1XS2Fpa25rZGhsRWVMLXBMVjBYM1Z1VWhjeHJSYlpLekZpaUpKT2RKQV82M0VnRlVTV0o0d0kyRGFYYncwV3VqMWZyZkprS2ZvM0xOajZjdmRlM3BPNXBzLW5RUkowd2FQWElyR3o4X1JhTlFhT2dZajlseEVsLUh6UHJJN3N3RXBEaDQ4bWR0dy1ad1BiNlhjR3k3d0Jhdkh6Y0lGdjVKc1JZVkpKRGRhdmVwT0dmbnhhUQ?oc=5",
-      "publisher": "Briefly News",
-      "domain": "briefly.co.za",
-      "publishedAt": "2026-12-28T11:42:28.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "34 Mozambique Catholics Found Beheaded in Attack Over Christmas",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3FKNXpRRGlNSDdWRVc0ejdxMXpDa2pYVzJjbFdIbzljTkJ4N09tLUl5UlIxSzd3eUY0NXVvS254U0RXS0JSZGFvTE00RFhaNEJIT3VqQ2xhRndOUERjd29hcllDd1BZQzZzWTZIOV81WDdIaGlQbFNFMGZFTnVsUW5yaU92MTBIakg1VFdBdXQyTndlVmhhdG9paXY5QQ?oc=5",
-      "publisher": "Protestia",
-      "domain": "protestia.com",
-      "publishedAt": "2026-12-28T10:40:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Mozambique Christians beheaded in attack over Christmas period",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xWU5Ec1RMOURrTU9RSGFqaDdXOXJ6enBuenV0T1ZTQlY3R1paNlprZ0g3d0xGQmdZYUxsUDJmX1NlR0c0dmxxVDRTSVpZQS14TWN6bWE0VlhlV3JDck50MkdsV0VsZnM1bHlHNnhPWGQ0NG1USThONW5DRGlKUQ?oc=5",
-      "publisher": "Open Doors UK & Ireland",
-      "domain": "opendoorsuk.org",
-      "publishedAt": "2026-12-28T10:19:09.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "34 killed in Mozambique church raid as families search for 16 missing",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM3dMajJQb05UYnBzaTBsR2REMWV6SkREYS11Mjh5bW9lenl5bEh5MzF2cjluNGNVZmQ3OERPanp3ZlJNOW9lb1IyWndYdk9ObmV6S2loaW5IVmZ6aU9aaEhHYTVoYURLdFZSa3VXRVI4ZGlxTF9nUHoyVGN3cjhIRmdvTy1zTExrcmVhRzJvVnM1aVlGdVZhT2lnT1lJeS0ySjBTR3ZKdmhQWFZWNHgyRXZB?oc=5",
-      "publisher": "The Eastleigh Voice",
-      "domain": "eastleighvoice.co.ke",
-      "publishedAt": "2026-12-28T08:52:56.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least 34 killed in attack on church in northern Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2VMeGV3UGRoS0lLUzk3aXJ2SFI2RFNEOUdfM2VfVWdXM0NGcFI4U0c4RDQzQXJGZ2NNbExYSVRCVDRIck5EYTBfaG9yV0hOX1ZmV3pGaDlMYko0TzdBZWowOVhwZ1VfXzduU3IxLUMwbzBoUHdQZ0NfNVQ2NXRCMGhVeU5YanlKb05ZTnBrZVZHU3E3SmJBTDM4VFY1QkhXVHE2MVRyeUFKQm8?oc=5",
-      "publisher": "Big News Network.com",
-      "domain": "bignewsnetwork.com",
-      "publishedAt": "2026-12-28T07:18:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Islamic State attack in Mozambique: Dozens of Christians reportedly ‘beheaded’, hundreds displaced",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY213bllaelZjQUYtWlpXYllyZzBmM1hMRnhSUGhGbmtUb0xHbWY2N2xMaGNGVHJ1YnFjcGljQ2tyclBRZzVjVVoweHhfX2x0b2hBV09TWHQwRFg3cktOYVBTWmhCMmppRU5vb1B1Ti1scFpUa1BoNlI4NjBGTXJ4NGtPSy1DempsLTV1cU1UZ0ppclpCZUowN3lnQUdIamFsV3Y1RG9zT2JxNW9LMGVxVVpRcFl3V3pkUTM4Y9IBwgFBVV95cUxQZFVDUFRJSjJDUUptdWZoXzd3bWxQRy1oYjBZR2dpVDJSeUlXcjN3QllIUmxTQXlUZTlhMDdCd2NtVGpsUlhaWkpiRk9YeVc3el9uc3FiYlVBeGxnZksxWUNyMFB3dXU1UzRIVWdvX0N0M0c4SFFCbWRMRVRmbGRja0pjNXJqWlN6OHBLMHVqekViR3kwaXN6dHVIc1k0U1hfbkVhd19QRmxid2JrZHN4dTlpZUpJU3MtM0NpcTRacHMwQQ?oc=5",
-      "publisher": "The Statesman",
-      "domain": "thestatesman.com",
-      "publishedAt": "2026-12-28T05:16:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Dozens of Christians beheaded in Islamic State attack in Mozambique chapel: Report",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmZNV3hFeTE0SlE4MUNEZFhOeFZDbzZNZnJTWGxGNHlKLUNmVkRNaEUtUVYxSUJSbVNkU1E3cFE4OGkwV1NqZFk3SWEwMTJhUTFLc1I0cUhVem1yVldhMnNYNzBPVlVMUEYtbmkyOXlkVzh3LVlXLVYzakZ3bHBBXzhLbmUwSk03YzRyWWVpVTBydXE2STQzS3RwVVdWbFZSakY2amNRVkF6eFZVQWdkcVowUDAzRXVCWTVzNWNGdw?oc=5",
-      "publisher": "The Hawk",
-      "domain": "thehawk.in",
-      "publishedAt": "2026-12-28T04:56:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "34 killed in attack on church in Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdU9TUmJXdlVoblpyN2NQV0ZVeWlaa3Z2VjdJS2M5UVpmcHc2REZvbmtMMGtQNGI1VlA3cVJlamdOdUU1MUV0SVFIbkJRUHVPaHZVVVB1MU5LVXI4N1dxM3oxMHpKVDRNa1htUXc5cTE1eTQzSEVqaUZ3SHVOTnA1VU9tMS1naWM?oc=5",
-      "publisher": "Report.az",
-      "domain": "report.az",
-      "publishedAt": "2026-12-28T04:44:38.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least 34 Christians beheaded in attack on Mozambique chapel",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY3RRWC0xN3J3a1dmVlBxa3BjNEFUdUk5R2tEaHNBeHJvV25SaVc0TG5RenJyc2ExSEl4b05TaWFhWDlhUU4ybFNhVkxFYkloOXZ1dlVWalZRNWJkNEdsRGhoc0syWnVtbmFVSE5aNFh5bGRVUElSTl9jSE4ySGhrVmlOdXNQOVB1TDBmQUZuT1N5eEFUQU5NUEhtMWZFd3FhNHZSdw?oc=5",
-      "publisher": "JFeed",
-      "domain": "jfeed.com",
-      "publishedAt": "2026-12-28T03:32:10.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "11 killed in Mozambique vote protests: HRW",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iMHpiUElqRlJROGp6VUV6TGRtNG13TE5xRHdfclp0dUN1QV9wbi1XdUdHdGdJTllab09rTkptTGZ6YlpydU5NdC0wSTNaWG5qVHhBOWhvUlNIR19ja0hXWmdxLW5tb1NsRXZCdlB5dU91Q2hKc0ZZNXhrYw?oc=5",
-      "publisher": "New Age BD",
-      "domain": "newagebd.net",
-      "publishedAt": "2026-12-28T01:07:30.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "34 Christians beheaded in attack on church in Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVnB6MlRFaHRKbHpucXFsaUk3WE9QNXRPRkxmbWFmV3ZKYWhPZ1JyNDhMa2x5T01OSGxJYXI5MU4zbldNY29KVl84dkFPYzZYWWxYbkJIMjduVEEtSTRPeUs1ZkNXX2lGMVRmR1h6Y0M3cDFEcWVrTk9NbGFaNTRTWVkyQTB2aUpZTFFkUlNMV29BOGlaeVI5MXg2VQ?oc=5",
-      "publisher": "BNO News",
-      "domain": "bnonews.com",
-      "publishedAt": "2026-12-28T00:20:09.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Mozambique Attacks: 34 Killed; Police Official Says Victims Were Beheaded",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblFkOUhsZTJaXzh2MWdGbEZUMElvMzhMdmswOUhBWW4xZTJzcmNVdDlZOFByLWxJLWQ2NWZIZUxVLXBVZ3BydVRpZVpwbkpZRE9tMkEzUFZJUnVuUlJYTXczOEo4RTZ2MzdPNjV3VERER3p5OG45aHdUUW1PRTl6NGkzaE1odmF4WVhfUjhtb2FsX3BTZk5ZMTcxLV9aYXowTlhMU25FbjBwX2JfNmc?oc=5",
-      "publisher": "www.dukagjini.com",
-      "domain": "dukagjini.com",
-      "publishedAt": "2026-12-27T21:33:28.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "34 People Beheaded in Northern Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnduQUJONUtRaS14MldJWFNSV0g1YWZTTlJNOTgwVUdzZXAtc0pCeDhCcjhWYVhYNF80U1pFS3ZacW80X21vemlhazRESG5ZaWJ5X2dmLTV6NGEyMUpLdmVtM1dRaUZiWFY3T0h6NFByelBPSmFEbGFxdW9vSlUtU01xMjNCaWFuUXZN?oc=5",
-      "publisher": "bluewin.ch",
-      "domain": "bluewin.ch",
-      "publishedAt": "2026-12-27T20:09:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Islamists beheaded 34 people in Mozambique — Der Spiegel",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFZGcGFjMUNBd2I0WjlLZUNhYUtOQkdTa3BTQWRfem81SDJhMHd4ZElXNEhxVS0wcjRTTzlvWXJFOW5ocl9TYlk4eXloYnI5dmp3eEtLdHpQT2piQWlEZVpBTDRNTzJ5dmNuOUVId0dNM0JtbWpyQWZKUEJiM1IzeHVwVU9tbWNybDE0YWFLZC1tZVk?oc=5",
-      "publisher": "UA.NEWS",
-      "domain": "ua.news",
-      "publishedAt": "2026-12-27T20:06:22.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Northern Mozambique Chapel Attack Leaves 34 Dead as Insurgency Pushes Into Niassa",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnBNTjhZSk9ESkRsVUliTlJ6ZmtTRWZGUTFaekpfd3N2RDJ6ZnQtXzEtZmJaVk9EYmF6MDVZVzc3ZEN3bUhYdWtMMndpMW5fQlFoRTJ0VkozNzVnemJKUXQtdW4zX05SYktoUVh3bm1wUXh2QTlTRnVGU0FBRWp3dg?oc=5",
-      "publisher": "Latin Times",
-      "domain": "latintimes.com",
-      "publishedAt": "2026-12-27T15:42:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "34 dead after armed raid on church in Niassa",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQVZoVV82a0EzcGpJc0k3TWVjVGFYbGJnTmFNVHJKd1g3bzN4SHNreml4Yi04dWp1aGtuSkh5UzU3emF2YnRTRG02WGdSM1E1VUxJMlo1QmZkUDVBenBQdWlBOGZtNU9vU0dpMWFrUFRaZUxWTDJVRjBNTVRKNUJiVjV3?oc=5",
-      "publisher": "aimnews.org",
-      "domain": "aimnews.org",
-      "publishedAt": "2026-12-27T15:05:28.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg/960px-A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg/330px-A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:A_street_in_Mandimba%2C_Niassa%2C_Mozambique.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Jcornelius",
-        "license": "CC BY-SA 4.0",
-        "subject": "Niassa Province",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Three Christians killed and 50 kidnapped in Mozambique church attack",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeDVxZkpuWlRmYkNVZkpVdHJ2WG9aejU1R1huQUNfLU14bUpiaUNtY0ttY0J6cGVIbnJidGR1WjZtMU9iUnVsVlVIR0dlVDJYeFBZRTdhMDBFbGRCS0paN1JRX1JNRkJqdUxHS2hZaGtYbWZJQjQxTHNieVZZVGhrRW4zTy1haThEc0pRdV9QWkRzQnhLNGl0ZmFGT0REd2puVXl4UThienlMQQ?oc=5",
-      "publisher": "The Catholic Herald",
-      "domain": "thecatholicherald.com",
-      "publishedAt": "2026-12-27T07:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Heavy rain and storms have killed at least 71 people in Mozambique since October",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsajJjUFZFVGdZOVJVVm02RUVoSDF2YXhobzlLckxjeDlsdVhFaFpfTTJhOG1OZElLQzJqem5XMHZ3UTZTUk1DT1VfRUNOZnVqX1V0cUJIUjB1RzRkbTVzYU9MbWF5U09LNVVYYQ?oc=5",
-      "publisher": "3News",
-      "domain": "3news.com",
-      "publishedAt": "2026-12-27T06:33:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US Green Berets Fly Hornet One-Way Attack Drone in Colorado Exercise",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOTgxUWh0QlUxaFZJWnRMcWpYSlpOb3U3czNvb1RGczZVbmE1TUcyZ3Vmc0dtaV93SnZ2V0xUc0Y3R01xWVZtWDFoSm1sOTN0b093YURheHRxMzJqNzcwMGFhX1F4bGRwN2ZNY0MyU0lPc1RMeFJUeXVJWEROc2Y2U2Vmd3g2b3E0dHJqc05YdGhDVHJMYTlOUUZ4TU9nNGpiQW1nS2xweGp4TWM?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-27T04:07:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "“Grief, fear and uncertainty” as Islamists target Catholics in Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2lPU2s1a1hxTW1KSVFDbk5rODVFbkpPN2QwcndUVzlsUEFDSGppZFlKWlZVRGk4NmJTXzI5UEdoOEp6ai1nSGRJS2xxbGlVQmtsYXBhd0VHVTRBdlNlc0hrWThVREtrY1RoWk9lNGYxS29BTUkwUW9JR2ZXTzBvaDdZRTdOSF9DS242QmdETFVrVGFfdTFENEtNUlg0OVIxSlUzYkFjdVJrZjVZX29WRFZYSUMwclQ4WWU5UnU0Z0tNTGlGWW5QOQ?oc=5",
-      "publisher": "Catholic World Report",
-      "domain": "catholicworldreport.com",
-      "publishedAt": "2026-12-26T23:16:52.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two Christians beheaded as up to 50 kidnapped in Islamist terror attack",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVXJIcTRzXzZaempXaVQ1S0ctUzAtOHNLZFNsQTdsZE9PNU1BbUNrOHZpRXhTZG8yYWwzenA3NDhkQVU3Zm1YQUlBRzdvUmdldEgyNDFHejNWYlJHUm0xS2RZNFc1enBvc19TWDFHS1dVVjNUWWVKcXVGT0NzNk9ydmtBMDYwQXc?oc=5",
-      "publisher": "AOL.com",
-      "domain": "aol.com",
-      "publishedAt": "2026-12-26T21:45:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Persecuted Christians: a bloody Christmas from Mozambique to Syria",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVlIdHd1WjJrcnNCZm1NNmoyS0QxQ1F6eUJPU2FjZi1paWpHUEJKZ0tLLU5KR0gtdFpnb2ZidVJ6ekRtQzVLS3pGY0NGandIMi1RYklVXy03dnJkTk55WjVuakswaXdtemJIYjhzWWk2aGpFUVFxelVMZlc2SGJVeUViRklkaTBPdV85QmtVY1gtWmdLcFkxejNB?oc=5",
-      "publisher": "Il Politico Web",
-      "domain": "ilpoliticoweb.it",
-      "publishedAt": "2026-12-26T15:25:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The parish priest of Nipepe and the bishop of Lichinga recount the jihadist attack on the chapel of Manlias, in Mozambique",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONmJGMHpwc0ZMdlQxSTlOc0lDdklCOU85VnFZdEl0UHJwdjZwNFZ4LVdwSlpSVzRBbWF4eGxqUzB6X2d4c2p1T2dVUHlZalE1Wl9KZnM3NWZTNEdTVkFOY1VpajJnekF5NF9PX215VEtXWmFiZ1U5cE5icHJvOG56TE9HY1pDcHBjdElGYVA0SjJOdjdZZVdGR3UxTF9QT0RQSFdmbGpTUmhqMi1vNHBJc3ZnNWFJbVNGUG8xQkxsa0F5dTYtRXFpMFZaZktWWXVlNzFGUWI3RmhSSnVDYkFkR3JGWEF1eVdteHVxcUczbzhERUk?oc=5",
-      "publisher": "infovaticana",
-      "domain": "infovaticana.com",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Conselho_Municipal_Lichinga.jpg/960px-Conselho_Municipal_Lichinga.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Conselho_Municipal_Lichinga.jpg/330px-Conselho_Municipal_Lichinga.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Conselho_Municipal_Lichinga.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "A Verdade",
-        "license": "CC BY 2.0",
-        "subject": "Lichinga",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Chad Says 56 Soldiers Killed in Boko Haram Attack Near Niger Border",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRtQ1pOVE4ySVVsVXJLeTAtMGxvbjVYeUItV194cWRCdkptZDBISm9mRGswQ3V5U3VIbXJabWZkMk5uV1VqVUc0cEprWXZJLXo0c1ZaZ1kxRC04NFEtb1pZcENZazBxSDlHRDhwcHpGNl9mX3pHc3lPZTAzNkE0REJFelpwUGQ4UHZneFV2bmtsYnNGbDZqQWxTMmttdzV4d3FMNkxSQ3gyUQ?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2026-12-26T04:17:02.000Z",
+      "title": "Mozambique Christmas Attack",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcTc4NFBRTE14LURhdldBR1ZKcHNKTkJtekh3dkVYY3J6ZUhiSnN5cVFtY1B4QmIzbjdGcU5ZdUNadmk4S0JjRGpzTG5KVWZ6cFVWZW5FUGdKd1pVTzFlSndoa2ZISnlXUi1jdWQxV2d2QjRqM0FfN1FvTWxsaTEwUXZiZVdLNUJFaFZWVGJiTFU0alB3cE5WOE5Ga0ViVFF6b0RxZGktVEJMdG1Pbnh0cXQ0UWc?oc=5",
+      "publisher": "The Batesville Daily Guard",
+      "domain": "guardonline.com",
+      "publishedAt": "2026-12-28T12:30:48.000Z",
       "via": "gnews"
     }
   ],
@@ -909,6 +1082,10 @@
         {
           "url": "https://www.wnd.com/2026/12/we-do-not-know-if-they-are-dead/",
           "publisher": "wnd.com"
+        },
+        {
+          "url": "https://www.aol.co.uk/articles/horror-34-christians-beheaded-mozambique-122900000.html",
+          "publisher": "aol.co.uk"
         }
       ]
     },
@@ -919,14 +1096,22 @@
       "lat": -13.8061,
       "lon": 37.915,
       "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
+      "reports": 2,
+      "outlets": 2,
       "id": "evt_50204479bdd8948d",
       "type": "clash",
       "sources": [
         {
           "url": "https://www.wnd.com/2026/12/we-do-not-know-if-they-are-dead/",
           "publisher": "wnd.com"
+        },
+        {
+          "url": "https://newstodaynet.com/2026/12/29/attacks-kill-34-christians-in-mozambique-56-chad-troops/",
+          "publisher": "newstodaynet.com"
+        },
+        {
+          "url": "https://www.kosovarja-ks.com/en/2026/12/34-christian-beheaded-attack-manlia-church/",
+          "publisher": "kosovarja-ks.com"
         }
       ]
     },
@@ -945,6 +1130,10 @@
         {
           "url": "https://www.wnd.com/2026/12/we-do-not-know-if-they-are-dead/",
           "publisher": "wnd.com"
+        },
+        {
+          "url": "https://www.kosovarja-ks.com/en/2026/12/34-christian-beheaded-attack-manlia-church/",
+          "publisher": "kosovarja-ks.com"
         }
       ]
     },
@@ -981,6 +1170,82 @@
         {
           "url": "https://www.wnd.com/2026/12/we-do-not-know-if-they-are-dead/",
           "publisher": "wnd.com"
+        },
+        {
+          "url": "https://cruxnow.com/church-in-africa/2026/12/at-least-34-christians-beheaded-in-mozambique-after-attack-on-church/",
+          "publisher": "cruxnow.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Manlia, Mozambique",
+      "lat": -13.8061,
+      "lon": 37.915,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_ca2c466cda91bd15",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/world-news/at-least-34-killed-after-gunmen-storm-church-in-mozambiques-niassa-province-says-catholic-charity-101798540357833.html",
+          "publisher": "hindustantimes.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Cabo Delgado, Mozambique",
+      "lat": -10.7067,
+      "lon": 40.6328,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b889367f04a10a70",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/world-news/at-least-34-killed-after-gunmen-storm-church-in-mozambiques-niassa-province-says-catholic-charity-101798540357833.html",
+          "publisher": "hindustantimes.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Naunde, Mozambique",
+      "lat": -12.1686,
+      "lon": 40.4786,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_743c3cf0e4ee5030",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to/",
+          "publisher": "nypost.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Lichinga, Mozambique",
+      "lat": -13.3128,
+      "lon": 35.2406,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_ceac5ac5983ccb14",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://nypost.com/2026/12/29/world-news/isis-linked-terrorists-behead-at-least-34-christians-kidnapped-from-mozambique-church-they-then-set-fire-to/",
+          "publisher": "nypost.com"
         }
       ]
     },
@@ -1043,7 +1308,7 @@
       ]
     }
   ],
-  "sourceCount": 60,
+  "sourceCount": 77,
   "outlets": [
     {
       "name": "riotimesonline.com",
@@ -1054,8 +1319,16 @@
       "count": 5
     },
     {
-      "name": "The Defense Post",
-      "count": 3
+      "name": "kosovarja-ks.com",
+      "count": 2
+    },
+    {
+      "name": "hindustantimes.com",
+      "count": 2
+    },
+    {
+      "name": "nypost.com",
+      "count": 2
     },
     {
       "name": "bnonews.com",
@@ -1074,16 +1347,28 @@
       "count": 2
     },
     {
+      "name": "Orthodox Times",
+      "count": 2
+    },
+    {
+      "name": "Club of Mozambique",
+      "count": 2
+    },
+    {
       "name": "United News of Bangladesh",
       "count": 2
     },
     {
-      "name": "UA.NEWS",
-      "count": 2
+      "name": "aol.co.uk",
+      "count": 1
     },
     {
-      "name": "Il Politico Web",
-      "count": 2
+      "name": "newstodaynet.com",
+      "count": 1
+    },
+    {
+      "name": "cruxnow.com",
+      "count": 1
     },
     {
       "name": "wsls.com",
@@ -1099,6 +1384,130 @@
     },
     {
       "name": "ghanamma.com",
+      "count": 1
+    },
+    {
+      "name": "Latest news from Azerbaijan",
+      "count": 1
+    },
+    {
+      "name": "صوت الإمارات",
+      "count": 1
+    },
+    {
+      "name": "Operativ Məlumat Mərkəzi",
+      "count": 1
+    },
+    {
+      "name": "Anadolu Ajansı",
+      "count": 1
+    },
+    {
+      "name": "AOL.co.uk",
+      "count": 1
+    },
+    {
+      "name": "www.christiantoday.com",
+      "count": 1
+    },
+    {
+      "name": "Cape Town ETC",
+      "count": 1
+    },
+    {
+      "name": "NewsBytes",
+      "count": 1
+    },
+    {
+      "name": "TRT World",
+      "count": 1
+    },
+    {
+      "name": "Medafrica Times",
+      "count": 1
+    },
+    {
+      "name": "The Times of India",
+      "count": 1
+    },
+    {
+      "name": "Daily Observer",
+      "count": 1
+    },
+    {
+      "name": "The Arab Weekly",
+      "count": 1
+    },
+    {
+      "name": "JFeed",
+      "count": 1
+    },
+    {
+      "name": "Hindustan Times",
+      "count": 1
+    },
+    {
+      "name": "Crux: Covering all things Catholic",
+      "count": 1
+    },
+    {
+      "name": "Internazionale",
+      "count": 1
+    },
+    {
+      "name": "Periskopi",
+      "count": 1
+    },
+    {
+      "name": "Herald Malaysia Online",
+      "count": 1
+    },
+    {
+      "name": "News Today",
+      "count": 1
+    },
+    {
+      "name": "BeritaJejaring.co.id",
+      "count": 1
+    },
+    {
+      "name": "Antigua News",
+      "count": 1
+    },
+    {
+      "name": "la Repubblica",
+      "count": 1
+    },
+    {
+      "name": "APAnews - Agence de Presse Africaine",
+      "count": 1
+    },
+    {
+      "name": "Daily Mail",
+      "count": 1
+    },
+    {
+      "name": "Arise News",
+      "count": 1
+    },
+    {
+      "name": "Social News XYZ",
+      "count": 1
+    },
+    {
+      "name": "3News",
+      "count": 1
+    },
+    {
+      "name": "Greek City Times",
+      "count": 1
+    },
+    {
+      "name": "Demokratis.co.id",
+      "count": 1
+    },
+    {
+      "name": "Peradaban.id",
       "count": 1
     },
     {
@@ -1118,6 +1527,10 @@
       "count": 1
     },
     {
+      "name": "trentonmonitor.com",
+      "count": 1
+    },
+    {
       "name": "Independent Catholic News",
       "count": 1
     },
@@ -1130,23 +1543,19 @@
       "count": 1
     },
     {
-      "name": "OSV News",
-      "count": 1
-    },
-    {
-      "name": "Washington Times",
-      "count": 1
-    },
-    {
       "name": "newsfire.gr",
       "count": 1
     },
     {
-      "name": "AP News",
+      "name": "Idaho State Journal",
       "count": 1
     },
     {
       "name": "Christian Post",
+      "count": 1
+    },
+    {
+      "name": "The Defense Post",
       "count": 1
     },
     {
@@ -1166,7 +1575,23 @@
       "count": 1
     },
     {
+      "name": "UA.NEWS",
+      "count": 1
+    },
+    {
+      "name": "Il Politico Web",
+      "count": 1
+    },
+    {
       "name": "ClashReport",
+      "count": 1
+    },
+    {
+      "name": "Seymour Telegraph",
+      "count": 1
+    },
+    {
+      "name": "Shepparton News",
       "count": 1
     },
     {
@@ -1174,91 +1599,7 @@
       "count": 1
     },
     {
-      "name": "ANSA",
-      "count": 1
-    },
-    {
-      "name": "Il Sole 24 ORE",
-      "count": 1
-    },
-    {
-      "name": "Briefly News",
-      "count": 1
-    },
-    {
-      "name": "Protestia",
-      "count": 1
-    },
-    {
-      "name": "Open Doors UK & Ireland",
-      "count": 1
-    },
-    {
-      "name": "The Eastleigh Voice",
-      "count": 1
-    },
-    {
-      "name": "Big News Network.com",
-      "count": 1
-    },
-    {
-      "name": "The Statesman",
-      "count": 1
-    },
-    {
-      "name": "The Hawk",
-      "count": 1
-    },
-    {
-      "name": "Report.az",
-      "count": 1
-    },
-    {
-      "name": "JFeed",
-      "count": 1
-    },
-    {
-      "name": "New Age BD",
-      "count": 1
-    },
-    {
-      "name": "BNO News",
-      "count": 1
-    },
-    {
-      "name": "www.dukagjini.com",
-      "count": 1
-    },
-    {
-      "name": "bluewin.ch",
-      "count": 1
-    },
-    {
-      "name": "Latin Times",
-      "count": 1
-    },
-    {
-      "name": "aimnews.org",
-      "count": 1
-    },
-    {
-      "name": "The Catholic Herald",
-      "count": 1
-    },
-    {
-      "name": "3News",
-      "count": 1
-    },
-    {
-      "name": "Catholic World Report",
-      "count": 1
-    },
-    {
-      "name": "AOL.com",
-      "count": 1
-    },
-    {
-      "name": "infovaticana",
+      "name": "The Batesville Daily Guard",
       "count": 1
     }
   ],

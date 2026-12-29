@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-29T03:49:17.390Z",
+  "generatedAt": "2026-12-29T12:54:07.748Z",
   "countries": [
     {
       "fips": "IS",
@@ -22,25 +22,25 @@
     }
   ],
   "center": [
-    34.77,
+    34.79,
     31.77
   ],
   "bbox": [
-    31.77,
+    31.79,
     29.77,
-    37.77,
+    37.79,
     33.77
   ],
   "stats": {
-    "last24h": 4,
-    "last7d": 95,
+    "last24h": 14,
+    "last7d": 105,
     "prev7d": 118,
-    "last30d": 325,
-    "change7dPct": -19.5,
-    "reported7d": 54,
-    "outlets30d": 310,
-    "corroborated7d": 40,
-    "score": 157,
+    "last30d": 335,
+    "change7dPct": -11,
+    "reported7d": 62,
+    "outlets30d": 312,
+    "corroborated7d": 42,
+    "score": 165,
     "level": 5,
     "daily": [
       {
@@ -161,22 +161,22 @@
       },
       {
         "date": "2026-12-29",
-        "count": 4
+        "count": 14
       }
     ],
     "categories7d": {
-      "armed_clash": 36,
-      "armed_assault": 21,
-      "aerial_strike": 11,
+      "armed_clash": 41,
+      "armed_assault": 25,
+      "aerial_strike": 12,
       "mass_violence": 4,
       "siege_blockade": 10,
       "violent_repression": 6,
       "violent_unrest": 7
     },
     "categories30d": {
-      "armed_clash": 127,
-      "armed_assault": 75,
-      "aerial_strike": 31,
+      "armed_clash": 132,
+      "armed_assault": 79,
+      "aerial_strike": 32,
       "mass_violence": 18,
       "siege_blockade": 26,
       "violent_repression": 31,
@@ -193,7 +193,7 @@
         "name": "Jerusalem, Israel",
         "lat": 31.7667,
         "lon": 35.2333,
-        "count": 78
+        "count": 80
       },
       {
         "name": "Tel Aviv, Israel",
@@ -205,13 +205,19 @@
         "name": "Hebron, Israel",
         "lat": 31.5333,
         "lon": 35.1,
-        "count": 19
+        "count": 20
       },
       {
         "name": "Beersheba, Israel",
         "lat": 31.2516,
         "lon": 34.7863,
         "count": 7
+      },
+      {
+        "name": "Modiin, Israel",
+        "lat": 31.9339,
+        "lon": 34.9856,
+        "count": 6
       },
       {
         "name": "Shifa, Israel",
@@ -224,24 +230,18 @@
         "lat": 31.4167,
         "lon": 34.3333,
         "count": 6
-      },
-      {
-        "name": "Modiin, Israel",
-        "lat": 31.9339,
-        "lon": 34.9856,
-        "count": 5
       }
     ]
   },
   "status": {
-    "en": "95 armed incidents reported in the past seven days, 20% fewer than the week before, most of them in Gaza, Jerusalem and Tel Aviv.",
-    "nb": "95 væpnede hendelser meldt de siste sju dagene, 20 prosent færre enn uken før, flest i Gaza, Jerusalem og Tel Aviv."
+    "en": "105 armed incidents reported in the past seven days, most of them in Gaza, Jerusalem and Tel Aviv.",
+    "nb": "105 væpnede hendelser meldt de siste sju dagene, flest i Gaza, Jerusalem og Tel Aviv."
   },
   "summary": {
-    "en": "Israel struck a Hezbollah leader in east Lebanon, while pro-Netanyahu protesters clashed with police in Tel Aviv and violence tolerated in the West Bank spilled into the city. The IDF announced plans to reduce its forces in Gaza by 2027, easing the burden on reservists and boosting training. Israeli courts accepted that settler violence in the West Bank constitutes terrorism. The Gaza Health Ministry says the death toll there has risen to 75,000. 21,440 battle-related deaths occurred in 2024, according to UCDP.",
-    "nb": "Israel rammet en Hezbollah-leder i Øst-Lebanon, mens pro-Netanyahu-demonstranter kolliderte med politiet i Tel Aviv og vold som ble tolerert på Vestbredden spredte seg til byen. IDF kunngjorde planer om å redusere sine styrker i Gaza innen 2027, lette belastningen på reservister og styrke opplæringen. Israelske domstoler aksepterte at bosettervold på Vestbredden utgjør terrorisme. Gazas helsedepartement sier at dødstallet der har steget til 75 000. 21 440 kamprelaterte dødsfall fant sted i 2024, ifølge UCDP.",
+    "en": "Israel has struck civilian homes in Lebanon after killing a senior Hezbollah commander, extending the conflict beyond its borders. Pro-Netanyahu demonstrators clashed with police in Tel Aviv while violence tolerated in the West Bank spilled into the city, showing the unrest is spreading domestically. In Gaza, the health ministry reports the death toll has risen to 75,000 and recent storms have flooded tents, creating extreme danger for displaced residents. Illegal Israeli outposts in the West Bank were razed and then rebuilt under the new government, and public opposition to Israel ties has grown in Morocco.",
+    "nb": "Israel har angrepet sivile boliger i Libanon etter å ha drept en høytstående Hezbollah-kommando, og utvidet konflikten utenfor sine grenser. Pro-Netanyahu-demonstranter kolliderte med politiet i Tel Aviv mens vold som tolereres på Vestbredden spredte seg til byen, noe som viser at uroen sprer seg innenlands. I Gaza rapporterer helseministeriet at dødstallet har steget til 75 000, og nylige stormer har oversvømt telt, noe som skaper ekstrem fare for fortrengte innbyggere. Ulovlige israelske bosetninger på Vestbredden ble revet og deretter gjenoppbygd under den nye regjeringen, og offentlig motstand mot israelske bånd har vokst i Marokko.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-29T03:49:17.390Z",
+    "writtenAt": "2026-12-29T12:54:07.748Z",
     "sources": [
       {
         "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
@@ -249,19 +249,34 @@
         "publisher": "Deutsche Welle"
       },
       {
-        "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-        "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-        "publisher": "Deutsche Welle"
-      },
-      {
-        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-        "publisher": "Al Jazeera"
+        "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+        "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+        "publisher": "Euronews"
       },
       {
         "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
         "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
         "publisher": "The Guardian"
+      },
+      {
+        "title": "Analysis • Gazans hoped Israel's new government would bring relief. It hasn't",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWx4MXNUd2UtclhWTnBmcnEzeThyU2RDMFFOWVJIdXBkak9uMFpSWW1yN1V0cHBmNWg5dndYU3pmSnRSbjFtNEZuSC1zb0FJV2hjaURMMDV3OXVNa1k4emZ1aXJhc1hvTWJsR0hiSEhlakRBWk45MVZtYWx5UW1ZTG5Ka1l4OFZNejFvbTM0OER2dENqbXZ4endBbE4zeHZvSG03ZTlUbzkxU3ViOHgyRHotWWRSdml6UDVlbkxLWk1GSlFQb1dOLV9RQzhjVzFjNkc0Q0x5SWlOdUw3djlySWJXUHkxX1RvVWlNV2JHb1RBZw?oc=5",
+        "publisher": "Haaretz"
+      },
+      {
+        "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+        "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+        "publisher": "Euronews"
+      },
+      {
+        "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHF0NUJzaVdDdGxYT3hVT0xpYUQ3N2k3ZlVQcFFQUEtPQ1FUU3FhS0VseXNCMXM0SGMxa0lxaDNfYXUzd1NOZDJIb3Y0WlNxbm84d2ZORjl0d1lXclhxTmotcXJvOEV3TXgxcnZJcE5VQUJGbEl1NjcxTDZTYzJIdkxKcjVEV0pPN05Xa0plUGYtX09scmdqc2hyTmF5NThjRU9nWjJjWWzSAa4BQVVfeXFMTThIbjlrOGZmUmlmVmdDUHBRMERHNXppakRsdWI5ZUhUajhKMWlJaWoyTVNhRFBuZnVQSE8yX2NwYkcwVnNhc1M5UzROS0hWUTRwdVdpSVgxMWI3RHhOOWJ1YWFDVm5ON20yaHZWemdhUGU5YkpPVTdNT1FKdTF4RmVMYWk1WGxzRDJIbFJZdlZBUm1rVjJwQy0tYUtGcXRZVVYwZnRIZlRmZE5RdDB3?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmF0d3R0TFFwQ0hTSHZ2S2hYMXJiSE1FN0pDem9ORDBDcG1mblRjXzQ5R2NNUDVRUm5vS09BV19xeklOeHJGTlQxQjl3NlBHNDZ1dEpGZUU5VHQwWXdGbGhIY1ZzNk1DblNoZDN3djBtX1JPNjRlY3FPMXRUWDdUbHRVZVNONnYwOEVoZlVYT051dEtzckdEb2Y3dlk1U3ZEMnc1a1NyN2Jpb0VuMklqSTl30gG3AUFVX3lxTE9JamdROHBybmZRMmdzR1luc1RDc1k3bHNNRm0xSHhReG42RmtzVWlPNllMTTY2b1pZQXkzOUU3OHQwVlk1czFzb1JYQU5nbW5raUlfZjRubGhUZk9vQVdKTTl4NlVYSElsYkF3N3NqdEtjYm1TS1NrbnZGQVp4Z2ZHdmRqT3FiRFZsTDZISl9IMDNfcmxxdGppa2c5bGRwOV9nTGpLMVh3U291TjRoVkpSUDFvX3lIdw?oc=5",
+        "publisher": "Al Jazeera"
       },
       {
         "title": "Morocco’s Israel ties face public opposition over Gaza war",
@@ -279,43 +294,8 @@
         "publisher": "The Times of Israel"
       },
       {
-        "title": "IDF to reduce forces in Gaza in 2027, easing burden on reservists, boosting training",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05FcmNwRFk1Q1NaTjZTTTJKVmZvRzlXQzMxcFBPZUlCV2RtQ2lJd1JZWGRUVFp4cndHNUlqUnptRUhpYi1xT2Frb1ZDNWdDOFR5QzZmS0NWNWQ4WUJuSXNYOFo0blNDbWVzZ180YndQUXZfTHpYUVN6bEYyNmYwNzZvOE4yTDI5X1R2ajdQalRSclV5VEhUS3NXMExLN3I2aXRiVUFlSnU3cHFsZGU0bEwySdIBuAFBVV95cUxNeWFWRDJ4a25LbV9Hd24xYUFGVFQydlBJM0VJR21yR1V5V2JsS0hDTUpGWW96bnl0ejM3RGphYzBlbmY0eXpkWnN3R0dDZnR3NFRMdjVwMTI4Q0JaakgxM2N2Y0dYejRYaHRac3Fad1dBdFI0bzB4b0lxTTk0dDhFWjZvRWR2ZXotUngtVnVqaUI5TjlBUlpXSUxvaU1femlfQ1F4MDMwYV9UVUZCSHR3ZE5XN0I5eF9R?oc=5",
-        "publisher": "The Times of Israel"
-      },
-      {
-        "title": "Israel admits to court that settler violence in West Bank constitutes terrorism",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxON096TFJ1d0lmY2pkRE9vUEt0aVdlOW9oam1obVpXR2ViY0JObGdyb0F0YS1Ua01LbWRKdDM2S2VCeThNQjNUTFQtVFZQVFFXSF9vcV92QV9hcEZ3UUJzRGRVb2pnV3FPOF9kUlBpM1g0bjlLN1hMbGNuZF9qb05GZTVaY1lvc1Q5X3BHUlJOQnFVekVsMndHSktuQUhwQ1ZlXy10c2didHVCeWRuNGFXWUxGZmFpa0t5cUtNc1VZdWVZZnRCV2hzcDRrNUtBeS1QNXkxcFk1aXBmMWhlakJtdTZmdnd2TTl3MlhYZTdJYVlpVGpJSGVUWWlzS283TkZlaGduRGRFRHlweDZSNGc?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-        "publisher": "AP News"
-      },
-      {
-        "title": "Analysis • When a tree sparks more outrage than Gaza",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEZFeW1wOS01c3J3QmNpaHJBSUw0VGYxbG5mV0EzLTVOZWR5aGR2RjFidGc4aUE3VFdoWHJ5WnBBMmhzZHBsaGxNeXo4d3Bxdk1vNGNMNTJzOTItSVdOdVlFWVRwWk1ZRlpqWUVvWWZRcC14ZmlROGhkamtUMm8yWkdrME1SYmotWmdzZVFod25QbTRfT0RoeGdrcnA5Z3VWMmlmZFBaMzNCTHhKVzU5dExJb2Q1UWx4T3RrNUlDaWt2WnpnR3RYdWVEcDhRNXI2R3NHdGo2bXpRelEzSUJacWVmU3ZtN3NtVEcxMlVmZmNzb3dNa1pYTl9xb043TTIwT2c?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "Palestinian death toll since start of Gaza war has reached 75,000, Hamas-run Health Ministry says",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkNJNkdXby1xRGNXWEpEcko2UWFWTkhpYWZJaTh1cmp4aURBOU9RUVJBS285WWQ0Tk0zdnhYUlptNmU1ZXBzbTAtQXoxYkpPMnNxZFdmSjRkdU5oeXhSTi0yMVVyWUhPeVRmQ2NDM1R1ZkU2YWszMTRMamkyQ2JKQmNIdldLc1BzYl9UY1kzYmNFUXQ4dldwcXNic2FxUDZpTk9Xc1BVbUZJUjFKeG1zaE1ISmtGMkx5elFlbUNRR1V1TkZOT01MSHJ5aUNFRC1QWlVOdEkyTWo?oc=5",
-        "publisher": "The Times of Israel"
-      },
-      {
-        "title": "Gaza's Death Toll Passes 75,000 Since October 7, 2023, Health Ministry Says",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR0VGS0JhMkVQMENWa0ozMlNtQnJNTkYyc1IxYTY1X2doX0F2a0Q5c1ZneUJxZ2dSd3hFU24wckhpdUFtZHVUUzI5emx0enpCdUtreW9KZHduazlEMllsMnFKNHB6dVpVZ3dSY2YtOG1Ic3hVR3JNRXJCOVNSeGw0ckJhZmRac3pLQ3NmNkIyY1F5NFYyUXJKRUxYelU1cVlmWUdhbVAtMWlfQUk2aFM3aHYwUnFka3BGRFFfdGRpRXoyaTB2NUtqbkxuZU9vZWdUNVZnVVMySzFvZTB5VFFUYk9Yak84QVFvbWtlMGZHSUloS1RlQ0lj?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3BXTEhPNENWaW1tOHBYSFF5SU95SHNNRTExaEY1czlyaTZLQnRlVEplbjNsZFdVc1NKbXFCQVZqWHE2VDVCN1N4aC1DV1Y0LWx3VUdVTzBrQ01xVUZBM1hydkZQQ05ReUtPaXl5dll0YWFieW5oc21yM0ZlZlNwUmZ3U01wVUJRc0JKYVZoMUlWQXJXQ3RqYjZSN0dVaUdNaU15SEhnNUJhTmPSAbABQVVfeXFMTXBIbUhweU85WUNUb2djaXYwWmJIRzZPS2tLS2lXa3NYMmFtTWp0cTRIRUIzeVdIYzhWQTBvZ1k5V0hyZ0xyZl96NE5FdzdUdkxHMEtfSHhTRGRxMDlpc2FzUnlBYTVUVkxhcF9yaWQ0Smk0ai05alowaC1QVXY2UDl6R05xUUhrSHpZV2lBelByTmxUMUpmWHFIWGNQQ0s4NzBLRnY0dVBUUWcyZEs5Yl8?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk?oc=5",
+        "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWZuZTlFREhnYVcyeWJsckV5SThTampmdW5NWDZCZEZYVHRobDRma1FEY0RodXBxWHBzbzdSTWY1dS1fTlNIdE5wMmJmU1ZiMkhBblozQ2QtNWhmQVU4UkktUkRrVDFyaFFRWTZ2QUpRZWJ5X3VsZEFWYWpiUVFUMWNLY2tIVVVkUWpDVGxxMm8zNUREOHZINVFyQjRPOUhPQTdXSS1kVy1OamJPUGtR0gG0AUFVX3lxTFBqVkFJTXE5dmxhTHBFeDU0WmwwNVctMlBnVDFuVmR6RU50TmFLOHNnMHM0SnJIbkFNSENIU3M0RVc5anRqQXVFak5nU1VXODFkMG5NeEV5dXJjNTQwWS1kSm5GcDZwcFBCa3hmS3JuRlZkR1M4X2ZKcFlzeWFzM2tnY3p2cTJZcE1FbGtieV8yQXNjdVRWbURlZXhaV1lybG5hMWI0RlpwQVRIaDBvdG44Ukd1VQ?oc=5",
         "publisher": "Al Jazeera"
       }
     ],
@@ -323,7 +303,7 @@
   },
   "nearestRoute": {
     "id": "suez",
-    "distanceKm": 264
+    "distanceKm": 266
   },
   "ucdpFatalities": {
     "battle": {
@@ -590,16 +570,14 @@
       "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
       "publisher": "Deutsche Welle",
       "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
-      "lastSeenAt": "2026-12-28T19:37:10.000Z",
-      "articleCount": 8,
+      "lastSeenAt": "2026-12-27T19:00:00.000Z",
+      "articleCount": 5,
       "outlets": [
-        "The New York Times",
         "Deutsche Welle",
-        "The Washington Post",
         "BBC News",
         "Euronews",
         "The Guardian",
-        "South China Morning Post"
+        "The Washington Post"
       ],
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sarona_CBD_01_%28cropped%29.jpg/960px-Sarona_CBD_01_%28cropped%29.jpg",
@@ -613,22 +591,10 @@
       },
       "articles": [
         {
-          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-27T07:17:21.000Z"
-        },
-        {
           "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
           "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
           "publisher": "Deutsche Welle",
           "publishedAt": "2026-12-27T08:44:00.000Z"
-        },
-        {
-          "title": "Refusing to accept election defeat, Netanyahu stokes anti-Arab protests",
-          "url": "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
-          "publisher": "The Washington Post",
-          "publishedAt": "2026-12-27T09:00:00.000Z"
         },
         {
           "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
@@ -653,24 +619,17 @@
           "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
           "publisher": "The Washington Post",
           "publishedAt": "2026-12-27T19:00:00.000Z"
-        },
-        {
-          "title": "Israel’s Netanyahu calls for more anti-government protests",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2026-12-28T19:37:10.000Z"
         }
       ]
     },
     {
-      "storyId": "story_c5497c1f92c72e83",
-      "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "publisher": "Deutsche Welle",
-      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+      "storyId": "story_a87bac929a147b7f",
+      "headline": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
       "lastSeenAt": "2026-12-27T18:18:58.000Z",
-      "articleCount": 6,
+      "articleCount": 5,
       "outlets": [
-        "The New York Times",
         "Euronews",
         "Deutsche Welle",
         "The Washington Post",
@@ -678,12 +637,6 @@
         "The Guardian"
       ],
       "articles": [
-        {
-          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-26T22:26:50.000Z"
-        },
         {
           "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
           "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
@@ -717,28 +670,35 @@
       ]
     },
     {
-      "storyId": "story_f8871035395411f8",
-      "headline": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "publisher": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "lastSeenAt": "2026-12-29T00:47:40.000Z",
-      "articleCount": 2,
+      "storyId": "story_7d6ed36576db0310",
+      "headline": "Gaza war death toll hits 75,000, health ministry says",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+      "lastSeenAt": "2026-12-29T12:14:48.000Z",
+      "articleCount": 3,
       "outlets": [
-        "Al Jazeera",
-        "France 24"
+        "France 24",
+        "South China Morning Post",
+        "Euronews"
       ],
       "articles": [
-        {
-          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-28T21:59:32.000Z"
-        },
         {
           "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
           "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
           "publisher": "France 24",
           "publishedAt": "2026-12-29T00:47:40.000Z"
+        },
+        {
+          "title": "Gaza war death toll hits 75,000, health ministry says",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2026-12-29T04:21:57.000Z"
+        },
+        {
+          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-29T12:14:48.000Z"
         }
       ]
     },
@@ -765,69 +725,325 @@
   ],
   "news": [
     {
-      "title": "Five tests for Prime Minister Eisenkot’s Gaza policy",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc29WcmtrTFhYQnhjMkZpVkhMRzRRYVlac3lXYjhGM0F2N0tzYnBBSWZqY1lWMTd3d1p1bEZOdlp4ZllPNjlSSXljUjZ6YXhqMW5kZVQ4OGpZVGQ1UkRSdVBDRFFENDRTUmtTUklWbjVzNTJ1U1dILWtadDVLTHBEaVA1MXpDTnc2LUY2OHZRY3ZHQTZz?oc=5",
-      "publisher": "Next Century Foundation",
-      "domain": "nextcenturyfoundation.org",
-      "publishedAt": "2026-12-29T03:07:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli forces wound Palestinian child in West Bank",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkVxekFyVWFUNlNQNHFKSktHeHE3ckhPVHpvaTdCOEhTdndnQ0NKQkRYcHBIeEFGOWY2UFp3MGloLVJCdGM3R1c1NkEtY3VvWVRtUl9JSThxUE1Ia2xUZ1A3S2M2SW9tb2dNdlJmd0FtNlZLMmxNTWpkWWtrWVlNSm12Ym5VTFhzTjFja1FGQ000ODJ6WmN6Rm1ab1M?oc=5",
+      "title": "Israel set to take UNICEF board seat despite killing nearly 22,000 children in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWtMREtWLUFoRzlTUk1kUzhhMHNZdGpRRnQ0RVRPcldKeWY1YllBUy1CeTk2V0k0S0VMeWc4WHlKZXdwYWVhT0wySE1GcVFGOTJVelBDMHJOMkZNeEUzZ2xNVjhTWWZvbmdXTXR3OWs1Q2ZITnY1QTFFX0lkTlNhWkhGVGxLN2VPZEZVME5qNlhKRGRWdnF1MDBHTHhZanJxYjg0Y0dJN2NsTzRWMmVpUW90ZGc4OVNFQWt5Q0VHWFNwdw?oc=5",
       "publisher": "Anadolu Ajansı",
       "domain": "aa.com.tr",
-      "publishedAt": "2026-12-29T02:23:05.000Z",
+      "publishedAt": "2026-12-29T12:48:10.000Z",
       "via": "gnews"
     },
     {
-      "title": "Gaza deaths from Israel-Hamas war reaches grim toll",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0hHNld5ME5jckNyQnZwNEJnSEJ6RnFIcjNFTDY4UXpEdE03enhzb0lvc1k2Y2hvVlBTUWRYU2dCakN5b2MtS3dDQ1Z5Z2NGV2R0b1NPUl95Nkd4Z2lqSlZ0VWF3ekJFRE9uaE54THh1ZjNJUmptWlY1amNDUHJQUFR3WGV0c05wR0x6bkpn?oc=5",
-      "publisher": "The New Daily",
-      "domain": "thenewdaily.com.au",
-      "publishedAt": "2026-12-29T02:17:13.000Z",
+      "title": "‘A Stain on Humanity’: Hamas Blames Israel, Board of Peace as Gaza Tents Flood",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc05mWHZ6N3ZmbDdFallQXzZneGl0aTlqSFp5cHBRSF9XeU5Lc0VPUlI5WWFaMnRGRVhRSEk0UkhSSTFGNG14VnY1QWtCU1JSb3ZMeVJBcHdwbG5PUGl4MVprdmNiSXNXT2c4UHJsLTE0cVppUWdDb3F4czFhOE1PSGMxV2N1dVEzbUJwMmhtTlRQc0ljNmVkc3FlNEFOSW9rZ25EWWRLMWgxMDcxZ0RZ?oc=5",
+      "publisher": "Palestine Chronicle",
+      "domain": "palestinechronicle.com",
+      "publishedAt": "2026-12-29T12:39:59.000Z",
       "via": "gnews"
     },
     {
-      "title": "Morocco’s Israel ties face public opposition over Gaza war",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGptRG5pa2tkV29CcDZCcUNRdXZKb1l6SklZdnhpTEl1emNwZFEzUlNjNW91YXo4ODZVY1B6bS1oVTFpdE1haEh6UWxGcmZzM0tzaHJNRGxjVTJRQTFUT2xBVnFya2c4U09LdEt0QzRMdVpUcjVoWlRvdy1ob3ZqczBHMU81YW8zUmdLOVlkNDd5TlFaSWt3SVlDLUQyMFNi0gGmAUFVX3lxTFB0QlgzYk1JejFjQ3ItQ2FURmp2blgzNk9Md3d1RmdnUlZueEJxTzlVTjhzWUF5dVl4cDBiUmppcnVkQ3A2VmdqWDl4RlhLVzl0QVlScVFxcnZldG5Lb2EzNHh2bFRWdWt2a0t4aVdpeXVPVmZiNS1BdngxdHVVNjd2bkNVTGRXdy1udGV1a040X0oyNkVFVmtGY011VXRIYVJfbV9QNXc?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-29T02:07:48.000Z",
+      "title": "Analysis • Gazans hoped Israel's new government would bring relief. It hasn't",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLWx4MXNUd2UtclhWTnBmcnEzeThyU2RDMFFOWVJIdXBkak9uMFpSWW1yN1V0cHBmNWg5dndYU3pmSnRSbjFtNEZuSC1zb0FJV2hjaURMMDV3OXVNa1k4emZ1aXJhc1hvTWJsR0hiSEhlakRBWk45MVZtYWx5UW1ZTG5Ka1l4OFZNejFvbTM0OER2dENqbXZ4endBbE4zeHZvSG03ZTlUbzkxU3ViOHgyRHotWWRSdml6UDVlbkxLWk1GSlFQb1dOLV9RQzhjVzFjNkc0Q0x5SWlOdUw3djlySWJXUHkxX1RvVWlNV2JHb1RBZw?oc=5",
+      "publisher": "Haaretz",
+      "domain": "haaretz.com",
+      "publishedAt": "2026-12-29T12:24:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Takaichi expresses concern to Eisenkot over Israeli settlements' expansion and violence",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS2R1NkxZMTBMT0ppOG9QbUVNU0dPLVM3b01hLWZRNGxEN1BwWmRMV0dteVhWd21LaGQxYkw0OGlBQmFUWDZ0NUVCTVNrQXpLXzJ0Sk1yQ3ZkRW1feDB1ZUN1b2hnbzFnUV9hUW00U3JHdnA4SHFES1lKUmp4U25ucDZhOFk3ZGliVXJtZTJBelFfZVJUMDRoZlJsMnBPUGhMTmZFWHJBekE2RTlqZXVONzNkc0Z0RHVaenZwdHBHM0FZeUctQkE?oc=5",
-      "publisher": "アラブニュース",
-      "domain": "arabnews.jp",
-      "publishedAt": "2026-12-29T01:44:24.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sanae_Takaichi_portrait_%28HD%29_%28cropped_1%29.jpg/960px-Sanae_Takaichi_portrait_%28HD%29_%28cropped_1%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sanae_Takaichi_portrait_%28HD%29_%28cropped_1%29.jpg/330px-Sanae_Takaichi_portrait_%28HD%29_%28cropped_1%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_portrait_(HD)_(cropped_1).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Unknown author Unknown author",
-        "license": "CC BY 4.0",
-        "subject": "Sanae Takaichi",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-      "publisher": "France 24",
-      "publishedAt": "2026-12-29T00:47:40.000Z",
+      "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+      "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+      "publisher": "Euronews",
+      "publishedAt": "2026-12-29T12:14:48.000Z",
       "via": "feed",
       "tier": 1
     },
     {
-      "title": "Palestinian Presidency says Israeli 'escalatory policies' kill 110 since Eisenkot takes office",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90WTNqLTE3TlJZV2h0N0w0N29oQk1CSlo1OWNGNVZUVkxPOUlGSFpYWlZUSmhIaW1Hd3BZTkhkN1JUcGQ1Snd6ZTJoR2ZuZzFZaTJrNFBTakE?oc=5",
+      "title": "Israeli occupation Soldiers and Settlers Destroy, Burn and Steal 30 Vehicles in the West Bank —— Gaza Bids Farewell to 2026 Amid Ongoing Israeli Crimes and Human Suffering",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB0N21MYVRaYVByVjVqN282a20zcHFGVk45cG5zSWFCVE9oUVAzVGNMWHhvbWFCZHpRXzdGWFdUOTJCZE1lSE1VVjdTNC0?oc=5",
+      "publisher": "Organisation of Islamic Cooperation — OIC",
+      "domain": "oic-oci.org",
+      "publishedAt": "2026-12-29T12:06:41.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUG1xTy05YnlGVXdZNEF0ZFVFWUZOcXNPVF8tbGUyQVJkMldLWm9zLTlCTkMxNzJMV0J0a1hxY0NsSmNJeVJDOXFxdEZfWmpUYmNqclFXRGRURHYyaEZ5Q0pxS3RHdU9TbVhYdHRXUnNTblRFMlNZVDJvNWtpQlFRX3JzLXlOOUc1dE9MbC1KSC1paEx1aE9rRDNaVjltSGQtQmpYbDBCU2VuNjFLeHJFOFNjUWhCMHM?oc=5",
+      "publisher": "Egypt Independent",
+      "domain": "egyptindependent.com",
+      "publishedAt": "2026-12-29T11:42:27.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "GERRY ADAMS: The Christmas story is being played out in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0RybDlNZFVxUVJSeXB6cnozQmtqekRJSm5DMHlVYm1MX2lTUDNyNkpjZUhoLWFZTzlSaHkxTWFhcDNLd1h4LUxjNEhwUEFhRS1fQVlLWUJVbV9sazM4elcwUHlqZWRrX1RQclZrV3pJU2pNUkMzdVdwTUplQzlzSjBhY1RyRGpYUTJYWG1NMjJtRTBPS0NkcQ?oc=5",
+      "publisher": "Irish Echo Newspaper",
+      "domain": "irishecho.com",
+      "publishedAt": "2026-12-29T11:39:23.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel has killed 75,000 Palestinians in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96MUFjd1RzMTVKMTlab011MTJDcHBlUE9JOGE3cFRZeHBhNlhjQlhpSVVRbXhlVlpXeTBuN3pSZGtTejNkNWJ1SkRxUXRiUEpLZDR4bWEza2k?oc=5",
       "publisher": "TRT World",
       "domain": "trtworld.com",
-      "publishedAt": "2026-12-29T00:25:54.000Z",
+      "publishedAt": "2026-12-29T11:35:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli occupiers beat Palestinian Bedouin family, steal dozens of sheep in West Bank",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmtoS3Q5OVZVWWNtZFFoTm9KRFFlVVNfMGFFYTAwN0xpVDdibDFDWll6eklqTWtReWtlT0FweVhKMi03d2lGOERGRlJaQUg2U2hQdFB2d2dFV1loMV9PVHFBLTQtcW9sOWQ0d2IwOGxpN0QtSTFCM0xUTDU2Zk9YMUFOMUVvNjR0T3FWUmVsNlAtRkN4Qm1VajhxeVhuc2VtanBhN1lEZFJHb2JCTE45OS1weUFRM2dqMXQ1b1FwSWdjQmNNYUFBSQ?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-29T11:27:34.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli forces shoot dead 10-year-old Palestinian girl in northern Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeVZBRWVoQjFvU0FGYWtaWE9ac3dOakg4LUFaeHg1SXZ4bWZJRWk1dTE0VHpvWm1sU1IxMUJxTFk4LXU1MjJ4d3VIc2hlQ0hfdWtsMmE4RXRCSXlyYl9GNVZ5b3UyRUJRWGRUNVNER09hVTduQWNvdFpCZjRfc2UxVUFPR2ViTEhoSDlWdDI4YlR3RlU1NWVaMGdwbHJBcHdZbjhEUXZra1djUkwxenR1ek1LRzRZejJxWkJUTGotYlY3Qk0?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2026-12-29T11:26:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "From Gaza to West Bank, Israeli Forces Kill Two Palestinian Children in One Day",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFNvRFlneUhfTWNTQmZWQkVXNjJvUk9kRGwxZ3RBWU1sUFY2ekd3b2Y5eUxQampzOU42U0hQR0loRFBxY3BTcl90dEdrcTVmZ1JmQ2o0VmVCeDdocEVudVM5b05tVmNLdEJSaU9sSnYyTTZuaXUzTHJDcWlUQ0lKYlNoQUxENjBiZzJSbmZFVC1Xb1JxTzUzVExLUHNXdFVTZHdHdW9KWGRSZnlGSDk1RFNxXzZQQQ?oc=5",
+      "publisher": "Countercurrents",
+      "domain": "countercurrents.org",
+      "publishedAt": "2026-12-29T11:15:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel joins UNICEF board despite UN blacklist over child abuses",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUV1TzNaN3dSZlFzZTYwYU5qSTRVRDltOXlfQTdRTVNZZ1U3dmViTEExNnNMT09haUpWUEpTTFZmQ1hRcTJLdTJpU1NreVd5V1dEMnY0RkhpdFFfT1lNeUZWc1lVdHdZSFFNdU53ZVJCaElGT3JlcTJmOWU0SHFESXF1XzRWT2RDbDFKdXpTYVQ4UmgtcURrStIBngFBVV95cUxPMWc1dkx2VTN3dzNjVEE2T3RycHFIMFFkYzgtOHBrOTNwYUtCTzRCcmpJRXdUZFVGZVk5ZzM0ZjlnSEV3TnpRTk5xQXBuRzBlZHlOVE9xeWR2OFZvWV9rRVpPVEkzS3RIbmJXOUVlSk5MWWJ0c3Y5Y1pQd3FRcUVJWXB3RlVGNi1fQmdIOE1sdTdNSFRnT3hPcFBZd3ppdw?oc=5",
+      "publisher": "The New Arab",
+      "domain": "newarab.com",
+      "publishedAt": "2026-12-29T11:14:04.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHF0NUJzaVdDdGxYT3hVT0xpYUQ3N2k3ZlVQcFFQUEtPQ1FUU3FhS0VseXNCMXM0SGMxa0lxaDNfYXUzd1NOZDJIb3Y0WlNxbm84d2ZORjl0d1lXclhxTmotcXJvOEV3TXgxcnZJcE5VQUJGbEl1NjcxTDZTYzJIdkxKcjVEV0pPN05Xa0plUGYtX09scmdqc2hyTmF5NThjRU9nWjJjWWzSAa4BQVVfeXFMTThIbjlrOGZmUmlmVmdDUHBRMERHNXppakRsdWI5ZUhUajhKMWlJaWoyTVNhRFBuZnVQSE8yX2NwYkcwVnNhc1M5UzROS0hWUTRwdVdpSVgxMWI3RHhOOWJ1YWFDVm5ON20yaHZWemdhUGU5YkpPVTdNT1FKdTF4RmVMYWk1WGxzRDJIbFJZdlZBUm1rVjJwQy0tYUtGcXRZVVYwZnRIZlRmZE5RdDB3?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-29T11:05:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Two Palestinians, including a girl, die from Israeli fire in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05UnVBMnh2TkJhcnRkRDMzX1VGNk80eHktdTRzVy1ZN2NkeDRjM2JaYkJ6TG9CTDVaT2gweWNCUlMwcDRxRnNXM2FBUGlhZnJn?oc=5",
+      "publisher": "سانا",
+      "domain": "sana.sy",
+      "publishedAt": "2026-12-29T11:05:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "The NATO Member That Protects Hamas: Turkey, Israel, and the Future of the Middle East",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanVKYzVrN1NObW0zV2FjNVVtY2RmNURaY003aGUyWThDWGFsSjRtWlFoZFdmekZuNEhLZlBIM2tBczhQZE00ZW40dTdPZDZDSWxuZzktN09BQkdLLVFSZE84REpIUDU1R1pZY2FJTHBfY3g1cURkY2lkbnd4NmRlYmc3NnBncC1tVGpzQzBXNWszSmlMeHdfcjJjRFpEYVRDLVVxSnhINHc1Mko1a3BDTnJB?oc=5",
+      "publisher": "HonestReporting",
+      "domain": "honestreporting.com",
+      "publishedAt": "2026-12-29T11:04:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel Kills Palestinian Child in Tubas, Storms School near Hebron",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalRlRHFNZnUteGJmb0d5MUhNSGs5bXRoaVBwTjhKQ2s1MlFTYVVGWHE5SndJTi1ZNlpydzhhdWYtb2tZNE9xeUhGeVpHWDNicjhXOEY5SVRPeFM5NEpyS1JGdzVvM3M4UjVUMUo5MU1Nb2tYZE9qalNVSUVxS3NQVHgxUlN2enA4T1RRSFUwTmUwTDFLTmJMVFBQcnJaTnlwTE5J?oc=5",
+      "publisher": "Palestine Chronicle",
+      "domain": "palestinechronicle.com",
+      "publishedAt": "2026-12-29T11:04:40.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BTS_Hebron_Tour_280215_24.jpg/960px-BTS_Hebron_Tour_280215_24.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/BTS_Hebron_Tour_280215_24.jpg/330px-BTS_Hebron_Tour_280215_24.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:BTS_Hebron_Tour_280215_24.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Oren Rozen",
+        "license": "CC BY-SA 4.0",
+        "subject": "Hebron",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "More Palestinians killed and injured in Israeli raids on West Bank",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDlEeFNSWnN3MWlFa2QyMzdEX193MThFRV9CaHpnVGxGNkYzXzAzWWpfTnZGNC1uWmJmRzhnd1BpTzFrZ0ZiUEtZNnEtNjBLT09jb2VybWlETmh5RkU5LW52cWF6c01GSXQyZk14d1dvV2stVXRkN0NtamNfV1QyWmJYTmtfb2gxM1RsTktFWmk2STRRY2JEM1FRSG5CM1JMWkItTDRzMmxXbHVnemc?oc=5",
+      "publisher": "www.taghribnews.com",
+      "domain": "taghribnews.com",
+      "publishedAt": "2026-12-29T10:48:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "End of Nakba, stable life and home — Here's what Gaza’s children wish for in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SMXRTUUZVM0ozSUstaXltMHg5dkJTSTdiWTNYMHNjR2ZwZ3lWNkpydDUyMDFnV3RDZ0tmSGRpMld0QzRuX05mTEd4SVBLRG9jOXpTNnpXdlE?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2026-12-29T10:45:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "10-year-old Palestinian girl killed by gunfire in Gaza, and other Mideast news",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcVplcmNuaC1zU2tLOFB1ZmZUQ3dKRkVMa1hyblZLSFdwVzd4eGZucVVrWTFjUDBmZVlzandZMFl1VFBWbzNHT2FBRVlyZjFkUXVyN21HN3Mta2VySGllNlQ1RHNRUjRXa0Nvbm9BeDVCYWpsVmczNHdOYlVIV29wYzF3U1h2bFhvVHJnMXpEUHJMUzN4eHVtdG52RnFEQmtPdko3elhONzRJejNrb0lmb3BUUnc3Ty1pdEU0VEJxSDRZOXJMcWZLdDdlREg1NTRXM215aHdGU0o2RlVkMUQ1NWZiSGx1WG8xb2ExZUFrR29fZHN1Q2JtWTVQZld6V2tMelloVjhQdw?oc=5",
+      "publisher": "kens5.com",
+      "domain": "kens5.com",
+      "publishedAt": "2026-12-29T10:41:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Former Palestinian prisoner killed in Israeli strike on Gaza - anews",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3dSOE1rUEFEN0c2VHMxaWUwOUl1RjVaaVZNV3FBenhybXYzWC1zaWhSTjBjWHdaV1hPQVBjV0RtZ2hhTjVXZm1zNHZ4V2JibjZUbk00WHFQYnZUZEM5SEk4Y2JibC1lN0lnQkNSbDZsbHc3VndXRXRhTUs1WE9mcjd6YzEtVENLVFFUX2J1QVhXZ1B4RnNhLThnd2xOM2hmWWRkbFVB0gGrAUFVX3lxTE5vdWt6NnZQTi0zU2VjaFZpRFBLaGRXLTdILTBfdE12N1NDLTIwMmRKdm5QbWF4enlZS3hmejlESk1FeFVDVXNYWEUyMkNCYWRwcHJsWVBSZmZXaUp5X1pIWnIySXdFc1NLREtsZlRfMExyOGxMT1BGUVM2YWdCUGdQMEpmTWdjUUhTYTRkc0pQekxsTGFVMmhCZkdqWWlCdkRoeHdtWW95eWFvWQ?oc=5",
+      "publisher": "A News",
+      "domain": "anews.com.tr",
+      "publishedAt": "2026-12-29T10:20:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "More than a year after ceasefire, Gaza still lies in ruins - anews",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclRSeEVXRW5lVERTWXBGNy1naXFWMGpfbnI2SzNkVlktN0RMc2VhTWVoNGxXQkVOUkI5dkh4emgxMDhqTUJLaEh2bEh4Q3l0M3JKVldIWEV5RDA2WldwQjVsZnk3OTEyTmlHRnZLTlJETU5BRkxFTUxnREMybTNjV2JKclRVS3QyV1hFZHZ6a3FTeE5CZUszbmZHTm5FZ0RqUGfSAacBQVVfeXFMTWtySnZUNS1xd3RlS3dZMlQ5YVBnNjNnanZpTkV0bXlNcEJyZTRLb2hVRmh0Qy1kRmpPbG81eGthMTZ2bVpWSzNMMTg1M1NfTTQ3V2tLSkN2WmlqVW53ZEZHS29TQmVneUdWcTVFXzZfOG9Tam9GMExGZXBVZFZ0SEFjcU90Tm44emNnZUxkMG03V19UMWdHUUNreDRaQTJXbzRRUTlOWkE?oc=5",
+      "publisher": "A News",
+      "domain": "anews.com.tr",
+      "publishedAt": "2026-12-29T10:19:50.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza Records More Than 6,500 Miscarriages in Nine Months",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGk5anlUakRFemNkWGlJX2ZDaTN1QS1hQWw5ODdoNWEyWXJtSEFsSzR1Q3hqNm9lMnJWekQzVkVpZUVSWjVDZl9vQWpHTUctOWRMUHdKUWNaMmJYSEpNOGRFMV9QNnRIQTBSb3VTMW5lblVhdzV4aVN4VktsdGFoaGRFOGEtaTZEajRMdXc1ZXBERi1rb3c?oc=5",
+      "publisher": "Novara Media",
+      "domain": "novaramedia.com",
+      "publishedAt": "2026-12-29T10:19:16.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "11-year-old Lana al-Najjar killed by Israeli fire in Gaza - anews",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZXJqUkdVc2FfYldsTEpIaFBiVDluSDFJejNJYVFrYTZjWlBUQWdzdklUdHlkNGl4QzlvMl90b21SS3Y0RUlxaElXWFYwSm1RbUZWUTZXTElDdnV5dFJqMlZsXzR1UFQ1b3Z1WGctRWhEU1JNbldoSUM5LTVkN2Y3ZWlJbkE5d2hraGpabFFQXy1SVUxnZC1PUWktbGVGa29ic3fSAacBQVVfeXFMTnJ0TENSQVVBVmpScEtiTVJJMkVaSlFlUlBxSWVnU3B3SUZzTG0xc3VBNFFQT1lKVXJnSzJfR1poTkJQbE1feUJlM3laMDFzQXhDcFNCRjV0eE5iTkw3Z3BJRE0zaGlHUEdpeDNBZ3dMVVZjQ3RHY3VEbHhFYS1EV3V5ZFdsYS1mSTVTT25aWnBtVXFyYkh4RWFENi0zdWhOZmJ6WF9ZWlE?oc=5",
+      "publisher": "A News",
+      "domain": "anews.com.tr",
+      "publishedAt": "2026-12-29T10:17:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza’s 2026 year marked by genocide, shattered ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEZKZnk5Rkc2QW42emtIOEc4U1BobHRXeWcwT2JGSS1qdll3Y19tTUhTX1NIMUEyUEhVamxuOExicU5sb09wdWFxS2FwVm9HNndpZk13ZllORnpGQkhLcTNscmhiblNjWHFmZTZrQ3BjeEVyX1RYSm54WmRtRERyWmRzUG95NVowakZuTw?oc=5",
+      "publisher": "Muslim Network TV",
+      "domain": "muslimnetwork.tv",
+      "publishedAt": "2026-12-29T10:14:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Egypt sends 344th Gaza aid convoy carrying over 1,253 tons of supplies - War on Gaza - War on Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieU4yc2xtbUFLMVhrZUZRdEh1bnNxd3BIMGZTeGx0OGdHWG5nUnIwWnV2SDZqYTNNWkpHSFJxVlRDRGlseFV0UzFEUGM4aTFzeWpNMGk4ak0?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2026-12-29T09:58:28.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UAE sends aid convoy to Gaza under Dh37 million winter relief drive",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYl9OM0dSWlRzYnlwT0NhdFJBU0tXTHRxZ2FTNUJGWEJlcTd0LTVHMmdMemp2a3dJdS0yYnVqcmliYWFhZTFYYWpMRll6Z1otc1ZYMm4xMkZaaWR5UHRSSXFKaW1XZWFLdDhjVXdaT1dsWk90aUFzeEhpRTNiTXU5TGZQTTNERUhuWHozLXF2WVlpTEhhTTZkMXNrV2xUR2VYTk1fWXdoREJNcXBBVHd5ZlBmTGtlc0R6QjZOXw?oc=5",
+      "publisher": "The National",
+      "domain": "thenationalnews.com",
+      "publishedAt": "2026-12-29T09:56:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian death toll in Gaza reaches 75,000",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUY2eGRvQTh6VldudkFkS3pxUUY2ZmFtSzM3elBQU2tDZ1BKY0JTOWNtXzliZW5XQ3NQcS0taTEzOTBpUXdacVJNSkhNdzFuOU0zM2U3d3dDbWdsSEhiZDFZVjFVSXV6WUlTZWJTNWNfTmc0TDlJV1JXcHpIMXZ5WG1IU0xxSHp0VGc?oc=5",
+      "publisher": "VOV5.VN",
+      "domain": "vovworld.vn",
+      "publishedAt": "2026-12-29T09:56:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Quds News Network - From Gaza to West Bank, Israeli Forces Kill Two Palestinian Children in One Day",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GeTZRVGtrMDE0X3BCN1pOVjVwdEI5Z1JrNVhSSWsxSFNNanhkZ092aGRyV1BCT0JpMl84?oc=5",
+      "publisher": "Howl.Link",
+      "domain": "t.co",
+      "publishedAt": "2026-12-29T09:50:43.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel Kills 10-Year-Old Palestinian Girl in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1hJSlNXdG5KNUdTZWVmSU5iYTZuRHhCTENaVmt0SkxDVjd3enFrZTJMV2JKUW1YZ0pIYWs2OE02ZFVTTlJYdEk4MlhkNlNla1k1S1JXeGVJS0EzZzhsdzRPUVJRNXppTDE5X1dud1BfaVlmNXJOakJQQmQ3SkFrUjBaTUxrSW1H?oc=5",
+      "publisher": "خبرگزاری بین المللی قرآن",
+      "domain": "iqna.ir",
+      "publishedAt": "2026-12-29T09:47:31.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza's health ministry announced that 75,000 people have been killed in Gaza since the start of Israel's war with Hamas, which was triggered by the group's October 7, 2023, attack. | via ANC 24/7Link to the full story in the comments section.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcUE1MkdPN3RwRm02NFJicTBlLUJnMnJLZEVrM3RvTHRJTTN5Nnh6SklWV1lqWDZ2bnFKZDJ2ckpXbUVrQUstc3NpTWNXejBUYUxOLWVlY0pyZGNITTh5cjNIT0RHcE9xQWUybWhlUlZkaW1QekMzOS1ISmZLNWREdzZyS0hfYjNCYy10dmJZclhVbDVHZ3V5S3JmVEZuMi1zZVZEYjVzeV9EZ1dMMENNRUlTRy1NRGx5NmUtNXBqMFl4YVVaSnc4cVNfSzVoNXk5eEV2S2RibGM?oc=5",
+      "publisher": "Facebook",
+      "domain": "facebook.com",
+      "publishedAt": "2026-12-29T09:33:04.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian death toll from the Gaza war has reached 75,000",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPekplUkpaN2FwemtEcUVJZC1zLUdSTzRIZWVBYWxBLTNfdmg5NEVFQjVoNnVsOVpjTGJlSkxoSXNzQjFyaDlqTEVBNTA5alE0RU1VR0Jod0dKczlBZGFqaEdiTm15RVlld09zWGhfNlV5QlFiUGx4cU5VTGpNamZKSWw2WEs5QlVWVHNHTnN30gGTAUFVX3lxTE9WeDJiOE9oNUtPSC1CTjB2Z2NsaElnZGMzbi0zQmdiZHhIM3ktYTJqUi00V29ZS2I1WUZOeDc5V2JGVlJNZ0FRVUt0clZ0dzl2QlNTbnoxRWtoQnF0aWF3b29nRThXLTlTeU40R2I5cWhIZW1pR3kxVGltQnY1UFQ5S3cxWC1pSnpxR0FzcGdmZlhRMA?oc=5",
+      "publisher": "The New Arab",
+      "domain": "newarab.com",
+      "publishedAt": "2026-12-29T08:55:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian death toll in Israel-Hamas war reaches 75,000, Gaza officials say",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHFpSm03ZXNja2ZYZkhDd3pfb1FWNnZQMVBiemsyM3lOSmI1Wmw0MkJLdWN1MURNV2RiTUFmbUNBWTJxaENEOV9zZDBiQy10NjNjYjFiNGg5MEdQZGxVV0QtcWZiQzJJR0hyTlJzbk44RmcxYUlNZnB1cGRuUHl1NkN0WGNlWVVsdlU0eFVsUmFrMnZDNlctUXllNkxSeVBaamdvbXlRLVB5cWkyaWhTNQ?oc=5",
+      "publisher": "AKIpress News Agency",
+      "domain": "akipress.com",
+      "publishedAt": "2026-12-29T08:44:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Death toll from Israel-Hamas war has reached 75 000 Gaza's Health Ministry says",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GMGQwSWtUODRuekVZS09KS0xrUnEtd0NleDFwSG8yYnVQTkt6d0tOeUFCYnVLU21EN0U5NVB0T1pjZ3NCb2tiUF92RWhSdUY1bFpkSA?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2026-12-29T08:43:59.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza death toll reaches 75,000 as Israeli attacks continue despite ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEVHa1BJOTNSQUExMGVaQW5UN2VIMjdESEkyNUNjeXBxNjlOYzlFM0E0VG44Sk0xOUM1TTdRcEFJY3N4QlY0bW1kYnE2c1hiVzg5Z2Jmc21YTUpVclhfZUYySXEtSzk5NTBnQ2dQR3FrSS1xQ2FqdkVmUGd3LU1LQ2JtczFieU5aTWhRVzVGLTNvVXlQcm80Z2lzNk41dDFYWXlZTDZpV1VhTXVFS2ktWTZfeTlVaGZyZG1r?oc=5",
+      "publisher": "Türkiye Today",
+      "domain": "turkiyetoday.com",
+      "publishedAt": "2026-12-29T08:00:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza war death toll reaches 75,000, health ministry says",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTl9SNnRVTTN5VFhDOTZWdV9SX242NktPU0tkV3ZzcndiRUlxdlFXbk5rVVFZWURwOGtJZVJORXY2NXVPNm9OSlJYLU9fZUdnanp0aHZNOHdjS0FoVVRNNjYzN19ZSWdyd1p2U2t6MU9WVzFTZnpxRmRYUHJLRkh1RlNTZXVod2JNTk95b3VGQlA4Q0NSMm1hT2gxWjJ0QXNUQ3kxbXE4LVdHX1ZZYWlRRDh30gG3AUFVX3lxTFBhYzZrZXpWWHp6V0c4d1Z3SWVaNW94MFdpQ1AwQkI0QTlZV1Z6NmNFMDgwalpQTkdHVnZKYjhSZ0gxc0dmbVBnak5MX19FTmdUdGlCajAwLUdIeWJxb2VQRktkQmp1LV9kOEphY2NwME1nYWh3dnkwZWFNSkpqVWI3SnJydXFtRTFsQThjdlBpeTZqcHk1aUNzX09oVFVjT3RoVnVxd2tzSHBNNm9PLVJGdElhZl82RQ?oc=5",
+      "publisher": "Al Arabiya English",
+      "domain": "english.alarabiya.net",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gazans fear new bloodshed over disarmament as war toll reaches 75,000",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0FVX191UjFmSmJoQl9DbEt4cGphMllrRjhKSWNaMlkxS3Q4bUNKbEQzc0pya3Q1SFdvZG1TbTZVWWdHbTZfaDBZWGwzeUtVbG52MHd4X0M2Uk9fdUtMZ1JUMGJiNHVEdlV2ejRUSGhMVW5sLXczZDQ5ZWYtR1lpQzRFaExFeDNjUTRsNmt3YjJJZTRzTzlSUlVaSXZuUDhuM1JxQ1pLVDJlY1gwOVlWS2N1T3dMcGpu?oc=5",
+      "publisher": "The National",
+      "domain": "thenationalnews.com",
+      "publishedAt": "2026-12-29T07:53:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmF0d3R0TFFwQ0hTSHZ2S2hYMXJiSE1FN0pDem9ORDBDcG1mblRjXzQ5R2NNUDVRUm5vS09BV19xeklOeHJGTlQxQjl3NlBHNDZ1dEpGZUU5VHQwWXdGbGhIY1ZzNk1DblNoZDN3djBtX1JPNjRlY3FPMXRUWDdUbHRVZVNONnYwOEVoZlVYT051dEtzckdEb2Y3dlk1U3ZEMnc1a1NyN2Jpb0VuMklqSTl30gG3AUFVX3lxTE9JamdROHBybmZRMmdzR1luc1RDc1k3bHNNRm0xSHhReG42RmtzVWlPNllMTTY2b1pZQXkzOUU3OHQwVlk1czFzb1JYQU5nbW5raUlfZjRubGhUZk9vQVdKTTl4NlVYSElsYkF3N3NqdEtjYm1TS1NrbnZGQVp4Z2ZHdmRqT3FiRFZsTDZISl9IMDNfcmxxdGppa2c5bGRwOV9nTGpLMVh3U291TjRoVkpSUDFvX3lIdw?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-29T07:42:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Remembering my father’s life invites us to rethink home, exile and freedom - ABC Religion & Ethics",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSDZRT204Nm1xQnI5SXhmX04yQnNtdV9obGl0Z2FrUzQ3djlhbEVmNklZMFc4ZWVGRi1RWVEyZkR3Um9NMFhQYXYycm1SZHRoekM3ZHF1S2NybUZ6eXpWS0tLODBwSFZxWjhXOE82cHhsVGdZdkx2aVp3YVY5SlRENTIwM2V0YnJZdE9IMlhMSlVjNDN0bEJBOE51d05xZw?oc=5",
+      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "domain": "abc.net.au",
+      "publishedAt": "2026-12-29T07:37:33.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gadi Eisenkot (Eizenkot) | Israel, Coalition, Policies, Gaza, & Prime Minister",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qb3VwcFlIdnpTdnhlUXRESFB0T0NHMU03RzNqa0RWV0ZSMGNaeEYzd2tXWXY0X3dubkdkQWxsTEU2a0tnQ3BxN1F1R1hZZmNWaVZpLWhvNXdxVjFIVkJF?oc=5",
+      "publisher": "Britannica",
+      "domain": "britannica.com",
+      "publishedAt": "2026-12-29T07:36:48.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
@@ -841,12 +1057,92 @@
       }
     },
     {
-      "title": "Number of deaths in Gaza since start of war reaches 75,000, health ministry says",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVVTY0FlZGliYkdHZzh6dHVEMUF5S3pDbHI4SjNNNGh5cURnMU5NS19BNWpVcl9TS2J0UjhjaUltcHFWWERCYkJRd3ZEY0c3Y0VrZkR6azNITHJnYl9JcjJEbmNuYnVfSVFIc2JDRnNBRjRHS1RBdm5NZ3UzQlJoQ0MzWQ?oc=5",
-      "publisher": "The Japan Times",
-      "domain": "japantimes.co.jp",
-      "publishedAt": "2026-12-29T00:25:00.000Z",
+      "title": "UN: Escalating Bombing in Gaza Causes Civilian Casualties and Damages UN Facilities",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ2pNaGtnVDU3ME0xMVRYMDF0NldId28xa1BlWnN1ZUo0eWRROGZrdXF2T2R0RS1KMjhmOWJxb0Z4WGpfckRLV0NsY2QxWTNmODdrY2pUY1JWeW5JMmF3QXNrdmNBVTBhakFwUlRDVjB4d1d6WF9FY1MyNVdNNmdvd194dzNhRnBjaDNCMTBTWjdjZlRNc2xKRktFMFg3LTY1LUJ4Z2d1Z3EwT1ExWkU4Zy1nMU5tdlFySjNfRg?oc=5",
+      "publisher": "Fana News -",
+      "domain": "fananews.com",
+      "publishedAt": "2026-12-29T07:36:43.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Israeli army kills 10-year-old Palestinian girl, blows up buildings in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUVJ2R2JqTVEzcWhSZk93cWxudjZMRDdvMWplUGdNSW5ZUWh6MWxidTB5VmNQams4WFFNeGtNbkZOVFFmV1pJZVBRR3ZUQUJrc1N2MFk0MG9XcnZQNjQxSFFQc1N3VGpqQnVEMFpOZjlrR2JPMWxtbE1OaG5TUjg0OHlNZjJfTmQwb1AwVzdFb2pudDZ5cHozRTZZVElneXNteVpGVlpGVGtXc3o3QXdRX3Ftb0lUUQ?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-29T07:28:42.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Hamas: Israel escalates abuses against Palestinian captives",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNENYV2VkRVRFcFk3cTRZaWJVTGViSjRXcXlpaHdZd0xVcGlZTFhSMW9VSjlPaXhJNndfMUQySTRoc3JVRUstQUhIZmtjbmhyRzkwSGVsRTc3NDdZQnFtVW9NX0ZwV05KbXpPNGR1VHk0VTg5amdsUlpXd0EzTmRjTHNONnpXc09xc2lHR2p1Y2RYQQ?oc=5",
+      "publisher": "خبرگزاری بین المللی قدس",
+      "domain": "qodsna.com",
+      "publishedAt": "2026-12-29T07:21:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian child succumbs to wounds sustained in Israeli gunfire in northern Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12Y24zSFFlNW1FWnRsV0xkTlljSU9xYzBhUFBRSXluT0lDN2U3RkR3dGIwZDI1S0Y2emdlZUFWUTRzUzdvdVluN1A1ZmNKVG9uMlBPT2Y2QQ?oc=5",
+      "publisher": "WAFA Agency",
+      "domain": "english.wafa.ps",
+      "publishedAt": "2026-12-29T07:03:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel-Hamas war: Palestinian death toll reaches 75,000",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGlVYm1uX2IyZ1lkTG1QeEt3WmtTUjlIeWhnZ3QyT2tvMWZLdnF1SzJvUllEcXRVWXhyNDltVGQ1ekw2SHdPY3llbW9mMXJDR29qem11TFZBdnREZ09Xcm91NTdSRjBqaWw2OGNNSFprM09uaTBha0ZnYWVWR3phbDBkU3VyV29CeTlobnhWWHlxVkZPYjFjOU1oZDctRk9kWEd4TnZtRdIBrAFBVV95cUxPMzg1b1EwbHZWSUhjVWxnYU9RRzFpNHg0U2dtQmdJS3FORTBsaEJtVG15TVh6MHJRd1FWYnVjTWQzbmdCMHVWQXpfb2Nta0tNbElGZ29jRUYzMkJ6NlFpT2NQN3A0a3JEQmppTGJOOUNQYktPVzdKa3RhS3VmelVkQUlNc1MtdVlRaWpIWFZ4THlkNEdBMnJZSG9KazduaU53emRtTnBHNWRMcFUx?oc=5",
+      "publisher": "The Statesman",
+      "domain": "thestatesman.com",
+      "publishedAt": "2026-12-29T06:53:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza war death toll hits 75,000, health ministry says",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+      "publisher": "South China Morning Post",
+      "publishedAt": "2026-12-29T04:21:57.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Five tests for Prime Minister Eisenkot’s Gaza policy",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc29WcmtrTFhYQnhjMkZpVkhMRzRRYVlac3lXYjhGM0F2N0tzYnBBSWZqY1lWMTd3d1p1bEZOdlp4ZllPNjlSSXljUjZ6YXhqMW5kZVQ4OGpZVGQ1UkRSdVBDRFFENDRTUmtTUklWbjVzNTJ1U1dILWtadDVLTHBEaVA1MXpDTnc2LUY2OHZRY3ZHQTZz?oc=5",
+      "publisher": "Next Century Foundation",
+      "domain": "nextcenturyfoundation.org",
+      "publishedAt": "2026-12-29T03:07:03.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Thousands to gather on Galata Bridge in solidarity with Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcGFiODhmZVBWYUpTbVBmU0FGdmFGWHIxYUw2ZTZoNWJnLUpMdVVQZF9sMkJnMDBYUEI3QTFUVGxyRmg0UW10aDl4SGdmaDdRUlZMUkl6VE02bnZrWldhdW5kcXpMUk1jcmhJZHpDTnY5UkhyREhGUk00WmxXS3VKLWp5a04tY05rTV94X0p2VGxGU1NfRElkV3JxVkJia2JFSlVZ?oc=5",
+      "publisher": "Hürriyet Daily News",
+      "domain": "hurriyetdailynews.com",
+      "publishedAt": "2026-12-29T02:59:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli forces kill Palestinian child, wound another in occupied West Bank",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkVxekFyVWFUNlNQNHFKSktHeHE3ckhPVHpvaTdCOEhTdndnQ0NKQkRYcHBIeEFGOWY2UFp3MGloLVJCdGM3R1c1NkEtY3VvWVRtUl9JSThxUE1Ia2xUZ1A3S2M2SW9tb2dNdlJmd0FtNlZLMmxNTWpkWWtrWVlNSm12Ym5VTFhzTjFja1FGQ000ODJ6WmN6Rm1ab1M?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-29T02:23:05.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGptRG5pa2tkV29CcDZCcUNRdXZKb1l6SklZdnhpTEl1emNwZFEzUlNjNW91YXo4ODZVY1B6bS1oVTFpdE1haEh6UWxGcmZzM0tzaHJNRGxjVTJRQTFUT2xBVnFya2c4U09LdEt0QzRMdVpUcjVoWlRvdy1ob3ZqczBHMU81YW8zUmdLOVlkNDd5TlFaSWt3SVlDLUQyMFNi0gGmAUFVX3lxTFB0QlgzYk1JejFjQ3ItQ2FURmp2blgzNk9Md3d1RmdnUlZueEJxTzlVTjhzWUF5dVl4cDBiUmppcnVkQ3A2VmdqWDl4RlhLVzl0QVlScVFxcnZldG5Lb2EzNHh2bFRWdWt2a0t4aVdpeXVPVmZiNS1BdngxdHVVNjd2bkNVTGRXdy1udGV1a040X0oyNkVFVmtGY011VXRIYVJfbV9QNXc?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-29T02:07:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-29T00:47:40.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
       "title": "Violence Israel tolerated in the West Bank is now spilling over into Tel Aviv",
@@ -867,11 +1163,11 @@
       }
     },
     {
-      "title": "Israeli Forces Kill Nurse and Woman in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpd1czaElaYVgwV294REhaZHUxRGphLWNMTFJyU0VHZmNKbWZtR1ljcy1RRmpzdGVjMHFDWlgtTmdlQmR2ZkVaZS11Q0ZlVXE0TUpqTlF5ekpyN3ZTQjdyNTJnQ2QwSk1RQkw3bVNNNWdaaElpMmtzVUNn?oc=5",
-      "publisher": "- IMEMC News",
-      "domain": "imemc.org",
-      "publishedAt": "2026-12-29T00:13:12.000Z",
+      "title": "Gaza deaths from Israel-Hamas war reaches grim toll",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdndWSWljY0c1VnNpS25nano1WGYtejF6UDdqdjNjcGp1QzJCeFNzVmd3OE1SUnVrbUl6QllGNGZnOTA4OUVsbnh3cWRJMDB6WlJVeVRid0RtdTBacTRPdi10NXF0RVV4aWNFdnFIclV2ZjYtLTM3Y2NaNXY4Wjg5ZzVhSUpPMkUwQXZxTWRmTHlJZHdfSi1UdElyRzVyTXF0NmIzOWNKZw?oc=5",
+      "publisher": "InDaily South Australia",
+      "domain": "indailysa.com.au",
+      "publishedAt": "2026-12-28T23:43:49.000Z",
       "via": "gnews"
     },
     {
@@ -880,58 +1176,6 @@
       "publisher": "PressTV",
       "domain": "presstv.co.uk",
       "publishedAt": "2026-12-28T23:32:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The New York Times. . Anti-government protesters have been attacking Arabs in Israel following the ousting of former Prime Minister Benjamin Netanyahu, who has blamed Arab parties for his election loss. The attacks have created a climate of fear among Israel’s roughly two million Arab citizens.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY3RtYTM5SHFoVW45TGxDWHlVa21mVGRHeWJYdldiM0JBTWt3ZVhXWkZuYjU0OWpWNW1zSTF2RGd5c2Qta1JnWFFYSTBoUFpXV2ZySFBiOUVDWENKMWljLUhEQmdVcHRLZzVtRHpyVU10d1NQNGcyVWtKeGpGWDdkVjJuVmgxUk43cW5vUEg5Ylc5ekVWNWtPQ2pCdFpkWmFvazM0end4eWs5QWo4enNTVlR2dFhwWFdzYWNtZXhHZjVqR1VraURjaU9CaTBfbjJNU1lpRw?oc=5",
-      "publisher": "Facebook",
-      "domain": "facebook.com",
-      "publishedAt": "2026-12-28T23:25:02.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
-        "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Gadi Eisenkot (Eizenkot) | Israel, Coalition, Policies, Gaza, & Prime Minister",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qb3VwcFlIdnpTdnhlUXRESFB0T0NHMU03RzNqa0RWV0ZSMGNaeEYzd2tXWXY0X3dubkdkQWxsTEU2a0tnQ3BxN1F1R1hZZmNWaVZpLWhvNXdxVjFIVkJF?oc=5",
-      "publisher": "Britannica",
-      "domain": "britannica.com",
-      "publishedAt": "2026-12-28T23:22:31.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-        "license": "CC BY-SA 3.0",
-        "subject": "Gadi Eisenkot",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Palestinian death toll in Gaza war reaches 75,000, health ministry says",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHAzMEJBWXc2WHcyMVRJVWZkQzRYV3pFNGk1TzQ4Z0FRTEJxSXp6cVhhakxjU3BkSVJrNWtudDJpcnFHcjZmNnpWVklmdkNfN3JremV3VmFXbmhWaEwwSDJQdWkzUU9Gb1lKQzVBNWQ4TU00NGQ2YjJNSl9VNGVhXzhyNEZqQ1E1NFozQkZEeVBVZkF6M2UyQjR0UQ?oc=5",
-      "publisher": "Goa Chronicle",
-      "domain": "goachronicle.com",
-      "publishedAt": "2026-12-28T23:13:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Soldiers Kill A Palestinian Child In Tubas",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEhVcHZ2NmpXNWg1Vm5qVVltR0RWajJzM1c2cGFfS0diZ3J0U3l6c0ZELTlvR09PRUtsOWw5NkRIWHVzX1llSzNDR0JUNUVvSGF6ajRpVHBqNHQxQTJfMlAwdzRGdnViQ2ljSVJWb19MUC1FN3lTaWt5V1pGeHJ5TVExOA?oc=5",
-      "publisher": "- IMEMC News",
-      "domain": "imemc.org",
-      "publishedAt": "2026-12-28T22:51:30.000Z",
       "via": "gnews"
     },
     {
@@ -947,23 +1191,15 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2RHekx1YWpIWmoyY1VNNU1GdVFkTkdDOGpLOEQ0NkRheGpkd3NDSkM5dlZoU1RUVXRoeS1xZGlvc3BObUx5S2VEVU1vekpDcmpEaV95SEY1TXEzSnpwZ3JGQ2h4Qk0wVFVJbnhGb1UxNnRtNm5MdnpMLVk0U0prSDByODU?oc=5",
       "publisher": "Next Century Foundation",
       "domain": "nextcenturyfoundation.org",
-      "publishedAt": "2026-12-28T22:31:34.000Z",
+      "publishedAt": "2026-12-28T22:40:59.000Z",
       "via": "gnews"
     },
     {
-      "title": "Gaza war death toll surges past 75,000 as Israeli attacks continue despite ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTg4UVdsdEQtdDNBOF9jUVE0WGRrU090a2M3eG42cUc5NlpkckJIcEI4bTJ1SXRhMUZlRS1JQ1VUcFpXZUNIUjBXUVBTSzFoZmhFX3pQUG8wSG4xb29kai1YMEJBYXF4WmdMTTg0U0F2TlMyQmNORkdxOGsyMHM4NWlXeUJUNUpfcE5yZV9oaXZlbkZEQ1ZNWGFEdHZjeTUteWFicjljeHVoRXBvQURxc1FlUkVpc28?oc=5",
-      "publisher": "Geo News",
-      "domain": "geo.tv",
-      "publishedAt": "2026-12-28T22:16:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes and gunfire killed four people including an 11-year-old girl in the Gaza Strip, according to emergency workers in the Palestinian territory ravaged by the war between Israel and Hamas. | via ANC 24/7Link to the full story in the comments section.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeGZEQy1HQlIwYVNqSzdqUXpld2IwcUp5TXBjMDhKdDlDTlZLb1J0N01neDVNZFFKdENSa2loYXBTNms3aFdqZWFOTHVSd2hjSTYwMkY4X3l0NVhIYWQyY0tFNWdfZy12T3A3d0dhajlLeHVMd2V5bG5jY1BjdV9vbG9ndnBIN05DaWZ1b1lJOHFEemNycUtiR2ttQ1dDTzVPa2ltTmFlclcwTE1raURWQ3N5SFNTMVdaWU1mM2xUSDg0cDVfVFAxQS0yNnllUFVUX2QtTm1R?oc=5",
-      "publisher": "Facebook",
-      "domain": "facebook.com",
-      "publishedAt": "2026-12-28T22:07:48.000Z",
+      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYmZHSjJwR3JwcGpSQTJLMXJkemNvb013Q2VVdHM5dGZTSnFlWmlmV2xtRTVESHFQUFloVHlVVVVTeGJMczhRbXI2MXF6Ul8ycjVMc0h1M2ZRY1FqVi1rTFlWNWpjU3FhRzJza0dTQzdPMTJzZkZBdXY4NFF5LXF4aTFTRUZwcVlzOTVxbS1OeFdtVDluSUoycF9ZYTFGQzRtcWFISFZUc2lnZnhQd0RJcHloTDJUeVhOaGNBZ0RMZmZtdw?oc=5",
+      "publisher": "PBS",
+      "domain": "pbs.org",
+      "publishedAt": "2026-12-28T22:04:33.000Z",
       "via": "gnews"
     },
     {
@@ -983,46 +1219,6 @@
       "via": "gnews"
     },
     {
-      "title": "Quds News Network - Israel’s Gaza Genocide Death Toll Surpasses 75,000 Since October 2023",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fdmxLaEh1VDROc3RhYlpRX3BfeWN4OGo4Z2NTNC0zV3RYcU0tUUpfM0QwZXUyQlRxQVVZ?oc=5",
-      "publisher": "Howl.Link",
-      "domain": "t.co",
-      "publishedAt": "2026-12-28T21:40:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The enemy is watching: Israel faces mounting security threats as internal divisions deepen",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6UHc1X053MTRYNWVfclAzR1I0M2k1YmZ6ZDBYOXpJSkxONFVsS1ZTZnE2bEZFS2ZtczFjel9FRzlaMUg3MkdHMEJ6OVRaMWtONklnMDN3?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-28T21:31:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IDF to reduce forces in Gaza in 2027, easing burden on reservists, boosting training",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05FcmNwRFk1Q1NaTjZTTTJKVmZvRzlXQzMxcFBPZUlCV2RtQ2lJd1JZWGRUVFp4cndHNUlqUnptRUhpYi1xT2Frb1ZDNWdDOFR5QzZmS0NWNWQ4WUJuSXNYOFo0blNDbWVzZ180YndQUXZfTHpYUVN6bEYyNmYwNzZvOE4yTDI5X1R2ajdQalRSclV5VEhUS3NXMExLN3I2aXRiVUFlSnU3cHFsZGU0bEwySdIBuAFBVV95cUxNeWFWRDJ4a25LbV9Hd24xYUFGVFQydlBJM0VJR21yR1V5V2JsS0hDTUpGWW96bnl0ejM3RGphYzBlbmY0eXpkWnN3R0dDZnR3NFRMdjVwMTI4Q0JaakgxM2N2Y0dYejRYaHRac3Fad1dBdFI0bzB4b0lxTTk0dDhFWjZvRWR2ZXotUngtVnVqaUI5TjlBUlpXSUxvaU1femlfQ1F4MDMwYV9UVUZCSHR3ZE5XN0I5eF9R?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2026-12-28T20:57:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel admits to court that settler violence in West Bank constitutes terrorism",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxON096TFJ1d0lmY2pkRE9vUEt0aVdlOW9oam1obVpXR2ViY0JObGdyb0F0YS1Ua01LbWRKdDM2S2VCeThNQjNUTFQtVFZQVFFXSF9vcV92QV9hcEZ3UUJzRGRVb2pnV3FPOF9kUlBpM1g0bjlLN1hMbGNuZF9qb05GZTVaY1lvc1Q5X3BHUlJOQnFVekVsMndHSktuQUhwQ1ZlXy10c2didHVCeWRuNGFXWUxGZmFpa0t5cUtNc1VZdWVZZnRCV2hzcDRrNUtBeS1QNXkxcFk1aXBmMWhlakJtdTZmdnd2TTl3MlhYZTdJYVlpVGpJSGVUWWlzS283TkZlaGduRGRFRHlweDZSNGc?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2026-12-28T20:53:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-      "publisher": "AP News",
-      "domain": "apnews.com",
-      "publishedAt": "2026-12-28T20:50:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Israel issues military orders to seize 79 dunams of land in West Bank",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUxWNmM3a0ItTWZ5ckxMeW12Nlh2WHlrbmZKSU1JcU1pbzdWQVRGdmtOeXJKaUNGVm5wRzJiamZxU0J4LUNBWnFvWm5oQmstZWM2dUdwSFl4Tlh4czB1bHFYZkZtUnlMQXNIVFFDdnZULW9VcWhOcFFRam1ublZPZXFlMEg3d0JMcFh5R3Z1NVlib1VXZUhpYkphN1ZPZVpXdFYxZUVYTk5FLWdDcHJR?oc=5",
       "publisher": "Anadolu Ajansı",
@@ -1031,287 +1227,11 @@
       "via": "gnews"
     },
     {
-      "title": "Hamas Cairo talks test Trump's Board of Peace and Israel's Gaza timeline",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KeTg4bVJYS0xfbm45OFZVbXljTnRsX1NNR3JxLXF2WjBtMGZPdjhrVEIyYXN3SkZ0TFFmTmV0SU5hbXpoVmQzb0s1cnNidDN4VGNPcEJhS1lQWDVUOWhDNUw5TWFzM0hLc01lZVhvclFfdzFYcDVBNi1mRQ?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-28T20:34:41.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Explainer: What's behind Israel's latest strikes in Lebanon and Gaza?",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PNGtPUkI5Um1ZQkYzUl9OMkdfYnFRQk1nR2NKdHNncDUtM2V5ZmJOejFiRXpOTmxtbi0zZjVqOUtWOF83dklFZ0JIT2tWc2dPaUlpbFYwbzNpYi14WXVyZzY0cGRlbVV5VU5NUFNIaVdTbG5xTVBNRWZJYW4?oc=5",
-      "publisher": "Xinhua",
-      "domain": "english.news.cn",
-      "publishedAt": "2026-12-28T20:09:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "‘They’re worse than the army’: How Israel-backed militias are redrawing Gaza’s map",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvUWJEX2lFTkJYOHNVMmtwOTBqOG1DazllQld6TmZZXzNZTUJldFFRLUxUQUpTeWR0bE5uT2NzRUc1M0NSNmZwX3FocjhORnZLelYzTmR5S3ExOFFkX0NQUWxOazBjZ0JGbGZhRl9jVzM2R0N1eXlOcjBKajctdw?oc=5",
-      "publisher": "+972 Magazine",
-      "domain": "972mag.com",
-      "publishedAt": "2026-12-28T19:58:36.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Analysis • When a tree sparks more outrage than Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWEZFeW1wOS01c3J3QmNpaHJBSUw0VGYxbG5mV0EzLTVOZWR5aGR2RjFidGc4aUE3VFdoWHJ5WnBBMmhzZHBsaGxNeXo4d3Bxdk1vNGNMNTJzOTItSVdOdVlFWVRwWk1ZRlpqWUVvWWZRcC14ZmlROGhkamtUMm8yWkdrME1SYmotWmdzZVFod25QbTRfT0RoeGdrcnA5Z3VWMmlmZFBaMzNCTHhKVzU5dExJb2Q1UWx4T3RrNUlDaWt2WnpnR3RYdWVEcDhRNXI2R3NHdGo2bXpRelEzSUJacWVmU3ZtN3NtVEcxMlVmZmNzb3dNa1pYTl9xb043TTIwT2c?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2026-12-28T19:41:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel’s Netanyahu calls for more anti-government protests",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
-      "publisher": "South China Morning Post",
-      "publishedAt": "2026-12-28T19:37:10.000Z",
-      "via": "feed",
-      "tier": 2,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
-        "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Palestinian death toll in Gaza from Israeli attacks reaches 75,000",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRUNfTldJSWZoT1hkQ01lWUQtaUs2YkR5bmVtMkFHQWoxWms3eUozRW1CTGhpUTI1U2lVTE5PV0otaVNrT0dEYlpkRDRjRF9DbjV5aC10T2dUSDY5azEzUFVnbndFVzNiZHQtYUp2M0tHb0t6V2xxY2cyOS1Zd0pKajFkUTJNYklDOG5OdzZMN2VQY1I0azhBN25nMlRQQW5nTTVFQ29zY3VzS2lQeGhjcTMxRk9PRnZjaUE?oc=5",
-      "publisher": "L'Orient Today",
-      "domain": "today.lorientlejour.com",
-      "publishedAt": "2026-12-28T19:30:14.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza Nurse Anwar Abu Rayala Becomes 75,000th Recorded Victim of Israel’s Genocide",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEdjN0Q4MHZVNGVfcnR3b1FPRW9fTTAyd2V1SUdCV0JDVkQwWjZBM09LNjZkTC1jMERNbUgzQzNEY20xdzRZVDJEbkd0aUw1S2ppTmUxbHVqSENUQlQyVkpySGFxMlVUZmM0ZjNGRl9ENFBTNGxLbTFPcExWNTQxbmc4alRPckI4Ny14R19iZDZrRmhFdHlrVWJSWnFLM0JCNUxQZFJMbw?oc=5",
-      "publisher": "Palestine Chronicle",
-      "domain": "palestinechronicle.com",
-      "publishedAt": "2026-12-28T19:05:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Hamas warns of 'slow killing' of Palestinians in Israeli prisons",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWGVSd2RMYVhPU0VoX2EyUmxKODRZV0xFMHhtWTdiU0QxVVFWUjlzMVB4TDNnTk5RYWhaVHpHUGdjcnZVbEUtQy1qVlpGeFZEazJJczN3TDZ5UjJuNVVQcEVUZnRWam5LaVlQMWIzNElua0dpV2ZQeUQ4aTFWWGFhMEVpV3Z4VXNtVWNwRU9XSHdtTXB1LVplWjdFWUtDU0xnT2hUZUxoamVjZHljOVJRb3JsUC1WSjhUV0tYcnB4UlpsN2xUaG5wMzA2VXBfMmFpc3lzeUtOZHRPSmIt?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-28T19:01:26.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Palestinian death toll since start of Gaza war reaches 75,000, Health Ministry says",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQjExUk5WWEZqZkIzSjRlMldKaHZNRUptS3phTWtpNTZMMEtBLW14VnAxTGpCTUY4UFhjVkJmMUwwQkNzOHBseDFSOW1ZTFA1R0t2eVdsbVlsai1UT1pWOXMxenBKajNWQmVJM1VNU21Gb1NuOXZQR1N1T3NtbHoxSWtmSWNZUTJCZHdZ?oc=5",
-      "publisher": "Nacionale",
-      "domain": "nacionale.com",
-      "publishedAt": "2026-12-28T18:46:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Latest news on the war. Gaza: 75,000 Palestinians killed since 7 October",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMGduektnd01uNUtDOUpRMWZ2UV9BcklNV2hkYkRYa2hoczhOckNDNlQ3Q1dGUlhkN2h3Sm9QcFJRcnI0Rm5ZaWdQaW9EUkotOGpRX0VZVzBiazNJT2FCRFViUlZpMG96RGhoeGFkT1dTV1FLQUtGa2p4UDEwODF0a0s3ODM3N0ZQcEVSZVdteHRjczZ2TlR4OFFDSkR2bmZSUXNkdWlxdXo3WmtuaVF1SnVYVnFlSS1uSVRRZUJHcTc?oc=5",
-      "publisher": "Il Sole 24 ORE",
-      "domain": "en.ilsole24ore.com",
-      "publishedAt": "2026-12-28T18:28:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza death toll climbs to 75,000 as Israeli forces kill more Palestinians",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX3lQN1lveDhFajBId2JBYVJWTVFQX2lHYVFydmk0bTA4MF9YUm5mOGVFR2FjSHhKN2QxX0VuVTNVUjN0ZkZIQ2dWZWRoaGVGendfMjdSaVFjN0J2Mm5Sc1NkTVBuU0VNc0RmRzYtNE9uSGlOTlZPdk9VM2xfYVVyWWlBWEtoZkFZQ0xoekFza0kxdnFZRVg2QXBLTjhVbGkyT3hxMmRXQVh2M1ZHSHVKN3I3UTFfUmtZa2M4MWZWOW9Wdw?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-28T18:27:20.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza war death toll reaches 75,000",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxNkNJcjJnM0Z1NnBULTNYS1lPSjI0MWIweklEZmJ6bUpRY2o1Y3ZFRWVOc05nWE5HOWUzYldubXpVRzBBb3ZNQU9MUkhMVDNrMkM0QzYtZ2pndFozNEpwbTBFeXN0S3hzZEtIRFoxLUVLOTA?oc=5",
-      "publisher": "Courthouse News",
-      "domain": "courthousenews.com",
-      "publishedAt": "2026-12-28T18:12:52.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza reports 75,000 deaths since start of Israel war",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON0RoajFnMnV3MlBzVWFVd055VUgwLTZhTVZiZEw5bHp5cWtINkRYYUdqcUdLVG9pSkhja0gwelN5Q2dQRHk2cXFMenpqQWpieEp3WU50eVJXb3owaHZuWFJNRUZTVHUwUC1WSlcxYmlRU1Rjbi1oZjZOQXoyMWc2eWtpRzZ1YXd6WkpjemlnMkhQRXplZFRFNFJSSdIBrgFBVV95cUxNSFpRamNueHNGYW0wTHY0bHJsNWFVMklSaVZVTWdlVjYwSkFiNUMzemcxa0VLeW5wUGFKLXYycjI4Tmxva1F5UnhqV0V1THFwN0NIaWFtNGN1OEllSDdTUkRoN1BBQ21GcW5QZVh5U3IyMXZHX2JJMmVoUm5EUE1IYmg3cW1lQnRaOXgxNVRVekJhM09VUnRLeHpaSTJwV1RYS0VKZWFwMlp6UDN0WFE?oc=5",
-      "publisher": "Gulf News",
-      "domain": "gulfnews.com",
-      "publishedAt": "2026-12-28T18:10:36.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Palestinian death toll since start of Gaza war has reached 75,000, Hamas-run Health Ministry says",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkNJNkdXby1xRGNXWEpEcko2UWFWTkhpYWZJaTh1cmp4aURBOU9RUVJBS285WWQ0Tk0zdnhYUlptNmU1ZXBzbTAtQXoxYkpPMnNxZFdmSjRkdU5oeXhSTi0yMVVyWUhPeVRmQ2NDM1R1ZkU2YWszMTRMamkyQ2JKQmNIdldLc1BzYl9UY1kzYmNFUXQ4dldwcXNic2FxUDZpTk9Xc1BVbUZJUjFKeG1zaE1ISmtGMkx5elFlbUNRR1V1TkZOT01MSHJ5aUNFRC1QWlVOdEkyTWo?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2026-12-28T18:05:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza's Death Toll Passes 75,000 Since October 7, 2023, Health Ministry Says",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR0VGS0JhMkVQMENWa0ozMlNtQnJNTkYyc1IxYTY1X2doX0F2a0Q5c1ZneUJxZ2dSd3hFU24wckhpdUFtZHVUUzI5emx0enpCdUtreW9KZHduazlEMllsMnFKNHB6dVpVZ3dSY2YtOG1Ic3hVR3JNRXJCOVNSeGw0ckJhZmRac3pLQ3NmNkIyY1F5NFYyUXJKRUxYelU1cVlmWUdhbVAtMWlfQUk2aFM3aHYwUnFka3BGRFFfdGRpRXoyaTB2NUtqbkxuZU9vZWdUNVZnVVMySzFvZTB5VFFUYk9Yak84QVFvbWtlMGZHSUloS1RlQ0lj?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2026-12-28T17:49:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza death toll tops 75,000 after nurse killed",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYXdBb3Q3VlkwMEVMTFF3UFhjSklWY1ZmTzRhaGF3M3V1V18yZXdULUJkNDhNOEc5elVUb3J3RmNrTnNYTldlRGJRMGFUbUxsRHVYaFlXZ0c1QUNOMDFiaUNJU2w1aEZuTEU1RXozTFZOanNSdjFmMmpKX2duZzZIVEZFWEJTdDFGTFE?oc=5",
-      "publisher": "EFE - Agencia de noticias",
-      "domain": "efe.com",
-      "publishedAt": "2026-12-28T17:39:25.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81VTFyazBmQjJvVVBiS09BY0RXekkxV0NNNmo4VC1fNy1iWUpPX3BsUW1QMkNJS0huTk5pdVF2S08taTc4Z2M4TGxmazZvUWY3dUM2TndXMjlGaFFHbENwbHl6SkhhOWZVMkZfb3BwVktUcXdkWjRLZHZQZU4?oc=5",
-      "publisher": "CBC",
-      "domain": "cbc.ca",
-      "publishedAt": "2026-12-28T17:18:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli forces use Palestinian girl as human shield, arrest dozens in West Bank raids",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMVRyemZ1RThoQ3ppX042T1pJbmRkeW8zTDk4eS1FTDc3dXN1LUgwMjZXek9sTzktV3BNVmw4OXJRWVJGS3VKOXRSOWZXNXNxekhic3pJX2ZpTms2WS1BeV9mSVF1T2dranE1SWZHZ3ZNNFdwSXZmbUd5Q2VYY3RsTEtFVExnbk1uNEx4YVljNFFoSXBTb2FLaUIwOXJELUpURlB0bWdYYlNhNXR4cW5BWjdCS1had0c3MGh0SVRtWXd0dVVuYXVWWGpsaURaY2N4TlN4V0dlUVpaY1pO?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-28T17:01:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3BXTEhPNENWaW1tOHBYSFF5SU95SHNNRTExaEY1czlyaTZLQnRlVEplbjNsZFdVc1NKbXFCQVZqWHE2VDVCN1N4aC1DV1Y0LWx3VUdVTzBrQ01xVUZBM1hydkZQQ05ReUtPaXl5dll0YWFieW5oc21yM0ZlZlNwUmZ3U01wVUJRc0JKYVZoMUlWQXJXQ3RqYjZSN0dVaUdNaU15SEhnNUJhTmPSAbABQVVfeXFMTXBIbUhweU85WUNUb2djaXYwWmJIRzZPS2tLS2lXa3NYMmFtTWp0cTRIRUIzeVdIYzhWQTBvZ1k5V0hyZ0xyZl96NE5FdzdUdkxHMEtfSHhTRGRxMDlpc2FzUnlBYTVUVkxhcF9yaWQ0Smk0ai05alowaC1QVXY2UDl6R05xUUhrSHpZV2lBelByTmxUMUpmWHFIWGNQQ0s4NzBLRnY0dVBUUWcyZEs5Yl8?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-28T17:00:23.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Mosques urged to give up charity status over ‘gift aid or Gaza’",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTBYQ3lXaVQyS2k3YXdQckh4QUZCRDN1MUhIdWpQZVdyYVMzQUZ4dTZ0VXg4QnVOUmlWV1huZWRoQmpYcTRXY3FhZ3p1d0IyWUFhbU9NRnhORWtkcGh0VXBiX0xGdGUzT0lRNFI3c0RBWUFLcUFLWHo5alpMWTRjUE9iQXhKbkc1SXR6X1d2RDc4aC1Nd2FjN2NYS0RkNTQ3MFkw?oc=5",
-      "publisher": "The Times",
-      "domain": "thetimes.com",
-      "publishedAt": "2026-12-28T16:43:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel’s Post-Netanyahu Government Shows No Sign of Easing Military Pressure on Hezbollah, Hamas",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNFFLWk5pSU5kZ0IyQWM2VURmSzByUlNfWFFRcU5hYkdSWENRbHprOUxhcFVMTV9DM1QzbUpCaEs4UjhTQTQxYzFmOWFCV3k1UmxOOXVmZUdINXRoZXlrX1BzU3ZmMUp6UnRNRVNRLVpUS2VsVjZ4ejhrc2VuWXFqR2lDRlhYR3cxVnE4YzB1V2Zic1UwUGZnVVhWckJMUzhrN1hZbjBDeW55NG1HVWtkQXdNSXo2SkJ4MmRVNE8yejRQSzc3a3c?oc=5",
-      "publisher": "Algemeiner.com",
-      "domain": "algemeiner.com",
-      "publishedAt": "2026-12-28T16:40:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IDF kills three Hamas, Palestinian Islamic Jihad terrorists in series of Gaza strikes over weekend",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlcktwNmR2Y3RZeTRUajZIejY1aEpHRkFFTW5lZ2RiSTY0QXVWRnByd05TdFdIVnUtVTZRZkpsbTJ1SHd1eFgtbk5iR3doSEFfSTlib3BMNWtBc1c2Xy1NV2MxNWExMFg4b0JuNkh3?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-28T16:27:50.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel to promote children's mental health at Unicef after killing nearly 22,000 children in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUUtGWG5hWWFDU2NoUUFyaE5EcTFfTmVZOWZaU0M4N3o0d291a3BiVTQzQTRGeWFZU3hDS1JUU1dPWFFBaVZjMUN5XzZySmtJMW5Rc3RlazFvcE9ZVEFfR1NteTVXS2QxU2ZLSi15dElLQlRpS29HTzNrQ2p1SXBBaFg2VnAyMFlTeS1nQkRnTjM1d3cwQXdBZ0VsWklPSnczaHVyemV4NFpDaU5iLWxUN01KWXV3UTN5NmVqVmRB?oc=5",
-      "publisher": "Middle East Eye",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2026-12-28T16:09:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "NBC News under fire over coverage of Gaza newborn's death",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX21ZV0hhZFNaajBtS085TW1xOElHVUlqSXpMRmQyUmpGR1FLYmV5TGV2RVEwQjBGVElxNkJwUDlKWHUwSXRKSDdSdDZPYjAtYm5hVWx6TlVCY3hDYzlxZGdLeUpsaHZ2TG52aFBlLXVFcUFEOEhxZno5SmhweDJMbVVvY1l3MG5RS0HSAY8BQVVfeXFMTmJmc3BzanVpNTFHeTd5NDRxY3M5UldLUTRFRl9FNXBuQ3phbEVzSERJbjhDMjR1NkVxLWMwT0NrakQ1bWlDSmlSV0Y2a3ZJb2dEVjM3NE1GVXd6dU4xN1ROYjI4aTVsNUoyTVcyZWt1dEJmNWxqeXdXWFhIVkphSTJsa2lqUjZjSlNFV1NMOXc?oc=5",
-      "publisher": "The New Arab",
-      "domain": "newarab.com",
-      "publishedAt": "2026-12-28T16:03:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Surviving Captivity in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFNkVU1IMW5mVDVpR2NPTC1VTG1WNjJEblJyM0tTNmtNYUt1RE9fcHV2b1N1LU9Lb3ptRVFiM25BZlhUVVFQaFNkT3JveVdndUJXc1d0Mzk4TGl6eGJKejgzYm01V1RuSWVoRXZzLXdxMy0xUzNJaFF6UVFNUnduLTRPLW5QMXpSS3c?oc=5",
-      "publisher": "City Journal",
-      "domain": "city-journal.org",
-      "publishedAt": "2026-12-28T16:02:31.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza death toll hits 75,000 as Israeli forces kill Palestinian nurse",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZEVZT1ppUUN0eEVjRHU3VVZ3N28xcFkxQnlFVXZXdHU4XzBtU2FzbEhfeGllMDhKZDE2SXpOSmtKeXhKeWRxQ01LS2NLQkRhOXVJUmJNZElmenAyUjZIaVNmLV9MMm1mSDAyb2ZZcm51OWVaY05yX2lGSTkzOGE1aUE2YVFJckRWUnl3UVJ6UTdZSG1OWE5uZ2JnVW8xc3hYWHlYM3ZManNhdw?oc=5",
-      "publisher": "Yeni Safak English",
-      "domain": "en.yenisafak.com",
-      "publishedAt": "2026-12-28T15:55:33.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-28T15:41:40.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Hamas Identifies Another CPJ-Listed Gaza Journalist as Terrorist Operative, Raising Fresh Questions Over Media Death Toll",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNW55X3U0cTU3bW04ckdsajNhYmZJREZjbE5QVlZidHlMQU5SRUJER2lkYkFHQndNaEY0NWwxS0x3QUQ1R2dHMWduenhpM05GaFhLdXJvYTM2Uk0xWWI4T0Nlbkw5NzVVUUY3QXFHN09XTGdsRkNZZnJqYW1HS2E0R1RzbXl1UjdwZ1owaU1hRnoyQ245anBSb3FJQXdvR25HMlJwMmFDNm85V3l6b3N3TzZEVGgtcjNqZ2Z0QnlnMldSX3NQdGJqOFhLeThSU1F5bmozUmR0T2hxdGF5cDhTa194VlhTZXY2SHJVaUw3TkU?oc=5",
-      "publisher": "Algemeiner.com",
-      "domain": "algemeiner.com",
-      "publishedAt": "2026-12-28T15:38:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Strikes on Gaza Have Killed 84 Palestinians Since Gadi Eisenkot Took Power",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQV9IOEVnd252cnRhVHpBUFMyYWJGNnQwOFNuaEhCMjZyeVBrcThNVUEyNmVIWWRkaUFDTU9RWjEyeFlHODZidDVJZ25MZzhuTmd2akxMaERUanZoUDctN0ZnSWdpcWRVOUZxWDkyRjE3NE1mNTBYeFpyZVd3NXNNVGtQUHktYVhwdjhyMFVHOGUyaDVvT1lBc05jYzVpUGFYbVNac1NNMmplZC1BUlpVTlhIN21QNDJWVnpwWG1vVU44b1dKc3MxcHhxbjk?oc=5",
-      "publisher": "Democracy Now!",
-      "domain": "democracynow.org",
-      "publishedAt": "2026-12-28T15:27:54.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0laVGJyWUFYbmVCcGVrN05NYWUyQ1ZfZGpqcXM2WHE0N0ZPMGJxOE83eVhjVG1hYkZxLWVTT0RIVjRqdHNaXzB3R0FOU0hNd2tEVzZvb2VKbTYxRzEtNXhaRVBFNklWTzVUN000aVlQYjZBSGVSajJXTEd2VVlJSmtXbE1XU2dHNlpNSWRZc1JDRjcwcENQUmNLTHFYMXFCeTl5QjIxdGplb0NoNm91X245clJ2VkNa0gG-AUFVX3lxTE95TFhLSVBtUzhGQ2FiM09lQzBhNUg3dVRmVGdaS2RENjhqU3pVRFBHc1g0LUZvZGVxeWg0UWhmMklDVUgxYVFDVUozaFZQcVM5a0RYd2p3NjVVNHJUZzdDQnZkU0w4bXpQaE9JeWFpNU1VMkE0TzV6dTNEblRlcEYzMTBzRERpaVZnNUtYLTc2MHhBcU9NLUxZTHZlX2ZZYmFHNC0yQzRZNHpHWF9UVTFXY1JvMGxLWHFCdk95TkE?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-28T14:59:54.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Zayed Humanitarian Ship sets sail carrying 5,848 tonnes of Gaza aid",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1V4dWxTZml6c3lBVzgya2RJWGdRa2VkaUFvbHRhOHJ1WmQwcU55YXpLTUdLNEFpa3p3RHlUVi1fZi10T0dBNTBRVlZITEJLbVpqNlNFMjFKWVJiNFdJdkVYVUxQaW5WSUJzZWpfS25tQ1hUNVBPRHlmMFEzZXFSRnRLcjRjbjQxcHdkazNlaEc0LTdNSVZHU1Z6bFNkLXNSdjlEdkFxVFJsZlRXeVRsNklyOWM2NGF2RDFfUkdPYw?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-28T14:58:57.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Hamas: Israeli assassinations will never weaken resistance",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTGZjc29FQU5KV1NlT3VIVUVjRVMtdlZoQ2VTb2diMFBxYmRLdXliVTViSTFlQnFQT0tneXowMl9WTGRqdVZhS0Y5S1NCV3Znc09BUmQxaU1Hc3hWdXVscmg0LVJFV0F1QWNMd1BJZnVVWHRuNWFhcXg4djI2TTZuLXNmRjFKenRDWGhPeHZfN1N1OC1CbDJCOHdWUkF5VnhWMHM1b2VGV3NWVzVpM1NMa1FoUGF2V3lXc0pJekdzbDNkTkxFNkVNZW1jdHBRZw?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-28T14:30:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "“Heil Sinwar”: How the Far Right Turned Hamas’s Leader into a Model of Provocation",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTVQaDN5aE1QTHRYZlRtME9SeVY2Rk1sbFlCUXlNd0hHNDc4TTZlNGJyRDllUlVlbUttemQtbjFJZ1NlN2I1TzFKVkNiRjhSM1ZscFVyakF0UU5qTjN3dG54ci0zVDBXTU9iNHdZcUNyNzFfbWpiZjBQTjN5dEhHOTZwLW1zcW9NWnVpb0d3eGpud3kwVFdSYWVRSmNGeW8?oc=5",
-      "publisher": "International Institute for Counter-Terrorism",
-      "domain": "ict.org.il",
-      "publishedAt": "2026-12-28T14:15:37.000Z",
+      "title": "Gaza war death toll surges past 75,000 as Israeli attacks continue despite ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTg4UVdsdEQtdDNBOF9jUVE0WGRrU090a2M3eG42cUc5NlpkckJIcEI4bTJ1SXRhMUZlRS1JQ1VUcFpXZUNIUjBXUVBTSzFoZmhFX3pQUG8wSG4xb29kai1YMEJBYXF4WmdMTTg0U0F2TlMyQmNORkdxOGsyMHM4NWlXeUJUNUpfcE5yZV9oaXZlbkZEQ1ZNWGFEdHZjeTUteWFicjljeHVoRXBvQURxc1FlUkVpc28?oc=5",
+      "publisher": "Geo News",
+      "domain": "geo.tv",
+      "publishedAt": "2026-12-28T20:13:02.000Z",
       "via": "gnews"
     }
   ],
@@ -1410,16 +1330,9 @@
     {
       "author": "Al Jazeera English",
       "handle": "aljazeera.com",
-      "text": "Morocco’s Israel ties face public opposition over Gaza war https://aje.news/qsogf0",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5rhfemh4t2k",
-      "postedAt": "2026-12-29T01:02:03.952Z"
-    },
-    {
-      "author": "FRANCE 24",
-      "handle": "france24.com",
-      "text": "Le bilan des morts à Gaza atteint 75.000, selon le ministère de la Santé",
-      "url": "https://bsky.app/profile/france24.com/post/3n5rceenmub2c",
-      "postedAt": "2026-12-28T23:32:01.000Z"
+      "text": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5skidfg7p2k",
+      "postedAt": "2026-12-29T11:30:04.316Z"
     }
   ],
   "incidents": [
@@ -1430,7 +1343,7 @@
       "lat": 31.4167,
       "lon": 34.3333,
       "intensity": 4,
-      "reports": 8,
+      "reports": 9,
       "outlets": 8,
       "id": "evt_59621a0a03a696fb",
       "type": "clash",
@@ -1466,6 +1379,72 @@
         {
           "url": "https://www.siasat.com/middle-east-in-2026-wars-spread-ceasefires-falter-and-crises-deepen-3607739/",
           "publisher": "siasat.com"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.hurriyetdailynews.com/gaza-death-toll-hits-75-000-as-palesitnians-face-another-year-of-uncertainty-231150",
+          "publisher": "Hürriyet Daily News"
+        },
+        {
+          "url": "https://www.clickondetroit.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/",
+          "publisher": "clickondetroit.com"
+        },
+        {
+          "url": "https://aa.com.tr/en/middle-east/israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/4174210",
+          "publisher": "aa.com.tr"
+        },
+        {
+          "url": "https://dailytrust.com/gaza-war-death-toll-reaches-75000/",
+          "publisher": "dailytrust.com"
+        },
+        {
+          "url": "https://www.yourdemocracy.net.au/drupal/node/62379",
+          "publisher": "yourdemocracy.net.au"
+        },
+        {
+          "url": "https://ktbb.com/post/?p=1571190",
+          "publisher": "ktbb.com"
+        },
+        {
+          "url": "https://countercurrents.org/2026/12/from-gaza-to-west-bank-israeli-forces-kill-two-palestinian-children-in-one-day/",
+          "publisher": "countercurrents.org"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Jerusalem, Israel",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 3,
+      "id": "evt_9f62259c79030e8e",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
+          "publisher": "aa.com.tr"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
+          "publisher": "Middle East Eye"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/439847",
+          "publisher": "israelnationalnews.com"
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/178245",
+          "publisher": "english.wafa.ps"
         }
       ]
     },
@@ -1497,7 +1476,7 @@
       "reports": 2,
       "outlets": 2,
       "id": "evt_3b84b459504ab0c9",
-      "type": "other",
+      "type": "killings",
       "sources": [
         {
           "url": "https://wrp.org.uk/features/sharafs-killing-will-have-repercussions-for-the-whole-region-mourners-told-at-funeral-of-hezbollah-commander/",
@@ -1506,24 +1485,198 @@
         {
           "url": "https://aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
           "publisher": "aa.com.tr"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
+          "publisher": "Middle East Eye"
         }
       ]
     },
     {
       "at": "2026-12-29T00:00:00.000Z",
-      "category": "armed_clash",
+      "category": "aerial_strike",
       "place": "Jerusalem, Israel",
       "lat": 31.7667,
       "lon": 35.2333,
       "intensity": 2,
       "reports": 1,
       "outlets": 1,
-      "id": "evt_9f62259c79030e8e",
+      "id": "evt_12c090b8da926e13",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
+          "publisher": "Middle East Eye"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Modiin, Israel",
+      "lat": 31.9339,
+      "lon": 34.9856,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_e41dff0f60cd5851",
       "type": "clash",
       "sources": [
         {
-          "url": "https://aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
-          "publisher": "aa.com.tr"
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Tel Hashomer, Israel",
+      "lat": 32.0539,
+      "lon": 34.8481,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_6db5418f0fbee4b0",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/439849",
+          "publisher": "israelnationalnews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Farsh, Israel",
+      "lat": 30.9833,
+      "lon": 35.3333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_feb503cc8efb3b6a",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Farsh, Israel",
+      "lat": 30.9833,
+      "lon": 35.3333,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_18c26713c6084a52",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Hebron, Israel",
+      "lat": 31.5333,
+      "lon": 35.1,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_86ffcbb7bf5eb4fd",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Ashdod, Israel",
+      "lat": 31.7444,
+      "lon": 34.6809,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_29c2beb77d2fc9ca",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.israelnationalnews.com/news/439863",
+          "publisher": "israelnationalnews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Beit Shemesh, Israel",
+      "lat": 31.7496,
+      "lon": 34.9888,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_3a8262496642c11d",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.clevelandjewishnews.com/jns/israel-revives-transit-security-unit-after-attacks-on-arab-bus-drivers/article_ae002c67-4757-5db5-8066-5ffb271c5091.html",
+          "publisher": "clevelandjewishnews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Jaba, Israel",
+      "lat": 32.66,
+      "lon": 34.9487,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a59e8f1636a1cad7",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://english.wafa.ps/Pages/Details/178246",
+          "publisher": "english.wafa.ps"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-29T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Jerusalem, Israel",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 1,
+      "id": "evt_92ddca0ae608b232",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
+          "publisher": "Middle East Eye"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
+          "publisher": "Middle East Eye"
         }
       ]
     },
@@ -1818,78 +1971,6 @@
       ]
     },
     {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Jerusalem, Israel",
-      "lat": 31.7667,
-      "lon": 35.2333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_2865018ea08cf4f4",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.theglobeandmail.com/world/article-israel-launches-series-of-strikes-on-eastern-lebanon/",
-          "publisher": "theglobeandmail.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Yerushalayim, Israel",
-      "lat": 31.7667,
-      "lon": 35.2333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_5eb86c561d6760b4",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://www.theyeshivaworld.com/news/israel-news/2642176/violent-clashes-police-officer-and-idf-soldier-injured-in-modiin-illit-seven-arrested.html",
-          "publisher": "theyeshivaworld.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Hebron, Israel",
-      "lat": 31.5333,
-      "lon": 35.1,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_7f6b00de0a7ed4fc",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://aa.com.tr/en/middle-east/israeli-army-arrests-37-palestinians-including-2-journalists-in-west-bank-raids/4172998",
-          "publisher": "aa.com.tr"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-28T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Patish, Israel",
-      "lat": 31.3279,
-      "lon": 34.5591,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_d15c7a526698a0fe",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "http://www.rexburgstandardjournal.com/opinion/opinion-a-light-that-shines-in-the-darkness/article_cd6fe996-9a7f-4e51-ab3f-523494db5cbb.html",
-          "publisher": "rexburgstandardjournal.com"
-        }
-      ]
-    },
-    {
       "at": "2026-12-27T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Gaza, Israel",
@@ -2176,150 +2257,6 @@
         {
           "url": "https://www.the-star.co.ke/news/world/2026-12-27-scores-injured-as-pro-netanyahu-protesters-clash-with-israeli-police",
           "publisher": "the-star.co.ke"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Shifa, Israel",
-      "lat": 32.45,
-      "lon": 35.5333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_d0723e68a770642d",
-      "type": "air",
-      "sources": [
-        {
-          "url": "http://www.dailyadvance.com/news/world/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/article_99ccb273-2b9c-5947-86a7-851215eecd91.html",
-          "publisher": "dailyadvance.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Jerusalem, Israel",
-      "lat": 31.7667,
-      "lon": 35.2333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_5d679570d44faa8a",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-26/ty-article/.premium/chief-rabbi-of-western-wall-pepper-sprayed-by-haredi-extremists-in-jerusalem/000001a2-b3bd-d93f-a5ee-f7ffc0a40000",
-          "publisher": "Haaretz"
-        },
-        {
-          "url": "https://www.theyeshivaworld.com/news/israel-news/2641583/rav-hakosel-harav-shmuel-rabinowitz-viciously-attacked-by-chareidi-extremists-on-friday-night-in-yerushalayim.html",
-          "publisher": "theyeshivaworld.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Shifa, Israel",
-      "lat": 32.45,
-      "lon": 35.5333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_bc47932cceb7bfb9",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "http://www.dailyadvance.com/news/world/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/article_99ccb273-2b9c-5947-86a7-851215eecd91.html",
-          "publisher": "dailyadvance.com"
-        },
-        {
-          "url": "https://www.ghanamma.com/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news-13/",
-          "publisher": "ghanamma.com"
-        },
-        {
-          "url": "https://theshillongtimes.com/2026/12/27/israeli-fire-kills-four-in-gaza/",
-          "publisher": "theshillongtimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Modiin, Israel",
-      "lat": 31.9339,
-      "lon": 34.9856,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_e0601e9abba373e0",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.theage.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html",
-          "publisher": "theage.com.au"
-        },
-        {
-          "url": "https://www.adn.com/nation-world/2026/12/26/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/",
-          "publisher": "adn.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Gaza, Israel",
-      "lat": 31.4167,
-      "lon": 34.3333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_8a468c1b3d564c6f",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://www.arabnews.com/middle-east/israeli-father-says-armys-admission-it-killed-his-hostage-son-reopens-raw-wound-3017875",
-          "publisher": "Arab News"
-        },
-        {
-          "url": "https://www.thenational.scot/news/26848005.uk-urged-act-hussam-abu-safiya-held-israel-two-years/",
-          "publisher": "thenational.scot"
-        },
-        {
-          "url": "https://kenya-today.com/report-turkey-places-hamas-leader-under-tight-security-amid-assassination-fears-48148/",
-          "publisher": "kenya-today.com"
-        },
-        {
-          "url": "https://www.ibtimes.com/idf-says-hezbollah-chief-killed-near-beirut-3811309",
-          "publisher": "ibtimes.com"
-        },
-        {
-          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784211/our-father-is-innocent-family-demands-release-of-gaza-hospital-director",
-          "publisher": "presstv.co.uk"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Tel Aviv, Israel",
-      "lat": 32.0667,
-      "lon": 34.7667,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_f2803dfbc277f362",
-      "type": "other",
-      "sources": [
-        {
-          "url": "http://www.jpost.com/israel-news/article-919426",
-          "publisher": "The Jerusalem Post"
-        },
-        {
-          "url": "https://www.theage.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html",
-          "publisher": "theage.com.au"
         }
       ]
     },
@@ -2904,38 +2841,38 @@
       ]
     }
   ],
-  "sourceCount": 838,
+  "sourceCount": 850,
   "outlets": [
     {
       "name": "The Jerusalem Post",
-      "count": 84
-    },
-    {
-      "name": "israelnationalnews.com",
-      "count": 42
+      "count": 82
     },
     {
       "name": "Middle East Eye",
-      "count": 40
+      "count": 45
+    },
+    {
+      "name": "israelnationalnews.com",
+      "count": 45
+    },
+    {
+      "name": "Al Jazeera",
+      "count": 35
     },
     {
       "name": "presstv.co.uk",
       "count": 32
     },
     {
-      "name": "Al Jazeera",
-      "count": 30
-    },
-    {
       "name": "aa.com.tr",
-      "count": 28
-    },
-    {
-      "name": "theyeshivaworld.com",
-      "count": 25
+      "count": 29
     },
     {
       "name": "english.wafa.ps",
+      "count": 27
+    },
+    {
+      "name": "theyeshivaworld.com",
       "count": 25
     },
     {
@@ -2983,11 +2920,15 @@
       "count": 8
     },
     {
+      "name": "The National",
+      "count": 8
+    },
+    {
       "name": "The Guardian",
       "count": 8
     },
     {
-      "name": "The National",
+      "name": "countercurrents.org",
       "count": 7
     },
     {
@@ -3031,6 +2972,10 @@
       "count": 6
     },
     {
+      "name": "clevelandjewishnews.com",
+      "count": 6
+    },
+    {
       "name": "albawaba.net",
       "count": 6
     },
@@ -3040,10 +2985,6 @@
     },
     {
       "name": "hindustantimes.com",
-      "count": 6
-    },
-    {
-      "name": "countercurrents.org",
       "count": 6
     },
     {
@@ -3059,15 +3000,7 @@
       "count": 5
     },
     {
-      "name": "clevelandjewishnews.com",
-      "count": 5
-    },
-    {
       "name": "dailyadvance.com",
-      "count": 5
-    },
-    {
-      "name": "Haaretz",
       "count": 5
     },
     {
@@ -3103,8 +3036,12 @@
       "count": 5
     },
     {
-      "name": "PressTV",
+      "name": "Anadolu Ajansı",
       "count": 5
+    },
+    {
+      "name": "Hürriyet Daily News",
+      "count": 4
     },
     {
       "name": "ghanamma.com",
@@ -3159,7 +3096,15 @@
       "count": 4
     },
     {
+      "name": "Euronews",
+      "count": 4
+    },
+    {
       "name": "geo.tv",
+      "count": 3
+    },
+    {
+      "name": "clickondetroit.com",
       "count": 3
     },
     {
@@ -3204,6 +3149,10 @@
     },
     {
       "name": "honestreporting.com",
+      "count": 3
+    },
+    {
+      "name": "Haaretz",
       "count": 3
     },
     {
@@ -3303,15 +3252,15 @@
       "count": 3
     },
     {
-      "name": "The Times of Israel",
-      "count": 3
-    },
-    {
-      "name": "The Washington Post",
+      "name": "A News",
       "count": 3
     },
     {
       "name": "deccanchronicle.com",
+      "count": 2
+    },
+    {
+      "name": "yourdemocracy.net.au",
       "count": 2
     },
     {
@@ -3431,10 +3380,6 @@
       "count": 2
     },
     {
-      "name": "Hürriyet Daily News",
-      "count": 2
-    },
-    {
       "name": "dailypioneer.com",
       "count": 2
     },
@@ -3467,10 +3412,6 @@
       "count": 2
     },
     {
-      "name": "clickondetroit.com",
-      "count": 2
-    },
-    {
       "name": "news.crossmap.com",
       "count": 2
     },
@@ -3500,10 +3441,6 @@
     },
     {
       "name": "marxist.com",
-      "count": 2
-    },
-    {
-      "name": "cbc.ca",
       "count": 2
     }
   ],
