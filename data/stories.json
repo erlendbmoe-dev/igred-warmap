@@ -1,18 +1,18 @@
 {
   "artifactVersion": 1,
-  "generatedAt": "2026-12-29T20:53:21.417Z",
+  "generatedAt": "2026-12-30T01:59:39.979Z",
   "windowDays": 7,
-  "articlesConsidered": 420,
-  "storiesOutOfField": 283,
-  "feedsOk": 18,
+  "articlesConsidered": 402,
+  "storiesOutOfField": 270,
+  "feedsOk": 17,
   "feedsTotal": 19,
   "stories": [
     {
-      "id": "story_ff3fec45a241ed4f",
-      "headline": "UN Security Council members spar over US strike on Cuba, international law",
+      "id": "story_3d29cae538df18b8",
+      "headline": "US military attack on Cuba violates international law says UN chief",
       "headlineFrom": {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+        "publisher": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169081"
       },
       "themes": [
         {
@@ -24,17 +24,7 @@
             "attack on",
             "strikes on"
           ],
-          "score": 14
-        },
-        {
-          "id": "diplomacy",
-          "label": "Diplomacy",
-          "labelNb": "Diplomati",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "envoy"
-          ],
-          "score": 1
+          "score": 13
         },
         {
           "id": "military_posture",
@@ -55,6 +45,16 @@
             "protests"
           ],
           "score": 1
+        },
+        {
+          "id": "sanctions_coercion",
+          "label": "Sanctions and coercion",
+          "labelNb": "Sanksjoner og tvangsmidler",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "sanctions"
+          ],
+          "score": 1
         }
       ],
       "countries": [
@@ -63,21 +63,21 @@
           "name": "Cuba"
         },
         {
+          "fips": "US",
+          "name": "United States"
+        },
+        {
           "fips": "CH",
           "name": "China"
         },
         {
           "fips": "RS",
           "name": "Russia"
-        },
-        {
-          "fips": "US",
-          "name": "United States"
         }
       ],
       "firstSeenAt": "2026-12-28T12:00:00.000Z",
-      "lastSeenAt": "2026-12-29T20:40:58.000Z",
-      "articleCount": 9,
+      "lastSeenAt": "2026-12-30T01:21:28.000Z",
+      "articleCount": 11,
       "distinctPublishers": 6,
       "tiers": [
         1,
@@ -92,6 +92,13 @@
           "publisher": "UN News",
           "tier": 3,
           "publishedAt": "2026-12-28T12:00:00.000Z"
+        },
+        {
+          "title": "Why the United States attacked Cuba after months of pressure",
+          "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
+          "publisher": "Euronews",
+          "tier": 1,
+          "publishedAt": "2026-12-28T14:39:11.000Z"
         },
         {
           "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
@@ -122,13 +129,6 @@
           "publishedAt": "2026-12-29T16:07:07.000Z"
         },
         {
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "publisher": "The Guardian",
-          "tier": 2,
-          "publishedAt": "2026-12-29T19:06:27.000Z"
-        },
-        {
           "title": "UN Security Council members spar over US strike on Cuba, international law",
           "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
           "publisher": "Al Jazeera",
@@ -136,18 +136,32 @@
           "publishedAt": "2026-12-29T19:15:05.000Z"
         },
         {
-          "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+          "title": "Why has Trump attacked Cuba now?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "tier": 1,
+          "publishedAt": "2026-12-29T20:42:46.000Z"
+        },
+        {
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "publisher": "The Guardian",
+          "tier": 2,
+          "publishedAt": "2026-12-29T21:44:29.000Z"
+        },
+        {
+          "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
           "publisher": "The Guardian",
           "tier": 2,
-          "publishedAt": "2026-12-29T20:20:29.000Z"
+          "publishedAt": "2026-12-30T00:19:55.000Z"
         },
         {
           "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "tier": 1,
-          "publishedAt": "2026-12-29T20:40:58.000Z"
+          "publishedAt": "2026-12-30T01:21:28.000Z"
         }
       ],
       "provenance": [
@@ -158,7 +172,16 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
           "publisher": "UN News",
           "publishedAt": "2026-12-28T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:euronews",
+          "sourceName": "Euronews",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-28T14:39:11.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:nyt-world",
@@ -167,7 +190,7 @@
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
           "publisher": "The New York Times",
           "publishedAt": "2026-12-29T05:47:03.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:un-news",
@@ -176,7 +199,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
           "publisher": "UN News",
           "publishedAt": "2026-12-29T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:nyt-world",
@@ -185,7 +208,7 @@
           "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
           "publisher": "The New York Times",
           "publishedAt": "2026-12-29T14:11:25.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:euronews",
@@ -194,16 +217,7 @@
           "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
           "publisher": "Euronews",
           "publishedAt": "2026-12-29T16:07:07.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:guardian-world",
-          "sourceName": "The Guardian",
-          "sourceTier": 2,
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "publisher": "The Guardian",
-          "publishedAt": "2026-12-29T19:06:27.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:aljazeera",
@@ -212,7 +226,25 @@
           "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-29T19:15:05.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:aljazeera",
+          "sourceName": "Al Jazeera",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T20:42:46.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:guardian-world",
+          "sourceName": "The Guardian",
+          "sourceTier": 2,
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-29T21:44:29.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:guardian-world",
@@ -220,8 +252,8 @@
           "sourceTier": 2,
           "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
           "publisher": "The Guardian",
-          "publishedAt": "2026-12-29T20:20:29.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "publishedAt": "2026-12-30T00:19:55.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:bbc-world",
@@ -229,17 +261,17 @@
           "sourceTier": 1,
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
-          "publishedAt": "2026-12-29T20:40:58.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "publishedAt": "2026-12-30T01:21:28.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
     {
-      "id": "story_d2ed8e25ba7ef060",
-      "headline": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "id": "story_5cda09e84c0bc316",
+      "headline": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
       "headlineFrom": {
-        "publisher": "The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
       },
       "themes": [
         {
@@ -306,11 +338,11 @@
           "publishedAt": "2026-12-28T13:06:30.000Z"
         },
         {
-          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-          "publisher": "The New York Times",
-          "tier": 2,
-          "publishedAt": "2026-12-28T13:12:47.000Z"
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "tier": 1,
+          "publishedAt": "2026-12-29T00:02:30.000Z"
         },
         {
           "title": "Hasina's failed return poses a dilemma for India",
@@ -349,7 +381,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-27T07:15:17.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:guardian-world",
@@ -358,7 +390,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-28T06:27:01.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:guardian-world",
@@ -367,16 +399,16 @@
           "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-28T13:06:30.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
-          "sourceId": "rss:nyt-world",
-          "sourceName": "The New York Times",
-          "sourceTier": 2,
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-28T13:12:47.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "sourceId": "rss:bbc-world",
+          "sourceName": "BBC News",
+          "sourceTier": 1,
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-29T00:02:30.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:dw-world",
@@ -385,7 +417,7 @@
           "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
           "publisher": "Deutsche Welle",
           "publishedAt": "2026-12-29T12:24:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:scmp",
@@ -394,7 +426,7 @@
           "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-29T14:51:06.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:dw-world",
@@ -403,7 +435,7 @@
           "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
           "publisher": "Deutsche Welle",
           "publishedAt": "2026-12-29T15:51:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:aljazeera",
@@ -412,7 +444,217 @@
           "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-29T18:51:11.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        }
+      ]
+    },
+    {
+      "id": "story_b0dde9ca6daa3565",
+      "headline": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+      "headlineFrom": {
+        "publisher": "South China Morning Post",
+        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire"
+      },
+      "themes": [
+        {
+          "id": "armed_conflict",
+          "label": "Armed conflict",
+          "labelNb": "Væpnet konflikt",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "ceasefire",
+            "missile strike",
+            "war"
+          ],
+          "score": 10
+        },
+        {
+          "id": "diplomacy",
+          "label": "Diplomacy",
+          "labelNb": "Diplomati",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "talks"
+          ],
+          "score": 1
+        }
+      ],
+      "countries": [
+        {
+          "fips": "UP",
+          "name": "Ukraine"
+        },
+        {
+          "fips": "RS",
+          "name": "Russia"
+        },
+        {
+          "fips": "BO",
+          "name": "Belarus"
+        }
+      ],
+      "firstSeenAt": "2026-12-29T16:51:25.000Z",
+      "lastSeenAt": "2026-12-30T00:59:52.000Z",
+      "articleCount": 3,
+      "distinctPublishers": 3,
+      "tiers": [
+        1,
+        2
+      ],
+      "prominence": 3,
+      "articles": [
+        {
+          "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+          "publisher": "South China Morning Post",
+          "tier": 2,
+          "publishedAt": "2026-12-29T16:51:25.000Z"
+        },
+        {
+          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+          "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+          "publisher": "The Washington Post",
+          "tier": 2,
+          "publishedAt": "2026-12-29T18:00:00.000Z"
+        },
+        {
+          "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+          "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+          "publisher": "France 24",
+          "tier": 1,
+          "publishedAt": "2026-12-30T00:59:52.000Z"
+        }
+      ],
+      "provenance": [
+        {
+          "sourceId": "rss:scmp",
+          "sourceName": "South China Morning Post",
+          "sourceTier": 2,
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2026-12-29T16:51:25.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:wapo-world",
+          "sourceName": "The Washington Post",
+          "sourceTier": 2,
+          "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+          "publisher": "The Washington Post",
+          "publishedAt": "2026-12-29T18:00:00.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:france24",
+          "sourceName": "France 24",
+          "sourceTier": 1,
+          "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-30T00:59:52.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        }
+      ]
+    },
+    {
+      "id": "story_d6becd4dd045cf96",
+      "headline": "Gaza death toll passes 75,000, Health Ministry says",
+      "headlineFrom": {
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
+      },
+      "themes": [
+        {
+          "id": "armed_conflict",
+          "label": "Armed conflict",
+          "labelNb": "Væpnet konflikt",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "airstrikes",
+            "ceasefire",
+            "killed in"
+          ],
+          "score": 4
+        },
+        {
+          "id": "humanitarian",
+          "label": "Humanitarian",
+          "labelNb": "Humanitært",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "malnutrition"
+          ],
+          "score": 1
+        }
+      ],
+      "countries": [
+        {
+          "fips": "WE",
+          "name": "Gaza"
+        },
+        {
+          "fips": "IS",
+          "name": "Israel"
+        }
+      ],
+      "firstSeenAt": "2026-12-29T12:14:48.000Z",
+      "lastSeenAt": "2026-12-29T21:16:47.000Z",
+      "articleCount": 3,
+      "distinctPublishers": 3,
+      "tiers": [
+        1,
+        2
+      ],
+      "prominence": 3,
+      "articles": [
+        {
+          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+          "publisher": "Euronews",
+          "tier": 1,
+          "publishedAt": "2026-12-29T12:14:48.000Z"
+        },
+        {
+          "title": "Gaza death toll passes 75,000, Health Ministry says",
+          "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+          "publisher": "The Washington Post",
+          "tier": 2,
+          "publishedAt": "2026-12-29T15:00:00.000Z"
+        },
+        {
+          "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+          "publisher": "The Guardian",
+          "tier": 2,
+          "publishedAt": "2026-12-29T21:16:47.000Z"
+        }
+      ],
+      "provenance": [
+        {
+          "sourceId": "rss:euronews",
+          "sourceName": "Euronews",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-29T12:14:48.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:wapo-world",
+          "sourceName": "The Washington Post",
+          "sourceTier": 2,
+          "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+          "publisher": "The Washington Post",
+          "publishedAt": "2026-12-29T15:00:00.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:guardian-world",
+          "sourceName": "The Guardian",
+          "sourceTier": 2,
+          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-29T21:16:47.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -503,7 +745,7 @@
           "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
           "publisher": "The Washington Post",
           "publishedAt": "2026-12-28T21:00:01.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:guardian-world",
@@ -512,7 +754,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-29T12:08:45.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:bbc-world",
@@ -521,7 +763,7 @@
           "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-29T16:44:33.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:nyt-world",
@@ -530,259 +772,7 @@
           "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
           "publisher": "The New York Times",
           "publishedAt": "2026-12-29T19:39:46.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_d6becd4dd045cf96",
-      "headline": "Gaza death toll passes 75,000, Health Ministry says",
-      "headlineFrom": {
-        "publisher": "The Washington Post",
-        "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
-      },
-      "themes": [
-        {
-          "id": "armed_conflict",
-          "label": "Armed conflict",
-          "labelNb": "Væpnet konflikt",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "airstrikes",
-            "ceasefire",
-            "killed in"
-          ],
-          "score": 4
-        },
-        {
-          "id": "humanitarian",
-          "label": "Humanitarian",
-          "labelNb": "Humanitært",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "malnutrition"
-          ],
-          "score": 1
-        }
-      ],
-      "countries": [
-        {
-          "fips": "WE",
-          "name": "Gaza"
-        },
-        {
-          "fips": "IS",
-          "name": "Israel"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T12:14:48.000Z",
-      "lastSeenAt": "2026-12-29T16:58:14.000Z",
-      "articleCount": 4,
-      "distinctPublishers": 4,
-      "tiers": [
-        1,
-        2
-      ],
-      "prominence": 3,
-      "articles": [
-        {
-          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-          "publisher": "Euronews",
-          "tier": 1,
-          "publishedAt": "2026-12-29T12:14:48.000Z"
-        },
-        {
-          "title": "Gaza death toll passes 75,000, Health Ministry says",
-          "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
-          "publisher": "The Washington Post",
-          "tier": 2,
-          "publishedAt": "2026-12-29T15:00:00.000Z"
-        },
-        {
-          "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "tier": 1,
-          "publishedAt": "2026-12-29T16:39:01.000Z"
-        },
-        {
-          "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-          "publisher": "The Guardian",
-          "tier": 2,
-          "publishedAt": "2026-12-29T16:58:14.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:euronews",
-          "sourceName": "Euronews",
-          "sourceTier": 1,
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-29T12:14:48.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:wapo-world",
-          "sourceName": "The Washington Post",
-          "sourceTier": 2,
-          "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
-          "publisher": "The Washington Post",
-          "publishedAt": "2026-12-29T15:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:aljazeera",
-          "sourceName": "Al Jazeera",
-          "sourceTier": 1,
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-29T16:39:01.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:guardian-world",
-          "sourceName": "The Guardian",
-          "sourceTier": 2,
-          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-          "publisher": "The Guardian",
-          "publishedAt": "2026-12-29T16:58:14.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_3311ca1895482bd5",
-      "headline": "Protests erupt across US against attack on Cuba",
-      "headlineFrom": {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
-      },
-      "themes": [
-        {
-          "id": "armed_conflict",
-          "label": "Armed conflict",
-          "labelNb": "Væpnet konflikt",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "airstrikes",
-            "attack on",
-            "strikes on"
-          ],
-          "score": 8
-        },
-        {
-          "id": "political_instability",
-          "label": "Political instability",
-          "labelNb": "Politisk ustabilitet",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "protests"
-          ],
-          "score": 8
-        },
-        {
-          "id": "diplomacy",
-          "label": "Diplomacy",
-          "labelNb": "Diplomati",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "diplomatic"
-          ],
-          "score": 1
-        }
-      ],
-      "countries": [
-        {
-          "fips": "CU",
-          "name": "Cuba"
-        },
-        {
-          "fips": "GM",
-          "name": "Berlin"
-        },
-        {
-          "fips": "US",
-          "name": "United States"
-        }
-      ],
-      "firstSeenAt": "2026-12-28T19:10:34.000Z",
-      "lastSeenAt": "2026-12-29T15:45:19.000Z",
-      "articleCount": 4,
-      "distinctPublishers": 4,
-      "tiers": [
-        1,
-        2
-      ],
-      "prominence": 3,
-      "articles": [
-        {
-          "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-          "publisher": "Euronews",
-          "tier": 1,
-          "publishedAt": "2026-12-28T19:10:34.000Z"
-        },
-        {
-          "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-          "publisher": "The New York Times",
-          "tier": 2,
-          "publishedAt": "2026-12-28T22:44:30.000Z"
-        },
-        {
-          "title": "Protests erupt across US against attack on Cuba",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "tier": 1,
-          "publishedAt": "2026-12-29T15:07:20.000Z"
-        },
-        {
-          "title": "Cuba : Protests against US strikes held around the world",
-          "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-          "publisher": "France 24",
-          "tier": 1,
-          "publishedAt": "2026-12-29T15:45:19.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:euronews",
-          "sourceName": "Euronews",
-          "sourceTier": 1,
-          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-28T19:10:34.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:nyt-world",
-          "sourceName": "The New York Times",
-          "sourceTier": 2,
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-          "publisher": "The New York Times",
-          "publishedAt": "2026-12-28T22:44:30.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:aljazeera",
-          "sourceName": "Al Jazeera",
-          "sourceTier": 1,
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-29T15:07:20.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:france24",
-          "sourceName": "France 24",
-          "sourceTier": 1,
-          "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T15:45:19.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -857,7 +847,7 @@
           "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
           "publisher": "Euronews",
           "publishedAt": "2026-12-27T07:00:36.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:bbc-world",
@@ -866,7 +856,7 @@
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-27T17:51:10.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:guardian-world",
@@ -875,16 +865,16 @@
           "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-27T18:18:58.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
     {
-      "id": "story_f87369e0c66baa93",
-      "headline": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "id": "story_c84393c8d817702c",
+      "headline": "Russia planning massive attack before New Year truce, Zelenskyy warns",
       "headlineFrom": {
-        "publisher": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+        "publisher": "Euronews",
+        "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
       },
       "themes": [
         {
@@ -893,78 +883,72 @@
           "labelNb": "Væpnet konflikt",
           "field": "geopolitical_risk",
           "matchedTerms": [
-            "attack on",
-            "strikes on"
+            "truce"
           ],
-          "score": 5
+          "score": 3
         }
       ],
       "countries": [
         {
-          "fips": "CU",
-          "name": "Cuba"
-        },
-        {
-          "fips": "CH",
-          "name": "China"
-        },
-        {
           "fips": "RS",
           "name": "Russia"
+        },
+        {
+          "fips": "UP",
+          "name": "Ukraine"
         }
       ],
-      "firstSeenAt": "2026-12-29T17:43:02.000Z",
-      "lastSeenAt": "2026-12-29T18:57:39.000Z",
+      "firstSeenAt": "2026-12-29T15:41:53.000Z",
+      "lastSeenAt": "2026-12-29T23:24:49.000Z",
       "articleCount": 2,
       "distinctPublishers": 2,
       "tiers": [
-        1,
-        2
+        1
       ],
       "prominence": 2,
       "articles": [
         {
-          "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-          "publisher": "Al Jazeera",
+          "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+          "publisher": "Euronews",
           "tier": 1,
-          "publishedAt": "2026-12-29T17:43:02.000Z"
+          "publishedAt": "2026-12-29T15:41:53.000Z"
         },
         {
-          "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-          "publisher": "The Guardian",
-          "tier": 2,
-          "publishedAt": "2026-12-29T18:57:39.000Z"
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "tier": 1,
+          "publishedAt": "2026-12-29T23:24:49.000Z"
         }
       ],
       "provenance": [
         {
+          "sourceId": "rss:euronews",
+          "sourceName": "Euronews",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-29T15:41:53.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
           "sourceId": "rss:aljazeera",
           "sourceName": "Al Jazeera",
           "sourceTier": 1,
-          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
           "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-29T17:43:02.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:guardian-world",
-          "sourceName": "The Guardian",
-          "sourceTier": 2,
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-          "publisher": "The Guardian",
-          "publishedAt": "2026-12-29T18:57:39.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "publishedAt": "2026-12-29T23:24:49.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
     {
-      "id": "story_9969fac9b53b25fb",
-      "headline": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
+      "id": "story_3bfa0a124e6ff8b4",
+      "headline": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
       "headlineFrom": {
-        "publisher": "Euronews",
-        "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana"
+        "publisher": "Financial Times",
+        "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
       },
       "themes": [
         {
@@ -977,6 +961,16 @@
             "strikes on"
           ],
           "score": 5
+        },
+        {
+          "id": "hybrid_security",
+          "label": "Hybrid and cyber",
+          "labelNb": "Hybrid og digital sikkerhet",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "cyber attack"
+          ],
+          "score": 1
         }
       ],
       "countries": [
@@ -985,17 +979,17 @@
           "name": "Cuba"
         },
         {
-          "fips": "RS",
-          "name": "Russia"
-        },
-        {
           "fips": "CH",
           "name": "China"
+        },
+        {
+          "fips": "RS",
+          "name": "Russia"
         }
       ],
-      "firstSeenAt": "2026-12-29T17:31:55.000Z",
-      "lastSeenAt": "2026-12-29T18:18:13.000Z",
-      "articleCount": 2,
+      "firstSeenAt": "2026-12-29T09:57:39.000Z",
+      "lastSeenAt": "2026-12-29T22:00:17.000Z",
+      "articleCount": 5,
       "distinctPublishers": 2,
       "tiers": [
         1,
@@ -1003,6 +997,13 @@
       ],
       "prominence": 2,
       "articles": [
+        {
+          "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
+          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "tier": 2,
+          "publishedAt": "2026-12-29T09:57:39.000Z"
+        },
         {
           "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
           "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
@@ -1011,14 +1012,37 @@
           "publishedAt": "2026-12-29T17:31:55.000Z"
         },
         {
+          "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+          "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "tier": 2,
+          "publishedAt": "2026-12-29T17:50:04.000Z"
+        },
+        {
           "title": "Russia and China condemn US strikes on Cuba",
           "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
           "publisher": "Financial Times",
           "tier": 2,
           "publishedAt": "2026-12-29T18:18:13.000Z"
+        },
+        {
+          "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "tier": 2,
+          "publishedAt": "2026-12-29T22:00:17.000Z"
         }
       ],
       "provenance": [
+        {
+          "sourceId": "rss:ft-world",
+          "sourceName": "Financial Times",
+          "sourceTier": 2,
+          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2026-12-29T09:57:39.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
         {
           "sourceId": "rss:euronews",
           "sourceName": "Euronews",
@@ -1026,7 +1050,16 @@
           "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
           "publisher": "Euronews",
           "publishedAt": "2026-12-29T17:31:55.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:ft-world",
+          "sourceName": "Financial Times",
+          "sourceTier": 2,
+          "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2026-12-29T17:50:04.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:ft-world",
@@ -1035,77 +1068,72 @@
           "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
           "publisher": "Financial Times",
           "publishedAt": "2026-12-29T18:18:13.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        },
+        {
+          "sourceId": "rss:ft-world",
+          "sourceName": "Financial Times",
+          "sourceTier": 2,
+          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2026-12-29T22:00:17.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
     {
-      "id": "story_b0dde9ca6daa3565",
-      "headline": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+      "id": "story_2beae0d2f6753484",
+      "headline": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
       "headlineFrom": {
         "publisher": "South China Morning Post",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire"
+        "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
       },
       "themes": [
         {
-          "id": "armed_conflict",
-          "label": "Armed conflict",
-          "labelNb": "Væpnet konflikt",
-          "field": "geopolitical_risk",
+          "id": "labour_migration",
+          "label": "Labour and migration",
+          "labelNb": "Arbeid og migrasjon",
+          "field": "economic_development",
           "matchedTerms": [
-            "ceasefire",
-            "missile strike",
-            "war"
+            "migrants",
+            "migration"
           ],
-          "score": 8
-        },
-        {
-          "id": "diplomacy",
-          "label": "Diplomacy",
-          "labelNb": "Diplomati",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "talks"
-          ],
-          "score": 1
+          "score": 4
         }
       ],
       "countries": [
         {
-          "fips": "UP",
-          "name": "Ukraine"
+          "fips": "SP",
+          "name": "Spain"
         },
         {
-          "fips": "RS",
-          "name": "Russia"
-        },
-        {
-          "fips": "BO",
-          "name": "Belarus"
+          "fips": "GA",
+          "name": "Gambia"
         }
       ],
-      "firstSeenAt": "2026-12-29T16:51:25.000Z",
-      "lastSeenAt": "2026-12-29T18:00:00.000Z",
+      "firstSeenAt": "2026-12-29T14:26:03.000Z",
+      "lastSeenAt": "2026-12-29T21:06:31.000Z",
       "articleCount": 2,
       "distinctPublishers": 2,
       "tiers": [
+        1,
         2
       ],
       "prominence": 2,
       "articles": [
         {
-          "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+          "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+          "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
           "publisher": "South China Morning Post",
           "tier": 2,
-          "publishedAt": "2026-12-29T16:51:25.000Z"
+          "publishedAt": "2026-12-29T14:26:03.000Z"
         },
         {
-          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-          "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
-          "publisher": "The Washington Post",
-          "tier": 2,
-          "publishedAt": "2026-12-29T18:00:00.000Z"
+          "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "tier": 1,
+          "publishedAt": "2026-12-29T21:06:31.000Z"
         }
       ],
       "provenance": [
@@ -1113,30 +1141,40 @@
           "sourceId": "rss:scmp",
           "sourceName": "South China Morning Post",
           "sourceTier": 2,
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+          "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
           "publisher": "South China Morning Post",
-          "publishedAt": "2026-12-29T16:51:25.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "publishedAt": "2026-12-29T14:26:03.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
-          "sourceId": "rss:wapo-world",
-          "sourceName": "The Washington Post",
-          "sourceTier": 2,
-          "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
-          "publisher": "The Washington Post",
-          "publishedAt": "2026-12-29T18:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "sourceId": "rss:aljazeera",
+          "sourceName": "Al Jazeera",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T21:06:31.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
     {
-      "id": "story_994c8ac9c11ea90b",
-      "headline": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "id": "story_da8dd8ec8ea917d0",
+      "headline": "Protests against the U.S. attack on Cuba break out in cities around the world.",
       "headlineFrom": {
-        "publisher": "France 24",
-        "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+        "publisher": "The New York Times",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
       },
       "themes": [
+        {
+          "id": "political_instability",
+          "label": "Political instability",
+          "labelNb": "Politisk ustabilitet",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "protests"
+          ],
+          "score": 4
+        },
         {
           "id": "armed_conflict",
           "label": "Armed conflict",
@@ -1144,103 +1182,9 @@
           "field": "geopolitical_risk",
           "matchedTerms": [
             "attack on",
-            "ceasefire",
-            "front line",
-            "strikes on",
-            "truce"
-          ],
-          "score": 10
-        }
-      ],
-      "countries": [
-        {
-          "fips": "UP",
-          "name": "Ukraine"
-        },
-        {
-          "fips": "RS",
-          "name": "Russia"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T14:43:12.000Z",
-      "lastSeenAt": "2026-12-29T16:44:59.000Z",
-      "articleCount": 3,
-      "distinctPublishers": 2,
-      "tiers": [
-        1
-      ],
-      "prominence": 2,
-      "articles": [
-        {
-          "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-          "publisher": "France 24",
-          "tier": 1,
-          "publishedAt": "2026-12-29T14:43:12.000Z"
-        },
-        {
-          "title": "Russian strikes kill three in battered southern Ukrainian city",
-          "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-          "publisher": "France 24",
-          "tier": 1,
-          "publishedAt": "2026-12-29T14:47:37.000Z"
-        },
-        {
-          "title": "Russian attack on Ukraine kills three people",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "tier": 1,
-          "publishedAt": "2026-12-29T16:44:59.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:france24",
-          "sourceName": "France 24",
-          "sourceTier": 1,
-          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T14:43:12.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:france24",
-          "sourceName": "France 24",
-          "sourceTier": 1,
-          "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T14:47:37.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:aljazeera",
-          "sourceName": "Al Jazeera",
-          "sourceTier": 1,
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-29T16:44:59.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_8cdded74cced8b3f",
-      "headline": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
-      "headlineFrom": {
-        "publisher": "Euronews",
-        "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba"
-      },
-      "themes": [
-        {
-          "id": "armed_conflict",
-          "label": "Armed conflict",
-          "labelNb": "Væpnet konflikt",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "airstrikes",
             "strikes on"
           ],
-          "score": 5
+          "score": 3
         }
       ],
       "countries": [
@@ -1249,48 +1193,173 @@
           "name": "Cuba"
         }
       ],
-      "firstSeenAt": "2026-12-28T14:54:08.000Z",
-      "lastSeenAt": "2026-12-29T11:37:02.000Z",
+      "firstSeenAt": "2026-12-28T22:44:30.000Z",
+      "lastSeenAt": "2026-12-29T15:45:19.000Z",
       "articleCount": 2,
       "distinctPublishers": 2,
       "tiers": [
-        1
+        1,
+        2
       ],
       "prominence": 2,
       "articles": [
         {
-          "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
-          "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
-          "publisher": "Euronews",
-          "tier": 1,
-          "publishedAt": "2026-12-28T14:54:08.000Z"
+          "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+          "publisher": "The New York Times",
+          "tier": 2,
+          "publishedAt": "2026-12-28T22:44:30.000Z"
         },
         {
-          "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
-          "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+          "title": "Cuba: Protests against US strikes held around the world",
+          "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
           "publisher": "France 24",
           "tier": 1,
-          "publishedAt": "2026-12-29T11:37:02.000Z"
+          "publishedAt": "2026-12-29T15:45:19.000Z"
         }
       ],
       "provenance": [
         {
-          "sourceId": "rss:euronews",
-          "sourceName": "Euronews",
-          "sourceTier": 1,
-          "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-28T14:54:08.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "sourceId": "rss:nyt-world",
+          "sourceName": "The New York Times",
+          "sourceTier": 2,
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-28T22:44:30.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:france24",
           "sourceName": "France 24",
           "sourceTier": 1,
-          "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+          "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
           "publisher": "France 24",
-          "publishedAt": "2026-12-29T11:37:02.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "publishedAt": "2026-12-29T15:45:19.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        }
+      ]
+    },
+    {
+      "id": "story_9ee8781cc9e244f4",
+      "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "headlineFrom": {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+      },
+      "themes": [
+        {
+          "id": "territorial_maritime",
+          "label": "Territory and maritime",
+          "labelNb": "Territorium og hav",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "strait",
+            "strait of hormuz"
+          ],
+          "score": 4
+        },
+        {
+          "id": "military_posture",
+          "label": "Military posture",
+          "labelNb": "Militær opptreden",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "naval"
+          ],
+          "score": 2
+        }
+      ],
+      "countries": [
+        {
+          "fips": "IR",
+          "name": "Iran"
+        },
+        {
+          "fips": "KS",
+          "name": "South Korea"
+        }
+      ],
+      "firstSeenAt": "2026-12-29T23:42:03.000Z",
+      "lastSeenAt": "2026-12-29T23:42:03.000Z",
+      "articleCount": 1,
+      "distinctPublishers": 1,
+      "tiers": [
+        1
+      ],
+      "prominence": 1,
+      "articles": [
+        {
+          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "tier": 1,
+          "publishedAt": "2026-12-29T23:42:03.000Z"
+        }
+      ],
+      "provenance": [
+        {
+          "sourceId": "rss:aljazeera",
+          "sourceName": "Al Jazeera",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T23:42:03.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        }
+      ]
+    },
+    {
+      "id": "story_7b9bc3e3f49552ec",
+      "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "headlineFrom": {
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
+      },
+      "themes": [
+        {
+          "id": "armed_conflict",
+          "label": "Armed conflict",
+          "labelNb": "Væpnet konflikt",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "strikes on",
+            "war"
+          ],
+          "score": 3
+        }
+      ],
+      "countries": [
+        {
+          "fips": "CU",
+          "name": "Cuba"
+        }
+      ],
+      "firstSeenAt": "2026-12-29T21:44:57.000Z",
+      "lastSeenAt": "2026-12-29T21:44:57.000Z",
+      "articleCount": 1,
+      "distinctPublishers": 1,
+      "tiers": [
+        1
+      ],
+      "prominence": 1,
+      "articles": [
+        {
+          "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "tier": 1,
+          "publishedAt": "2026-12-29T21:44:57.000Z"
+        }
+      ],
+      "provenance": [
+        {
+          "sourceId": "rss:aljazeera",
+          "sourceName": "Al Jazeera",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-29T21:44:57.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1363,7 +1432,7 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-29T20:01:36.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1443,7 +1512,7 @@
           "url": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-29T10:00:47.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
           "sourceId": "rss:scmp",
@@ -1452,7 +1521,7 @@
           "url": "https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-29T19:24:37.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1507,7 +1576,62 @@
           "url": "https://www.washingtonpost.com/world/2026/12/29/photographer-recounts-extreme-poverty-he-witnessed-cuba/",
           "publisher": "The Washington Post",
           "publishedAt": "2026-12-29T19:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        }
+      ]
+    },
+    {
+      "id": "story_f7240dfc5e2e60c4",
+      "headline": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+      "headlineFrom": {
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+      },
+      "themes": [
+        {
+          "id": "armed_conflict",
+          "label": "Armed conflict",
+          "labelNb": "Væpnet konflikt",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "attack on",
+            "strikes on"
+          ],
+          "score": 3
+        }
+      ],
+      "countries": [
+        {
+          "fips": "CU",
+          "name": "Cuba"
+        }
+      ],
+      "firstSeenAt": "2026-12-29T18:57:39.000Z",
+      "lastSeenAt": "2026-12-29T18:57:39.000Z",
+      "articleCount": 1,
+      "distinctPublishers": 1,
+      "tiers": [
+        2
+      ],
+      "prominence": 1,
+      "articles": [
+        {
+          "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "publisher": "The Guardian",
+          "tier": 2,
+          "publishedAt": "2026-12-29T18:57:39.000Z"
+        }
+      ],
+      "provenance": [
+        {
+          "sourceId": "rss:guardian-world",
+          "sourceName": "The Guardian",
+          "sourceTier": 2,
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-29T18:57:39.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1577,7 +1701,7 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-29T18:55:49.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1641,113 +1765,7 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-29T18:52:52.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_0c0f27d61f634227",
-      "headline": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
-      "headlineFrom": {
-        "publisher": "ReliefWeb (OCHA)",
-        "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-comprehensive-food-security-nutrition-and-vulnerability-analysis-cfsva-december-2026"
-      },
-      "themes": [
-        {
-          "id": "development",
-          "label": "Development",
-          "labelNb": "Utvikling",
-          "field": "economic_development",
-          "matchedTerms": [
-            "food security"
-          ],
-          "score": 2
-        }
-      ],
-      "countries": [
-        {
-          "fips": "CF",
-          "name": "Congo"
-        },
-        {
-          "fips": "CG",
-          "name": "Congo"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T13:35:33.000Z",
-      "lastSeenAt": "2026-12-29T18:36:25.000Z",
-      "articleCount": 4,
-      "distinctPublishers": 1,
-      "tiers": [
-        3
-      ],
-      "prominence": 1,
-      "articles": [
-        {
-          "title": "DR Congo: République démocratique du Congo: Analyse globale de la vulnérabilité, de la sécurité alimentaire et nutritionnelle (AGVSAN/CFSVA) Décembre 2026",
-          "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-analyse-globale-de-la-vulnerabilite-de-la-securite-alimentaire-et-nutritionnelle-agvsancfsva-decembre-2026",
-          "publisher": "ReliefWeb (OCHA)",
-          "tier": 3,
-          "publishedAt": "2026-12-29T13:35:33.000Z"
-        },
-        {
-          "title": "Democratic Republic of the Congo: Comprehensive Food Security, Nutrition and Vulnerability Analysis (CFSVA) December 2026",
-          "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-comprehensive-food-security-nutrition-and-vulnerability-analysis-cfsva-december-2026",
-          "publisher": "ReliefWeb (OCHA)",
-          "tier": 3,
-          "publishedAt": "2026-12-29T13:42:46.000Z"
-        },
-        {
-          "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
-          "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
-          "publisher": "ReliefWeb (OCHA)",
-          "tier": 3,
-          "publishedAt": "2026-12-29T14:11:09.000Z"
-        },
-        {
-          "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
-          "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
-          "publisher": "ReliefWeb (OCHA)",
-          "tier": 3,
-          "publishedAt": "2026-12-29T18:36:25.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:reliefweb",
-          "sourceName": "ReliefWeb (OCHA)",
-          "sourceTier": 3,
-          "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-analyse-globale-de-la-vulnerabilite-de-la-securite-alimentaire-et-nutritionnelle-agvsancfsva-decembre-2026",
-          "publisher": "ReliefWeb (OCHA)",
-          "publishedAt": "2026-12-29T13:35:33.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:reliefweb",
-          "sourceName": "ReliefWeb (OCHA)",
-          "sourceTier": 3,
-          "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-comprehensive-food-security-nutrition-and-vulnerability-analysis-cfsva-december-2026",
-          "publisher": "ReliefWeb (OCHA)",
-          "publishedAt": "2026-12-29T13:42:46.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:reliefweb",
-          "sourceName": "ReliefWeb (OCHA)",
-          "sourceTier": 3,
-          "url": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
-          "publisher": "ReliefWeb (OCHA)",
-          "publishedAt": "2026-12-29T14:11:09.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:reliefweb",
-          "sourceName": "ReliefWeb (OCHA)",
-          "sourceTier": 3,
-          "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
-          "publisher": "ReliefWeb (OCHA)",
-          "publishedAt": "2026-12-29T18:36:25.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1802,125 +1820,7 @@
           "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
           "publisher": "The New York Times",
           "publishedAt": "2026-12-29T17:31:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_d3415a33fce0f8f1",
-      "headline": "US strikes on Havana: What prompted the attack and why now?",
-      "headlineFrom": {
-        "publisher": "France 24",
-        "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now"
-      },
-      "themes": [
-        {
-          "id": "armed_conflict",
-          "label": "Armed conflict",
-          "labelNb": "Væpnet konflikt",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "airstrikes",
-            "attack on",
-            "strikes on"
-          ],
-          "score": 6
-        },
-        {
-          "id": "hybrid_security",
-          "label": "Hybrid and cyber",
-          "labelNb": "Hybrid og digital sikkerhet",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "espionage"
-          ],
-          "score": 2
-        },
-        {
-          "id": "diplomacy",
-          "label": "Diplomacy",
-          "labelNb": "Diplomati",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "talks"
-          ],
-          "score": 1
-        },
-        {
-          "id": "trade_supply",
-          "label": "Trade and supply chains",
-          "labelNb": "Handel og forsyningskjeder",
-          "field": "economic_development",
-          "matchedTerms": [
-            "shipping"
-          ],
-          "score": 1
-        }
-      ],
-      "countries": [
-        {
-          "fips": "CU",
-          "name": "Cuba"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T11:37:49.000Z",
-      "lastSeenAt": "2026-12-29T17:10:12.000Z",
-      "articleCount": 3,
-      "distinctPublishers": 1,
-      "tiers": [
-        1
-      ],
-      "prominence": 1,
-      "articles": [
-        {
-          "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
-          "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
-          "publisher": "France 24",
-          "tier": 1,
-          "publishedAt": "2026-12-29T11:37:49.000Z"
-        },
-        {
-          "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-          "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-          "publisher": "France 24",
-          "tier": 1,
-          "publishedAt": "2026-12-29T11:39:02.000Z"
-        },
-        {
-          "title": "US strikes on Havana: What prompted the attack and why now?",
-          "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-          "publisher": "France 24",
-          "tier": 1,
-          "publishedAt": "2026-12-29T17:10:12.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:france24",
-          "sourceName": "France 24",
-          "sourceTier": 1,
-          "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T11:37:49.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:france24",
-          "sourceName": "France 24",
-          "sourceTier": 1,
-          "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T11:39:02.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        },
-        {
-          "sourceId": "rss:france24",
-          "sourceName": "France 24",
-          "sourceTier": 1,
-          "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-29T17:10:12.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -1989,7 +1889,7 @@
           "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
           "publisher": "France 24",
           "publishedAt": "2026-12-29T17:04:09.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2063,7 +1963,7 @@
           "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
           "publisher": "The New York Times",
           "publishedAt": "2026-12-29T16:47:42.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2146,140 +2046,84 @@
           "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
           "publisher": "France 24",
           "publishedAt": "2026-12-29T15:54:55.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
     {
-      "id": "story_2beae0d2f6753484",
-      "headline": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+      "id": "story_994c8ac9c11ea90b",
+      "headline": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
       "headlineFrom": {
-        "publisher": "South China Morning Post",
-        "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
+        "publisher": "France 24",
+        "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
       },
       "themes": [
         {
-          "id": "labour_migration",
-          "label": "Labour and migration",
-          "labelNb": "Arbeid og migrasjon",
-          "field": "economic_development",
+          "id": "armed_conflict",
+          "label": "Armed conflict",
+          "labelNb": "Væpnet konflikt",
+          "field": "geopolitical_risk",
           "matchedTerms": [
-            "migrants",
-            "migration"
+            "ceasefire",
+            "front line",
+            "strikes on",
+            "truce"
           ],
-          "score": 3
+          "score": 8
         }
       ],
       "countries": [
         {
-          "fips": "SP",
-          "name": "Spain"
+          "fips": "UP",
+          "name": "Ukraine"
         },
         {
-          "fips": "GA",
-          "name": "Gambia"
+          "fips": "RS",
+          "name": "Russia"
         }
       ],
-      "firstSeenAt": "2026-12-29T14:26:03.000Z",
-      "lastSeenAt": "2026-12-29T14:26:03.000Z",
-      "articleCount": 1,
+      "firstSeenAt": "2026-12-29T14:43:12.000Z",
+      "lastSeenAt": "2026-12-29T14:47:37.000Z",
+      "articleCount": 2,
       "distinctPublishers": 1,
       "tiers": [
-        2
+        1
       ],
       "prominence": 1,
       "articles": [
         {
-          "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
-          "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-          "publisher": "South China Morning Post",
-          "tier": 2,
-          "publishedAt": "2026-12-29T14:26:03.000Z"
+          "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+          "publisher": "France 24",
+          "tier": 1,
+          "publishedAt": "2026-12-29T14:43:12.000Z"
+        },
+        {
+          "title": "Russian strikes kill three in battered southern Ukrainian city",
+          "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+          "publisher": "France 24",
+          "tier": 1,
+          "publishedAt": "2026-12-29T14:47:37.000Z"
         }
       ],
       "provenance": [
         {
-          "sourceId": "rss:scmp",
-          "sourceName": "South China Morning Post",
-          "sourceTier": 2,
-          "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2026-12-29T14:26:03.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_d985f8decc6c52aa",
-      "headline": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
-      "headlineFrom": {
-        "publisher": "ReliefWeb (OCHA)",
-        "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2"
-      },
-      "themes": [
-        {
-          "id": "development",
-          "label": "Development",
-          "labelNb": "Utvikling",
-          "field": "economic_development",
-          "matchedTerms": [
-            "food security"
-          ],
-          "score": 2
+          "sourceId": "rss:france24",
+          "sourceName": "France 24",
+          "sourceTier": 1,
+          "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-29T14:43:12.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         },
         {
-          "id": "climate_economy",
-          "label": "Climate and transition",
-          "labelNb": "Klima og omstilling",
-          "field": "economic_development",
-          "matchedTerms": [
-            "drought"
-          ],
-          "score": 1
-        },
-        {
-          "id": "energy_commodities",
-          "label": "Energy and commodities",
-          "labelNb": "Energi og råvarer",
-          "field": "economic_development",
-          "matchedTerms": [
-            "fertiliser"
-          ],
-          "score": 1
-        }
-      ],
-      "countries": [
-        {
-          "fips": "CB",
-          "name": "Cambodia"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T13:28:30.000Z",
-      "lastSeenAt": "2026-12-29T13:28:30.000Z",
-      "articleCount": 1,
-      "distinctPublishers": 1,
-      "tiers": [
-        3
-      ],
-      "prominence": 1,
-      "articles": [
-        {
-          "title": "Joint Monitor of Food Security and Nutrition Risks in Cambodia in the context of El Niño and Compounding Shocks - November 2026 | Published 15 Dec 2026 - Issue 2",
-          "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
-          "publisher": "ReliefWeb (OCHA)",
-          "tier": 3,
-          "publishedAt": "2026-12-29T13:28:30.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:reliefweb",
-          "sourceName": "ReliefWeb (OCHA)",
-          "sourceTier": 3,
-          "url": "https://reliefweb.int/report/cambodia/joint-monitor-food-security-and-nutrition-risks-cambodia-context-el-nino-and-compounding-shocks-november-2026-published-15-dec-2026-issue-2",
-          "publisher": "ReliefWeb (OCHA)",
-          "publishedAt": "2026-12-29T13:28:30.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "sourceId": "rss:france24",
+          "sourceName": "France 24",
+          "sourceTier": 1,
+          "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-29T14:47:37.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2343,7 +2187,7 @@
           "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-29T13:00:08.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2406,7 +2250,7 @@
           "url": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/",
           "publisher": "The Washington Post",
           "publishedAt": "2026-12-29T12:42:37.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2475,7 +2319,7 @@
           "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
           "publisher": "France 24",
           "publishedAt": "2026-12-29T12:08:45.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2543,7 +2387,7 @@
           "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
           "publisher": "South China Morning Post",
           "publishedAt": "2026-12-29T12:00:13.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2601,147 +2445,7 @@
           "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
           "publisher": "Euronews",
           "publishedAt": "2026-12-29T10:00:40.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_7d46128550bf1138",
-      "headline": "How did Chinese social media users respond to the US air strike on Cuba?",
-      "headlineFrom": {
-        "publisher": "South China Morning Post",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba"
-      },
-      "themes": [
-        {
-          "id": "armed_conflict",
-          "label": "Armed conflict",
-          "labelNb": "Væpnet konflikt",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "air strike",
-            "air strikes",
-            "strikes on"
-          ],
-          "score": 4
-        },
-        {
-          "id": "diplomacy",
-          "label": "Diplomacy",
-          "labelNb": "Diplomati",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "diplomatic"
-          ],
-          "score": 1
-        }
-      ],
-      "countries": [
-        {
-          "fips": "CU",
-          "name": "Cuba"
-        },
-        {
-          "fips": "US",
-          "name": "United States"
-        },
-        {
-          "fips": "CH",
-          "name": "Beijing"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T07:53:36.000Z",
-      "lastSeenAt": "2026-12-29T07:53:36.000Z",
-      "articleCount": 1,
-      "distinctPublishers": 1,
-      "tiers": [
-        2
-      ],
-      "prominence": 1,
-      "articles": [
-        {
-          "title": "How did Chinese social media users respond to the US air strike on Cuba?",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba",
-          "publisher": "South China Morning Post",
-          "tier": 2,
-          "publishedAt": "2026-12-29T07:53:36.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:scmp",
-          "sourceName": "South China Morning Post",
-          "sourceTier": 2,
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2026-12-29T07:53:36.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
-        }
-      ]
-    },
-    {
-      "id": "story_e03bb93232c21f13",
-      "headline": "South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push",
-      "headlineFrom": {
-        "publisher": "South China Morning Post",
-        "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push"
-      },
-      "themes": [
-        {
-          "id": "military_posture",
-          "label": "Military posture",
-          "labelNb": "Militær opptreden",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "deployment",
-            "naval"
-          ],
-          "score": 3
-        },
-        {
-          "id": "territorial_maritime",
-          "label": "Territory and maritime",
-          "labelNb": "Territorium og hav",
-          "field": "geopolitical_risk",
-          "matchedTerms": [
-            "strait",
-            "strait of hormuz"
-          ],
-          "score": 2
-        }
-      ],
-      "countries": [
-        {
-          "fips": "KS",
-          "name": "South Korea"
-        }
-      ],
-      "firstSeenAt": "2026-12-29T07:36:48.000Z",
-      "lastSeenAt": "2026-12-29T07:36:48.000Z",
-      "articleCount": 1,
-      "distinctPublishers": 1,
-      "tiers": [
-        2
-      ],
-      "prominence": 1,
-      "articles": [
-        {
-          "title": "South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
-          "publisher": "South China Morning Post",
-          "tier": 2,
-          "publishedAt": "2026-12-29T07:36:48.000Z"
-        }
-      ],
-      "provenance": [
-        {
-          "sourceId": "rss:scmp",
-          "sourceName": "South China Morning Post",
-          "sourceTier": 2,
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2026-12-29T07:36:48.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2796,7 +2500,7 @@
           "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
           "publishedAt": "2026-12-29T01:41:10.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2855,7 +2559,90 @@
           "url": "https://www.washingtonpost.com/world/2026/12/28/timeline-turbulent-relations-that-preceded-us-attack-cuba/",
           "publisher": "The Washington Post",
           "publishedAt": "2026-12-28T21:02:29.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
+        }
+      ]
+    },
+    {
+      "id": "story_ccb3b8eaa8526b8e",
+      "headline": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+      "headlineFrom": {
+        "publisher": "Euronews",
+        "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba"
+      },
+      "themes": [
+        {
+          "id": "armed_conflict",
+          "label": "Armed conflict",
+          "labelNb": "Væpnet konflikt",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "airstrikes",
+            "strikes on"
+          ],
+          "score": 3
+        },
+        {
+          "id": "political_instability",
+          "label": "Political instability",
+          "labelNb": "Politisk ustabilitet",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "protests"
+          ],
+          "score": 2
+        },
+        {
+          "id": "diplomacy",
+          "label": "Diplomacy",
+          "labelNb": "Diplomati",
+          "field": "geopolitical_risk",
+          "matchedTerms": [
+            "diplomatic"
+          ],
+          "score": 1
+        }
+      ],
+      "countries": [
+        {
+          "fips": "CU",
+          "name": "Cuba"
+        },
+        {
+          "fips": "GM",
+          "name": "Berlin"
+        },
+        {
+          "fips": "US",
+          "name": "United States"
+        }
+      ],
+      "firstSeenAt": "2026-12-28T19:10:34.000Z",
+      "lastSeenAt": "2026-12-28T19:10:34.000Z",
+      "articleCount": 1,
+      "distinctPublishers": 1,
+      "tiers": [
+        1
+      ],
+      "prominence": 1,
+      "articles": [
+        {
+          "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+          "publisher": "Euronews",
+          "tier": 1,
+          "publishedAt": "2026-12-28T19:10:34.000Z"
+        }
+      ],
+      "provenance": [
+        {
+          "sourceId": "rss:euronews",
+          "sourceName": "Euronews",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-28T19:10:34.000Z",
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2920,7 +2707,7 @@
           "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
           "publisher": "Euronews",
           "publishedAt": "2026-12-28T14:56:56.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -2974,7 +2761,7 @@
           "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
           "publisher": "Euronews",
           "publishedAt": "2026-12-28T13:31:22.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3033,7 +2820,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
           "publisher": "UN News",
           "publishedAt": "2026-12-28T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3092,7 +2879,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-28T06:40:12.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3151,7 +2938,7 @@
           "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
           "publisher": "Euronews",
           "publishedAt": "2026-12-28T05:39:33.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3219,7 +3006,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
           "publisher": "UN News",
           "publishedAt": "2026-12-27T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3273,7 +3060,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
           "publisher": "UN News",
           "publishedAt": "2026-12-24T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3328,7 +3115,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
           "publisher": "UN News",
           "publishedAt": "2026-12-24T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3387,7 +3174,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
           "publisher": "UN News",
           "publishedAt": "2026-12-24T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3456,7 +3243,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-23T17:14:53.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3521,7 +3308,7 @@
           "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
           "publisher": "The Guardian",
           "publishedAt": "2026-12-23T14:22:17.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3588,7 +3375,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
           "publisher": "UN News",
           "publishedAt": "2026-12-23T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3643,7 +3430,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
           "publisher": "UN News",
           "publishedAt": "2026-12-23T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     },
@@ -3698,7 +3485,7 @@
           "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
           "publisher": "UN News",
           "publishedAt": "2026-12-23T12:00:00.000Z",
-          "retrievedAt": "2026-12-29T20:53:21.417Z"
+          "retrievedAt": "2026-12-30T01:59:39.979Z"
         }
       ]
     }
