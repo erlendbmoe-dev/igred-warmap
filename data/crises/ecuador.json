@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-29T20:53:57.286Z",
+  "generatedAt": "2026-12-30T02:00:25.554Z",
   "countries": [
     {
       "fips": "EC",
@@ -14,31 +14,27 @@
     }
   ],
   "center": [
-    -79.9,
+    -79.85,
     -2.12
   ],
   "bbox": [
-    -82.9,
+    -82.85,
     -2.23,
-    -76.9,
+    -76.85,
     0.87
   ],
   "stats": {
     "last24h": 0,
     "last7d": 2,
-    "prev7d": 3,
-    "last30d": 9,
-    "change7dPct": -33.3,
+    "prev7d": 2,
+    "last30d": 8,
+    "change7dPct": 0,
     "reported7d": 0,
     "outlets30d": 4,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-11-30",
-        "count": 1
-      },
       {
         "date": "2026-12-01",
         "count": 1
@@ -154,6 +150,10 @@
       {
         "date": "2026-12-29",
         "count": 0
+      },
+      {
+        "date": "2026-12-30",
+        "count": 0
       }
     ],
     "categories7d": {
@@ -161,7 +161,7 @@
     },
     "categories30d": {
       "armed_clash": 7,
-      "armed_assault": 2
+      "armed_assault": 1
     },
     "hotspots": [
       {
@@ -177,12 +177,6 @@
         "count": 2
       },
       {
-        "name": "Guayaquil, Ecuador",
-        "lat": -2.16667,
-        "lon": -79.9,
-        "count": 2
-      },
-      {
         "name": "Atacames, Ecuador",
         "lat": 0.866667,
         "lon": -79.85,
@@ -193,12 +187,18 @@
         "lat": -1.98333,
         "lon": -80.7333,
         "count": 1
+      },
+      {
+        "name": "Guayaquil, Ecuador",
+        "lat": -2.16667,
+        "lon": -79.9,
+        "count": 1
       }
     ]
   },
   "status": {
-    "en": "2 armed incidents reported in the past seven days, most of them in Milagro, Santa Elena and Guayaquil.",
-    "nb": "2 væpnede hendelser meldt de siste sju dagene, flest i Milagro, Santa Elena og Guayaquil."
+    "en": "2 armed incidents reported in the past seven days, most of them in Milagro, Santa Elena and Atacames.",
+    "nb": "2 væpnede hendelser meldt de siste sju dagene, flest i Milagro, Santa Elena og Atacames."
   },
   "summary": null,
   "nearestRoute": {
@@ -221,7 +221,7 @@
     "title": "Ecuadorian security crisis",
     "extract": "Since 2018, Ecuador has suffered a security crisis resulting from conflicts between criminal organizations with connections to drug trafficking.",
     "url": "https://en.wikipedia.org/wiki/Ecuadorian_security_crisis",
-    "retrievedAt": "2026-12-28T20:57:58.841Z"
+    "retrievedAt": "2026-12-30T02:00:25.554Z"
   },
   "indicators": [
     {
@@ -488,22 +488,6 @@
       "domain": "telesurenglish.net",
       "publishedAt": "2026-12-27T08:00:00.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mUFdwSkJ1Q0lvRUp3dlBwR2w3U2VlMi1fZHJnaWxPVk9saE1iTGhZaWxPNUZfME00SGxQSzJkTi05T05fYjZvTFI2cUlKT1ZXZzlBR0dEblhobXY3eHRnRGZQR2dVZzZzeGQxSmRHaEtneUxLVVp3YjdEWjF5b28?oc=5",
-      "publisher": "NewsCord",
-      "domain": "newscord.org",
-      "publishedAt": "2026-12-26T22:30:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Dozens killed as Peru and Ecuador hit by landslides",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVnBwdVkyUTFEVThLclZQc2lxOEVfcEl2dnNaM1VhNU1pekIxRVUyeWVSWVI2dUdHYTZVbUhLeEMtLWhLZWg0ZnZZRmNkbW12RXlXbWV3VnhIZG41U2ZFOFh3WEVnU01RWU1jcExTS0JwRmthRWJZZlh1R2dvSy1yaHczOXJaQmVkeVJqcXNsTEsxQkE?oc=5",
-      "publisher": "Radio Royal",
-      "domain": "radioroyal.org",
-      "publishedAt": "2026-12-26T22:28:23.000Z",
-      "via": "gnews"
     }
   ],
   "images": [
@@ -575,18 +559,14 @@
       ]
     }
   ],
-  "sourceCount": 22,
+  "sourceCount": 19,
   "outlets": [
     {
       "name": "riotimesonline.com",
-      "count": 6
+      "count": 5
     },
     {
       "name": "teleSUR English",
-      "count": 2
-    },
-    {
-      "name": "NewsCord",
       "count": 2
     },
     {
@@ -618,6 +598,10 @@
       "count": 1
     },
     {
+      "name": "NewsCord",
+      "count": 1
+    },
+    {
       "name": "The News International",
       "count": 1
     },
@@ -639,10 +623,6 @@
     },
     {
       "name": "Bangladesh Sangbad Sangstha (BSS)",
-      "count": 1
-    },
-    {
-      "name": "Radio Royal",
       "count": 1
     }
   ],

@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-29T20:53:57.286Z",
+  "generatedAt": "2026-12-30T02:00:25.554Z",
   "countries": [
     {
       "fips": "SY",
@@ -21,24 +21,20 @@
     33.3,
     32.75,
     39.3,
-    36.23
+    36.53
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 24,
-    "prev7d": 26,
-    "last30d": 94,
-    "change7dPct": -7.7,
-    "reported7d": 11,
-    "outlets30d": 78,
-    "corroborated7d": 5,
-    "score": 20,
+    "last24h": 0,
+    "last7d": 21,
+    "prev7d": 25,
+    "last30d": 91,
+    "change7dPct": -16,
+    "reported7d": 8,
+    "outlets30d": 76,
+    "corroborated7d": 4,
+    "score": 16,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-11-30",
-        "count": 3
-      },
       {
         "date": "2026-12-01",
         "count": 1
@@ -154,15 +150,19 @@
       {
         "date": "2026-12-29",
         "count": 2
+      },
+      {
+        "date": "2026-12-30",
+        "count": 0
       }
     ],
     "categories7d": {
-      "armed_assault": 7,
-      "armed_clash": 17
+      "armed_assault": 6,
+      "armed_clash": 15
     },
     "categories30d": {
       "armed_assault": 21,
-      "armed_clash": 64,
+      "armed_clash": 61,
       "aerial_strike": 5,
       "violent_unrest": 2,
       "siege_blockade": 2
@@ -172,7 +172,7 @@
         "name": "Damascus, Syria",
         "lat": 33.5,
         "lon": 36.3,
-        "count": 29
+        "count": 28
       },
       {
         "name": "Golan Heights, Syria",
@@ -187,16 +187,16 @@
         "count": 8
       },
       {
-        "name": "Aleppo, Syria",
-        "lat": 36.2028,
-        "lon": 37.1586,
-        "count": 5
-      },
-      {
         "name": "Idlib, Syria",
         "lat": 35.9306,
         "lon": 36.6339,
         "count": 5
+      },
+      {
+        "name": "Aleppo, Syria",
+        "lat": 36.2028,
+        "lon": 37.1586,
+        "count": 4
       },
       {
         "name": "Sweida, Syria",
@@ -219,14 +219,14 @@
     ]
   },
   "status": {
-    "en": "24 armed incidents reported in the past seven days, most of them in Damascus, Golan Heights and Quneitra.",
-    "nb": "24 væpnede hendelser meldt de siste sju dagene, flest i Damaskus, Golanhøydene og Quneitra."
+    "en": "21 armed incidents reported in the past seven days, 16% fewer than the week before, most of them in Damascus, Golan Heights and Quneitra.",
+    "nb": "21 væpnede hendelser meldt de siste sju dagene, 16 prosent færre enn uken før, flest i Damaskus, Golanhøydene og Quneitra."
   },
   "summary": {
-    "en": "Syria has offered direct security talks with Israel, saying it understands Israel's security needs after the Oct. 7 events. Hezbollah has rebuilt its forces in Syria using arms supplied by the ousted Assad regime. Washington is moving to arrange an Israel-Syria summit in January, while Trump is urging Israel to normalize ties with Syria. A Syrian rights group condemned an Israeli attack on the Quneitra water station. The conflict caused 2,732 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Syria har tilbudt direkte sikkerhetssamtaler med Israel, og sier at de forstår Israels sikkerhetsbehov etter hendelsene 7. oktober. Hezbollah har gjenoppbygget sine styrker i Syria ved hjelp av våpen levert av det avsatte Assad-regimet. Washington arbeider med å arrangere et Israel-Syria-toppmøte i januar, mens Trump oppfordrer Israel til å normalisere forholdet til Syria. En syrisk menneskerettighetsgruppe fordømte et israelsk angrep på vannstasjonen i Quneitra. Konflikten forårsaket 2 732 dødsfall i kamper i 2024, ifølge UCDP.",
+    "en": "Hezbollah has rebuilt its forces in Syria using arms supplied by the ousted Assad regime, while Syria has offered direct security talks with Israel, saying it understands Israel's security needs after the Oct. 7 events. Washington is moving to arrange an Israel-Syria summit in January and Trump is urging Israel to normalize ties with Syria. A Syrian rights group condemned an Israeli attack on the Quneitra water station, and the Golan Regional Council chief warned against any Israeli withdrawal from southern Syria. The conflict caused 2,732 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Hezbollah har gjenoppbygget sine styrker i Syria ved hjelp av våpen levert av det avsatte Assad-regimet, mens Syria har tilbudt direkte sikkerhetssamtaler med Israel og sier at de forstår Israels sikkerhetsbehov etter hendelsene 7. oktober. Washington arbeider med å arrangere et Israel-Syria-topmøte i januar, og Trump oppfordrer Israel til å normalisere forholdet til Syria. En syrisk menneskerettighetsgruppe fordømte et israelsk angrep på vannstasjonen i Quneitra, og lederen for Golan Regional Council advarte mot enhver israelsk tilbaketrekning fra sørlige Syria. Konflikten forårsaket 2 732 dødsfall i kamp i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-29T20:53:57.286Z",
+    "writtenAt": "2026-12-30T02:00:25.554Z",
     "sources": [
       {
         "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
@@ -239,6 +239,11 @@
         "publisher": "Haaretz"
       },
       {
+        "title": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjhOcENwLVRERkRBY2xYY2V3QUdyMHE4SFZWeVkwNTM2RllRb3ROQ1pNVHZfY09DdnZ5dnlHYXZuZUNIUmVzTDlQYXBOZWg2MnUyclBqRC1UOXFHR2JkTEdNck53dHJhdG1SZzFqNGNXMnJTY2tDUUM4WWRTSHF5Sm02ZGEwWER2TWJvYlRxM3d5LV90bVE4a3JveElPSy0wbDIzNnFNTEpoRC1vSU5wbldR0gG3AUFVX3lxTE9jTW1HdzNWWVZCVnRuZm1vWHhPNEtQZFc0OXd4ZXNacUkxTGxnZnB1c1F1Skw4dG9HZkhvNGF4M0FmV2xaYjQ1WDhrZnRnS0FqRWtmYkRVNXBvdTROX1lYUC1STDMwam55cHJDWGJ6aEtsOXRyV2xlSzdiNVY5YW5zTjhqV3Z0bS1MM01YMkY0UFpqZHFWeWZSWElLbXduVUVBeElnRHVKZXFjUXJQNmpndVYyY0swaw?oc=5",
+        "publisher": "The Times of Israel"
+      },
+      {
         "title": "Syria said to message Israel, seeking direct talks on security deal",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEVMSWRHUXJqd0dTbWdSZ1JKcnUtUWdMNV8xSU1YVzI0SXoxR21CSHVxVVd4NnpnWGxOSkpxVjBXNk8tR2FKaHVTUm5VWHZsdjBLbUczRlB2dV9JM1U2QkJaaDhoRnlVT0FZM0ZpRlRTUXpaMXNpS3hCN3lldWdkcXVhY2dZdnIzYzZzSUtPYTBFOThmOHBQVVYxTnZLUdIBowFBVV95cUxQWnFNWDB0Y0FTTVNwaklpYjlPaVZvclVVc1JuU3dTU29DUzh4MzJCUGlQQ1VVM2NoYzh3bVFaMDN4LUNYaGVRUTZMWUxKNE1ibDZYOE1oODBpeTVMOHNIdWxsM2NrMUpMaXo4VU40dnZQMHJ6aEpjOHdSZTBqTEx6SWdDaGhvTHdqaHhhZFAzQ05qZDRxRnZpcWtseDJUM1c2NndB?oc=5",
         "publisher": "The Times of Israel"
@@ -249,6 +254,11 @@
         "publisher": "The Times of Israel"
       },
       {
+        "title": "Shafaq News..US pushes Syria-Israel security deal amid tensions",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3kxb2JsVEkzV3U3eGpNTDdqTXRleWhMS2JCNEZvV2xKcm9rU3E4ZWNTTjFUN2lnTmJLWUV5STFWRG9HakNSbldyQTQ5TDNVQzBPX2YxR1lXQ1lueWdZdXl6Ym1SSmZWWE42Z05aRjdnWGpQMmxSYkJrRk03X1U4NVZ3RGY?oc=5",
+        "publisher": "شفق نيوز"
+      },
+      {
         "title": "Israel-Syria-US talks: Three sides, three objectives - analysis",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iMThjRVpJTVVCUlpiek9RMllJc3NwZVc4U0hqa2psUTJqOUlEazlTOTFEbXJmRzJYZVB4clhzU1dTbTBzcENBcDJuUlVEZDZhZXJfaUFtblFpQ2dC?oc=5",
         "publisher": "The Jerusalem Post"
@@ -257,6 +267,11 @@
         "title": "Syria joins Arab league ministerial meeting on Ethiopian attacks against Sudan",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zR1Q0c2tHRjB1NFJrX2ZWQTVJaG5xQW9ycEFqTFZpVi12YzJTRE93MFBHR05PXzZiSXVTdEJCcVlkeDBFd3RiX1RtTGI?oc=5",
         "publisher": "سانا"
+      },
+      {
+        "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria? | #AJ shorts",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PNmRwTDZlOFJVMWhlT25PNlNUT3B0Q0xfTUpVNnNUT2VfZEZ1aG1rUzRlUnVycE15REdmTUk5Y0pMMmdTZXkxU29vRUROeURlckVmNEh6NVU4ZGJIYjlTNEt2YUVOcVXSAVxBVV95cUxNdFJscXF3Q0s2NUtJd0lsZ3VRMmR0eFQ5Nk1VR2d3MS10ZXRTaXVrQlliYXJrcUpURUdpWjBpN0lKYi1zZmY4UVRXcDlWMFlfM1JFZWtrb2kzdkpiNA?oc=5",
+        "publisher": "Modern Ghana"
       },
       {
         "title": "Washington rushes to set up Israel–Syria summit in January: Report",
@@ -274,11 +289,6 @@
         "publisher": "Jewish Telegraphic Agency"
       },
       {
-        "title": "Al-Qusayr Residents Block Homs–Baalbek Road, Residents Call for Lebanese State to Be Held Accountable for Al-Hasiki’s Death: 7 outlets compared",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYkdQb2tsNGU5TktTWXBJUThIcVkyV0xUNzZMdVJKdEtxSXh1aVlYNmtFZDNncEJ6VjI3R2J0UTBYQndGUzBBQk85SEZWVDY4clV6a1Bnb3BUY09WLUFBR3VUaEtycmlhbFRIVEFMRG94d3g3NEdvUEQxcjkyY1Q5ZVlWdHp2OUZuRUVEcTYzR3JheFd1bTdtQTF0Y05yb3RGOXV0TFZPcXpVb2RwWUZVNlY3QVc2bzk5VEYwWE0xRGJoYnVNd1lWXzd6eldfUQ?oc=5",
-        "publisher": "NewsCord"
-      },
-      {
         "title": "Golan Regional Council chief draws red line against withdrawal from southern Syria",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DbEZxMmxEMXZWbmlRUHFCRzQ5VDdNWlAxcFA1NXBwMXkyalh2TTVtSnI0cW9WU3VkaXRucnpjTTloRVZuYnZWVE1UdTRjWnVXR0R0QmMyV281UQ?oc=5",
         "publisher": "Israel National News"
@@ -289,19 +299,9 @@
         "publisher": "TRT World"
       },
       {
-        "title": "Syria Is The First Front Israel Can Close - Analysis",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGM4Qzh5a0hwSEk3SThJLWd3ZndleXhtY1JiM1VjVURkUVRIMl9lYUpjR3QwZEpJcmM4VGdMNmI2X3hDMzJQUk1FTDBVcHlQeEN3aHVjZE5VQmdfejV0ZTQ2NF9Ka215MmJmcVV0bC1VMlhxeVNPOXFBYldkV1IzSnp3ZzYtbTZRR1BMR0o0SHU1dVFMMHR4MzlzenhMM2Q1MXpKUmxR?oc=5",
-        "publisher": "i24NEWS"
-      },
-      {
-        "title": "US Pushes Israel and Syria Toward Direct Security Talks",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiRW83ZC1jbW9HdHBlMDlWSzh3UzBoNDJ3YTlGeF9Ka2dsSERMUThFNUJoU3hDVVZ3NXRBeEF5S3JrUU9LUFA2UnlFaXRwdDcteDZVYmgxMFppNEhva3VjQ3ZCOA?oc=5",
-        "publisher": "cwibc.co.id"
-      },
-      {
-        "title": "Syria reportedly wants direct security talks with Israel, but major obstacles remain",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUUozdG1GV3VSUUw4WkZ5VVVrcVRibG84NUZxTmozSGlFVjFTUDlqSm1JcDZSQkw1NXo0RUM3VXJSaUtJT3B6Yy1HMVVRdXgwYUN6a1hYXzNvdzU4d3FIUGVKaEUtWk5HTnJ5ZHBJTlVLRXRtVFpVZXVCdTYtUXdUQkFuVzI?oc=5",
-        "publisher": "International Business Times"
+        "title": "Who were the four Nepali peacekeepers killed by Israel in Syria?",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WkwyRWtaNmgtMk1hWjNEdWxManQzNjlyWjFJWnZHN0FyR1RxbVZxeFU0QkpPYzBEVUI3TXY5SjBhRXc2QzJyd0E2S3MtUUhmU3NrVkdocUZ5Zl9rMDQw0gFcQVVfeXFMUFFPNmRqNDBBUVRmWGhvVGx1bnpUUlJxSzJsUTBrQmt5RjJDeGVzRHhWVnFGbFk4anR0aFBScU5wRE84dXlZdXhNZzlDOWNuREJJWFZTS3ROQmFzTjg?oc=5",
+        "publisher": "Modern Ghana"
       }
     ],
     "promptVersion": 6
@@ -326,7 +326,7 @@
     "title": "Factional violence in Syria (2024–present)",
     "extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
     "url": "https://en.wikipedia.org/wiki/Factional_violence_in_Syria_(2024%E2%80%93present)",
-    "retrievedAt": "2026-12-28T20:57:58.841Z"
+    "retrievedAt": "2026-12-30T02:00:25.554Z"
   },
   "indicators": [
     {
@@ -553,6 +553,14 @@
   "headlines": [],
   "news": [
     {
+      "title": "Shafaq News..US pushes Syria-Israel security deal amid tensions",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY3kxb2JsVEkzV3U3eGpNTDdqTXRleWhMS2JCNEZvV2xKcm9rU3E4ZWNTTjFUN2lnTmJLWUV5STFWRG9HakNSbldyQTQ5TDNVQzBPX2YxR1lXQ1lueWdZdXl6Ym1SSmZWWE42Z05aRjdnWGpQMmxSYkJrRk03X1U4NVZ3RGY?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2026-12-29T23:17:10.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Israel-Syria-US talks: Three sides, three objectives - analysis",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iMThjRVpJTVVCUlpiek9RMllJc3NwZVc4U0hqa2psUTJqOUlEazlTOTFEbXJmRzJYZVB4clhzU1dTbTBzcENBcDJuUlVEZDZhZXJfaUFtblFpQ2dC?oc=5",
       "publisher": "The Jerusalem Post",
@@ -566,6 +574,14 @@
       "publisher": "سانا",
       "domain": "sana.sy",
       "publishedAt": "2026-12-29T18:02:31.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria? | #AJ shorts",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PNmRwTDZlOFJVMWhlT25PNlNUT3B0Q0xfTUpVNnNUT2VfZEZ1aG1rUzRlUnVycE15REdmTUk5Y0pMMmdTZXkxU29vRUROeURlckVmNEh6NVU4ZGJIYjlTNEt2YUVOcVXSAVxBVV95cUxNdFJscXF3Q0s2NUtJd0lsZ3VRMmR0eFQ5Nk1VR2d3MS10ZXRTaXVrQlliYXJrcUpURUdpWjBpN0lKYi1zZmY4UVRXcDlWMFlfM1JFZWtrb2kzdkpiNA?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2026-12-29T17:25:29.000Z",
       "via": "gnews"
     },
     {
@@ -613,14 +629,6 @@
       }
     },
     {
-      "title": "Al-Qusayr Residents Block Homs–Baalbek Road, Residents Call for Lebanese State to Be Held Accountable for Al-Hasiki’s Death: 7 outlets compared",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYkdQb2tsNGU5TktTWXBJUThIcVkyV0xUNzZMdVJKdEtxSXh1aVlYNmtFZDNncEJ6VjI3R2J0UTBYQndGUzBBQk85SEZWVDY4clV6a1Bnb3BUY09WLUFBR3VUaEtycmlhbFRIVEFMRG94d3g3NEdvUEQxcjkyY1Q5ZVlWdHp2OUZuRUVEcTYzR3JheFd1bTdtQTF0Y05yb3RGOXV0TFZPcXpVb2RwWUZVNlY3QVc2bzk5VEYwWE0xRGJoYnVNd1lWXzd6eldfUQ?oc=5",
-      "publisher": "NewsCord",
-      "domain": "newscord.org",
-      "publishedAt": "2026-12-29T16:24:51.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGMxX2xNWWtJWDB4TDljX2ctb2NZYlFHb19lRUpxbk5hV3ZMOWVtSVBkY1dWWm1YQi1zUHQxZU5uOVRVTHFQS0o0T2Y0R29yUWxMblNfQkUtUzg2WTZKNkhVTlFXZHJKQndGN3BEc3htQlFMQXd1OXFoSkwwQmdkY0NxM0U0TEVBY2hj?oc=5",
       "publisher": "The New York Times",
@@ -645,11 +653,19 @@
       "via": "gnews"
     },
     {
+      "title": "Who were the four Nepali peacekeepers killed by Israel in Syria?",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WkwyRWtaNmgtMk1hWjNEdWxManQzNjlyWjFJWnZHN0FyR1RxbVZxeFU0QkpPYzBEVUI3TXY5SjBhRXc2QzJyd0E2S3MtUUhmU3NrVkdocUZ5Zl9rMDQw0gFcQVVfeXFMUFFPNmRqNDBBUVRmWGhvVGx1bnpUUlJxSzJsUTBrQmt5RjJDeGVzRHhWVnFGbFk4anR0aFBScU5wRE84dXlZdXhNZzlDOWNuREJJWFZTS3ROQmFzTjg?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2026-12-29T14:58:12.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Syria Is The First Front Israel Can Close - Analysis",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGM4Qzh5a0hwSEk3SThJLWd3ZndleXhtY1JiM1VjVURkUVRIMl9lYUpjR3QwZEpJcmM4VGdMNmI2X3hDMzJQUk1FTDBVcHlQeEN3aHVjZE5VQmdfejV0ZTQ2NF9Ka215MmJmcVV0bC1VMlhxeVNPOXFBYldkV1IzSnp3ZzYtbTZRR1BMR0o0SHU1dVFMMHR4MzlzenhMM2Q1MXpKUmxR?oc=5",
       "publisher": "i24NEWS",
       "domain": "i24news.tv",
-      "publishedAt": "2026-12-29T14:22:04.000Z",
+      "publishedAt": "2026-12-29T14:19:21.000Z",
       "via": "gnews"
     },
     {
@@ -670,14 +686,14 @@
     },
     {
       "title": "Syria Reportedly Reaches Out to Israel to Hold Direct Talks Aimed at Reaching Security Deal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXRaSzIzMGJfcl9FUFdzQkdsckhxQjM2dG9KbFpXQ3VMNjhMdG9FLXA3bl9Wdi1xR0hBdGtuUzBzblktM3FvNU51OVBtbi1qUUtkcF9nVGpva1k2NDdMb1BkTE5vaXhSTy1lVUF3bDJyVVFSNXl2U21JenJSX1VfWWpfVlFOTTczLW4wdG1GaEsydS1WLTF2cg?oc=5",
-      "publisher": "Yahoo",
-      "domain": "yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWlNiUzZmT0tKbzdHTXlGcW5PWmd3OUxaUlhrN3QxN1pTTUZabW5jRG42RGhmbnVKLUp3ZnQwTkVwcjFNeHRWUHBoLUloWFFtdmtRMFNTdngxcnA2NFBLTHhmZFQ4TlZzcWJSNEJBMW5aX3lKSF9uTDRMSFNTeDFCWXFacHlSTUpnRUhQUDVDcXl1MDVyLWhKUGlZZDFmbE5xRFlpa0VlTjJCd1BZRG5fQ0VxTmMtZ296?oc=5",
+      "publisher": "inkl",
+      "domain": "inkl.com",
       "publishedAt": "2026-12-29T14:02:32.000Z",
       "via": "gnews"
     },
     {
-      "title": "Syria is far from joining the Abraham Accords but eyes a security deal with Israel - analysis",
+      "title": "Is a Syria-Israel security deal possible outside Abraham Accords?",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13TEVEdzVwZXd5LUF3MGR5TTZ6R2EyVjJ5MjVTdmF5OG1YQl9xRlU0RjlTd0dSTVRUYWNmUlhwWk1maEpvLXhRR1BWRkpuNllHV3hlX3Y1ZG1wSGRH?oc=5",
       "publisher": "The Jerusalem Post",
       "domain": "jpost.com",
@@ -685,7 +701,7 @@
       "via": "gnews"
     },
     {
-      "title": "Syria expands regional outreach, strengthens ties with Egypta and Jordan",
+      "title": "Syria strengthens ties with Egypt, Jordan, seeking to integrate itself into the region - analysis",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LcUhBZUQxNXVoN2dVcjBkQ2dGbDdYZFNnaXJ2NmJFeFpOQUpCbVVvRWpONU9KTE5MQWI1dUVzUXAwZGVSQUJTcTZEaUs1cnEwWUV4Z2QzWFN6Zlpn?oc=5",
       "publisher": "The Jerusalem Post",
       "domain": "jpost.com",
@@ -775,6 +791,14 @@
       "via": "gnews"
     },
     {
+      "title": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjhOcENwLVRERkRBY2xYY2V3QUdyMHE4SFZWeVkwNTM2RllRb3ROQ1pNVHZfY09DdnZ5dnlHYXZuZUNIUmVzTDlQYXBOZWg2MnUyclBqRC1UOXFHR2JkTEdNck53dHJhdG1SZzFqNGNXMnJTY2tDUUM4WWRTSHF5Sm02ZGEwWER2TWJvYlRxM3d5LV90bVE4a3JveElPSy0wbDIzNnFNTEpoRC1vSU5wbldR0gG3AUFVX3lxTE9jTW1HdzNWWVZCVnRuZm1vWHhPNEtQZFc0OXd4ZXNacUkxTGxnZnB1c1F1Skw4dG9HZkhvNGF4M0FmV2xaYjQ1WDhrZnRnS0FqRWtmYkRVNXBvdTROX1lYUC1STDMwam55cHJDWGJ6aEtsOXRyV2xlSzdiNVY5YW5zTjhqV3Z0bS1MM01YMkY0UFpqZHFWeWZSWElLbXduVUVBeElnRHVKZXFjUXJQNmpndVYyY0swaw?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2026-12-29T09:34:00.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "U.S. Seeks Trilateral Syria-Israel Meeting Next Month on Security Deal",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjB4M1ZUUXIzVFlrd3hUelpyUG5SYTlJTXRkV2tyRlpqblZqb2dEeWdKUGcxS0xtYlJPWUxzLTFiSTczbFo1OWtlNkV4UjhBckxVQWRvSEFhejJ4SUdFRVVza3Vvak9USk9la051eUZZUk9GTXYyNFFEcnZNWGNDUmFYaWlxb09rYmEzYnAtNEVlTFQzaWpuRjhiN2ktaThNeURjVlh6MmhLX3lhYUNFUXF6SHhhRDBFREU2NlZxT2lLdw?oc=5",
       "publisher": "ClashReport",
@@ -796,6 +820,14 @@
       "publisher": "Kurdistan24",
       "domain": "kurdistan24.net",
       "publishedAt": "2026-12-29T08:20:23.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Syria condemns Israeli attack on UN peacekeepers as a ‘grave violation’",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ibGVESlBhdHh1TTR2YjIyMndpcWJYMWNvX3RKSk1aM3NRSjJJbHhCanFTb2lqdEFPZWRvMExyQy1zcVBvX1BDUk5RX0RRb3lUZGtrelQ5cmVPcVlwazZCVGx4aHlkZ0nSAVxBVV95cUxOTmNjSDZ3WVBoTTdSZUZwblFGTXpfSWd6NUV6QlluUjBfQXJ1UXQyN2JlcXh6YTk1Y0xGM29meUtPaUhiZUh0N1Q4cmVnVGZ2M1daYmhfbXhEOFk3cA?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2026-12-29T08:16:19.000Z",
       "via": "gnews"
     },
     {
@@ -887,14 +919,6 @@
       "via": "gnews"
     },
     {
-      "title": "US Seeks Israel-Syria Security Talks as Early as January",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ucWdvNGNQY2lCTjhWaDg1bHZaWjNzQ1ZjanNWTWVEUkJUNGZhOGxISW9XcWtRcEpUMUVXcmdVcW9DQnNBUHZVN3RmdVJsNHI3?oc=5",
-      "publisher": "باسنیوز",
-      "domain": "basnews.com",
-      "publishedAt": "2026-12-28T21:15:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Syria says it understands Israel's 'security needs' after Oct. 7, wants to discuss security accord -- report",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOGtxQ1VPV3h5VkZQSXJxZGw1dUhHXzNuSmxVeEhlYnVBTE0wVHZ5M3UwQzdLaDBhUUdHSHE4XzZLT2tVOTgtU28tQjFjWFFlNUFBTzBxeWJXb0g1QmpWUEJCMF9iSVdscTZubjd4QXRzZThORi13N3NkZWU0REpfel8tVWJXbEZDQ2Q4ZFZxN0g3dEN1UGFmbk1nMTFPMVBUeFRKV3BfNFBaQ2pHTzdQV0pGMkhJWDVwbHFvNTVva05xMWdtVklvY1hCaWhfQU4wRGRDYlBTVGZiVnY2X2l3?oc=5",
       "publisher": "The Times of Israel",
@@ -916,24 +940,6 @@
       "publisher": "The Jerusalem Post",
       "domain": "jpost.com",
       "publishedAt": "2026-12-28T19:25:13.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump urges Eisenkot to normalize relations with Syria, warns Iran over escalating tensions",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JZVVzTURRTWw0c252M2IzbXdkX0lNc0dwaHJacjRwUExxSHpGd3pDeUVEMXN4VUlmTml6bURvbUJ1WXo2azVEWmFqdkYzeXMtRnB2aThGNndjV3czc1Rqd1JMUVk?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-28T19:17:54.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -987,14 +993,6 @@
       "via": "gnews"
     },
     {
-      "title": "15 Turkish-backed mercenaries killed in HRE raid in a town of al-Bab",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSHRzdjdQQUtQUkR1ZXBBcTc2SEsxM0hibEVuNE1WMjQtTTFzWFFhem5ObHRQcXNMWWtMNHp1RVZNalh2TEJTVHRNWWh4Nlo3Um9lM202aGJXSWRDZkJGRURLVkJDcndNakc5aXowWmhJR0YwNzJGSUw0WlRfZ2c2MGNmbzVVa3VQRnhIOU04ckpMSXFQWHNUdWVfazVmZUo5eFBfRm80R0UyOExCSjdGcTBEa2VVZHNPNXc?oc=5",
-      "publisher": "ANF News Agency",
-      "domain": "english.anf-news.com",
-      "publishedAt": "2026-12-28T17:04:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Syrian authorities break up kidnapping, extortion gang in Raqqa",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZESmhWbndZVmN1anRwNlJnZV9tQVhaZkhkbWViQ2ZrbjFpejBPWEdDcWRvb3dYeWNOSnNFVV9zLVh4cU5KX1JORWd6WktaVVFobnFQT3BmTEc3aFhrdTF1bnRoZW9wSVNTNXc3eXZjUTFHOG1sT3NxUFNKaHhXdUpqY2RXamdBZkZ3WHFvcVp2bzFFLUc2ZFNyT0hiTmhLVFdaUEdZb20xRXM?oc=5",
       "publisher": "Arab News",
@@ -1021,14 +1019,6 @@
       "via": "gnews"
     },
     {
-      "title": "Family mourns Syrian woman killed in a Houthi attack in Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQkx3c0NYemg1WTh3ZkhPWXgxUTlPc0xQWGdVNVdBZjFibmRpMXR5SjBsY2o2UVBaTkpvZGx0Szl0VlVLdF9NMXJyS1lVbWNGSmMtVUFlcHR4T1ZKOG1xT29vWkxMVHRseG5wTEdrR1hEMzZ2VUlLTl9PQ2dFckZvSWJGczRhNGMxSHJJOXBSVjNsVXBZZ0VDdVllbm9hOF96Y2JxYWdiRkplVkZUVWc?oc=5",
-      "publisher": "Naharnet",
-      "domain": "m.naharnet.com",
-      "publishedAt": "2026-12-28T14:51:03.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Syria denies plans to join Abraham Accords despite high-level talks with Israel",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KOWpOUy1YWkJRcFVyS3h4eG5tdWNQQ1Aya0xoRE5oVG9ieElDa0M4anVYaFVPUmtYZkN3ZHVJZ1JpTHhORjVrSlY4WnhkNzA?oc=5",
       "publisher": "thecradle.co",
@@ -1042,6 +1032,14 @@
       "publisher": "Kurdistan24",
       "domain": "kurdistan24.net",
       "publishedAt": "2026-12-28T14:28:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Family mourns Syrian woman killed in a Houthi attack in Saudi Arabia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVMxUWVVZDJPTFVWanhHQWhXSm9NWW1rQ0NpRHllaTRPTEN5WnJOZlNpWnZROWtJbDBiTnhJTDlCM1o1QjZOanlyZklxazE3cFNod1BJdkc5cFdUQUx1aFBOM2VGbzV4T1gxWnh4NXJRTmZVWjVSNXJJY29INjBEN05ia0gxeDh6ZS1jMlpzWlJFWGlvVmF0azJQeHdiRFR2UzZkQVdGTlIxQzBKOVFNaw?oc=5",
+      "publisher": "Naharnet",
+      "domain": "naharnet.com",
+      "publishedAt": "2026-12-28T14:26:00.000Z",
       "via": "gnews"
     },
     {
@@ -1075,24 +1073,6 @@
       "domain": "clashreport.com",
       "publishedAt": "2026-12-28T13:53:00.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Syria says it is not seeking to join the Abraham Accords after Trump's remarks",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbTdGMUJnY2Naa1hNV1NZVFN6ZVZJWnJTZ0ZGMzdodU5BdE0wNE1VekVtOWJKSTFNSFJjRnB0Y0pST3lhTk8tb1FvUzVLZ3k1bjF2RVJfVUxkQQ?oc=5",
-      "publisher": "Israel National News",
-      "domain": "israelnationalnews.com",
-      "publishedAt": "2026-12-28T13:44:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
     },
     {
       "title": "Al-Shaibani rules out Syria joining Abraham Accords",
@@ -1551,91 +1531,13 @@
           "publisher": "euronews.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-23T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Golan Heights, Syria",
-      "lat": 32.9049,
-      "lon": 35.8072,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_5569ae179904a457",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "http://www.rockymounttelegram.com/news/national/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face/article_598f8e2a-dbd4-5bc3-871f-a8965af45ffa.html",
-          "publisher": "rockymounttelegram.com"
-        },
-        {
-          "url": "https://www.oneindia.com/international/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran-8297543.html",
-          "publisher": "oneindia.com"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "url": "https://www.reviewnepal.com/bodies-of-four-nepali-peacekeepers-arrive-in-kathmandu-families-demand-answers/",
-          "publisher": "reviewnepal.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-23T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Damascus, Syria",
-      "lat": 33.5,
-      "lon": 36.3,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_de56bbdf26ad1230",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "http://www.rockymounttelegram.com/news/national/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria-in-their-first-face/article_598f8e2a-dbd4-5bc3-871f-a8965af45ffa.html",
-          "publisher": "rockymounttelegram.com"
-        },
-        {
-          "url": "https://www.arabnews.com/middle-east/syria-sentences-ex-officer-to-death-for-prison-atrocities-3017540",
-          "publisher": "Arab News"
-        },
-        {
-          "url": "https://kashmirreader.com/2026/12/23/israel-pm-warns-iran-of-heavy-price-over-chemical-weapons-after-trump-talks/",
-          "publisher": "kashmirreader.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-23T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Damascus, Syria",
-      "lat": 33.5,
-      "lon": 36.3,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_083b7235697ed71d",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://www.arabnews.com/middle-east/syria-sentences-ex-officer-to-death-for-prison-atrocities-3017540",
-          "publisher": "Arab News"
-        },
-        {
-          "url": "https://indianewengland.com/nepal-honors-four-un-peacekeepers-killed-in-israeli-strike-in-syria/",
-          "publisher": "indianewengland.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 175,
+  "sourceCount": 172,
   "outlets": [
     {
       "name": "The Jerusalem Post",
-      "count": 20
+      "count": 19
     },
     {
       "name": "sana.sy",
@@ -1678,7 +1580,15 @@
       "count": 3
     },
     {
+      "name": "Modern Ghana",
+      "count": 3
+    },
+    {
       "name": "Naharnet",
+      "count": 3
+    },
+    {
+      "name": "The Times of Israel",
       "count": 3
     },
     {
@@ -1722,10 +1632,6 @@
       "count": 2
     },
     {
-      "name": "winnipegfreepress.com",
-      "count": 2
-    },
-    {
       "name": "wfae.org",
       "count": 2
     },
@@ -1746,19 +1652,7 @@
       "count": 2
     },
     {
-      "name": "ynetnews.com",
-      "count": 2
-    },
-    {
       "name": "thecradle.co",
-      "count": 2
-    },
-    {
-      "name": "NewsCord",
-      "count": 2
-    },
-    {
-      "name": "Israel National News",
       "count": 2
     },
     {
@@ -1782,15 +1676,7 @@
       "count": 2
     },
     {
-      "name": "The Times of Israel",
-      "count": 2
-    },
-    {
       "name": "المرصد السوري لحقوق الإنسان",
-      "count": 2
-    },
-    {
-      "name": "ANF News Agency",
       "count": 2
     },
     {
@@ -1950,6 +1836,10 @@
       "count": 1
     },
     {
+      "name": "winnipegfreepress.com",
+      "count": 1
+    },
+    {
       "name": "timeslive.co.za",
       "count": 1
     },
@@ -1994,7 +1884,7 @@
       "count": 1
     },
     {
-      "name": "mynspr.org",
+      "name": "شفق نيوز",
       "count": 1
     },
     {
@@ -2006,6 +1896,10 @@
       "count": 1
     },
     {
+      "name": "Israel National News",
+      "count": 1
+    },
+    {
       "name": "cwibc.co.id",
       "count": 1
     },
@@ -2014,7 +1908,7 @@
       "count": 1
     },
     {
-      "name": "Yahoo",
+      "name": "inkl",
       "count": 1
     },
     {
@@ -2031,6 +1925,10 @@
     },
     {
       "name": "The Defense Post",
+      "count": 1
+    },
+    {
+      "name": "NewsCord",
       "count": 1
     },
     {
@@ -2070,15 +1968,15 @@
       "count": 1
     },
     {
-      "name": "باسنیوز",
-      "count": 1
-    },
-    {
       "name": "Rudaw",
       "count": 1
     },
     {
       "name": "The New Arab",
+      "count": 1
+    },
+    {
+      "name": "ANF News Agency",
       "count": 1
     },
     {
