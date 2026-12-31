@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T15:32:21.540Z",
+  "generatedAt": "2026-12-31T22:01:08.327Z",
   "countries": [
     {
       "fips": "CT",
@@ -24,17 +24,17 @@
   "bbox": [
     15.05,
     3.8,
-    21.3,
+    22.2,
     20.33
   ],
   "stats": {
-    "last24h": 0,
-    "last7d": 6,
+    "last24h": 1,
+    "last7d": 7,
     "prev7d": 7,
-    "last30d": 14,
-    "change7dPct": -14.3,
+    "last30d": 15,
+    "change7dPct": 0,
     "reported7d": 2,
-    "outlets30d": 14,
+    "outlets30d": 15,
     "corroborated7d": 2,
     "score": 8,
     "level": 3,
@@ -157,15 +157,15 @@
       },
       {
         "date": "2026-12-31",
-        "count": 0
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_clash": 4,
+      "armed_clash": 5,
       "armed_assault": 2
     },
     "categories30d": {
-      "armed_clash": 10,
+      "armed_clash": 11,
       "armed_assault": 4
     },
     "hotspots": [
@@ -186,6 +186,12 @@
         "lat": 20.3333,
         "lon": 16.6667,
         "count": 2
+      },
+      {
+        "name": "Vakaga, Central African Republic",
+        "lat": 10.3333,
+        "lon": 22.75,
+        "count": 1
       },
       {
         "name": "Niassa, Chad",
@@ -210,29 +216,43 @@
         "lat": 12.7833,
         "lon": 21.3,
         "count": 1
-      },
-      {
-        "name": "Goubar, Chad",
-        "lat": 9.659,
-        "lon": 16.2009,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "6 armed incidents reported in the past seven days, most of them in Ndjamena, Balaka and Tibesti.",
-    "nb": "6 væpnede hendelser meldt de siste sju dagene, flest i N'Djamena, Balaka og Tibesti."
+    "en": "7 armed incidents reported in the past seven days, most of them in Ndjamena, Balaka and Tibesti.",
+    "nb": "7 væpnede hendelser meldt de siste sju dagene, flest i N'Djamena, Balaka og Tibesti."
   },
   "summary": {
-    "en": "Militant groups Boko Haram and ISWAP ambushed Cameroonian forces on the Lake Chad border, killing 12 soldiers. Days earlier, Boko Haram killed 56 Chadian soldiers near the Niger border, showing coordinated jihadist activity across the lake region. In the Central African Republic, the national army engaged gunmen near the Chad border and killed 15 attackers. Gold from Chad is reported to help fund the ongoing conflict. The conflict produced 246 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Militantgruppene Boko Haram og ISWAP overfalt kamerunske styrker på grensen til Lake Chad, og drepte 12 soldater. Dager tidligere drepte Boko Haram 56 chadiske soldater nær grensen til Niger, noe som viser koordinert jihadistaktivitet i hele innsjøregionen. I Den sentralafrikanske republikk engasjerte nasjonalhæren skytere nær grensen til Chad og drepte 15 angripere. Gull fra Chad skal bidra til å finansiere den pågående konflikten. Konflikten førte til 246 dødsfall i kamper i 2024, ifølge UCDP.",
+    "en": "Militant groups Boko Haram and ISWAP ambushed Cameroonian forces on the Lake Chad border, killing 12 soldiers. In the Central African Republic, the national army engaged gunmen near the Chad border, killing 15 attackers. A fake news campaign has targeted the French army after a Boko Haram deadly attack in Chad, indicating a broader information war. Gold from Chad is reported to help fund the ongoing conflict. The conflict produced 246 battle-related deaths in 2024, according to UCDP.",
+    "nb": null,
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-31T15:32:21.540Z",
+    "writtenAt": "2026-12-31T22:01:08.327Z",
     "sources": [
       {
-        "title": "Idaho In-N-Out shooting: Good Samaritan who confronted gunman speaks out",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVZieXd3SlRad2lzVlo1UXNVWG9GUWFfakNoY0xrQ0ptZTZhLTJJZk9wOXpSTG5NMmdTZVZoWDVkaXU5cHRPZ0JtN04wLV9XYlBMT1JIdUNjOTd6NUdURVJyYm5PblZ5SWE1Q2s1ci11bFo3VXVjbGJNeExyTUppSDIxWHMtU05IaVVqVDYwWlhLMENvbW9DbDl0M3nSAaIBQVVfeXFMUFV6TTFyejRjQ3owUmNuT3F2Q3gwRlRFMGZ4Q3ZpVkRaTGxfOGlTN2dPMzJlY0J2S2VITmRJS0pvc3dtLXZhOGFpRHpGQlJfc1hESmhpY3c1ZVo4LV9xaDZON0JBcHlFOExWRmVWOVlEU29oM3haemktdEViRUJRQWxXUWVIQlJ0OHVVckhlVlZMVVhlY2dNeUM2VkRodk1EZGJR?oc=5",
-        "publisher": "ABC News - Breaking News, Latest News and Videos"
+        "title": "Cameroon loses 12 soldiers in fresh Boko Haram, ISWAP attack near Nigerian border",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3NVeVVNZ3g3SFNkR1BtVXBxcVZNM0REdnhWYzJ6T1lLX0F3VjRMUmk3QkhrSFNJTkVvUWNsaE5kWHZ1cXZtSVJ3cWdMQ3N6eVU4cW9iR0ZzYmRfUC1vTE1OOENjYkdjTjAyVXNMSUhLZXI4eHpKSVVjaXEweGxSSmF2NkpKWTVoUVBkeXB4all1M2h1NGpIS2dTelA4a0hqbi10TDdYRER3NE9oZGxXZFdGNjlGdjExSGRr?oc=5",
+        "publisher": "The Guardian Nigeria News"
+      },
+      {
+        "title": "Central African Republic reports deadly clashes near Chad border",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDdjY2xrUncyYS1KblBaay16QlgydlFaMVNtR1llUWFVQzBnYWVXTzRRQ2F1WHV5endOVVFvQV9EMDFJeEJEdHA2Vy1OY0lzODJLa0VycDQ3dWpRUVdYVlh0Q0R2OV95OUJQdTNGMW5NZDgtLTRxVU5iM2dCbm1DSEctY1pQSzRuRGh0SWljWWFCUWRL?oc=5",
+        "publisher": "NewsGhana"
+      },
+      {
+        "title": "Tinubu sends delegation to Chad after gruesome Boko Haram attack",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUExfbll5alFDTTBTbm9mb3JSaWp2MFphX1VBQVV3Ny15d3hJdmVGeGxlbE5aRmpKLTZib04zSWo1aWtnTXZjbXVFMGdVVnVHR1dnSlM5X2kyVDlfMW51MFlsMmhfdkotX2JDS1Q4U05mZ0Z6U2FaSlp5YTNxcmRYMXZRMG5rb0NGV1lTeWhNbWxva29ITUlNREtXZlg5eS1wSndoOQ?oc=5",
+        "publisher": "PM News Nigeria"
+      },
+      {
+        "title": "Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Islam Makhachev’s debut",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS2NnVjJielVxamhWazB1dGZhT0ZtTFFtNHpiUnBPSTliSUFzNnNrS0hhN2VfUHI0Nm9HMFJmXy1BLXl3RFR4NEI2VThQdHExUlFnVUZLZWQwWnphWVp6b0tpbEh5TDMzdjVaYUVKZ01UbUFJaDlkWXdqbzhJYkxpTmRkTU5NWC1QSU9BVWNMVUFNS2d3R3hRbUVkTmhrdzNCcHpOUE1XcGtFUjd6ZkNDd1VJTlFmWk84enFRX0o3TW9Bb0xzVldYNzN2N0lQYUs1bEJReGxYNTVNek5XQ3JRQ3JKa0tOTTlUREdZ?oc=5",
+        "publisher": "MMA Fighting"
+      },
+      {
+        "title": "The Sahel, Nile and Red Sea Terror Corridor and the urgency of Sudanese Peace",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2FPS3FzX1JIbFNhb25wWWtZME9tOU85QURCV1FLdzQxdk1RaDNGWkJKdGZmSl9kUHMwSVB0SkJDNlRoX0dPLWFTLWdQMXVCSEp5RVluYzBOWDZSZmhOVldmM3YyZDdGcG8zZFdZUHpiSGRzdTZUWGpRbHM3ZEdfTWFxZ2JIcWVGZ2Jhb3hwUVdCSHhXVHJwVHlaejBxRlY1NENLOXNBWHdXYW5WRGhIVTJxdw?oc=5",
+        "publisher": "horn review"
       },
       {
         "title": "Cameroon reports 12 soldiers killed in Lake Chad region",
@@ -245,7 +265,7 @@
         "publisher": "Goa Chronicle"
       },
       {
-        "title": "After deadly raccoon attack, Highlands County therapy dogs offered comfort",
+        "title": "After deadly raccoon attack, Highlands County therapy dogs offer comfort",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFVpd1J1OHNYZDRzSEk1aTNfRFYtQmEtcC1obHJqdlNIQlhBTm1iMWktb2wwdlVuUWFoaDliS2YydUUtUWZWTERUNnJ4aVBCQWNtblB2cDRJV2cwaVZFb2VUNDhlNDZBSEdaamF1c19YZVJNd0ItUGRwT3ZrdzdGTm03bktPRENfRWFzOXBNOW9udmhWMmw0ejVkSXl6VElvVGhBUFpESm5YNGE1eHBMeXJ4Ty1MY2c?oc=5",
         "publisher": "Tampa Bay 28"
       },
@@ -253,6 +273,11 @@
         "title": "Chad: a fake news campaign targets the French army after Boko Haram deadly attack",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVl5akM5eGdKUVZXdFpOb2gwMEFOY3EwQlhROGVWdmZwcHpuSVVVZ3gxU0NuaXM4bTVIenBKdm5mTkxSYmRkTjVZOEs2V0dwMTY2MTZWMy1TRDltMUlqS3JoWWtSeXpxQU1wRTlEMklWQ2paTGZPVHhsSjZvMGx3YmtEZlIzNlEwSlc3UnNOZEZEenlodk9ZT1VvUQ?oc=5",
         "publisher": "Entrevue.fr"
+      },
+      {
+        "title": "Troops Rescue Four Displaced Persons, Including One-Month-Old Baby, in Borno",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhamt1aHNUTGNFRFc5UUxsYlYwY3dQZnVUQllQMWhsSGkyQW0yLVZzZGhoMXdYYkZ4Z2hz?oc=5",
+        "publisher": "Howl.Link"
       },
       {
         "title": "12 soldiers killed in militant attack in northern Cameroon",
@@ -265,44 +290,19 @@
         "publisher": "Freedom Online"
       },
       {
-        "title": "50 terrorists, 12 soldiers killed in Cameroon clashes",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU05oTEJiSUdjc0hHSHlyay1WZjVBb1FBNDhuU3FuNTFPS2hyYUpBdW41czBKd25RbzFlaEdRaWlhYmNZZ3hiaG56MW5PNG5ELWl0N3ZkWEhCdlN6cVFLNUNIZWlHUW1mXzgtNEpCQ0JiR3VQMURWMHhLYXhvakN1dkhRZXl1MWh2MkkxVDB3endYQ0pnQ1HSAZYBQVVfeXFMTVNOaExCYklHY3NIR0h5cmstVmY1QW9RQTQ4blNxbjUxT0tocmFKQXVuNXMwSnduUW8xZWhHUWlpYWJjWWd4YmhuejFuTzRuRC1pdDd2ZFhIQnZTenFRSzVDSGVpR1FtZl84LTRKQkNCYkd1UDFEVjB4S2F4b2pDdXZIUWV5dTFodjJJMVQwd3p3WENKZ0NR?oc=5",
-        "publisher": "Social News XYZ"
+        "title": "Boko Haram Attack in Chad: Can Israel Turn Its Ties into Influence in the Sahel?",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHpfVDJ3cG9rT2xIWTcxd3h4SHF3a2dzRzRwU3k0cWR6RjJKOFJaZ3NBWXRlUFlWc3N5YmxRbkJZTzM0S21hMEVPOERNN2J1Yko3eXIxa3NURzcxdDM5OVhIYTgxbjhmTXZfV08wSTM0ei1jSE52NEp4b2hLdHEybHdtR1hxeHNTU0kxZDNiNnlfcGJmVV8tMHVndUZaTVJkNy1YcEh6RW9RcE5MZURHTlFkOA?oc=5",
+        "publisher": "Middle East Forum"
       },
       {
-        "title": "Cameroonian soldiers killed in Lake Chad ambush",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjJncmFPSGhLWmtsZVFoU00tNnZwamM0UXExUVB4Y3hQWlJ1eC1IdTlFSGNlVWVTZS00SUlHYVJaZ3JjU052WS1qM2FiRFBMcDRaTGVFcVkxWS1OZHNfS3RHWXpZWXdLVnl6WHhibzgyU24xMEFVNVVhb19vNkh3UWFjWmZtRG1ZU2pjTkwxRUM?oc=5",
-        "publisher": "Head Topics"
+        "title": "Cameroon says 12 soldiers killed in ambush near Nigerian border",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQURrMWhkNndEaGVUT3R1Y0hRdFFndlhBdF9HRko3NG5HSGFzUVd5VjVJblJuTnotVTU1MWxoSWdBSzFuQ0NQZTFZYnU0RXV2bUFKdU5ueE95bVNEanNVMTE0dXMwR0NVU1g5YzV4cUVTWGxWbzc5Q1MzcXI0VnhmdEdFak1HTDZOM0Zja1ZjTWNZSEhGc2JXcHJGdklvUnY4UUF6bi05SE1FeWlFZmZrN213?oc=5",
+        "publisher": "The Peninsula Qatar"
       },
       {
-        "title": "Boko Haram and ISIS-affiliated group kill 12 Cameroonian soldiers in Lake Chad",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQW1pdXJNRmhCOHVoLWhPTWIyTHVBeEtJSmhKMWI0Wm1NZG1TVFQ0dkZBWEVjOXdvYXR2bm0xTGxvQnEwc2VteGQ4RVFRcXAxSXdGRlVxZmYzOXpaVnQzV1I4eDUtVU52aFprbkhIcGxEbFFFaURaNjBvRzdFMG1JU0FOQVVVY0JZWm9iTnU5SGJWeWpsVnhLendjRTVNQlVmT0Iw?oc=5",
-        "publisher": "The Arab Weekly"
-      },
-      {
-        "title": "Islamist Militants Kill 12 Cameroonian Soldiers in Lake Chad Ambush, Days After 56 Died in Chad",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVDM4WVNZMzkzbHhxYlg3ZUIxeS1GaUxOYk9zUXNXOFluNHNzN3UxX2VhLWdwZUZhanF0N1llRndwUEZobzQyem1ZYl9wRmJxQ2N4QWRHYzZ3MVR5WVZlRzVzeHIxckVYY29yWlFvMmNaTklPYzg1MC00dExkZGhhTDlDcw?oc=5",
-        "publisher": "JFeed"
-      },
-      {
-        "title": "Cameroon says 12 soldiers killed in Lake Chad ambush",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjB1cVZXaEFxOVlYVlZMWTkzei1aVnQ0MnZnZnU2MlhaWnRnZmMzc3N4aUMzeUYwb0Q4Zm84UGVsZjFVU2JjclNYV0pJUDdOa3hHR0Y4dzk3S2puZmdsMml2eDV4VDlyWXZuUWNqeU9QNjlnN210eXVrUV80ZWFUckgxSXVXbnJk?oc=5",
-        "publisher": "Antigua News"
-      },
-      {
-        "title": "Cameroon says militants kill 12 soldiers in border ambush",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXRhSmREZm1pamk3eERPdWVmVjZhcG9xWk9Pc2dOeTVCTmhkb09pVXk2UEE0alZCQldUZllLNzQzTzhUZXBUYkdud0RhazZjY3g1VmtrMGFBSVJDVnMxaFNBTjZaUFZ4QjRXTFJKbkNTZ0pQWFNtSVdMLXo4UnJGcU8xbnhqT2M0YmVqdXZ4RUx6LThzZzJsbTc1VzlWUnZDdzcwR0JQRHk4LUFKMnJrelJmOVhybGlnUTd4d0dR?oc=5",
-        "publisher": "Internazionale"
-      },
-      {
-        "title": "Cameroon Says 12 Soldiers Killed in Boko Haram, ISWAP Ambush on Lake Chad",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5bHhvTGdHRnp3MGRmV05rZVNyOFVUMnVKaWFXcU8xUUlMN2lRN0F2THIxRkl1UEUxUUVISE5xZ2Myb1RWQ0JCaEF1LWdmckRYanE0czBpNFY0Wl9BTGlqSVI1aUtFbUw0dUlTV3dHUlowQQ?oc=5",
-        "publisher": "The Defense Post"
-      },
-      {
-        "title": "Cameroon: 12 soldiers killed in jihadist attack in Lake Chad region, ministry says",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYV9pdVZ6T2RFalhhdTBtTHIxdDJ6UFpUS2hYZmszWldtM0RaQ2ZBcE1mVkNHemY0VC1MSFp4eFhPSjZyUWhyWEFBVVo0TElQVFVjUUwzRUc0NnowWlJnWVRwX1FVN0pGVDdJZHdKWi01NEQwSFdocVB5azlIR09jTlF6bjFZckJHMzFOT2Rqck8yREhzVWpCZ2N1cFRWVm9oaWxuRFdyV1BJYk96a245ellLU1ZBNWlaMkl6RU44aUJDU3FtUjBDbE1laXNBbnJsUkl6YVFQVmwzNnEwVGVn?oc=5",
-        "publisher": "NewsBreak: Local News & Alerts"
+        "title": "12 Cameroonian soldiers killed in ambush near Nigerian border",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HZHBaNGFVWUNFeEs0dklYcW5vaUVGQ3FVNjF4WnpyQURtTUlQMk9aTW1Xa1BMWnpzYktzSG56MS1nNHZ3TDhVa3dJdEdsRk0?oc=5",
+        "publisher": "وكالة سبأ"
       }
     ],
     "promptVersion": 6
@@ -614,12 +614,56 @@
   "headlines": [],
   "news": [
     {
-      "title": "Idaho In-N-Out shooting: Good Samaritan who confronted gunman speaks out",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVZieXd3SlRad2lzVlo1UXNVWG9GUWFfakNoY0xrQ0ptZTZhLTJJZk9wOXpSTG5NMmdTZVZoWDVkaXU5cHRPZ0JtN04wLV9XYlBMT1JIdUNjOTd6NUdURVJyYm5PblZ5SWE1Q2s1ci11bFo3VXVjbGJNeExyTUppSDIxWHMtU05IaVVqVDYwWlhLMENvbW9DbDl0M3nSAaIBQVVfeXFMUFV6TTFyejRjQ3owUmNuT3F2Q3gwRlRFMGZ4Q3ZpVkRaTGxfOGlTN2dPMzJlY0J2S2VITmRJS0pvc3dtLXZhOGFpRHpGQlJfc1hESmhpY3c1ZVo4LV9xaDZON0JBcHlFOExWRmVWOVlEU29oM3haemktdEViRUJRQWxXUWVIQlJ0OHVVckhlVlZMVVhlY2dNeUM2VkRodk1EZGJR?oc=5",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "publishedAt": "2026-12-31T10:11:30.000Z",
+      "title": "Central African Republic reports deadly clashes near Chad border",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUDdjY2xrUncyYS1KblBaay16QlgydlFaMVNtR1llUWFVQzBnYWVXTzRRQ2F1WHV5endOVVFvQV9EMDFJeEJEdHA2Vy1OY0lzODJLa0VycDQ3dWpRUVdYVlh0Q0R2OV95OUJQdTNGMW5NZDgtLTRxVU5iM2dCbm1DSEctY1pQSzRuRGh0SWljWWFCUWRL?oc=5",
+      "publisher": "NewsGhana",
+      "domain": "newsghana.com.gh",
+      "publishedAt": "2026-12-31T19:55:25.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Tinubu sends delegation to Chad after gruesome Boko Haram attack",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUExfbll5alFDTTBTbm9mb3JSaWp2MFphX1VBQVV3Ny15d3hJdmVGeGxlbE5aRmpKLTZib04zSWo1aWtnTXZjbXVFMGdVVnVHR1dnSlM5X2kyVDlfMW51MFlsMmhfdkotX2JDS1Q4U05mZ0Z6U2FaSlp5YTNxcmRYMXZRMG5rb0NGV1lTeWhNbWxva29ITUlNREtXZlg5eS1wSndoOQ?oc=5",
+      "publisher": "PM News Nigeria",
+      "domain": "pmnewsnigeria.com",
+      "publishedAt": "2026-12-31T19:23:39.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Islam Makhachev’s debut",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS2NnVjJielVxamhWazB1dGZhT0ZtTFFtNHpiUnBPSTliSUFzNnNrS0hhN2VfUHI0Nm9HMFJmXy1BLXl3RFR4NEI2VThQdHExUlFnVUZLZWQwWnphWVp6b0tpbEh5TDMzdjVaYUVKZ01UbUFJaDlkWXdqbzhJYkxpTmRkTU5NWC1QSU9BVWNMVUFNS2d3R3hRbUVkTmhrdzNCcHpOUE1XcGtFUjd6ZkNDd1VJTlFmWk84enFRX0o3TW9Bb0xzVldYNzN2N0lQYUs1bEJReGxYNTVNek5XQ3JRQ3JKa0tOTTlUREdZ?oc=5",
+      "publisher": "MMA Fighting",
+      "domain": "mmafighting.com",
+      "publishedAt": "2026-12-31T16:31:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "The Sahel, Nile and Red Sea Terror Corridor and the urgency of Sudanese Peace",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2FPS3FzX1JIbFNhb25wWWtZME9tOU85QURCV1FLdzQxdk1RaDNGWkJKdGZmSl9kUHMwSVB0SkJDNlRoX0dPLWFTLWdQMXVCSEp5RVluYzBOWDZSZmhOVldmM3YyZDdGcG8zZFdZUHpiSGRzdTZUWGpRbHM3ZEdfTWFxZ2JIcWVGZ2Jhb3hwUVdCSHhXVHJwVHlaejBxRlY1NENLOXNBWHdXYW5WRGhIVTJxdw?oc=5",
+      "publisher": "horn review",
+      "domain": "hornreview.org",
+      "publishedAt": "2026-12-31T13:03:38.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/960px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/330px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Adam Jones, Ph.D.",
+        "license": "CC BY-SA 3.0",
+        "subject": "Sahel",
+        "kind": "place"
+      }
     },
     {
       "title": "Cameroon reports 12 soldiers killed in Lake Chad region",
@@ -638,7 +682,7 @@
       "via": "gnews"
     },
     {
-      "title": "After deadly raccoon attack, Highlands County therapy dogs offered comfort",
+      "title": "After deadly raccoon attack, Highlands County therapy dogs offer comfort",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRFVpd1J1OHNYZDRzSEk1aTNfRFYtQmEtcC1obHJqdlNIQlhBTm1iMWktb2wwdlVuUWFoaDliS2YydUUtUWZWTERUNnJ4aVBCQWNtblB2cDRJV2cwaVZFb2VUNDhlNDZBSEdaamF1c19YZVJNd0ItUGRwT3ZrdzdGTm03bktPRENfRWFzOXBNOW9udmhWMmw0ejVkSXl6VElvVGhBUFpESm5YNGE1eHBMeXJ4Ty1MY2c?oc=5",
       "publisher": "Tampa Bay 28",
       "domain": "tampabay28.com",
@@ -664,6 +708,14 @@
       "via": "gnews"
     },
     {
+      "title": "Troops Rescue Four Displaced Persons, Including One-Month-Old Baby, in Borno",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhamt1aHNUTGNFRFc5UUxsYlYwY3dQZnVUQllQMWhsSGkyQW0yLVZzZGhoMXdYYkZ4Z2hz?oc=5",
+      "publisher": "Howl.Link",
+      "domain": "t.co",
+      "publishedAt": "2026-12-30T22:25:52.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "12 soldiers killed in militant attack in northern Cameroon",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LSXd1YUVVRnZoX3h6SGJIQzgwMTljNlNzNkk4SjcxTEpOcFVrYlQ1MnBCRVN2NEt3RXl2VVpPdVNYUG0tV1QxZnlJbG9NSDZjVUphamt1ODZhTm8?oc=5",
       "publisher": "Sharjah24",
@@ -680,11 +732,35 @@
       "via": "gnews"
     },
     {
-      "title": "50 terrorists, 12 soldiers killed in Cameroon clashes",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU05oTEJiSUdjc0hHSHlyay1WZjVBb1FBNDhuU3FuNTFPS2hyYUpBdW41czBKd25RbzFlaEdRaWlhYmNZZ3hiaG56MW5PNG5ELWl0N3ZkWEhCdlN6cVFLNUNIZWlHUW1mXzgtNEpCQ0JiR3VQMURWMHhLYXhvakN1dkhRZXl1MWh2MkkxVDB3endYQ0pnQ1HSAZYBQVVfeXFMTVNOaExCYklHY3NIR0h5cmstVmY1QW9RQTQ4blNxbjUxT0tocmFKQXVuNXMwSnduUW8xZWhHUWlpYWJjWWd4YmhuejFuTzRuRC1pdDd2ZFhIQnZTenFRSzVDSGVpR1FtZl84LTRKQkNCYkd1UDFEVjB4S2F4b2pDdXZIUWV5dTFodjJJMVQwd3p3WENKZ0NR?oc=5",
-      "publisher": "Social News XYZ",
-      "domain": "socialnews.xyz",
-      "publishedAt": "2026-12-30T14:15:45.000Z",
+      "title": "Boko Haram Attack in Chad: Can Israel Turn Its Ties into Influence in the Sahel?",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHpfVDJ3cG9rT2xIWTcxd3h4SHF3a2dzRzRwU3k0cWR6RjJKOFJaZ3NBWXRlUFlWc3N5YmxRbkJZTzM0S21hMEVPOERNN2J1Yko3eXIxa3NURzcxdDM5OVhIYTgxbjhmTXZfV08wSTM0ei1jSE52NEp4b2hLdHEybHdtR1hxeHNTU0kxZDNiNnlfcGJmVV8tMHVndUZaTVJkNy1YcEh6RW9RcE5MZURHTlFkOA?oc=5",
+      "publisher": "Middle East Forum",
+      "domain": "meforum.org",
+      "publishedAt": "2026-12-30T17:03:55.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Cameroon says 12 soldiers killed in ambush near Nigerian border",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQURrMWhkNndEaGVUT3R1Y0hRdFFndlhBdF9HRko3NG5HSGFzUVd5VjVJblJuTnotVTU1MWxoSWdBSzFuQ0NQZTFZYnU0RXV2bUFKdU5ueE95bVNEanNVMTE0dXMwR0NVU1g5YzV4cUVTWGxWbzc5Q1MzcXI0VnhmdEdFak1HTDZOM0Zja1ZjTWNZSEhGc2JXcHJGdklvUnY4UUF6bi05SE1FeWlFZmZrN213?oc=5",
+      "publisher": "The Peninsula Qatar",
+      "domain": "thepeninsulaqatar.com",
+      "publishedAt": "2026-12-30T16:34:05.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "12 Cameroonian soldiers killed in ambush near Nigerian border",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HZHBaNGFVWUNFeEs0dklYcW5vaUVGQ3FVNjF4WnpyQURtTUlQMk9aTW1Xa1BMWnpzYktzSG56MS1nNHZ3TDhVa3dJdEdsRk0?oc=5",
+      "publisher": "وكالة سبأ",
+      "domain": "saba.ye",
+      "publishedAt": "2026-12-30T16:06:07.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Cameroon says militants kill 12 soldiers in border ambush",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcC1OYXR0LWJDUHJreGlWeDlJMndicXJ1cXZZRlBuRkZtNV9SNDZRYVQ5OGdGX3JtYURUVVQtTmg4NmxCTGw5dlNHeHNTNmZzQlVyTmNfUEJ3SUlmeVlaeklFUndmNXRUVDdmbzAwOURvT053ZHlXU1cwUHdvNUJFdnF6NWRLOTRTVU1hRUtZbWFnbVRHTE44?oc=5",
+      "publisher": "SABC News",
+      "domain": "sabcnews.com",
+      "publishedAt": "2026-12-30T15:49:45.000Z",
       "via": "gnews"
     },
     {
@@ -693,14 +769,6 @@
       "publisher": "Head Topics",
       "domain": "ng.headtopics.com",
       "publishedAt": "2026-12-30T12:32:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Boko Haram and ISIS-affiliated group kill 12 Cameroonian soldiers in Lake Chad",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQW1pdXJNRmhCOHVoLWhPTWIyTHVBeEtJSmhKMWI0Wm1NZG1TVFQ0dkZBWEVjOXdvYXR2bm0xTGxvQnEwc2VteGQ4RVFRcXAxSXdGRlVxZmYzOXpaVnQzV1I4eDUtVU52aFprbkhIcGxEbFFFaURaNjBvRzdFMG1JU0FOQVVVY0JZWm9iTnU5SGJWeWpsVnhLendjRTVNQlVmT0Iw?oc=5",
-      "publisher": "The Arab Weekly",
-      "domain": "thearabweekly.com",
-      "publishedAt": "2026-12-30T11:38:50.000Z",
       "via": "gnews"
     },
     {
@@ -717,14 +785,6 @@
       "publisher": "Antigua News",
       "domain": "antigua.news",
       "publishedAt": "2026-12-30T11:05:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Cameroon says militants kill 12 soldiers in border ambush",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaXRhSmREZm1pamk3eERPdWVmVjZhcG9xWk9Pc2dOeTVCTmhkb09pVXk2UEE0alZCQldUZllLNzQzTzhUZXBUYkdud0RhazZjY3g1VmtrMGFBSVJDVnMxaFNBTjZaUFZ4QjRXTFJKbkNTZ0pQWFNtSVdMLXo4UnJGcU8xbnhqT2M0YmVqdXZ4RUx6LThzZzJsbTc1VzlWUnZDdzcwR0JQRHk4LUFKMnJrelJmOVhybGlnUTd4d0dR?oc=5",
-      "publisher": "Internazionale",
-      "domain": "internazionale.it",
-      "publishedAt": "2026-12-30T10:36:02.000Z",
       "via": "gnews"
     },
     {
@@ -776,6 +836,14 @@
       "via": "gnews"
     },
     {
+      "title": "Cameroon loses 12 soldiers in fresh Boko Haram, ISWAP attack near Nigerian border",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3NVeVVNZ3g3SFNkR1BtVXBxcVZNM0REdnhWYzJ6T1lLX0F3VjRMUmk3QkhrSFNJTkVvUWNsaE5kWHZ1cXZtSVJ3cWdMQ3N6eVU4cW9iR0ZzYmRfUC1vTE1OOENjYkdjTjAyVXNMSUhLZXI4eHpKSVVjaXEweGxSSmF2NkpKWTVoUVBkeXB4all1M2h1NGpIS2dTelA4a0hqbi10TDdYRER3NE9oZGxXZFdGNjlGdjExSGRr?oc=5",
+      "publisher": "The Guardian Nigeria News",
+      "domain": "guardian.ng",
+      "publishedAt": "2026-12-29T19:52:08.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "15 gunmen killed in clashes in northern Central African Republic",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHJNVXFsandwRlV4T1pralRUckdMN0dtSEJsOHRXX0RxeGRXN1VRZWotSEs1d25tbWpkNHBORnpSaHNWS1VHZTJURXV5VGZiOC1QdFoxemI2SHhFVS1GQW9adnZ4RGhIaFhhMF82T0tNeVprM253bkFXMjdLdWlZdnNfRF9DWDQzVGY5SElyeFlsMHk4UC15OWF4ci1OUDJJaGh1akRmbktGdU0?oc=5",
       "publisher": "The Eastleigh Voice",
@@ -808,6 +876,14 @@
       "via": "gnews"
     },
     {
+      "title": "12 soldiers killed in militant ambush in Cameroon — ABC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1RlQi1QR21RMkV5VUtOalZ4LU9kbEZ4NnhjRDhTeG0tWkpxcEMwbW5qUGdxZElIRTBkQU1uSWJTNUZqQTdXRlpvaWNqRzRtdHpmdXFmd3dWbUhReTBzR1BraVhSbnI3ZklSWUs3Y29MWDJoQ2tSWHo4aU5qaFVSX2ZGQWVORWMzRVBjUHBJdDZ2WEhKcnJNd2Y4Nng?oc=5",
+      "publisher": "UA.NEWS",
+      "domain": "ua.news",
+      "publishedAt": "2026-12-29T15:58:36.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Cameroon: Twelve Soldiers Killed in Ambush Near Lake Chad",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1VyM0szV2J3UlZNMzFRNndsLVlMcEpNdEV0WTJCMHRqWWdwWXloa3kyQ1VoVl9jQnNkT3ZFYlhubU5zOUljOGZaSXZfNkF5dWExMTJGTHFMeXZzTmEwbS1ScnJTUjlrVEllU2c3ckxQV2NkOENEVkpJWmI3enpwSW1RSDVDcE5FbkE?oc=5",
       "publisher": "Bénin Web TV",
@@ -824,12 +900,38 @@
       "via": "gnews"
     },
     {
+      "title": "Chad Continues Military Operations Against Boko Haram",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVNiVE16RnIzWlhLWnR5cGFrazYyRTNnV3pNT1loMWFpbllLZDhuUFZqc0JsanhvV3JBaXh0ejhIVm1wQmQ5N2xMTzIxYUpJaUxTaU9fa3pvYWVqdGJJQkR0SGI1bl9TclRuTGFpZllUM29ZUFRKWkI4bjVGYmFzNmk5Y09ON05LbThjU2dsQkJ3T1lnNjE0NtIBngFBVV95cUxPVC00TlctbVN5dnFhMW9NYV9lV3FQckkzTEdVYndvWm0xTzJ1Ti1icjBwSUx3dzBLTkEyNVNkZk5PRFNta1dsSU15M05rV2RuVjNUYk10TkY4SzJKaEd4bkhHQ3ROdlppNDlpMEFKZFNxdVUweExRRUlINlAyaUFsdGRDNWlDZFoxaEYzeDJoNVRLTm5pcmNXb2phVVlHZw?oc=5",
+      "publisher": "Powers of Africa",
+      "domain": "powersofafrica.com",
+      "publishedAt": "2026-12-29T15:08:47.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "World: AU condemns deadly terrorist attack in Chad",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaS1Dd2JXN2xTYVJPcWxDeU1XVDJvejRxa2ZLeDNHWXA5MFRMc20tNWEydW1XV0JyRWVBWkpYYXVhWjJxeHkzZmdNalZKVnZrS3BkWG5JeGFUX2hOOFF0c0o4VEpGTUtqOUhuOWJZSEVhdDVORG0tZFlBUWp3cG1KdjFDUXMyZTIyNFVaQndMV3ZLSng5anFlSFNFT0NnM282OWdCcTFB?oc=5",
       "publisher": "NewVision.co.ug",
       "domain": "newvision.co.ug",
       "publishedAt": "2026-12-29T13:00:05.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Tinubu condoles with Chad over killing of 56 soldiers",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa3hReGVWZlVtYVBvR2xONnZyUTZ1ZWZUQjBWMnNqR0dLX3lxTUw3bkhQblV2NU81amxwYURGdHRscEFoVzNiYnZaU3NBbzJ1WjNhcjBTTW5iTUlqSXJ4VS1wU0NIR3BONVdhb1ZORi1RTXhvV0Y4S3VNVmxKZEZfX0hSaw?oc=5",
+      "publisher": "Daily Trust",
+      "domain": "dailytrust.com",
+      "publishedAt": "2026-12-29T12:36:17.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nosa Asemota",
+        "license": "CC BY-SA 4.0",
+        "subject": "Bola Tinubu",
+        "kind": "person"
+      }
     },
     {
       "title": "Boko Haram attack in Chad killing 56 soldiers barbaric: ITUC-Africa",
@@ -881,24 +983,6 @@
         "license": "CC BY-SA 4.0",
         "subject": "Bola Tinubu",
         "kind": "person"
-      }
-    },
-    {
-      "title": "The Sahel, Nile and Red Sea Terror Corridor and the urgency of Sudanese Peace",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVEhjVDBVMzN1V0xEYlladEVfSzNuUGhPSzlVNnZPbXBHQ2ZKQmJsY2pUMzMxVGFtcXFSeTJDSzVrR243eWdhaGtUeUdIWjg5ZmJiTWM4UE5zY0YxVjVSbE9KdG1zNUxvLXY5NlZYX1FpN1lUWUZCYlZnX19nRXczRXJZY0g2ZnAtUmx4MmFqN3gyV21VWWIzU0FVX0duc1BtOGhLMFJsWHZMWEtzek5vTQ?oc=5",
-      "publisher": "horn review",
-      "domain": "hornreview.org",
-      "publishedAt": "2026-12-29T08:05:23.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/960px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/330px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Adam Jones, Ph.D.",
-        "license": "CC BY-SA 3.0",
-        "subject": "Sahel",
-        "kind": "place"
       }
     },
     {
@@ -1048,150 +1132,6 @@
         "subject": "Bola Tinubu",
         "kind": "person"
       }
-    },
-    {
-      "title": "Boko Haram attack in Chad: Can Israel turn its ties into influence in the Sahel?",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oN2s4OTRCUmY4RlA0ZE9leV9KZDdvcTVwR2lrV1Vzak9RSngtV29hTC1jV3pRVXhKb1R1TzRwamFvTXd4Wkp2Z2xnZlg3NGZFRE10UzFZamZiNlRNTEY2cGx4M1AzSE1LQm12cVRR?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-28T20:44:39.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/960px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg/330px-Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Mud_Mosque_-_Bani_-_Sahel_Region_-_Burkina_Faso_-_02.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Adam Jones, Ph.D.",
-        "license": "CC BY-SA 3.0",
-        "subject": "Sahel",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Tinubu condoles Chad over killing of 56 soldiers by Boko Haram",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZKSzY3ZzRDbkFzOGJkYkwyaE9YXzc4M0EtbVl1aVVmZllZeW5IczdfTEdKNEJWakdYaFN1TjAxbWs1RV9jaGpWVFZxbkZpVkNOZ0pxV3dQVW5feUI3UWgwaS1paGxONDZFOHpfc0w0MXJjbkFuSVJLUzhVbFlTakZyaGJYRUtsMWllYmg4VQ?oc=5",
-      "publisher": "Peoples Gazette Nigeria",
-      "domain": "gazettengr.com",
-      "publishedAt": "2026-12-28T19:37:10.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu breaks silence as Boko Haram massacres 56 Chadian soldiers",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2VoU2xFTmg1MlVnNkNObFprOXpOWFhySV9JU0IyX3FpenRhV1UzcjVkdENTZUszTi1oYVVUN3R1QmUzZVQzcXJ4Q0w3MGFwVW1VXzV2UEJ1RDhVOVFjNGxaeVhEVEZWWndLU1dRem52eDc5aWVRRDB2dDdqWlctWkRvdEVRT3F2U1dseW1CTUprblpsVXJwZElHNlNQbk56Sjgxd3pB?oc=5",
-      "publisher": "PM News Nigeria",
-      "domain": "pmnewsnigeria.com",
-      "publishedAt": "2026-12-28T19:18:31.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu condoles with Chad over killing of 56 soldiers by Boko Haram",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaE1ocHJXYUtiNFgxT1F3SEtUSXBiOGdCRlo2NmNidlFzeElkbndtckM5cXRyR2VHTE9zQlRsUHFjM0NRU1Qxa21IUTVOX2ZpRXBXTWxoNkpOSkQ4cHktSW1WREZhaV82d0JkR2tlMmJpV3had0x2bXZZZ0lBMThuQ0l6VllJX1NibV85VVl4NmFyU1pVUGhNWWg1RFVHejc3?oc=5",
-      "publisher": "Nigerian NewsDirect",
-      "domain": "nigeriannewsdirect.com",
-      "publishedAt": "2026-12-28T18:50:11.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu Mourns 56 Chadian Soldiers Killed In Boko Haram Attack",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX18xNG5tM0RoWXBqZ1VjdmIxdU0zNUl2ZWVwLVJNcFI5d0VueUpCUlhXay1ldWxrM3RSd01HeW1NRS1yVGs3eEtRcUpCTlpFZmRadGNtZnhyV1M5OTNCRVFFRk1SLTVrdElSMHdYUS1xTi0wNmxfZlNxb3MtbG9jaXFCbmo2QVJaSDNaQ2RPWDRhWlRNcnNjYzFTTG00Zw?oc=5",
-      "publisher": "Sahara Reporters",
-      "domain": "saharareporters.com",
-      "publishedAt": "2026-12-28T17:17:01.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu: Attack on Chadian troops threatens security of Lake Chad region",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRTRJOXgwLWswRWMtcWVzZFJLQWxpM0F4RVFHRkdIcDJJTDYyOWpYZzc2MjdCd2s4c0pNdDNaSld3aWdqRDlVVlJMV3RNSWNSSU9obGJBc0tLWTdVMVZMWm1NMzhZME5UeHVSREJTVmFGNXV4MHRVSHEyZHZ6MU5HdklBd3RJNm4zVmdGLUxYNElWTk03Q0tYZUhZWQ?oc=5",
-      "publisher": "TheCable",
-      "domain": "thecable.ng",
-      "publishedAt": "2026-12-28T16:31:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu Condemns Killing Of 56 Chadian Soldiers, Calls ForJoint Action",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdW56MnpyS3B0VnBBNGlGNHE5djQ5RFZ4RVlwODRzTENBd2NKYV9ZWDJGUlY1dXVUeHVCYUljRVNxTDFfc0lCek1iWFlMdXNha3ZDQThIaTVCMzZFZzF3aXpDRzdGQ2tvTlNrTC1pRUZxdFFwV1ltOHptYzhSSWJzZWxuTmZocklFSnJJYXNSdzR0S3Nn?oc=5",
-      "publisher": "Arise News",
-      "domain": "arise.tv",
-      "publishedAt": "2026-12-28T16:24:32.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Tinubu Condoles With Chad After Boko Haram Attack Kills 56 Soldiers",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1k1aldKQldjdXRMUVgxaXc2RG93U2lQLXpHUW5kSF9ocU5JRXNpQ1AxNzRkMWg0RWVqcUQtalRvaVdFYjNIOE1JaDRNZWJVcHRYTVFVX3lIUXZYTTQzNnFMX2FuYXJhdmJabllvR0x0aG5MS1pwSXpxekVtazJDOHFkQ2N2QktEdVU2djlIVWEtQ016cmR3eVVXSFRReWQ2N01iTkJEY0NKeHNzbnhF0gG0AUFVX3lxTE1wVS0xSTFsakNNQmFIMDVQTWZLOVdJZEZuNHdvUVlTdTlWVG9sX09ha2YyMm5CMUNyRGx0V1Qwa2kxdmFDOUJ2X1RTSGI2RF96eXRhRTJSMlZGTlJremxyOTM1NUdJN0RyQWRPdTQzakd6NWRUSjhlaXNZS1FRWUplaEZYX1VHTXl1ZEl3Ul9KQzR2YzJBVjVZdDBqdGZWaXp6MV95c0VqMFBYRlI5Y3o4YV9ZdA?oc=5",
-      "publisher": "Nigerian Voice",
-      "domain": "thenigerianvoice.com",
-      "publishedAt": "2026-12-28T15:50:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/330px-Bola_Tinubu_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nosa Asemota",
-        "license": "CC BY-SA 4.0",
-        "subject": "Bola Tinubu",
-        "kind": "person"
-      }
     }
   ],
   "images": [
@@ -1288,6 +1228,24 @@
   "videos": [],
   "posts": [],
   "incidents": [
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Vakaga, Central African Republic",
+      "lat": 10.3333,
+      "lon": 22.75,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f7a081aff357be19",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.ghanamma.com/2026/12/31/central-african-republic-reports-deadly-clashes-near-chad-border/",
+          "publisher": "ghanamma.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-29T00:00:00.000Z",
       "category": "armed_clash",
@@ -1409,7 +1367,7 @@
       ]
     }
   ],
-  "sourceCount": 64,
+  "sourceCount": 65,
   "outlets": [
     {
       "name": "Middle East Eye",
@@ -1420,11 +1378,7 @@
       "count": 2
     },
     {
-      "name": "ABC News - Breaking News, Latest News and Videos",
-      "count": 2
-    },
-    {
-      "name": "Peoples Gazette Nigeria",
+      "name": "NewsGhana",
       "count": 2
     },
     {
@@ -1434,6 +1388,10 @@
     {
       "name": "The Nation Newspaper",
       "count": 2
+    },
+    {
+      "name": "ghanamma.com",
+      "count": 1
     },
     {
       "name": "newstodaynet.com",
@@ -1484,7 +1442,15 @@
       "count": 1
     },
     {
-      "name": "NewsGhana",
+      "name": "PM News Nigeria",
+      "count": 1
+    },
+    {
+      "name": "MMA Fighting",
+      "count": 1
+    },
+    {
+      "name": "horn review",
       "count": 1
     },
     {
@@ -1500,6 +1466,10 @@
       "count": 1
     },
     {
+      "name": "Howl.Link",
+      "count": 1
+    },
+    {
       "name": "Sharjah24",
       "count": 1
     },
@@ -1508,15 +1478,23 @@
       "count": 1
     },
     {
-      "name": "Social News XYZ",
+      "name": "Middle East Forum",
+      "count": 1
+    },
+    {
+      "name": "The Peninsula Qatar",
+      "count": 1
+    },
+    {
+      "name": "وكالة سبأ",
+      "count": 1
+    },
+    {
+      "name": "SABC News",
       "count": 1
     },
     {
       "name": "Head Topics",
-      "count": 1
-    },
-    {
-      "name": "The Arab Weekly",
       "count": 1
     },
     {
@@ -1525,10 +1503,6 @@
     },
     {
       "name": "Antigua News",
-      "count": 1
-    },
-    {
-      "name": "Internazionale",
       "count": 1
     },
     {
@@ -1556,6 +1530,10 @@
       "count": 1
     },
     {
+      "name": "The Guardian Nigeria News",
+      "count": 1
+    },
+    {
       "name": "The Eastleigh Voice",
       "count": 1
     },
@@ -1572,11 +1550,31 @@
       "count": 1
     },
     {
+      "name": "UA.NEWS",
+      "count": 1
+    },
+    {
       "name": "Bénin Web TV",
       "count": 1
     },
     {
+      "name": "ABC News - Breaking News, Latest News and Videos",
+      "count": 1
+    },
+    {
+      "name": "Powers of Africa",
+      "count": 1
+    },
+    {
       "name": "NewVision.co.ug",
+      "count": 1
+    },
+    {
+      "name": "Daily Trust",
+      "count": 1
+    },
+    {
+      "name": "Peoples Gazette Nigeria",
       "count": 1
     },
     {
@@ -1589,10 +1587,6 @@
     },
     {
       "name": "WION",
-      "count": 1
-    },
-    {
-      "name": "horn review",
       "count": 1
     },
     {
@@ -1621,34 +1615,6 @@
     },
     {
       "name": "Channels Television",
-      "count": 1
-    },
-    {
-      "name": "Ynetnews",
-      "count": 1
-    },
-    {
-      "name": "PM News Nigeria",
-      "count": 1
-    },
-    {
-      "name": "Nigerian NewsDirect",
-      "count": 1
-    },
-    {
-      "name": "Sahara Reporters",
-      "count": 1
-    },
-    {
-      "name": "TheCable",
-      "count": 1
-    },
-    {
-      "name": "Arise News",
-      "count": 1
-    },
-    {
-      "name": "Nigerian Voice",
       "count": 1
     }
   ],
