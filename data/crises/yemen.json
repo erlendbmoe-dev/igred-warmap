@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-31T06:58:47.061Z",
+  "generatedAt": "2026-12-31T15:32:21.540Z",
   "countries": [
     {
       "fips": "YM",
@@ -24,15 +24,15 @@
     16.19
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 40,
+    "last24h": 5,
+    "last7d": 43,
     "prev7d": 29,
-    "last30d": 121,
-    "change7dPct": 37.9,
-    "reported7d": 16,
+    "last30d": 124,
+    "change7dPct": 48.3,
+    "reported7d": 19,
     "outlets30d": 71,
-    "corroborated7d": 5,
-    "score": 22,
+    "corroborated7d": 6,
+    "score": 26,
     "level": 4,
     "daily": [
       {
@@ -153,18 +153,18 @@
       },
       {
         "date": "2026-12-31",
-        "count": 2
+        "count": 5
       }
     ],
     "categories7d": {
       "aerial_strike": 9,
-      "armed_clash": 27,
+      "armed_clash": 30,
       "armed_assault": 3,
       "siege_blockade": 1
     },
     "categories30d": {
       "aerial_strike": 19,
-      "armed_clash": 83,
+      "armed_clash": 86,
       "armed_assault": 17,
       "siege_blockade": 2
     },
@@ -186,6 +186,12 @@
         "lat": 13.0567,
         "lon": 44.8819,
         "count": 7
+      },
+      {
+        "name": "Lahij, Yemen",
+        "lat": 13.0567,
+        "lon": 44.8819,
+        "count": 4
       },
       {
         "name": "Hajjah, Yemen",
@@ -210,24 +216,18 @@
         "lat": 14.5427,
         "lon": 44.4051,
         "count": 3
-      },
-      {
-        "name": "Al-Jawf, Yemen",
-        "lat": 14.5333,
-        "lon": 44.975,
-        "count": 3
       }
     ]
   },
   "status": {
-    "en": "40 armed incidents reported in the past seven days, 38% more than the week before, most of them in Sanaa, Bani Al-Harith and Lahj.",
-    "nb": "40 væpnede hendelser meldt de siste sju dagene, 38 prosent flere enn uken før, flest i Sana'a, Bani Al-Harith og Lahj."
+    "en": "43 armed incidents reported in the past seven days, 48% more than the week before, most of them in Sanaa, Bani Al-Harith and Lahj.",
+    "nb": "43 væpnede hendelser meldt de siste sju dagene, 48 prosent flere enn uken før, flest i Sana'a, Bani Al-Harith og Lahj."
   },
   "summary": {
-    "en": "Saudi airstrikes again hit the Yemeni Red Sea port city of Mocha, killing dozens of civilians, while Houthi forces launched missiles and drones at Saudi energy facilities, airports, a power station and a commercial tower in Riyadh, and struck a tanker at a Saudi port. The Houthis warned all Saudi Red Sea ports to evacuate and claimed broader ambitions beyond Yemen, including possible Caribbean links. Oil prices fell as U.S. inventory builds outweighed Middle East risks. 918 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Saudi-luftangrep rammet igjen den jemenittiske Rødehavs­havnebyen Mokha, og drepte dusinvis av sivile, mens houthiene skjøt missiler og droner mot saudiske energianlegg, flyplasser, et kraftverk og et kontortårn i Riyadh, og angrep en tankskip ved en saudisk havn. Houthiene advarte alle saudiske Rødehavs­havner om evakuering og hevdet bredere ambisjoner utenfor Jemen, inkludert mulige forbindelser til Karibia. Oljeprisene falt ettersom amerikanske lageroppbygginger veide tyngre enn risikoen i Midtøsten. 918 dødsfall knyttet til kamper i 2024, ifølge UCDP.",
+    "en": "Saudi airstrikes again hit the Yemeni Red Sea port city of Mocha, killing dozens of civilians, while Houthi forces launched missiles and drones at Saudi energy facilities, an airport, a power station and a commercial tower in Riyadh, and struck a tanker at a Saudi port. The Houthis warned all Saudi Red Sea ports to evacuate and claimed broader ambitions beyond Yemen, including possible Caribbean links. Oil prices fell as inventory builds outweighed Middle East risks. 918 battle-related deaths in 2024, according to UCDP.",
+    "nb": null,
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-31T06:58:47.061Z",
+    "writtenAt": "2026-12-31T15:32:21.540Z",
     "sources": [
       {
         "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
@@ -235,18 +235,28 @@
         "publisher": "The New York Times"
       },
       {
-        "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-        "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Explosion heard in Saudi capital after Houthis threaten to target skyscraper",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFBkdW9JY2k1WEVaWVdIaDdDT25CelVVTjNVR2l2VTV0VmpadXFVRWlIRGFZZXZReHo3MjVOX0J2SDVIMDZsTlNFTmVfRGtwU1I5dVQ4clh3eWFYc1JzWXl4SmVJY1NGZ3c4djU5MGJuNHZFcy15QmFxZUp4QWJRUTB2MVo3Z2JMR0UzTlJqekNOWEd6YWFlV2RJdmVVeUFoRVlOVlREUQ?oc=5",
+        "title": "Saudi-led coalition says Houthis have begun laying naval mines in southern Red Sea",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeENRejVrT0ZGc0ljZzdrd1Z6dXNLQVBKY2dNRE5MbkxER0trTkIwMnp2SmxOTnlDYU5pWnVsNk16cENnM0FLRHJhYWRKMWtSdGJBY01tS3NjdlVzb3k2Z0l6cXFMaGh5R0tOR2lKazJlc01fRG1tdHBlUGZvR1FXd3N0Q3BxNnRBUmxoeHVnbFR4NkpveklEOGQzNkR0dmkxNGVNT0kyc3ZLNlo0WUVDYWtXcmJMNkZzVVlYalBqOHB6R0JBejcw?oc=5",
         "publisher": "The Times of Israel"
       },
       {
+        "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG1zZzFWR1VpbXNwS0M5T0kzQ2phaUpfWnpYZWRUQ2x2bVc5M2h5RHJzY0NSU0JCcG5oS3prWFBOaTRGaGtGcE9MSllvTVNKQlRQZjR6dTZiN2VLRnE3Z3ZrNFhRNWI3cFQ0UHVjdHIxQlJIMEhTR0JQeWYzYVpBczNFT2p0eWZwMnlSRjBuRjVCTmU2RFlhZ1pjeEVleGpMMUJLbncxY3dMcDlwT0haatIBtgFBVV95cUxOWVozRjNyUDFZTW8wd3QtQXJWX2sycVFfejFHSDJNcGw5a1pFTWdlTm9vZENzOEhWWnlBNHBibmpGVDl5STloT2F1d3NwbmhGbldoaFpTQ1Y2b2lRUTMwZ2tjQUR1OUM1NDlKcTEzbVRMM1lmNWxXRjZfX0ItZ3FMdVhnYmVhbGhERFNrTzB2dWtfckV3alFwOEU0UnFqSVY4a0ZCTTFTSXhzLW0xZGhsNVA1Y2FSQQ?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEtodDNmRHNKUVV0S3ZqVm5PRUhmcURyZ2VoeEZqb2dqYXBqVjRJcGJ6Y1JKLXNRWWJUMG0tSi1aNDhlaWRXenZ0OTExUlFoMmdWWmR3cnBMZUlVUUNzZGRZa2dHNkZfQlFQaU05UXExc29EV0FKeEpsVnBTUU5uWndhbG9lVEJURWh5MDZtRnMyV1hhdVJVNDZZSjdIUG42NFZ4Q0VFLXBEZDFGT0N4aHl30gG3AUFVX3lxTE82LXkxc284UzRWMXlISzkxYWFCam5lR09VVG1iaHFPYTRqSTR1YlN5bmJubjJSSHZfd0p6S1VTRkNIckFKZThfellHRmVIVzZfNjVrU1Vack1pSjZSZmNQOC1Vd1BsTnEwemM2UHItV3J0dXhHWnVMa2xPYzZOZ08xcGNPQk00dGhxMVg4OXhDSVB2dURXWFRaTzNSeDRRYy0yVjZ4ckg3al9STWFxcFd0VV9EZTJsRQ?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
         "title": "Houthis attack oil tanker at Saudi port",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00bzFFNlhmVHN6cnh2YWRZR0RJU0p0dWs3ekFNbW5rVUllQTY2U3Z5VmFDZGZ1MldBa3ZlMXRxVWJWTDBwZjhad0JfaW5QeUFuZ0JfZnc1enB3NDdNZEY1XzVqdWJzNXJRVWNHa05fOTVvR052dVNKaHRVd3c5QQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RVEdUWk1rN0FkajA4a0tsSzJ0LTJJZXVRZTBDSVNHeFUwbF9ZcGZVb0JaRVdHYlptZHFNY1NvZURlQ2d2ZlNkZg?oc=5",
         "publisher": "Dawn"
       },
       {
@@ -255,24 +265,9 @@
         "publisher": "The Guardian"
       },
       {
-        "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-        "publisher": "Reuters"
-      },
-      {
         "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
         "publisher": "WSJ"
-      },
-      {
-        "title": "The Houthis are developing ambitions beyond Yemen",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVGl5RDFmTWJOSXA1U1FFd3JSUE5FN09pZFNKSzhiMDRZejlPWkN0T0tHaXk3bzBic0UwNmFQX0x6U21UdENxUEttWmw5OFVsYUVnY2ZiVHlHSElqekFBSG5VdzJsTk1qLWFnVm1meEdCUHVZdXFIWk5CLVN3dlRaRms0LU1LQnAwLTg2bm1DQjR0dm85WnhBYkU2TG9OSXJ6dkVHSGJIemF3cXRFWVE?oc=5",
-        "publisher": "The Economist"
-      },
-      {
-        "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVBtYTM2MzYtcWVBOFJ5c0VmWHBxRmszdEdWSFpSNTg4T2JTN2ZqNVdzZ0txclFtVkczb1lzdkdUYTc5enpKTHVUWVo2aDhCMVBlV2p0RW9lNU5rMnpCS2JEWkpjV0Y3NWptYXFGbVpxUkxXMVRuNjJkTHctT3pXUGNzOHhhUzNhd2xtdGhRaGIwSWxSVFl2RkhsN3JJU0RGMGd0ZVA4LXJqSXBjdVJBczd30gG3AUFVX3lxTFBfSFpTZUg2RnJDb1M1b1ZUMy1ELXVWbHBaT2Q4bFlUbXhBdlBvVG5nX3hsMWVqbW4zSW14d0NzN19lM0RscU1fQk1XWjdJaDh6eFQ4bFY5WU9FY3g0TUx1TWFkVXBQMk4yUnh1S09YSmdWRXpYVGhMMGhxQ1BweFVSenN0eW9SRFRENGI3eHprZGpBMUJMTkZrTHdCQ1gwY1JEMHJWY2pxVlFEek9vcVgyT05LSDEyZw?oc=5",
-        "publisher": "Al Jazeera"
       }
     ],
     "promptVersion": 6
@@ -475,7 +470,7 @@
   "headlines": [
     {
       "storyId": "story_b2f386e079f98f55",
-      "edition": "2026-12-30",
+      "edition": "2026-12-31",
       "headline": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
       "publisher": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
@@ -499,43 +494,340 @@
           "publishedAt": "2026-12-30T22:30:00.000Z"
         }
       ]
-    },
-    {
-      "storyId": "story_d6e45ab42898ef02",
-      "headline": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-      "publisher": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-      "lastSeenAt": "2026-12-31T04:28:35.000Z",
-      "articleCount": 1,
-      "outlets": [
-        "Al Jazeera"
-      ],
-      "articles": [
-        {
-          "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-          "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-31T04:28:35.000Z"
-        }
-      ]
     }
   ],
   "news": [
     {
-      "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcVcxaWtSektCOWJwaV9IWVdQekdGV3NrcUpobkMwYmRBTkpvXzhpUDBjc0pLaGZDQzZoc1Bjcm85eExaaTJuX0c2MkJsX0J0M0JFaU5VdWNVVUdxTGtacWdwendmRlN4d2R5dFNyNVZtWGR1UnVrTUd3SzR3YjBqRlE1REZ2dG1DTEI1OW9NUEU4dFp3SG9MakVNX2ZYS2RmeEZOWE02eF9UcE5wUDA3cVBfbzNtVG5OWHJsZzNMNnFtVlN1REo1V2JjSQ?oc=5",
-      "publisher": "Investing.com South Africa",
-      "domain": "za.investing.com",
-      "publishedAt": "2026-12-31T05:20:28.000Z",
+      "title": "At Least 142 Houthi Fighters, Including Field Commanders, Killed in Airstrikes on Yemen’s Taiz",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52aDAxcDhTa3dHR0NnNElUU3k1RFpYNHRLTFg3a3BoMHNkU2lTYzdZVDJDanFjU3lxVGhoRzdRWjZ2cWlib2JmaXpiWTNKUE9ON2tsZnY0Wm03dw?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2026-12-31T15:25:34.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi-Led coalition says Houthis are laying naval mines in Red Sea",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFIzbF83VE43RnhlckVNMm4xeW1CMUtLZWFGUmFXT2lHRFc3OUFSQklxVjc2dmdxdXo1c2loU001cTJnOW1yYW9nYXFyc0dwc3lVcFRORHBPUlRIQzlOdlNwMENia0YxU0ZoVURiRVdsak5kVVA4Tm0xUnBlZ1pZTWlqejV3UE1rV0xiakptbEZ0d2lRVm9VM0JqRDNSUQ?oc=5",
+      "publisher": "Middle East Online",
+      "domain": "middle-east-online.com",
+      "publishedAt": "2026-12-31T15:20:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi-led coalition says Houthis have begun laying naval mines in southern Red Sea",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeENRejVrT0ZGc0ljZzdrd1Z6dXNLQVBKY2dNRE5MbkxER0trTkIwMnp2SmxOTnlDYU5pWnVsNk16cENnM0FLRHJhYWRKMWtSdGJBY01tS3NjdlVzb3k2Z0l6cXFMaGh5R0tOR2lKazJlc01fRG1tdHBlUGZvR1FXd3N0Q3BxNnRBUmxoeHVnbFR4NkpveklEOGQzNkR0dmkxNGVNT0kyc3ZLNlo0WUVDYWtXcmJMNkZzVVlYalBqOHB6R0JBejcw?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2026-12-31T15:06:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi-Led Coalition Says Houthis Began Laying Drifting Mines in Southern Red Sea",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZzdIdm9GQTI3QjRXdFZnV0FnclgwR3Y4VWxNQzY2SW5iNG85M08wb0U1WEJEdHUzdm43WEotdm5la0JaMW1tMW5UYWt1S283WGxZVEUzdnJ0ZnBXNFNKcWNmSncxUUZRbFR3bFE5Q3lHUllVT2RoSmFJWDI2bkdHVzRPY2ZTeVhJdDh2ZHdOQWFYMVR0ellTRC0wMEFMVkxMekZDYjRNT0lNN2FfeUNZeUw0SHZfOWVBOFg3V2RESVBsdnp2YVlaWGx3?oc=5",
+      "publisher": "ClashReport",
+      "domain": "clashreport.com",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthi Missile Attack on Taiz Kills Two Civilians, Injures 60 Others",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0LWZhYUJjZTZndmdVU0VEYkNFTGZpcjhZQ2NKaFY0SG1QTnhOdU51OUcwRnZXWTloaXlPOVRwSFpETDFvbmZGSkotbm96YTVGQmYw?oc=5",
+      "publisher": "الصحوة نت",
+      "domain": "alsahwa-yemen.net",
+      "publishedAt": "2026-12-31T14:59:20.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWVJenNjY3VRbDlMR1FySEx0ME9PTm9tYzhncDlrY1R3amtacjlFbGVvNHFPc1ExVWFTdGZEQ2pMTHV1dEJJY2hiYlM1RnVPMDZLc1Y5ZXQ1TERqSU43TVZGczlFeDZ3UmtYd1JZYy1sVlBtcjBsZW9uRXhPRFlKRjctVV9sYnlaN1Fvb2JiN1BDZXltbnN6TW9uU0VBNHp5RTh5NFNFNDZIN1NrdERVNmJjeXFtMkxC?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2026-12-31T14:57:15.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "المصور أنس الحاج",
+        "license": "CC BY-SA 2.0",
+        "subject": "Taiz",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Yemen: One Killed, 52 Injured in Houthi Shelling of Taiz as Fighting Escalates Across Multiple Fronts",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PTlRqWlNtSEJJSEY3NzNzeG5MNl92MUZmd0R3LXotc2dHMENUaDBIeDFueVhmV3Yza3lLdkRlemp4bUNkTXMtczdMeTBnSDVzQmtHbko3MTNTQQ?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2026-12-31T14:34:20.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "المصور أنس الحاج",
+        "license": "CC BY-SA 2.0",
+        "subject": "Taiz",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Saudi Arabia detects and removes 26 sea mines planted by the Houthis",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNb2pwaE1RODRQRDhxOFVoY05hNXl5VklpWUllSDlxdEFyd1A3V0pobUpBUmhDOFhUQlJMamxyZ0NiajViRlFCUW1xaWpZNElZRUlCd0dQRmlERlNPMGVsSkprZTJrakdUa1J5aThaZ2Y3WHBoakZyU1IzY1lPV29vbGxBWkxWNzI1SGI3Q2tzeHI5VWpkSy1ZeDhjSXRqaFY0Vmx6aTdCTXA4RGliUjQ3a3RVNjN2SzkyeXB3eTlZWnpROVRzM0pyR2dzY3VPUXRzdFFwTExZSFlKYkhJZ3VMaFVYdHNPVlZoa0RaeXltNXRTNTdQNUlXRWtmRDAyM0NvUVU4MQ?oc=5",
+      "publisher": "صوت الإمارات",
+      "domain": "voiceofemirates.com",
+      "publishedAt": "2026-12-31T14:33:09.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-31T14:29:46.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi-led coalition says Houthis deploying drifting naval mines in southern Red Sea",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVDBWM25QanJaRmFTd0d5SVVDcERNcHdSMkIxeHFBazZ2OTNyRmlHd2JSLS04cjZuT1BiakI5czM2cTlrTVpzbHpXVV9Xc1ZLWG9ZOVd2Yzc4M0VWdDVzcnRLT2JhdjN2eTZvZGtTY1ZiVkxKZmNDME1PQktqZE84YVhRNjhXeHQtRjJ5c0NtbzZzX0o1NWRrUXNJRXZmUS15ZnlDcFNxUkQzbzhqVjE3MmRSYnA1LUZOY0ZLVzdKQUJyOE5VRDhn?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T14:27:14.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Coalition accuses Houthis of planting mines in Red Sea",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQejdiTGpiOWZacllRam1PQWpzN0FQMTMyNUI0TmQ4YUtoeFpHUHRCY3lPNTRCM3hpWVpCLV9yTml4QmtzRlRxV194Q2F5RU1tOU9WZUdHdERjQUVlNFR0Wjk4N1F3QkNCdW1KeFlnNHhzUGttclFqNkpBbjQ3UzRBWlhsaWg3RzJlamdZUUpyYVdVRkJEM29UNjY4ak5ubTNLeWc?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2026-12-31T14:26:52.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxLWp6QnNVOXRlVHBmSGJTLUtxbXRGd3lhdS1ORXYyQUt6Yl9iZHpHTS1HanQwTmM4MktOblExVjNWSEVwbHZCZmt5M1hsZFFrSm9laG1EdTBBZUUx?oc=5",
+      "publisher": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "publishedAt": "2026-12-31T14:13:18.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi coalition says it downed missile after Houthis threatened Riyadh tower",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFBvc3IySmJLZGNldzQtUllmb2hONVRhRk4zdnZpOVVOSkZrNVFxYU0tcnBPc2NrR1JqUFgybnVPT0dwMmNlTGtPdlN5QlJVUkpvaVZ0ZlpoYXJPb0NObmxrZjZETWc2WXBDYk5mWERzaEJDRzlVNHJqQV8wNHVLMkE4eUs?oc=5",
+      "publisher": "Antigua News",
+      "domain": "antigua.news",
+      "publishedAt": "2026-12-31T14:12:32.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Houthis deploying drifting naval mines indiscriminately in southern Red Sea: Coalition",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdDRwVmk0QnhFTEZ5ZXVqdUFpWndUNjZETWFOS3pTQ2lraUhlbTB5VXZmQml4ZlFVQWtzZVlOZkFfQkFTdWlGRnJ6TGFZaGJNOFliQVVGdjVkdzI2eHNXVm9RaGhIeVpDdUVfdUdPSGlaZUlxWURUVnllQVlpQU9FazJWcE5RMkhiLWdOdkZnUlBVLUlwNXJTb0FZRVJzQ24ySC1GYmlvc3NZZU9TaUJJaEY4N2VmTmd5bC16dEtrVVhpblVveGx0ano2YWJEdTBtNS0xTzN4QWFRSTTSAeABQVVfeXFMT1ZrV3VRaF9vTWJlZ3hoOXBTYWMxV3pFTDZzX2lIXzlHek9wbDlXc09wc2NWZXVlUVViSWdLbHEyX2lVTkJHS2hERHRhZW50VFVzZVFJNVlUWEM4RDk2bkRrZEx3ZGg0OWVrMUJDcXRfMmR4LWF3RHBjcGZ3Ulo1THJENVI3V0FiNUtQaVROU2sxNkpBeHV0a3gyMEhPMXk2NTJVSktLNHdhT3hOY2NxY2hkb1VaT3VFT01UQW9ESWZKdVVEZ3NaSTdyanVlMUVnclNocC1Ya1pQT3hCYjdYblY?oc=5",
+      "publisher": "Al Arabiya English",
+      "domain": "english.alarabiya.net",
+      "publishedAt": "2026-12-31T14:03:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Yemen Conflict Escalates as Army Claims 142 Houthi Fighters Killed in Taiz",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNjJqcEhRd0ZkWGM3X1p0b1ZiZUtzRzZxcF9EVFp6WkZvZlJkN2NvbzlTVlZZdzludnB6THA2ZVZvMFJrSTctdDNGMElLMlZPUTNrYUFDdlBmSGU1TUsyZ3k3V3VBNkg4NUNfOXVZeFZWYlVic2JOSkpUd3Z6ejR2THFJNm85S1Btd1VQekh0UmJFNXpEcV9TdjJxQ3FsbGRyV2NEeg?oc=5",
+      "publisher": "The Diplomatic Insight",
+      "domain": "thediplomaticinsight.com",
+      "publishedAt": "2026-12-31T13:40:32.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "المصور أنس الحاج",
+        "license": "CC BY-SA 2.0",
+        "subject": "Taiz",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG1zZzFWR1VpbXNwS0M5T0kzQ2phaUpfWnpYZWRUQ2x2bVc5M2h5RHJzY0NSU0JCcG5oS3prWFBOaTRGaGtGcE9MSllvTVNKQlRQZjR6dTZiN2VLRnE3Z3ZrNFhRNWI3cFQ0UHVjdHIxQlJIMEhTR0JQeWYzYVpBczNFT2p0eWZwMnlSRjBuRjVCTmU2RFlhZ1pjeEVleGpMMUJLbncxY3dMcDlwT0haatIBtgFBVV95cUxOWVozRjNyUDFZTW8wd3QtQXJWX2sycVFfejFHSDJNcGw5a1pFTWdlTm9vZENzOEhWWnlBNHBibmpGVDl5STloT2F1d3NwbmhGbldoaFpTQ1Y2b2lRUTMwZ2tjQUR1OUM1NDlKcTEzbVRMM1lmNWxXRjZfX0ItZ3FMdVhnYmVhbGhERFNrTzB2dWtfckV3alFwOEU0UnFqSVY4a0ZCTTFTSXhzLW0xZGhsNVA1Y2FSQQ?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T13:04:14.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "المصور أنس الحاج",
+        "license": "CC BY-SA 2.0",
+        "subject": "Taiz",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "At least 22 ships attacked in Strait of Hormuz in December",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VcFdubzFONGM0VzFtcjRycEplZ2Fscjg3dFZFWV9KYzB2VHFTS2QycTdDLTZwd1VQYTEtU0JwNmh3SUhBSll2azRaT1VVTnpi?oc=5",
+      "publisher": "سانا",
+      "domain": "sana.sy",
+      "publishedAt": "2026-12-31T12:39:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudis say intercepted missile after blast heard, Houthi threat",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVExISXZXN1BkRTdTVUtzZE8yOVFucXVibmk1N0ZCUVN4WnZVb3FjaG9Jc24zN1JsUlRYend6YnZHTTdaLTROd3pnX2xtOTltM0V4ZExOQlhfREZEVFQwTVB0VTRTVHdfak82RjJvU0E3REZRbmI5NEJIYm1pY3NSNkJoTFg4TV91Mmk0QXJNclZCYktkeGlueWlYTVZ5bkNJR0xiSNIBVkFVX3lxTE04TGRXbjc2bkFNWFV4TW11eHdXczJFUnpzc0RWSWpBYlZzZEFhNHVZcjZqbTIyeS1CcmdqY3NkTTl3clRiZlh0S0RUeV9oVkVNendDbWdR?oc=5",
+      "publisher": "Business Recorder",
+      "domain": "brecorder.com",
+      "publishedAt": "2026-12-31T12:05:46.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Yemen’s Houthis threaten Riyadh tower as Saudi Arabia intercepts missile",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWwtSU0xVWJOYXhwc3A5dFVic3pfeFUybUhzLW1nRlRoU25QTXdEcFVCVkQtUDZyalpXb2Z6T3JiNDlDQnhuZ3NSLTlRQnFMUk1OR2RDbi1BaTNCV0V2ZXV2cFVlQTQtOWZGNDAtdnVFZy1KZENueDdKVDBCYVd0Qm41SDJENE00TzRqdWNNR0k2SUZUbWFlSlBKS1lUZ1pfNE9QU0J4ZTFGNW5HelhWX1pzMNIBuAFBVV95cUxNaWJfczBEbjhCblpFZTJLMHRiM3IwZWFnM3o4aV9BSEh0TS14bUd6ZHhQRGNIeWNSenA0bUw4eTB2amxDcXFwRzdRaDB1MVljVnNhNWM2SXZoNnBtMDJUS0ZiRVBoNzJMcVJDUXR4aXlzWWJ6Vm4xX3dJOGdjdWRMRUxycGpDSjVZWFNVNDFmVDlJUEtTOVBsOVJYQTNrZThoQ0h4TGFEZXZnYTJZMF80WHBCYllXaDBn?oc=5",
+      "publisher": "Free Press Kashmir",
+      "domain": "freepresskashmir.news",
+      "publishedAt": "2026-12-31T11:37:30.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Fighting in Yemen’s Taiz, Lahj Intensifies as Houthis Target Civilians",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNllvOUZWbjdyV3R4OURqWFF2STBjNU1sMVNidWdjSlQzRFROcGMzNDFQTGpaMHlsa1YtRjRySUg2M3hWXzlMX0tjMTY4NXhsVXZ4NGN0aUYyUFZzS1pVeTdENmYzYjRwVWp6T3Rfb002d0xTWnJyelNaZ192U3lJcDJra1gzSHFxcGpPdm9GdmxnRGFjZzNzTEIwRTI5NjVJWW9YYlRCcDVLSFc2LUFfZVZOaWMxR1pZ?oc=5",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "domain": "english.aawsat.com",
+      "publishedAt": "2026-12-31T11:36:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "18 Seafarers Including 11 Indians Refuse To Return To Fire-Damaged Tanker In Yemen",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jUEdvTzJIUUNjUDhVVkxqSVgtSnR3U29aeGI5aGlLaHRTeUxyVlhUTG5ENkFfenI1TTR1SkNSMTcxbC1yTzlLTmpPQ0xOOUF2eXF4OUVUSUR5T3JZcGRUM2tTaWNUM3NzZXNMb0xMVWdBeWRXTUNXcg?oc=5",
+      "publisher": "Marine Insight",
+      "domain": "marineinsight.com",
+      "publishedAt": "2026-12-31T11:27:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi air defenses intercept Houthi ballistic missile launched toward Riyadh region",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZTlNcVRTaWpfX01Lb21YMVFHR1pDRUVPbk9yT1BRSm5DNk5iTFhwTGlZYUliVmpUTTFwYVJpaVpadmxvS09QRUcxV1Y2TWpaVERpUElRdVNISVJaUTJPRkhJQkN6SXIwU3F0UHpfUDhZc3M3RTljS1VaakRuU1lQTFFtZC1rWGQ4UGpLaTVpeGdSaWpqblo4aXZmZFo3WXFJekhOQkZiZnZoWFZia3E4bTFEWWtBS0hyWFN4RXlfdGlyTkRRUjh0NG9lcldtem13ZjRPU0lB?oc=5",
+      "publisher": "Saudi Gazette",
+      "domain": "saudigazette.com.sa",
+      "publishedAt": "2026-12-31T11:10:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Dhaka condemns Houthi attack on Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iRnVqeHY2VnZqdnRoYU44SmxBbm0zbWM2aHp2WnZvS1EyRWJ1YzRyWmRIc2h5M0lPdVNLY3Y3YzFfeGVXMEtoZnNOc3BiUkVjS1pHZWpET2JGbDVWeFNTY25sVQ?oc=5",
+      "publisher": "Daily Bonik Barta",
+      "domain": "en.bonikbarta.com",
+      "publishedAt": "2026-12-31T10:41:15.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg/960px-Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg/330px-Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Sifat777",
+        "license": "CC BY-SA 4.0",
+        "subject": "Dhaka",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DVm5rdDJXcUF1VElxUWpiVW5kSGJqQ1dfUGtobVN3UUlQLUNiODkzeXUxWTV4Vi1uMEFIZmd2YnZmME9NVGJOc0NJa2YwTnZWVU5MQkEzMGVFSkc1WFlWMGFrT3pKU09vM290X0hWajBCOEdk?oc=5",
+      "publisher": "The Defense Post",
+      "domain": "thedefensepost.com",
+      "publishedAt": "2026-12-31T10:05:33.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Saudi-Led Coalition Intercepts Houthi Ballistic Missile Targeting Riyadh Amid Escalating Attacks",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1ZUQ2VW9qdEptaEUwQW0zQ3F1c0RoTmtLZWRBOEpWLUtKa2dUaFJCMjJvYnNIR1R3eUtJQkxUWWZqc3hLVkRySWVNU21JcDJ0UGVxTWVOMEtlUQ?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2026-12-31T09:39:34.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Oil prices rally after Houthi threat to Riyadh tower on final trading day of 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFNyNlRnRWpYeXNoR2lxeVEwNU85VmdXSnNRMzhZSUE1ZjRjeWJfV1FJTW9fS25XTmJkbU10S3V1UFY0aFhvSnhEc08zSjZ5ZlR4akVpMFoxUFpXNVNnOXFZbnFkNlNEN1JfQWxJcU4xT0dtSTNmOWd1Q1pvUktXZy04MUVzUDNOMHlnZXYwNXJFbzg4T0tuUEJYNDR4eDJDeFJFN1JqenVNSkpwV05fUmhZRmhZTGtOQUNyUHVldU5iUzZqMk1sLTFFVFIyMkZ3OGc?oc=5",
+      "publisher": "The National",
+      "domain": "thenationalnews.com",
+      "publishedAt": "2026-12-31T09:38:36.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "The Houthis’ war on shipping: a price Yemenis are paying in food, fuel and foreign currency",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPam9OUko3eFY5aTdsb1JaQ0tJNmFBbW5fLW8xbjlSWjNUVDBiV0dfTFFkN2Rvb0d1WC12QVMwSWw1SlFGcFVrU1Z1V3F0b256QnNTTXZCQXBmNXIzOHNTaFBlZXpqakViWUJNc2VVMXlUZFdVcFJEemtjb1ZNQzRBTUZicEdTOVFra29WWjVQTGJmRkhMUWtHQi1MTmdOaHMzRUxxUHpqOUJ4bHhldG1aT180VjAyZWtTVUc2MGU5a3Y3V0VLSE5xODhsWjB1MGxHUXA1cU1PTkh0Ync4NVdPVlJLVQ?oc=5",
+      "publisher": "Atalayar",
+      "domain": "atalayar.com",
+      "publishedAt": "2026-12-31T08:30:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi Arabia steps up defence amid renewed Houthi attacks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZlRIQ3A0ZG1SMjB1T3VtcG1za3pWbVFNM2FRd2VZWjBJUnBHYmRKdG5WSkZpdC1BSHZpb2g1ZXp4TDQ5Z2hYbVBZQkduUDN1VjF5Qm0wdl9PMG1Na3lWckIzMmZaU285T2ZiRkhfb1BqTnJsSGNObk1pQzhpUVVsR0RnSDhURU9QWVNQSmk4TzFLQQ?oc=5",
+      "publisher": "Middle East Online",
+      "domain": "middle-east-online.com",
+      "publishedAt": "2026-12-31T08:11:41.000Z",
       "via": "gnews"
     },
     {
       "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-      "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEtodDNmRHNKUVV0S3ZqVm5PRUhmcURyZ2VoeEZqb2dqYXBqVjRJcGJ6Y1JKLXNRWWJUMG0tSi1aNDhlaWRXenZ0OTExUlFoMmdWWmR3cnBMZUlVUUNzZGRZa2dHNkZfQlFQaU05UXExc29EV0FKeEpsVnBTUU5uWndhbG9lVEJURWh5MDZtRnMyV1hhdVJVNDZZSjdIUG42NFZ4Q0VFLXBEZDFGT0N4aHl30gG3AUFVX3lxTE82LXkxc284UzRWMXlISzkxYWFCam5lR09VVG1iaHFPYTRqSTR1YlN5bmJubjJSSHZfd0p6S1VTRkNIckFKZThfellHRmVIVzZfNjVrU1Vack1pSjZSZmNQOC1Vd1BsTnEwemM2UHItV3J0dXhHWnVMa2xPYzZOZ08xcGNPQk00dGhxMVg4OXhDSVB2dURXWFRaTzNSeDRRYy0yVjZ4ckg3al9STWFxcFd0VV9EZTJsRQ?oc=5",
       "publisher": "Al Jazeera",
-      "publishedAt": "2026-12-31T04:28:35.000Z",
-      "via": "feed",
-      "tier": 1
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T04:34:51.000Z",
+      "via": "gnews"
     },
     {
       "title": "Bangladesh condemns Houthi missile attack on Riyadh that killed two, including a Bangladeshi national",
@@ -556,74 +848,20 @@
       }
     },
     {
-      "title": "Oil rises more than 3% after Houthi threat to Riyadh tower on final trading day of 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFNyNlRnRWpYeXNoR2lxeVEwNU85VmdXSnNRMzhZSUE1ZjRjeWJfV1FJTW9fS25XTmJkbU10S3V1UFY0aFhvSnhEc08zSjZ5ZlR4akVpMFoxUFpXNVNnOXFZbnFkNlNEN1JfQWxJcU4xT0dtSTNmOWd1Q1pvUktXZy04MUVzUDNOMHlnZXYwNXJFbzg4T0tuUEJYNDR4eDJDeFJFN1JqenVNSkpwV05fUmhZRmhZTGtOQUNyUHVldU5iUzZqMk1sLTFFVFIyMkZ3OGc?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-31T04:12:46.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbUFpN1R4MDlnYW9EX2w2aW9VU1BSN28yUU5JRXhDR0p6SWJfc3Q3X2daX1M5cFVpcDJncE9LM0hfWV9Rbko3MmVCUFB0Sjl0ZjR6U2dZenVVeGlGQlc1WTNid2p6VnVlUE0xZ29QVkVmUjZTRUZNaGpkVW00cFJxRzhURjlKRHY0T2ZVMGpzT3ctQ1A2OThBeXpBRXlIWUJqVUVUaldrVTcxa3VzUUZMRmVRakwwbF82QUtBckFFXzctZ0FwNk9UOXctT1N1OWlWblpYMVRrRUk2V2NWQ0VsQ2VDU0VrQXZ1RGRRMy02T25nUDBZQklr?oc=5",
-      "publisher": "San Mateo Daily Journal",
-      "domain": "smdailyjournal.com",
-      "publishedAt": "2026-12-31T03:30:00.000Z",
+      "title": "Cosco Shipping splashes $1bn on 12 container ship newbuildings",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZWFzVG9DSXZTN241THRqdlE0TFpkSk5LSXRwakZ0VXFLb0RnVDhRYWRhSl83VWNMeG1TTU9fTk9IMURjR2VCOXhlZWd5YmE5TS0wMTlmV0ZlR2pQS050T1BUdFgyUk45UkxTMEFmc1JqRDAyMlEzaGV5U0Fpbm5QemMybWZVTEx3NXlPWm04UFQ0TnowT0tsd1BnRUVvcDd1c3RDWV8zcEkwd3F4LUljNTQ2c2U3Zw?oc=5",
+      "publisher": "TradeWinds News",
+      "domain": "tradewindsnews.com",
+      "publishedAt": "2026-12-31T02:42:45.000Z",
       "via": "gnews"
     },
     {
-      "title": "Coalition intercepts ballistic missile towards Riyadh and over forty civilians injured in Taiz",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX18xRlk2UEFjbzJTSExhSnFMVzBOaHk5b00tcUV0RnluVk82MUo1THFDNEZRRHZaOVBWM2JSNEVWNXVlWlFVVzMtd1paeVhMa1N0N3V4SGRuYnE5LWIwQzZzRERvdDBQRzVYUF9udGlteEJFdWhkOXNmclNMWmI5TUNoYmQtdmRRQ2lZQ2pGUERoRlpMNVZaRHBlN3lGeHFCMU5peXdIdS1LTlBRU3R2TGdpcw?oc=5",
-      "publisher": "جريدة القدس",
-      "domain": "alquds.com",
-      "publishedAt": "2026-12-31T03:15:03.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Explosion heard in Saudi capital after Houthis threaten to target skyscraper",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFBkdW9JY2k1WEVaWVdIaDdDT25CelVVTjNVR2l2VTV0VmpadXFVRWlIRGFZZXZReHo3MjVOX0J2SDVIMDZsTlNFTmVfRGtwU1I5dVQ4clh3eWFYc1JzWXl4SmVJY1NGZ3c4djU5MGJuNHZFcy15QmFxZUp4QWJRUTB2MVo3Z2JMR0UzTlJqekNOWEd6YWFlV2RJdmVVeUFoRVlOVlREUQ?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2026-12-31T03:01:21.000Z",
+      "title": "Houthis Claim Attack On 2 Saudi Ports, Airport And Power Station",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWRBX1loSVhqUWRGU0cxZl9kc1dIYWJXZkhuLUhMYVJyR2dwajJ4NFFnd3lfc3ZreUYtbE9PRmZ4MG11MkdnV01oT1V3eVBRX002UE12b0trOXFBNmd1Y0FRanpjYkhCUlRta2FjbVROUFptV0tTdWlMSll5SEt4SVpTeHozcFVUZW1DQWctMzIyTGkxY25ZcXFtWmR3N0NwaFpDczNqNGFROUnSAbMBQVVfeXFMTTlmbWYtdDFCZjJJektKVkYzbXZfbE1kM0c3bjEwbms3U1M3MFZ3cTl3RzhZNWFHdXNVSEVhNTlyOE92RWt6QmpBdzAzQU9zVFRnMGRyZnpiakdZbDVXSHNNZHB2M09ycHZzRVlrVWkzMXFlNThVLTZUSE5EX0VPQkd2b2ZEMW5VdDNBZU44SGhCM3NXLW5nbUp2WUt0WkkxUXFxUndWOEtMWUVjclZfd3dJWUk?oc=5",
+      "publisher": "NDTV",
+      "domain": "ndtv.com",
+      "publishedAt": "2026-12-31T02:11:00.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Saudi Arabia intercepts a Houthi missile aimed at Riyadh after an evacuation alert",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUnF0NllrLV9VcTExM2J5VkpIYUlqQk9MNG1tQmIzVEd6cTNtNk1UQko2a2NBRXVzU2ZBTUExSVRPOGhLQjlfWFpHdFk1U2dLdHhwWjlFeEM3dldxNDFoSTFBWGM1OU4xYnY1T0FZNmhyQTdCbUUzbG1qMVN0OG02Znp3dzc5dm03d2tPUUtKcHhqNnFpTmlZUTlFQzlFOVNFTkh4YU12YTk5QUQxMzk0eVVFMEhqeThVb3F3THp4R2RKS3fSAcgBQVVfeXFMTklTT3EtbXNOLVVhZW8ySC1TeHM4aGZibXVMQnM1SEstYTNEcFN3YXVHN0p6WkF6QnpwaE5ScGdzUm52dWNwSHlqZnRPNDJOQTI1NWFQbFVtZ3hzRC1ZX29mNlVaN2VYVVFlVWVPWkxLV0liZFhnd2NwNzYyTktFWWtXV1phZWwwNm53a3R4U0hCcExZMlFBM0VNYlJ6YkVXZ1FlZ3duT3c0VnhpZllzcFdmU3c0ODlMNjByZ09kQWdpNFB3SVRCNnY?oc=5",
-      "publisher": "Demócrata",
-      "domain": "democrata.es",
-      "publishedAt": "2026-12-31T03:00:29.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
     },
     {
       "title": "Saudi-Houthi tensions persist",
@@ -635,10 +873,18 @@
     },
     {
       "title": "Houthis attack oil tanker at Saudi port",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00bzFFNlhmVHN6cnh2YWRZR0RJU0p0dWs3ekFNbW5rVUllQTY2U3Z5VmFDZGZ1MldBa3ZlMXRxVWJWTDBwZjhad0JfaW5QeUFuZ0JfZnc1enB3NDdNZEY1XzVqdWJzNXJRVWNHa05fOTVvR052dVNKaHRVd3c5QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RVEdUWk1rN0FkajA4a0tsSzJ0LTJJZXVRZTBDSVNHeFUwbF9ZcGZVb0JaRVdHYlptZHFNY1NvZURlQ2d2ZlNkZg?oc=5",
       "publisher": "Dawn",
       "domain": "dawn.com",
       "publishedAt": "2026-12-31T02:01:50.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0o0TUhITGZvZEVxemY5UWY4U0FZcXNzdXBKZjl0UFpjVlY0M1ZSdDlPbG1sNjFLU0gzVkZYWlpHbHNRWUxQanprMm1NYmZlWF9ub1I2aDJRX28wOHk3Z2pRdjRjYllDU0JXS1dteDFDUWtZZnJoZ3dYQTBEN0J5cmJEZTMyWU5hS3JweU9uNWd2Z1VseVl0Tks5c3U3dWtRZ0VEU0FoRWlUQk9kTlNQVlB1RTNRZW1GaWhTcjdnSktvWjQ?oc=5",
+      "publisher": "Investing.com",
+      "domain": "investing.com",
+      "publishedAt": "2026-12-31T01:59:48.000Z",
       "via": "gnews"
     },
     {
@@ -659,9 +905,9 @@
     },
     {
       "title": "BREAKING: Saudi intercepts ballistic missile from Houthis",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2c0YnF3bF9iZVRLbElmTE4tOS1Tb09QaEJWRzhMMUpPLThabk9ocDFTOW5FNnk4Zm5hYzFzbWNxLXh0WlFUNXhMYU1DOUFDeTkzYkdwT1dNSlR2OUVTYVR6SGhBUVB2QVZ4dXNFWTFMYnhvYThac3RhbkdtVjYtZ1NfYUFOakUyVkY2Tzk3YTNhTUhHbUJidmpDdDVWOGpsbGo3WGI4RlhNUEdoNW1LWkVUbTNvLTdmNlFWSDFZbjkxSjVxaXNuMVNKSFlwT1dJZjhyTl9n0gHbAUFVX3lxTE5FUTNvWUdVOWd5NEZMY3pXbDBpOFRDX0g3OC03V19ZT1NOaGlxVGxxMWs4cUdsdjlVa2FZOXB0Wlo3c2JNNFE4aHAxaTBNYnJ4MmU3WVdXd3lFTG0xRG9UblNqMTVtX0dRS0RuaWRXOC1wQWthajlNSXBPTEF4U2UyX3RVc1A4RUQ3MF9hSkwwampBdkVTQjh5YU1OTjRZTEx2aDg1VHc4dFZOY3pUeHFMenBhTEtubkRua21tVGFQSjdCaHBlTXo5S2d1TjlQZHcxSlZCbXNFcVRVTQ?oc=5",
-      "publisher": "News24",
-      "domain": "news24.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdFd1VGJVblZSM0xXVU56MTNNcTlmT2pidGpIaHFkMmhCbzZrRENtWkcxeFRCRWtTZnRERHlpQ0R5dW5pWHZuZjUzZVV3cVVpQjVLdFFxX1ZJNFU2MFN1X0ZLMmItOW4yTlBMelp2RWJLSnZpVTV3LVprczV5d281eXg2MHZZeUdSa2dzdE1wQ1k5SHIyQWdjWkp1Qk5LV1U0WmFpTkkxVXNBOWo2U0RnOHBOWFhMbktMMDd4cC15cTNzQXUwR01Hc1JqUG1ZdnZhSnMtVmFVQQ?oc=5",
+      "publisher": "The Weekly Times",
+      "domain": "weeklytimesnow.com.au",
       "publishedAt": "2026-12-31T01:12:05.000Z",
       "via": "gnews"
     },
@@ -684,50 +930,6 @@
       }
     },
     {
-      "title": "Houthis warn of attack on Al Majdoul Tower in Saudi capital Riyadh",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlIyNWt6cUc0c1NtdVU5dUpKcnFnbllGc2gtdE0zUXVnS0xEbHpMaHI1T1FjQnRPVzJMbUVDT2lETzNacXVZbFNWbkQ1QWhzQXN1WFcybUozcU9EU0Q2YTNHekFNcGd3a2ZrUkpiR01jOEhxeUh1b2V0YmltTmFXRnJHNlVvNHlJUTBMQ19sZm9EZHNlNUxNOVN5RXZaZw?oc=5",
-      "publisher": "联合早报",
-      "domain": "zaobao.com.sg",
-      "publishedAt": "2026-12-31T01:04:32.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
-        "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Saudi-led coalition intercepts Houthi missile",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWpqS1JvQks4ZlUzcVNROEpMS0hkNHhXOXUwVF9VRlRXb2dyVXh4dzI4RWhYajFJdFk5Mk04anFRc0VkdTdlQ1dyb2xVRlNCclM1ald4SHJQWXVsYnNUZUtQTnR3bWlURGFObGVxMkJjYzRhN1hQaktlbTJ4NTNtdHpwYUh0bV9hXzdMM0tKNGJ5eUFX?oc=5",
-      "publisher": "Breakingthenews.net",
-      "domain": "breakingthenews.net",
-      "publishedAt": "2026-12-31T01:04:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Coalition: Air Defense Intercepts and Destroys Ballistic Missile Launched by the Terrorist Houthi Militia toward Riyadh Region",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SQnZ1U0VDcURzc2FGcG5IVEw5OVFCS2RtM2xPbWpGdllydEl0WEdVZlVTRHRuZWhJeDZYWXh0YVB4Ukc3aVkxblFB?oc=5",
-      "publisher": "وكالة الأنباء السعودية",
-      "domain": "spa.gov.sa",
-      "publishedAt": "2026-12-31T01:00:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/KAFD_5.jpg/960px-KAFD_5.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/KAFD_5.jpg/330px-KAFD_5.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:KAFD_5.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kolaiel",
-        "license": "CC0",
-        "subject": "Riyadh Province",
-        "kind": "place"
-      }
-    },
-    {
       "title": "Houthis Claim Four Attacks on Saudi Arabia as Oil Tanker Hit at Aramco Refinery",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbURpblNJSm5GUWVRc0dLeW04OTdYMXhVNmdpbjY3VUx2eEhNOVE5aTRXdkMydUt2UGExVlVRZGg0SzFXd2lIb19oS0tlLVYxaXRuWENZamI0U1BKWWxiTkxmLTlvSlBVa2xvejFrdkRPbXZQeVh0UzlFbmZ4RGVlSzdTVzViTG9mOWpTR0RnTGZSMGZ1RUwwRXlGRXZ3ZnpkVkNGZmplaEdtMkxtZ0xJVlczV3BuTFk?oc=5",
       "publisher": "ClashReport",
@@ -736,28 +938,20 @@
       "via": "gnews"
     },
     {
-      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-31T00:05:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Yemen’s Houthis warn Riyadh tower is a target",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWQzLTJZTVc5SkszcmJDdG5iR0tZeHZNSldnenZNRWQtd3VfbXNBVUdxODRDZjN6ZzF3OHlUYlFIa2F3bnM3dHh2emZsQzNpcXJyeWI3OW9wT3g3NWpna3Fabm5yLTJKQ2dyRDBRR1BJZWpSU3dCQ203RlVTX01DWExvQTA2MXVfeVNpUGxfRQ?oc=5",
-      "publisher": "Bangkok Post",
-      "domain": "bangkokpost.com",
-      "publishedAt": "2026-12-31T00:02:00.000Z",
+      "title": "World news today: Houthis claim Jeddah strike, Ukraine truce starts",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MLTVVZ1JfVjN2MTl6WHNfQVZZTDVCODFWU1NkMTNyU3ZxbTlTZDVvMXpxc19SUnJsRFNURno5MkpHMC1FZm9lTzhlNGdOSDJKekc1aEtnMlpHdUVDQjFPOVBvLWk3OXJlcnBKV0Nlckh3dw?oc=5",
+      "publisher": "DNE Africa",
+      "domain": "africa.dailynewsegypt.com",
+      "publishedAt": "2026-12-31T00:29:30.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg/960px-Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg/330px-Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Jeddah_Waterfront%2C_Western_Saudi_Arabia_(2026).jpg",
         "credit": "Wikimedia Commons",
-        "author": "B.alotaby",
+        "author": "Unknown author Unknown author",
         "license": "CC BY-SA 4.0",
-        "subject": "Riyadh",
+        "subject": "Jeddah",
         "kind": "place"
       }
     },
@@ -848,29 +1042,11 @@
       }
     },
     {
-      "title": "World news today: Houthis claim Jeddah strike, Ukraine truce starts",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MLTVVZ1JfVjN2MTl6WHNfQVZZTDVCODFWU1NkMTNyU3ZxbTlTZDVvMXpxc19SUnJsRFNURno5MkpHMC1FZm9lTzhlNGdOSDJKekc1aEtnMlpHdUVDQjFPOVBvLWk3OXJlcnBKV0Nlckh3dw?oc=5",
-      "publisher": "DNE Africa",
-      "domain": "africa.dailynewsegypt.com",
-      "publishedAt": "2026-12-30T21:31:18.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg/960px-Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg/330px-Jeddah_Waterfront%2C_Western_Saudi_Arabia_%282026%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Jeddah_Waterfront%2C_Western_Saudi_Arabia_(2026).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Unknown author Unknown author",
-        "license": "CC BY-SA 4.0",
-        "subject": "Jeddah",
-        "kind": "place"
-      }
-    },
-    {
       "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
       "publisher": "WSJ",
       "domain": "wsj.com",
-      "publishedAt": "2026-12-30T21:05:41.000Z",
+      "publishedAt": "2026-12-30T20:56:00.000Z",
       "via": "gnews"
     },
     {
@@ -890,14 +1066,6 @@
         "subject": "Taiz",
         "kind": "place"
       }
-    },
-    {
-      "title": "Houthis claim four attacks on Saudi infrastructure | Middle East News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdG14US1tUVQwVk5KN25ERjBQQW9UUEpTZlNvVklhMVFvbzA1Z1k2ODNCaElwd1dWb2JvTUF3cWRPNDRWdXBGRmhPQlZNNkc4cXYwS1JaUFhBbUgySVQtZXJROFV2UU9qUzFmbWlMSkRudVpqdVFERFh1NXpvay1KTGZISEFlcUNNZXdFUmdyMUg0Y0k?oc=5",
-      "publisher": "Yeni Safak English",
-      "domain": "en.yenisafak.com",
-      "publishedAt": "2026-12-30T20:26:05.000Z",
-      "via": "gnews"
     },
     {
       "title": "Gulf Market Gain Despite Continued Shipping Threats",
@@ -952,14 +1120,6 @@
       }
     },
     {
-      "title": "'Siege for a siege': Houthis claim four attacks on Saudi infrastructure, vow to continue strikes",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NV0FaSXlYYk94YW9JNFhoUll6QWllTVNzV2Y1NVBjZzB5eWFjRE1uajluNHROZk1iTUFfQ0lZcWF6SW9DbE9Tck1maENIeXlRWHpsYWJNamhPWm5L?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-30T18:25:08.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclZLODZIemZfc2ViUlFNWW4wWk1iVU9hekZFRTdiSks2Sjk0T2dvclVVUmJmS2dHZlJ0aXVsYmhxaV94N3BwbDN5WUs2ZDdWeThyQW1mV3NwaVFYQjd4RDZvLUQ2QTZsemxjNC0yM1FNNHF5STVoR3l6aVNaQ2pROWktaDYtR0dpVVlCMHV5Y3B5NFdONmJGRk9MSi1mVlNIZXRJa3FveFdpcVFCbm1MdVRnaHlMRkRicm1KVWRidw?oc=5",
       "publisher": "Anadolu Ajansı",
@@ -1010,175 +1170,11 @@
       }
     },
     {
-      "title": "Houthi projectile lands in Saudi Arabia’s Jazan region, coalition says",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQzJYX200eFkzQjZuQlkwZUhIYlhjTmtDQ2xndUZPRHlIbGdHSU9QRE9UY2xtUzNqU3lUNUVJZ0xFd0ZHZ29nUjlYZldnWVBRTVBwamdwVHpuYUNQellNV3RPWk5FMGZKZDE2NVlsbUdqTDIxZmFRRnV0YjJVYm9sdU45c1VHRTczR2hJTVA0eWlkOHdrbVBITnVjaEpMNzRtUk1nbWx5YXJ4THl3ZGlORi1sQ3hVc3BSUDlvLUk3eHIzMnhMY0HSAcsBQVVfeXFMUG9tYmQ2QXItRnJDTUdjc3dRRExORW50aXp4cnNvaXNfM1QzYml3NW50c2pfSExsRUZ3SWdJYjlBQm5vS29IbmJrM2FEeUdRZ01iQXlnVTVGQWxaQ1dlTFV4RTRzVy1KaDRxMjd6VFdRbXFOT2FpSEUtRWIzSEdJRVBNWXE2SVViZENsN0ZkVjRrNExtMHVNMG5UaGIyOXBfZDhpWV9QeFEyUGNaaXJuUy1PRlpqdGZGMmRRektHTm1icW1WalBXWVM1aDg?oc=5",
-      "publisher": "Al Arabiya English",
-      "domain": "english.alarabiya.net",
-      "publishedAt": "2026-12-30T16:52:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Yemeni Forces Say 182 Houthis Killed in 48 Airstrikes on Taiz Fronts",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObF9SbE0wZzNqSVBjRXRtaTJ0ZTVPV3NIbkdXdzE4aHRrR00xTXBEcGdlajh6TFRqU19lNDc2MGxhdWQwMnRoR0xXNjlvU2FvdGx1bXBtdzRPNG5DTVRPOHJBZHJCTVNEeERqVG41NGkzWXg2MS14YTJKNlZ1TzVkTHdhbmxNWVRjRGF6WEp3?oc=5",
       "publisher": "Sada Elbalad English",
       "domain": "see.news",
       "publishedAt": "2026-12-30T16:50:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Yemen fighting intensifies as Houthis target Saudi energy facilities",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzVlb0E1TTd1Rko3ak5KVGlFczlVb3IxRFp4dEdweGxPbENSdFptcnBuMzR0Y192c2htZ2hlcW1HODZiVVJNQ3A5NDlLeEZuYWFnUHhlb1A2ZmpVeXlPMUtoMWN3TW9UT3hmQjRRN3BVVWFvX1E4WmNQUXp2MFBqLUZkejdmeG5NM2pIaFJkRjY0d0txSnd2UnRxQmplUHc?oc=5",
-      "publisher": "Yahoo",
-      "domain": "yahoo.com",
-      "publishedAt": "2026-12-30T16:18:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthis claim 4 attacks targeting infrastructure in Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVNVbFZWOV9pc21xaHI1b0JHYjlFbUdjR1hCM3dCTjVKQ21STml0cWNrZjhHYTN5b0I3cldNOUFLNk8xV25PeEFOMm53UTVueW5nZ2UzUkNLNUVTLUJNT3dVTlJ1SDRYQXNRQmhjUGdzTXhqd3RONVlPOC1zVU01MmE4NTJxMjBwS1ptcDNCVUhDZC1zYzlMVzhfY09kOTl4THM3Z2JoTkc?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-30T16:15:26.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Coalition Destroys Houthi Workshops for Assembling Ballistic Missile and Drone Components",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR2Z4YlNCZU12bHlBVlU3c1d4Um9UWjg5OXozS1B5ZnV5OFJUQ2UxZk9ldEtQbTBNdVVwd1JpSUl2eHRPcEVLUldCS3gyZXQ2WVNGUUNoNzkyMXZ0YTFoTnpEOTFUX1dmSHNQWklISGhacElyV0x0Q01YU2dLUUotWWxjMm5Ub0h5dVpKWHltXzBuZFQ1TFVucTlLaG9ZWExJUUxaaFhlejFwY0NkeWFBLUJpSXpwMGJZVDZCTzJnUnJVWW8?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2026-12-30T16:09:27.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTZONTlzbUQ1NXdLb0M4OHAzUUxKV2pheFBhakg2X18xRk16MWRHakJUVEJONUtDNHlWenhCQTNEZnBvM25YaF95V1MwS2N3UUdtUGpEZlVMbjBKQ25Fa2x1c2xfTUZEQlh2ZEFsek1QelA2elBZVVcyckRPeklJSWU2YmwwaUE2QU9NYThvSFUwZThRN3hTV1Q1ODc?oc=5",
-      "publisher": "Council on Foreign Relations",
-      "domain": "cfr.org",
-      "publishedAt": "2026-12-30T16:05:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSF9MU3ZRR2w0QkJWUmk0U2VURHBoRG04Z25tcE9jbFpGbzJjM2JCY1gzVVZLN1I2aUJmMFZyNVJiU1pDTTJjRDJBUTRWVWZEVmRnNE9ybVIzSmdoY2RJOXRtamFYeVJiYUJkSGtCekVVaGVxOHJZY0VTTmdidUhiOE1XdFhqWkIySng5TnR2SlFGZW5RYVk3bWlqYXp6WlA5bnQ5OHg1eGh0NU9kSGNBNlI2U0dvSzJxbU9KS3F5NjNLT2lEVTlmeUNBQkRsbkFFVjMzb1BxbVFQUdIB3wFBVV95cUxPNmlqZmdUaFZ0QkMyMlJycVJrMjZMN0NjWl9CMmxDS3o0d21UVXNPVTF0QS1PbWRsLU1ZNWpnUUtZSXprSlFQZnExZVVnUzlpVUNzTFRBRkhqcXFzeW1sWFdtVXhPVEltczRTMnlDZXBGb19TSHk2VDRDRjQ5S3FSQkowdW1iU0h3YmhPUmpBSElVSFBOX3FpWmdweUJjaWNkcGZjdmFRYW1LQkplaFNtaWNOTVFTZ3U0WWRmM1MxWkFYbWZsaFh0M1pUTkJSaXFEazl0WE9PR05Ba1B6T1hR?oc=5",
-      "publisher": "Al Arabiya English",
-      "domain": "english.alarabiya.net",
-      "publishedAt": "2026-12-30T15:56:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/960px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Taiz_%2815182373707%29_%28retouched%29.jpg/330px-Taiz_%2815182373707%29_%28retouched%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Taiz_(15182373707)_(retouched).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "المصور أنس الحاج",
-        "license": "CC BY-SA 2.0",
-        "subject": "Taiz",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Houthis claim attacks on Saudi ports, power plant and airport",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjFHY3NsanlBaXhONWRGSk1lT2tzN294dTNzdWVKX1BGcU54YnowMlJqM0FYSEh0cHpUTkJqZWtNU1dEa2FKcEJybzZWZGtKaW1wVVVoQzg1VzhIODNBdFFxMTRLMTAza244cG1RZklXY2NGcUR3UGpVR05fNmtQVmc1V1NyaTFhZHQtWmJqb2hWRlZGRUFJUHV6UFdZd05XbGNN?oc=5",
-      "publisher": "Hürriyet Daily News",
-      "domain": "hurriyetdailynews.com",
-      "publishedAt": "2026-12-30T15:43:55.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Local Authority in Taiz Condemns Houthi Ballistic Missile Shelling Targeting Residential Neighborhood, Hurt More than 40 Civilians",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4WFJHSWtsSFlJUmRjdk92TUNZcm1FWm01MU5vSmlmNzRESzVMV3RsQ0NndjlMdlE5TlNDRWw2TUNEalRlRlcyZ1B4Q0NJZjJB?oc=5",
-      "publisher": "www.sabanew.net",
-      "domain": "sabanew.net",
-      "publishedAt": "2026-12-30T15:32:26.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Mocha Strike Toll Hits 37 as Houthis Accuse Saudi Jets of Targeting Rescuers",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTdDTlhKSDRiYzlscV9YMTRnaElveS1FcC1iU1ZzMEkzWjJWblh6UUtpRzBkMVdtYkQ2WldFSGgzNkhPazY5cDRLMndTNVJDWnEzczRhd1VnaHV1X3JrbVlaUHhPcHE3VU5oc1dqRUZVTFdkYndzakFRVWl4LWVTVlFKZ3FhaV96RXlz?oc=5",
-      "publisher": "Latin Times",
-      "domain": "latintimes.com",
-      "publishedAt": "2026-12-30T15:28:43.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaTdOUUNLcHQxcF9YNlUtNTdkWkVWdTNkZi1LYmxkWWpJdTFzSl9xZnFmUVJDZmloajVXVzNfRnczVy04NExyMEVUcEktdXc4Q3EzUXNORGZVcUtHZHZwU3JpbmFxSGxMM3FuN055eUROcmVBLUJZeDBib3BzdFNYY1Z2bk1KUER3ejd1M01STkJDYS11c2pmV3VQdnRxdTlkNVNWTXAzaE5YQXZ0M2tRYVB1OTl2T2FXdHNpLVVB?oc=5",
-      "publisher": "Deccan Herald",
-      "domain": "deccanherald.com",
-      "publishedAt": "2026-12-30T14:56:46.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Guterres renews call for immediate release of UN staff, aid workers detained by Yemen’s Houthis",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSy1BWWZ3aGVobzkwaEdidU9qUzU4RGFCRE0yQjBzN0FmaHFVNzZCRm4wRU92XzVwQ29HRDZDT0ZqamVzY25vcmp0NEJkSkxvSjZ3aS1SbldEMUMza3QxTnFVYS1oMDljOGVRTjE1UUhwRmxEcEg2Z3d3VEYwTm9YazZIVEdLelBBWUJKRHB4c1BtWUVvTDY2ejFJYlJ0cU8xd1ZRU0pvSXdlYVJXbXk2QjNRZmJJbXRvbmoyVW9CQVA3WW5NSlppUA?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-30T14:55:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "5 children among 10 civilians injured in Houthi missile strike in Yemen's Taiz",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFNUVTNSYzNLckV3RUdpT1drMlFTN3U4SjRfOW9vYXpqSTVGeVE2MUUzX1J1dEszVWlRX0NZYmQyX0FUVzc3TVJHb2NPVXozRUE1RThJMVlleTZNaU92UEdMN0gtQmY2YjI2djRDdjNqd0xpVFRxYTFjbHJtVXkxZFZGYUxnX0ItR19IdjBqUGdkOU5PWllHeW1pYTlaUnJLQ0s1Tl85Sno0LXZQOWJZSmxEWEFNa0lha0E?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-30T14:54:03.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Oil Prices Fall As Ample Supply Outweighs Shipping Risks, Houthi Strikes",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeVVySi1DMzE3cE84MzhON3Q1X3hlcEwxZkdLb3NsSUVvS19rU1B4a3d1b0d5WEhiWFJVYlNCdWZROWg3SWluVDQxS0JhQzl1RUVtUDBhVmRZZUI4ajl4Y285T0VzMXVyMkZzeWZPRkp1MDJzOVlweHY4QUJuVDBfaUwxVm9GU3hWNHZobFJxcF9XbmIzMTEtNS12cHpBd3BQWlI1NHJMWkZ5cXc?oc=5",
-      "publisher": "Moomoo",
-      "domain": "moomoo.com",
-      "publishedAt": "2026-12-30T14:52:28.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthis warn 7 Saudi ports to evacuate, putting oil exports at risk",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMG5RdFduNjNVdTRaUVpOd0pQdUFrMEZ2MW1IR3lPM0Vfb1hZNUI3UExwd3BTX3NVSDlRcHNvRVhSMC1mZ1BBblJ2clZtXzVwMFA3dnpTZnVzOUI3YjZkd0lIamhNYU10VVJVRUgybXpLZXR4N0t4SnIzcVFxaHM0Nk9iSHNXLWdudU1WWG0tUEw1eGhRTGhBTFNIZWlVa2xOVHdHeVh0VUc?oc=5",
-      "publisher": "Al-Monitor",
-      "domain": "al-monitor.com",
-      "publishedAt": "2026-12-30T14:45:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Houthi warning to Saudi ports raises Red Sea shipping fears",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaVFlNVFqLTg5N2lNUWl5NXhyVjJ2UzZvQlNaNC1rREgwRFF6dFln?oc=5",
-      "publisher": "Gulf News",
-      "domain": "gulfnews.com",
-      "publishedAt": "2026-12-30T14:27:10.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The Houthis are developing ambitions beyond Yemen",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVGl5RDFmTWJOSXA1U1FFd3JSUE5FN09pZFNKSzhiMDRZejlPWkN0T0tHaXk3bzBic0UwNmFQX0x6U21UdENxUEttWmw5OFVsYUVnY2ZiVHlHSElqekFBSG5VdzJsTk1qLWFnVm1meEdCUHVZdXFIWk5CLVN3dlRaRms0LU1LQnAwLTg2bm1DQjR0dm85WnhBYkU2TG9OSXJ6dkVHSGJIemF3cXRFWVE?oc=5",
-      "publisher": "The Economist",
-      "domain": "economist.com",
-      "publishedAt": "2026-12-30T13:58:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVBtYTM2MzYtcWVBOFJ5c0VmWHBxRmszdEdWSFpSNTg4T2JTN2ZqNVdzZ0txclFtVkczb1lzdkdUYTc5enpKTHVUWVo2aDhCMVBlV2p0RW9lNU5rMnpCS2JEWkpjV0Y3NWptYXFGbVpxUkxXMVRuNjJkTHctT3pXUGNzOHhhUzNhd2xtdGhRaGIwSWxSVFl2RkhsN3JJU0RGMGd0ZVA4LXJqSXBjdVJBczd30gG3AUFVX3lxTFBfSFpTZUg2RnJDb1M1b1ZUMy1ELXVWbHBaT2Q4bFlUbXhBdlBvVG5nX3hsMWVqbW4zSW14d0NzN19lM0RscU1fQk1XWjdJaDh6eFQ4bFY5WU9FY3g0TUx1TWFkVXBQMk4yUnh1S09YSmdWRXpYVGhMMGhxQ1BweFVSenN0eW9SRFRENGI3eHprZGpBMUJMTkZrTHdCQ1gwY1JEMHJWY2pxVlFEek9vcVgyT05LSDEyZw?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-30T13:55:07.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Central_America_and_the_Caribbean_Shaded_Relief_Map.png/960px-Central_America_and_the_Caribbean_Shaded_Relief_Map.png",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Central_America_and_the_Caribbean_Shaded_Relief_Map.png/330px-Central_America_and_the_Caribbean_Shaded_Relief_Map.png",
-        "url": "https://commons.wikimedia.org/wiki/File:Central_America_and_the_Caribbean_Shaded_Relief_Map.png",
-        "credit": "Wikimedia Commons",
-        "author": "Central Intelligence Agency (CIA)",
-        "license": "Public domain",
-        "subject": "Caribbean",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Saudi strikes kill a dozen civilians across Yemen",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFJyUnJvNUphaWxSNDFZOENVZFBVZ1g1T2MwWjFoaEFsOXM3Y1UxZEIxVTN0dTk3WHFYc2s1dUZBdzM0M1VZNlFWbjVCZVBNNGd5MzFCa2tkemwzekpxRVBWYkJhSndBY3BYS21MTjZfZmVET2RmSW96OUJPaW5aMy1ndXJLV2pBUGd1X1dubWV5dDhmVVpJdzAtTkV5eU1RbDM3REFXMVdZYks5d1VMckhPak1odU4wXzVxRDlzUkVxelNKUDVz?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-30T13:36:33.000Z",
       "via": "gnews"
     }
   ],
@@ -1277,11 +1273,11 @@
   "videos": [],
   "posts": [
     {
-      "author": "FRANCE 24",
-      "handle": "france24.com",
-      "text": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
-      "url": "https://bsky.app/profile/france24.com/post/3n5we4fn7m72s",
-      "postedAt": "2026-12-30T23:46:40.000Z"
+      "author": "Reuters",
+      "handle": "reuters.com",
+      "text": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea reut.rs/4unzZxe",
+      "url": "https://bsky.app/profile/reuters.com/post/3n5xunjenhu2p",
+      "postedAt": "2026-12-31T14:15:14.000Z"
     }
   ],
   "incidents": [
@@ -1318,6 +1314,64 @@
         {
           "url": "https://www.presstv.co.uk/Detail/2026/12/31/784494/saudi-airstrikes-hit-market-homes-and-fuel-station-in-yemen",
           "publisher": "presstv.co.uk"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Jawf, Yemen",
+      "lat": 13.8378,
+      "lon": 45.8349,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a78570a61c36a73e",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Lahij, Yemen",
+      "lat": 13.0567,
+      "lon": 44.8819,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_74add7fd0e8a4d01",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423",
+          "publisher": "Arab News"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Jabal Habashi, Yemen",
+      "lat": 13.4739,
+      "lon": 43.8881,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a7940444f8f2652e",
+      "type": "artillery",
+      "sources": [
+        {
+          "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423",
+          "publisher": "Arab News"
         }
       ]
     },
@@ -2022,63 +2076,9 @@
           "publisher": "Al Jazeera"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Al Jubail, Yemen",
-      "lat": 15.1833,
-      "lon": 48.3167,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_79eb4c97f796b23f",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.jpost.com/middle-east/article-919365",
-          "publisher": "The Jerusalem Post"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Mokha, Yemen",
-      "lat": 13.3195,
-      "lon": 43.2448,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_f032f4d06f9cc745",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://signalscv.com/2026/12/state-department-approves-provisional-sale-of-12b-missile-warning-system-to-saudis/",
-          "publisher": "signalscv.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "siege_blockade",
-      "place": "Sabir Al-Mawadim, Yemen",
-      "lat": 13.478,
-      "lon": 44.0806,
-      "intensity": 1,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_c0f9e60c9fb0333d",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october",
-          "publisher": "Middle East Eye"
-        }
-      ]
     }
   ],
-  "sourceCount": 189,
+  "sourceCount": 192,
   "outlets": [
     {
       "name": "presstv.co.uk",
@@ -2086,11 +2086,11 @@
     },
     {
       "name": "Arab News",
-      "count": 10
+      "count": 14
     },
     {
       "name": "Al Jazeera",
-      "count": 9
+      "count": 10
     },
     {
       "name": "aa.com.tr",
@@ -2102,10 +2102,6 @@
     },
     {
       "name": "The Express Tribune",
-      "count": 6
-    },
-    {
-      "name": "Anadolu Ajansı",
       "count": 6
     },
     {
@@ -2133,6 +2129,10 @@
       "count": 4
     },
     {
+      "name": "Anadolu Ajansı",
+      "count": 4
+    },
+    {
       "name": "news.antiwar.com",
       "count": 3
     },
@@ -2157,15 +2157,11 @@
       "count": 3
     },
     {
-      "name": "Al-Monitor",
-      "count": 3
-    },
-    {
       "name": "The Guardian",
       "count": 3
     },
     {
-      "name": "PressTV",
+      "name": "Yemen Online",
       "count": 3
     },
     {
@@ -2201,6 +2197,10 @@
       "count": 2
     },
     {
+      "name": "Al-Monitor",
+      "count": 2
+    },
+    {
       "name": "albuquerqueexpress.com",
       "count": 2
     },
@@ -2221,7 +2221,15 @@
       "count": 2
     },
     {
-      "name": "Gulf News",
+      "name": "Middle East Online",
+      "count": 2
+    },
+    {
+      "name": "ClashReport",
+      "count": 2
+    },
+    {
+      "name": "سانا",
       "count": 2
     },
     {
@@ -2233,7 +2241,7 @@
       "count": 2
     },
     {
-      "name": "Al Arabiya English",
+      "name": "PressTV",
       "count": 2
     },
     {
@@ -2389,11 +2397,59 @@
       "count": 1
     },
     {
-      "name": "Investing.com South Africa",
+      "name": "The Times of Israel",
       "count": 1
     },
     {
-      "name": "Times of Oman",
+      "name": "الصحوة نت",
+      "count": 1
+    },
+    {
+      "name": "صوت الإمارات",
+      "count": 1
+    },
+    {
+      "name": "Reuters",
+      "count": 1
+    },
+    {
+      "name": "Antigua News",
+      "count": 1
+    },
+    {
+      "name": "Al Arabiya English",
+      "count": 1
+    },
+    {
+      "name": "The Diplomatic Insight",
+      "count": 1
+    },
+    {
+      "name": "Business Recorder",
+      "count": 1
+    },
+    {
+      "name": "Free Press Kashmir",
+      "count": 1
+    },
+    {
+      "name": "ASHARQ AL-AWSAT English",
+      "count": 1
+    },
+    {
+      "name": "Marine Insight",
+      "count": 1
+    },
+    {
+      "name": "Saudi Gazette",
+      "count": 1
+    },
+    {
+      "name": "Daily Bonik Barta",
+      "count": 1
+    },
+    {
+      "name": "The Defense Post",
       "count": 1
     },
     {
@@ -2401,19 +2457,19 @@
       "count": 1
     },
     {
-      "name": "San Mateo Daily Journal",
+      "name": "Atalayar",
       "count": 1
     },
     {
-      "name": "جريدة القدس",
+      "name": "Times of Oman",
       "count": 1
     },
     {
-      "name": "The Times of Israel",
+      "name": "TradeWinds News",
       "count": 1
     },
     {
-      "name": "Demócrata",
+      "name": "NDTV",
       "count": 1
     },
     {
@@ -2425,35 +2481,19 @@
       "count": 1
     },
     {
-      "name": "News24",
+      "name": "Investing.com",
+      "count": 1
+    },
+    {
+      "name": "Gulf News",
+      "count": 1
+    },
+    {
+      "name": "The Weekly Times",
       "count": 1
     },
     {
       "name": "Cyprus Inform",
-      "count": 1
-    },
-    {
-      "name": "联合早报",
-      "count": 1
-    },
-    {
-      "name": "Breakingthenews.net",
-      "count": 1
-    },
-    {
-      "name": "وكالة الأنباء السعودية",
-      "count": 1
-    },
-    {
-      "name": "ClashReport",
-      "count": 1
-    },
-    {
-      "name": "Reuters",
-      "count": 1
-    },
-    {
-      "name": "Bangkok Post",
       "count": 1
     },
     {
@@ -2477,10 +2517,6 @@
       "count": 1
     },
     {
-      "name": "Yeni Safak English",
-      "count": 1
-    },
-    {
       "name": "Marine Link",
       "count": 1
     },
@@ -2493,47 +2529,7 @@
       "count": 1
     },
     {
-      "name": "سانا",
-      "count": 1
-    },
-    {
       "name": "Sada Elbalad English",
-      "count": 1
-    },
-    {
-      "name": "Yahoo",
-      "count": 1
-    },
-    {
-      "name": "ASHARQ AL-AWSAT English",
-      "count": 1
-    },
-    {
-      "name": "Council on Foreign Relations",
-      "count": 1
-    },
-    {
-      "name": "Hürriyet Daily News",
-      "count": 1
-    },
-    {
-      "name": "www.sabanew.net",
-      "count": 1
-    },
-    {
-      "name": "Latin Times",
-      "count": 1
-    },
-    {
-      "name": "Deccan Herald",
-      "count": 1
-    },
-    {
-      "name": "Moomoo",
-      "count": 1
-    },
-    {
-      "name": "The Economist",
       "count": 1
     },
     {

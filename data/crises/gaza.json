@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-31T06:58:47.061Z",
+  "generatedAt": "2026-12-31T15:32:21.540Z",
   "countries": [
     {
       "fips": "IS",
@@ -32,15 +32,15 @@
     33.77
   ],
   "stats": {
-    "last24h": 8,
-    "last7d": 109,
+    "last24h": 14,
+    "last7d": 115,
     "prev7d": 111,
-    "last30d": 345,
-    "change7dPct": -1.8,
-    "reported7d": 58,
-    "outlets30d": 322,
-    "corroborated7d": 40,
-    "score": 157,
+    "last30d": 351,
+    "change7dPct": 3.6,
+    "reported7d": 62,
+    "outlets30d": 324,
+    "corroborated7d": 43,
+    "score": 170,
     "level": 5,
     "daily": [
       {
@@ -161,39 +161,39 @@
       },
       {
         "date": "2026-12-31",
-        "count": 8
+        "count": 14
       }
     ],
     "categories7d": {
-      "aerial_strike": 15,
-      "armed_clash": 41,
+      "aerial_strike": 16,
+      "armed_clash": 44,
       "armed_assault": 27,
+      "mass_violence": 3,
+      "siege_blockade": 9,
       "violent_repression": 8,
-      "violent_unrest": 8,
-      "mass_violence": 2,
-      "siege_blockade": 8
+      "violent_unrest": 8
     },
     "categories30d": {
-      "aerial_strike": 36,
-      "armed_clash": 133,
+      "aerial_strike": 37,
+      "armed_clash": 136,
       "armed_assault": 83,
+      "mass_violence": 19,
+      "siege_blockade": 27,
       "violent_repression": 31,
-      "violent_unrest": 18,
-      "mass_violence": 18,
-      "siege_blockade": 26
+      "violent_unrest": 18
     },
     "hotspots": [
       {
         "name": "Gaza, Israel",
         "lat": 31.4167,
         "lon": 34.3333,
-        "count": 96
+        "count": 97
       },
       {
         "name": "Jerusalem, Israel",
         "lat": 31.7667,
         "lon": 35.2333,
-        "count": 79
+        "count": 81
       },
       {
         "name": "Tel Aviv, Israel",
@@ -205,7 +205,13 @@
         "name": "Hebron, Israel",
         "lat": 31.5333,
         "lon": 35.1,
-        "count": 19
+        "count": 20
+      },
+      {
+        "name": "Gaza City, Israel",
+        "lat": 31.4167,
+        "lon": 34.3333,
+        "count": 7
       },
       {
         "name": "Beersheba, Israel",
@@ -224,69 +230,93 @@
         "lat": 31.9339,
         "lon": 34.9856,
         "count": 6
-      },
-      {
-        "name": "Gaza City, Israel",
-        "lat": 31.4167,
-        "lon": 34.3333,
-        "count": 6
       }
     ]
   },
   "status": {
-    "en": "109 armed incidents reported in the past seven days, most of them in Gaza, Jerusalem and Tel Aviv.",
-    "nb": "109 væpnede hendelser meldt de siste sju dagene, flest i Gaza, Jerusalem og Tel Aviv."
+    "en": "115 armed incidents reported in the past seven days, most of them in Gaza, Jerusalem and Tel Aviv.",
+    "nb": "115 væpnede hendelser meldt de siste sju dagene, flest i Gaza, Jerusalem og Tel Aviv."
   },
   "summary": {
-    "en": "The Gaza health ministry reports the death toll has passed 75,000 as heavy rain floods tent camps, creating extreme danger for displaced residents. The Israeli Defense Forces killed three Hamas operatives, including one who held hostages during the Oct. 7 attack, while Israel announced plans for 427 new settlement homes in the occupied West Bank and a West Bank resident was arrested after 26 years for the kidnapping murder of an Israeli man. Israel joined the UNICEF board despite the high child death toll in Gaza, and UN officials warned that the flooding threatens the humanitarian situation. There were 21,440 battle-related deaths in 2024, according to UCDP.",
-    "nb": "Gaza helsedepartement rapporterer at dødstallet har passert 75 000 mens kraftig regn oversvømmer teltleirer, noe som skaper ekstrem fare for fortrengte innbyggere. De israelske forsvarsstyrkene drepte tre Hamas-operatører, inkludert en som holdt gisler under angrepet 7. oktober, mens Israel kunngjorde planer om 427 nye bosetningshjem på den okkuperte Vestbredden og en innbygger på Vestbredden ble arrestert etter 26 years for kidnapping-drapet av en israelsk mann. Israel ble med i UNICEF-styret til tross for den høye barnedødstallet i Gaza, og FN-tjenestemenn advarte om at flommen truer den humanitære situasjonen. Det var 21 440 kamprelaterte dødsfall i 2024, ifølge UCDP.",
+    "en": "A Palestinian-American is on hunger strike in Israeli detention. A former top Netanyahu aide says Hamas leaders survived a Doha strike because of an American leak. Gaza farmers are slowly returning to damaged fields. Turkish football fans are planning a New Year march in Istanbul for Gaza. Israel's High Court urged the government to crack down on West Bank Jewish terrorists and B’Tselem reports Israel killed one Palestinian every six hours in 2026.",
+    "nb": "En palestinsk-amerikansk er i sultestreik i israelsk varetekt. En tidligere toppassistent til Netanyahu sier at Hamas-ledere overlevde et Doha-angrep på grunn av et amerikansk lekkasj. Gårdbrukere i Gaza vender sakte tilbake til ødelagte åkre. Tyrkiske fotballfans planlegger et nyttårsmarsj i Istanbul for Gaza. Israels høyesterett oppfordret regjeringen til å slå ned på jødiske terrorister på Vestbredden, og B’Tselem rapporterer at Israel drepte én palestiner hvert seks timer i 2026.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-30T23:51:34.681Z",
+    "writtenAt": "2026-12-31T15:32:21.540Z",
     "sources": [
       {
-        "title": "Gaza death toll passes 75,000, Health Ministry says",
-        "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
-        "publisher": "The Washington Post"
+        "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXJGYUEtVXNTcFdrRDYyOWFYN2NFNkdBLVllTVBiX0xhN1RMNUxvSjZQdVhxdmRSTWo4RkwyQkc4VFRyQVg2RDZrbDA1bjZtSkFPQVZDWmUxbmdiSnpydVlfTDVYX0o3Y3ZlZDhfMnR4c3lIQUR1UkFzTWg2SnlUZ1BRNFU2RFRWaUFzb2N5eXJSbzNYUTdFOVhBRXBBc08xN2J6czdjUllIb3Rfb0VvSDBQVdIBuAFBVV95cUxOaGRtcEFJanFhZkFkQnpRZlBKOTMxalFmT2hvWWdGSWFzUzJjMm5zV0txTFBSZHZyaXN6QjNvajRKZnkzOGdoVWl2MTdZMWtxejJnRXd0S2tFbEVkclN2MFNqZkJnVDhjN2JPT0VYTWZxSjJ6SGZOUDJhSnZmTGNPR0lGd3h3NHhlUXhDaWcxQTczTXdEZDF5NGdOdV90eUdNWkIyUUdTMHJpMG9TUUt2Z1puYWQtd09V?oc=5",
-        "publisher": "Al Jazeera"
+        "title": "Palestinian-American goes on hunger strike in Israeli detention",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkV6a1V6dy01XzRadFdWMUd5SkVvV3ZDY2o1SGl5YmZPZ2VUMmI2V3d6c2w0bVctR3dNbjlDLUFHZ3docmMzV3pheG5kU212RWN2SEtMTEJMSnFSbkhBQVltRG5lOHFNdHhscEFWOUFGR3pJZXVvVlpkd3VnOTdiUDd1SGJyVFltcmhHWDFEbFN1Y05xS3BkRzBWQzdMODRXNThMejhlU3I2ZFVKZGc?oc=5",
+        "publisher": "The Guardian"
       },
       {
-        "title": "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnMwNWlyeWFaaURtd3VrRDlMeG1FRFVlY2JfSndWdDNCNnNvRU5OSGliX2JqTlBHM1ozakotdUZUVEF2dEdBOXAtYzZsV21KYmVtLU1VVEZDbE5MZHNoQ0xZdDI4UEtOeG1wS0stZXFCZGdJeDNzNGRVaFJzeVI2TG9DcjlSc3FuMHdGcHpWU2pHa01PSVMyRm1WZlhOMVJoMmg2WnVFa18yNU5sQXVFVF9sckx5bjF4TVdpRTFDam10VGdqa25QdkpmaUxNcENvaEJVZTM5ajdfZHhCM1k2WmdqUjRhWTdvVjhFR0xfRmVDdko3OUtWOGx6Y1dNWGtpUUtWY0I4MDM?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "Opinion | Ex-Mossad chief owes Israel answers about Oct. 7, not another Netanyahu tribute",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVzkyMENDNmhyVFp1anVDMXVpSEFycUtaN0xNaFFRU2FCeEdOcjFwUmd3UEVZV1VKOU02QldqOUFFN2NZaUpLakFnbjhSRXN5M3pkVTcya3RFV1hmMUhHMmFXeEhXOEVuWGg1MTF0V0VnVXJRRVRsNmxGdnljZGdOV0dIWjZRbWdwSHZEWWpOVlp0dTN2ckJRRkRtTThmWXhiNkM1d0xwYmNSaGFudVQzT3JCOHNqT2tZZUZVZlR4ZVIwbmR0TkdqZXNZQlpCTXB3dTFGRmRiTVgyRDdHOTZ6SU5fUGlyVVQ4cHZXeXlpajJybXp2dWFiQWppcDFMWVdpeTRUWjN3UFZlMG5lbDYzVnJ5SQ?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlMzMDhxdkFpb2EyU2N1eHF6X1BwYXBjTlcwdm1TallXcjFqbFQtUHgydi05MTVBelIyZW5faWZNeXpNUHlTVkYyUmd1S29ITEFfQUFLNmtYYzJ2LV9FSG9sTWprNENPTnZBeHRjbkxQZVFMeFJPclRMaEt6cmU0Vk11dm5rTmZuVlZFQmJMZHA1ZFdTZEpuc3N3WnpGNmlNQnpVNHVnRkVLY2hxS3d5QlA1LW1TQdIBuwFBVV95cUxPZlc5T29JLU1KUTZzdUViQlJLZU9DZ2NXSlJkb3JIMUdwQ2pzRGdCQWEzTGtLN2lZRl9sR203S1luOGVRT2NiUERNd2pQR1lYN2RqVDBIa21zR3RhaHh0RWlLOEMzOXhEdU1RQXRmaUxraVQ4RFZ5RktlTDZNS0VNZVdIUkZjRXZoUXRTVWxBWDRERTU4VjIzOGhDWWMyUUdrTlY4aEVtQlVrNjQxcXVWRjdUR3hPWlRPekdr?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMzBQcFVlTXZFNHBHYkNqWmVUZ0NheGtDZmhaY0tCbmNSWFFwUEFBdWk0TnlwNE1CRm9YQjU5eXQwa2VVdVFqeWdTc1BYcl9OaWJUaENQM01TQTk3TjZKOG84WUxjQzh2aXpEZXlQMkpXdkZlLV9vYnJkTjI5eVZfYzNiWFNvM2JYdVJaSjhtdk5sUnFpLWJsZGVHQW1lSXdXejMzUDlRcmFtSTlHeHZ3RURnTdIBuAFBVV95cUxOYzZCWTVqMzBkWk9OQTVQQTRYZGxQWExLVXpaYUxXbThMWVd2b3VJc3p3eFhseE9UdFN1SkQtSWNVdGlISUd3VVhxT1dUNmtUMVViQjhveEtYX3JpSGNwelB6eHlBUEpZQzVYaW5DSTRnV3lybkNEQnFwZGVqUV9xc0g0QXQyMWYyLXNXMUkybGFoMGRPVWdRS0kyTkxuN1J0czJWN3ltUndNY2JEaVFZMm1NTFhlMFVm?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDJPZ3hEc0huSW1DTFh2bnc5YmhQRTJCdi1jblUyT1A5SFNwanBVazNmeFFzdFhBSWpHbWhsbVlvRXVmaDlvSUFEQkdsa3JRc3puNHZFOFdLLWdLZk9ReFhkRk0zdnBmRERkcVdQcTB3ZktGYVVLQ0pFeHY1d1I3ZG5sZnpkT1Y1bVdQcm5MbUcwdmVwYk1qSE5KNF9ydU95T3A3cVg3SFQ2dmNMZllHdDA2dkRwMmg3bHfSAb8BQVVfeXFMTmRwS3NSSDVkWkV6MFlpYlRXc3ZOT2QwRHF2RWNQLUJxNGR2ZFM2b0JGTkJ4V2p5MnZJVGJkZk5lOEc5bHJhTWlHWVpKYmw1eWxDMkItenZMYlBTMXIzdmpxMEg1d2l6N1JJQVI0QW5neDdfSWg5MFFEQ29tb2tsYkw1bm5UaGpldVY2MFVxNUFQcVI4SmFybl9odlRaeDdnS2tuMG1lYl9CQkl2WTVEZUdvaFE5M25odC11WWtMMzg?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Netanyahu government froze Gaza housing approvals ahead of Israeli elections",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVnFtWk0tXzI0VE9kRFRmLW5wZFp3WnRfMDVHc0djbXlhd0JOcVZEaFVla2JsalZCa1FzSWVYZmluVmxSX1VESFdGUVhGbFdLVFdfYjh5eDg2aHVGbHlUVWFrdE11d0J5cUxseW5YeWZvTThGQ29zMVdmVmhDTFhsUGFFT0RvTnNGQXY0MV9oQVB1aV9KekZoRFBtbjJZdE9BTHlOQ2xhdjN4eGJZU1hQaE1jdVZocFVRYkxlbEZDNE91MGlpZnpSbmV1SWNkREQ1dXJsX1RvZzdXNmlEeGRTWWdObE1sU0xmZV9pT3VrQkRlVVBudTZyaVNvbG1XYTFLVFdN?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "2 reported killed in Israeli airstrike in central Gaza",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0Z1Y0ducGpBT3hlRzlORkhwM0Eyc2VGMVhSemtFZ2lhbEtUZWdFRk9IMy1La1lsUHJxaDBLYXBidHdMS21TeWlIQUhDTFZHTDdDZWZSUEM5RFk1N3Qybmt6WktTeXZyU2NKYkxqbXlKVy05QU1oSkV3SzZhRzhLSEtmOFpSNlE1andIWlpjMDBLMjlsemc3SWp4a2ZscTZNVEE?oc=5",
+        "title": "Former top Netanyahu aide: Hamas leaders survived Doha strike due to American leak",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekVmX0lFSkNyZU91VEJMWFROdFQtRWlxQnpIcUJiYmxKcHgzSlM2SlRyUmd0RUlFc3JZN3ZHR3RiUTE5LVlZakpxUnp3c1NXWkRST2ZWX0V0dWRBWGs0TGl3Q2hXVHhQU3p2NU1JRWZtdVJuaWlLeDJXWlJvWEdNYnd6aFdrQnBMS2hmamY2U09Kbnk4cG9tUXBvNDBEWFJJNk9FVUJ5eFpKWjI1eC1WX2NuTXJjODBmMGRYNkRrTWFSLUhSMVE?oc=5",
         "publisher": "The Times of Israel"
+      },
+      {
+        "title": "Gaza farmers slowly return to damaged fields",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BbXZmNi1BVjNWY0swYUxMYmFCS1V0ZmF1R3o4T3lWSVVIMFd3YnpPNlgzcWRVcEpkSVVIUFJUeUwyaFd0d0hWWnZxMmxZMEUwYVZxTEs4Zw?oc=5",
+        "publisher": "UN News"
+      },
+      {
+        "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
+        "publisher": "ReliefWeb (OCHA)"
+      },
+      {
+        "title": "What was on Israel’s bingo card for 2026? Our staff share this year’s essential ToI stories",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWXA5V1RNMHRJTmJtSTRQM2ZFLUNUYzJ0b2p3aUZ4YkZYenN1T1NjRFhZZllpWDdSbEh0b3dlcUFNM0prOVYySHFhbEtqMGdOV1ItVHhUbXk3a1J3ekdJcWliLXJfTUdiWi1uekMyOVp4cTZlZjZMRUVXLUpyRXVQNkl0TlJLdjdGam5xdm1GSmVnd1JzeW5XX0cwLUpSMnJoTFFjWm0tSjdTM2t4anMwdmdyWWZ0bE1MRVVj0gHAAUFVX3lxTFB4U1FUdjVYQ2xLV1FWQWE0OHhaUFBSXzRlbXlvdjB4VjlIYlEwRHBONDBFRTN6d1FqVFphV3N6Z2hqR04xZmtGUVdtcHN5NXVMeVIzUV9UWWdRdHhZSlJDLTVlTUZTWjNManlnWjQteThwZ3FQRHhUV0NTSEdMNm14QkloRkdBYjB1RWNFTHI4UHJzM3ZHMjRFV1RUbXdZTTJSXzB5a3duMUZadjlISWk3THJBemNJcXFVdVY3aTVnOA?oc=5",
+        "publisher": "The Times of Israel"
+      },
+      {
+        "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+        "publisher": "ReliefWeb (OCHA)"
+      },
+      {
+        "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnFjVWNCYUEtWkN4amVyUGJOT0ZrWDh1UnYyQjBrWUNrbGJZTG96NlZMMERTLUFnai1FSW9RNDJJV2R3VlZ1LUM1dFhlN1ZsRnNlWGp5ZEI5OVgyeUY4bVRuR19XRUN4VE5IX0gxTk9ycG9TazNRdTVDeWZGYWNqOWpJSlo4Y0taQUtKbEZLQlUtVEh1X1BPUjJiX2M0MF93VUJDNkIxMkZNTXhPM1pjV2JUaHJnd2JXSFHSAb8BQVVfeXFMTks1bmRmRENiMWhOLXk5VnNBYUFjdUVxVDdRTEtkVDdzMHlUd201UXp4Qmw3UGdLUi1GSWhRUXB1NnNRZVA1ZnZTTmlHMk1vLTBQN3RpWlljVmZQck1aakdzcktBZkR0SGdxZGY1R2RIb3lwbVY1MWlCWU5RUHlMVi1ueHUxb09YbnFJdVY0M1dXY3RGamlKa2Z5dlJXX3Q0X0ZCMjBtdGFzYTRKMmtFa1JHNEk1c1QwcXZHMWp4UzA?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Opinion | Otherwise Occupied • The lethal tactics in Gaza weren't born on October 7",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVWJacE5xOHZLYVhVNUZZQmd1cmVaaUNiVk1oZi0talBMN1lyTkpGNmZHMEVveHoxdEJvUjVFRHJQaVdzLUVGblU5V3YxWDU5YU54YWdCTmd3Ul9YZDVCTEdQVlhmZjk5cW81am45SlBhX1QxWWFhUjV3ZTJxSUNVbXZodFdkMW45akVDdkZEN2ZwQWxiNmZUbDZBcy0wTFhvYi1mc2NHblZKbC1iUFRxMlVCTWI4Mnlhb2pNT1hzRW5lby1KSXlnc0ZkZGptTjZvbkM0MFFUN0FEWUduSkFKaDBhU1paQ2dibktrT194VEg?oc=5",
+        "publisher": "Haaretz"
+      },
+      {
+        "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclJ4WE9iOEltTERZRGh4a0FSd29FQW1PUWFHR1hLQnQwZ190a0k0YjVkZlNRYU9kdUNvSkZHRE93dFlVUVVhR1RzNWpCb2RSTFBBZHVVcVROWTg1WTJOYkFsNHBHV1ZheHFybDQtV3EwczRnbTllYmppS3F6dkNzQ3R6aUJuVURLdG93U2VhNms0WENBSDZYQ1NHLXdIaVcxOFpjcmdRenVGTlllVVg3OUxn0gG3AUFVX3lxTFB0YTFXSzcwSEtDU19TVkpvbGFsY0pKMTdvTnBXaU5kTjZxTHB1TEVzNFNVY1NzYl9EUDVtQ21XZ0JMbFh1Q3ZXWlhpWm5YMTU3dFdhb29XeXM3ODhHMWlvNzdCRGJrSW56QkljV0ZmS3pwaDdQdHhmN3FnaTRrQW01Y2ZGNlhobUN0MklaMzBRSmZkc00xYTBQeGNuUnFiYU1mTVYyRmZJZ25oZzdvV3NMX1F3V3VpVQ?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUwxbG1UWXVSamJaR1RIMVZ6ckZydkMweGtEVFFrV3FjNkI3M2dzTnltV01VWWx4RS1oQlBSWV9OdHU2QldoVjlsNnZxcllkcGw0QVl0QXRvTnRHdXpOR0VFX0t0QVU5a202Tm1Ca2ZZcjM1U1YxS1NzQkpRUzhJeDZUNi1Ta1lXQUdtZkpUMUJlOGpUNFc4RGhQQzNUVlprd3FFM0xFLW41RFJTXzhwQ2ZKVldlRUtNbWp3SFJJSdIBxAFBVV95cUxNbXh2cEtxdHQ3ZHRyNW9MSHgzelp0UWNwbHZLTkhzUFFCaWdMbFRZMVFjcHpwVjRwMHhsT21hQUpIWXUxdk1ibFFMWG9CeXNGd1BSRGNDMG9CbUxZa3haZVlSZjF5VzhtUThCSjJxN05HVWxCXzZib0x0a2VaZlM4V0gzVl85S040SGd6QXVpVzloVkN5NUs0aFU5dXhBbjZLdHk0RUYwTmRRWjFhdEJEVEhkdDFBT1BGVXRleXZ4OTF5cVIy?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
+        "publisher": "ReliefWeb (OCHA)"
+      },
+      {
+        "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
+        "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
+        "publisher": "ReliefWeb (OCHA)"
+      },
+      {
+        "title": "Israel's High Court urges government crackdown on West Bank 'Jewish terrorists'",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZGdaT2JKZUFQT2lYcENKa0ljMkFKeFVCdmFfOUhsaXBJZFMxdTc0bW9YWkM3V3RXdWl2eFFPaG11ZHZCRjRqalJNOEVpZFQ5bUtFWFFZdWVHdGdpYUkxWmdDS25TZ3lUWGxEMy1Fa1FhZjlRVFVPN1V4OWctdVR1Rmk4U3dYdGljdk5UQjZtNG9GR1JLSWlpYWhGVmFYM1pZT3NHMTJ3TC16V0l1a0NidURYZ3pjeGs5Yy0wcE5kODkwSHlUaG5xZGQ2RERLenRVYmtiWFYyTlZWRGhZekJuLVpBcmotdkJKWTR2WWpXT2U1WDhaMThQTjM0aGpnS0o5MWQyQWFtNlcwdw?oc=5",
+        "publisher": "Haaretz"
+      },
+      {
+        "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUW5KOFV3R0dGcV92QXY5Xy1NZmxma3VwQUhqWkFUQi1aOTR3MW1lVzVSb0VTM3lLOVVZZ29iVXZwdERYcEdpRkJ4SWpxNHpFTl9jV0dacHNydUhpRVlmNldmTHRxR0t3UXYwM25wb2I1MzNFejB3X0s3TDBmV2tlMVRwMUNYX2tLLUpSdERrNEQ0emo0UlFjalM1cHltalFDYjhMMVVWem13bjZj?oc=5",
+        "publisher": "Al Jazeera"
       }
     ],
     "promptVersion": 6
@@ -553,407 +583,123 @@
       ]
     }
   ],
-  "headlines": [],
+  "headlines": [
+    {
+      "storyId": "story_f23736c38b6a1344",
+      "headline": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "publisher": "ReliefWeb (OCHA)",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+      "lastSeenAt": "2026-12-31T12:42:47.000Z",
+      "articleCount": 5,
+      "outlets": [
+        "ReliefWeb (OCHA)"
+      ],
+      "articles": [
+        {
+          "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T10:03:07.000Z"
+        },
+        {
+          "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T10:03:15.000Z"
+        },
+        {
+          "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T10:03:27.000Z"
+        },
+        {
+          "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T12:41:21.000Z"
+        },
+        {
+          "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T12:42:47.000Z"
+        }
+      ]
+    }
+  ],
   "news": [
     {
-      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclZfNkVUTWV6RGZPLTNZaWZxNjE5VXZZQWw3VG82dHZGQi1nZ1RXSEJjNTl5NEpIa3lZdURybEVoQ1VkZ1pIQ0JYdHBNcHRsQXBobFN2SmdYZW54V0lmU0RNTGZ4Umd1c3Y2QWlzeENoZzFLMXRQeVFqT205dFBzanlkZDBPYU9reGpUQUh0VTBkZUhsV2xnN296UFlYSWZSWGRlenRxWmFPT3dD0gGyAUFVX3lxTE8tNC00YmRReW9aU0VncFYxYWFXQnlnb1dOcjhBd2FJZC02Y1VIeEtjUnZIN25SQ3F2LWZBV2ZLYnZJOV9RekZaWlN1S2NGWWw4di04S3U0T3lFd05ueVAyT3Z1RFR3cV9LWEoxNWJ0VGRCV1Vtbjk3Z0lmMGdaZ3dwc1hzZ001c2MzMGdoTXRqam1PUlh6RG83aXV1V20wTk51RklQMjJEdVE5NWRJVEExRVE?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-31T06:41:11.000Z",
+      "title": "U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlVGWVlybjhYLUxhQXNVdWY1S1Q2WUNtM1lGcG02VUdLN0JNMm1zYndVU29LNjFJOXZKb0t1UzdfMDlHWjlBZUpTeUVpM0xzeDJlVnNvY1FiUDRvSS1LaDFnWEtqcFh3UWxScG90dW1YU2pRSXp4bkw4U01JeTRmckZHa0t0OTlCaEpPWUlHR184WDFaU0E?oc=5",
+      "publisher": "Drop Site News",
+      "domain": "dropsitenews.com",
+      "publishedAt": "2026-12-31T15:30:43.000Z",
       "via": "gnews"
     },
     {
-      "title": "Three IDF battalion commanders probed over use of human shields in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWHNJYlp0T2Nqb2ZlNkZuZkJHci0xbENqNHNRNnpLcGtKQnFpcmhFSVZLXzVVSEtFMU91RUxzV1dFS19OT0F0UWxMSHRkT2RnOGRlTUpOSEVMOFRBN3JyTWRFdG11Q0hUVFZONFR5Qnpad1BteDNOSWZzbDhYc3dURkhSWFpKSkhnN0ZYNVl3cDdBZXFkVXRZYVFGUVo4YWJ4eHFhU2JrVFJnTmF4TXY0Z1o4UGtzQUd4SUNMRFFmcUV4dFlTbXVyTjhPc0Z2RkRTajJoRXUtWkI3aU10OVZVQ0lFeGdBdnpxQ2tSOGRNa0diaWYycDFWTVVob1BjTjBheWJ1ZWF4TEp6OEN6dm9ldm1veE13cXFmcW1Z?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2026-12-31T06:31:00.000Z",
+      "title": "UN says Israeli attacks on civilians in Gaza may constitute war crimes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX3FTN2taMC11cjB0bTJ5bUszNGFlRTNRZWVWOTVMclJJem0zWnpuVDlfdklnV0RmMExmZ19oRmFRMFFNNElOeWR0ZFhacVE0X1lPVy1kcTF3N0hPTm5TaEx2VkthakRZU2RTcDc3NERtM1pEQnNrWFNsZzA1SUpCY2FLWWVoYnhMSWxiSGdLeldaa05uZWVUbVFxeVQtdzJ0X1RUU05aT2dLTHZBU1FTQzdNZE5EeVJhVmdTa1Jn?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2026-12-31T15:29:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Airstrike in Gaza Kills 2 as Israel Proposes Pilot Plan to Disarm Hamas",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ0tZckhwU1plVnlBbHVrX3Z0c2pQMGtna1FybWF6V0J0UG5iQUJfU25DYWVZTTR6VFE0YmJjU0QxNjlPSXNmckRpdEh2Tzd5UmdFcUktb29IWlFVWnhvOUpKQzBfUFE5d0Q1enZpc1ZwdG82VjZSbzZzdk0tWHlVd2pJelIyNUhaaTd0YnI1OThMeXE5ZnAzdWpINE8tMjFUOXdpOUVaZHo2VVVl?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2026-12-31T06:25:16.000Z",
+      "title": "Palestinians Still Face Death, Violence in Gaza, West Bank",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWpuTjVSOG5oWEI2QnFCcV9oYXdVX2gxc21MV3ZqQVJoSDZLOUdrQ1RpYS14ZkRhb0RuT1ZrZ25kUmpVZTYwZnRIdWNLQTdqNHJmUTJvc3lTMC1NNTBTU3BLdmVIY3l2Sk5YTnpLeEdHQVM4RDdISlEyQ0ZjbFhCSDdzSjlNU1ZSZGc?oc=5",
+      "publisher": "Mirage News",
+      "domain": "miragenews.com",
+      "publishedAt": "2026-12-31T14:59:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Shafaq News..Syria seeks UN action over Israeli raids",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qUlNnQngzdWNkRzFFRXp2czFOZzdVZ1dJVDhlblFrSVA2MlV5aVhxdHptN0JEQkZmaUw4WFpfaTQ1S212STUwRXJSV2htWDZmRkI5cEtJQWp6THQ3MTlGOEd3YmlTME5FZUNMd3l5ejRKUFl3YUVJ?oc=5",
+      "title": "Liberman Says Israel Approved 3,455 Settlement Units in First Three Weeks",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazNPd1h0cWJJYkJRVFpTdHJJSElzRzNkWnF6ekFabE5fTWp1a1lQOHBFRXJ4cEdDb3puMmpLNnFtTGx1UFV3NEVpMzQweTFxX0cxZUNsUEQ4MzUxSWhUZFd2THN6MXhsOXVvV2hPZkRxRGZ3S3BoTHZtYjF3Q3ZtclNIa1BOVXJHVnJ1Zk0xNUw5ODY3d2o5aVpoZHN6NGd1cmR2TVhWSlIwcHZUZkNUeEVGUnVuN2g1Rl8teEtJVThjQQ?oc=5",
+      "publisher": "ClashReport",
+      "domain": "clashreport.com",
+      "publishedAt": "2026-12-31T14:58:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "MSF condemns Israel’s appointment to UNICEF executive board",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0ltNFE0T053NVlQbjJhZXdDdkpkOGR3U2NBRW9rN051eC02NGRfakdidWZKYUJrSVQyR0ZnYXhSbVdPaWN2N1RGUzF5dUtrNnlGU2MtVjZyX0xvMDdFaXJJejgtVy1CQlBxWU1waXkzZjdrdU9qejlkZ2lwVVVtR0ViMHg0MXRUTzdSVVp5V3JJelB4ZTloNktoYThTY2gzeWRWb282NDFUbi12ckhvMlF3?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2026-12-31T14:48:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli army officers questioned over Gaza human shield allegations",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHlaOWZUdmdYcjJwYU1GX3pEQ1NOMzZKMWNPcnk2ZzE2aXBZMFBPQ1JibW10NnlJUWI5clBHdHR3alJJY3p5NUFvcVJCTEh0T3ZaQkxxbkZ3aFZleV84b3lIbUUyMTBValBWZDVSd3pTME5kODN1YnNaVXJkR0Z5eWMzYi1HRExlMVktNllDcElhSTB6WFBsVnd1cWdoRm1aOUduUS1aSExYajlPdjNydFZn?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2026-12-31T14:46:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkV6a1V6dy01XzRadFdWMUd5SkVvV3ZDY2o1SGl5YmZPZ2VUMmI2V3d6c2w0bVctR3dNbjlDLUFHZ3docmMzV3pheG5kU212RWN2SEtMTEJMSnFSbkhBQVltRG5lOHFNdHhscEFWOUFGR3pJZXVvVlpkd3VnOTdiUDd1SGJyVFltcmhHWDFEbFN1Y05xS3BkRzBWQzdMODRXNThMejhlU3I2ZFVKZGc?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2026-12-31T14:45:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Shafaq News..UN: Gaza attacks may amount to war crimes",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Odk9tc24yaFI4UlJsV2x0eDZjZTdMVWgwZEJhOWZNeEoxTEdsYWU4blhqcDA1c3Y5MnQzQ1hkODJSODFQOEp2U1VXTkdYd3FrN2NKZHdTMEFyd0RFLXVQWGVPMkNhNmFqem9IZkJZeW41cGo0VVBsRzEzYVJsSWc?oc=5",
       "publisher": "شفق نيوز",
       "domain": "shafaq.com",
-      "publishedAt": "2026-12-31T05:54:13.000Z",
+      "publishedAt": "2026-12-31T14:38:19.000Z",
       "via": "gnews"
     },
     {
-      "title": "Palestine: Israel's genocidal war on Gaza killed over 12,500 women, displaced 1M more",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5GNkExMDFOejNoTTg4TmtTOWpNemFtLVh3aDJjLVhERmNqbkZyVHNIN29KV0dmSnFnQXlBUHRrWm5kMDg?oc=5",
-      "publisher": "SunOnline International",
-      "domain": "english.sun.mv",
-      "publishedAt": "2026-12-31T04:09:57.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IDF reveals scope of 2026 operations across Iran, Gaza, and Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhVF9qanhPaktlb0haaDNoN1pvc0h3QVZSb28wSi1OVkhKQkpNWnBvQkwtUS1vZy0tTFVjR04tWjZJZ0EwOVI2UnJzbXAxM0phX1hqLVlvVy1TVGxpRWwxcTJFUGN3SzNTSER3YWxR?oc=5",
-      "publisher": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "publishedAt": "2026-12-31T04:00:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel arrests 17 Palestinians in latest wave of raids across occupied West Bank",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByQUZTWGpqVF9NQWlYVjJ3ZWFwUzIwTDYzd2lPSmZBTGRhU1BjeVFXd3VUWHFMbkVrSi11NmtrRHNYSVU?oc=5",
-      "publisher": "SunOnline International",
-      "domain": "english.sun.mv",
-      "publishedAt": "2026-12-31T03:44:58.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Forces Abduct Palestinians, Demolish Structures In West Bank",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2RRYkZCc0V6eTJPY1htRF91MV9QZTFiMnhxN005R2JzQU1FM2dxZkZIekQ5RVRRV1U1QlFsY3ZwS0xYVFh3akc1YnBET21nYUxIZ1pWMzR0bHVSUWR3Q3AzdVU0SkEyZFppaHRteVV2RDJKOG5nUVBDeEVmWUFma3U4Y2RKaTl3d0VIRXQwa2wwV2lTWmpoVmRR?oc=5",
-      "publisher": "- IMEMC News",
-      "domain": "imemc.org",
-      "publishedAt": "2026-12-31T02:48:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Honey, matcha and a new school drive Gaza's resilience into 2027",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHhBOXplWVdBZFBTZ1hIREx4V2NXbDRwYkUtalZVcXRCMjFvMlpTeVdXNFFnUDNLcmIzRjBmcXJxblEtUEV5azN1OUdZYTdlVG9HeDNHS1dRNXNQODM2VHZDZzJJMnRmN2dRV2JYS3JhcXhqMExaNGVwTVAtak9UajRVWHoxcU93NTFjNmpubk5ycUl3TDl2MUxQaGNNempCdVlWeDRyTjRGX3JIS0wzY0c2Z2FBQWc?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-31T02:30:35.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "\"Cauldron of Terror: Hamas, Israel, and the World\" with Mark Silinsky",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGJjUEQtLUVVc2hSWFRCU1h6VGJ1SDdVenB0ekRKM3NqWjBFdVJIUk4yRG5YNU05dl9NYkkzbWRjR3FLTk9YTEpWaDRFRkxMN19aSm5Hak12ZUR6TEZNeVo5dDZzYkVnd29iSnFsYXhFZWZXcjBiYW0yYWY3dWV5UE1kdFFQTGVFV2hRb3paOExTOWp4VUtldXRMNnE1QQ?oc=5",
-      "publisher": "Middle East Forum",
-      "domain": "meforum.org",
-      "publishedAt": "2026-12-31T02:11:46.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel arrests 7,700 Palestinians in occupied West Bank in 2026: Report",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS1NoV1Z0N2pHeUt1bmZlcVU1QTlwY1luTGF5NVVqNHZSeC1BUndxNThZNm01aDJOb1ptX0dMVy1lYmxvNGNYUDlrYzdqeXI4Y3ZPV3hZREpfUXBVYXRRRGFHMGpNUlpiejBMcGhnQTQtNUk5VE9iR2dsaVREVnFwazVBSEtfSnVLZlVUaGlRR1hNQ2swUGozZHRyNjZOdGN3MHFnMWJFX0ItX3p6Z1N5d1k2MndvZw?oc=5",
-      "publisher": "Türkiye Today",
-      "domain": "turkiyetoday.com",
-      "publishedAt": "2026-12-31T01:00:36.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The forgotten 1066 Muslim pogrom",
-      "url": "https://www.jns.org/opinion/andrew-g-bostom/the-forgotten-1066-muslim-pogrom",
-      "publisher": "jns.org",
-      "domain": "jns.org",
-      "publishedAt": "2026-12-30T23:30:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "New York City Ramps Up Times Square Security For New Year Eve",
-      "url": "https://newsradio1049.iheart.com/content/2026-12-30-new-york-city-ramps-up-times-square-security-for-new-years-eve/",
-      "publisher": "newsradio1049.iheart.com",
-      "domain": "newsradio1049.iheart.com",
-      "publishedAt": "2026-12-30T23:30:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Amazon Uses AI to Push for Faster & Unsafe Work",
-      "url": "https://newpol.org/amazon-uses-ai-to-push-for-faster-unsafe-work/",
-      "publisher": "newpol.org",
-      "domain": "newpol.org",
-      "publishedAt": "2026-12-30T23:30:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "World bids farewell to year of war , AI fears and climate devastation",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/31/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation",
-      "publisher": "freemalaysiatoday.com",
-      "domain": "freemalaysiatoday.com",
-      "publishedAt": "2026-12-30T23:30:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Eisenkot Vows New National Security Plan Amid Iran Threat",
-      "url": "https://www.worthynews.com/120116-eisenkot-new-national-security-plan-iran-threat",
-      "publisher": "worthynews.com",
-      "domain": "worthynews.com",
-      "publishedAt": "2026-12-30T23:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "EAM Jaishankar likely to visit Jordan , Palestine , Israel in January 2027 : Sources",
-      "url": "http://www.indiagazette.com/news/279534399/eam-jaishankar-likely-to-visit-jordan-palestine-israel-in-january-2027-sources",
-      "publisher": "indiagazette.com",
-      "domain": "indiagazette.com",
-      "publishedAt": "2026-12-30T23:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Two Palestinians killed , nine wounded in Israeli helicopter strike on central Gaza house",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central",
-      "publisher": "middleeasteye.net",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2026-12-30T23:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Greta Thunberg waves the Cuban flag after advocacy for Gaza , climate change",
-      "url": "https://humanevents.com/news/greta-thunberg-waves-the-cuban-flag-after-advocacy-for-gaza-climate-change",
-      "publisher": "humanevents.com",
-      "domain": "humanevents.com",
-      "publishedAt": "2026-12-30T23:15:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg/330px-Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_in_May_2026_(cropped_3x4).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Kushal Das",
-        "license": "CC BY-SA 4.0",
-        "subject": "Greta Thunberg",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "New York City Ramps Up Times Square Security For New Year Eve | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
-      "url": "https://newstalk1400online.iheart.com/content/2026-12-30-new-york-city-ramps-up-times-square-security-for-new-years-eve/",
-      "publisher": "newstalk1400online.iheart.com",
-      "domain": "newstalk1400online.iheart.com",
-      "publishedAt": "2026-12-30T23:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnMwNWlyeWFaaURtd3VrRDlMeG1FRFVlY2JfSndWdDNCNnNvRU5OSGliX2JqTlBHM1ozakotdUZUVEF2dEdBOXAtYzZsV21KYmVtLU1VVEZDbE5MZHNoQ0xZdDI4UEtOeG1wS0stZXFCZGdJeDNzNGRVaFJzeVI2TG9DcjlSc3FuMHdGcHpWU2pHa01PSVMyRm1WZlhOMVJoMmg2WnVFa18yNU5sQXVFVF9sckx5bjF4TVdpRTFDam10VGdqa25QdkpmaUxNcENvaEJVZTM5ajdfZHhCM1k2WmdqUjRhWTdvVjhFR0xfRmVDdko3OUtWOGx6Y1dNWGtpUUtWY0I4MDM?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2026-12-30T23:12:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trying to Finish School in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ3VieE81RVh2UlJfeWJHRWotS3NCUjl3Q184czVqR3RyOFk3d0YtbE1JTmxVRWVBejFDVmQwcEFVWHF5SEJESzREcWJ5alpQWEFGa2tzTngyNVZEeVJYbDFjTzJvTDRGVzZVM3NfUXlaUGc4S3NvcHR3ZkdNaVlNNE5SLU5pQnpOV1E?oc=5",
-      "publisher": "Progressive.org",
-      "domain": "progressive.org",
-      "publishedAt": "2026-12-30T23:01:54.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Airstrikes reported across Yemen and Saudi Arabia , and other Mideast news",
-      "url": "https://www.yankton.net/news/national_ap/article_fceda7b2-2eb0-5764-9761-9778dcacf97d.html",
-      "publisher": "yankton.net",
-      "domain": "yankton.net",
-      "publishedAt": "2026-12-30T23:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Can Sanctions on Israel Stop Illegal West Bank Settlements ?",
-      "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
-      "publisher": "theintercept.com",
-      "domain": "theintercept.com",
-      "publishedAt": "2026-12-30T23:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "New York City Ramps Up Times Square Security For New Year Eve | News Radio 1410 AM & 100 . 9 FM",
-      "url": "https://newsradio1410.iheart.com/content/2026-12-30-new-york-city-ramps-up-times-square-security-for-new-years-eve/",
-      "publisher": "newsradio1410.iheart.com",
-      "domain": "newsradio1410.iheart.com",
-      "publishedAt": "2026-12-30T23:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Gaza Reconstruction Plans: The Dangers of Counterinsurgency Doctrine and Disaster Capitalism",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamJjWEVwaXRiY2l5YkdxVnNreDBoTThuWEwyMUtvaXZJTVBGSVpGdVNSVjBYdUxDSnVnUUtjTkU3TERoUmsxdl9YUVVDSHRrSnhaRXlMaVI2V0N5Zm5qYlpxWU5FRzBWMkhEaVBhWW1rX3B3cF83ZkNUOWVsczNGWUo1cFZpOVAyZ083QUNHWDFKcXM0YUNXb0gtZEVjLTllZkNSNGR4cXhRc2MtLTZPXy1zT1pZOFVIUk5yVE5kZ3I2ODR6?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:52.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The Responsibility to Protect Civilians and Israel’s Genocide in Gaza: What International Order?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbm1WRUhwNm1sLWtzS1VhaUtxUmhKN3lJWWNoWjZ6eXdzS2Z5MU5hZW5zUG0yZnJfT2R0OGc3N0VBQm16V2FiaHU3eDU3SGpObGpwZm1sNU1zXzlyejA1dGlWbnN4cjMtWEY5OGtFSTdkSDcyNDlqSldkMndrcnpaSmJiLTJzc212a3EtRVdqUkJSSEJQOHRZblNUVkZvNFYtVDBHdGwxMDdzcXJfSUxfRzdOSEZJSUE3ZDM2ak9ndlBSbHZhZXNn?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:51.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US Policy Toward Gaza: Supporting Israel’s Genocide from Biden to Trump",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGRyYzFzYjN2eUY3ek5nQzBvck5LUXBpRVcwQWRtVWc4b2ktbmR2em5nNUZuaVpwTGhjWEZvd2I1WGt4VHBFaXlzRFAwT2tRbzcxNzhHeVB5eVNwRDV6VDY4ejZ1R1l2N2w2OThQMWgtWllMRUl5TVdjTTFUWmVHRFVuek9wYkg4bmxOZExfdXBpVDloWm9SblE1b1hGMU51OXdtNlJQQQ?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:51.000Z",
+      "title": "Trump envoy Kushner expected to visit Israel next week for Gaza talks: Report",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVDZYR1djUUtPZ1g3Mk5YVVkwblZCb2UzM29jQ1V1OGU3Q1c0VkhsQUdYZkZZRUhUTC1VSHZaQzNTeFV2OVVKNlBpZlNkOU1YanV1UGxvc0lnUDVNOXFicFZxQVFWSDVlYm9iWW10Q3pJOWJZeDZzR3lGdWNESHVEM0ZJVldqRmtROVB6bjZ0am5QbVdPTUJCYk9TaFhLM3k5dWJrTi04NFA4enhQRUpKMFA2TWVLOTFsNHfSAb8BQVVfeXFMUGZEalpGeHVVd2Facl9LejdlQV81bEZlWGs0SmQwbUlrSVhtQ3ljankyR3UzSHF6d2xmZThoQzZUTnM2Z2ZHVV9neXZoMTZWU2w2MkgyeWVhcnItQWh4SEJXbFZPamtBVHhfM085THVyYmZBblQ4Ylk1alNhN01Jbl9OYTFMd1d5YklEMVB5U2VqTFpMQnhWRkRyal8zUXlDUzVYeC1xXzgyMzU5M3ZERmlOMS1BSldrcVBZMnA5anM?oc=5",
+      "publisher": "A News",
+      "domain": "anews.com.tr",
+      "publishedAt": "2026-12-31T14:22:03.000Z",
       "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/960px-Joe_Biden_presidential_portrait.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Joe_Biden_presidential_portrait.jpg/330px-Joe_Biden_presidential_portrait.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Adam Schultz",
-        "license": "Public domain",
-        "subject": "Joe Biden",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "The Long Road to Recovery: Saving Palestinians in Gaza Remains Key",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEF6TjlmY2dLRDNaYkM0ZU4wS0lweExqNlktRTdzajZhRUVQQWJpNEZnZHFaS25fQnRmb1ZlODl1Q3d3c01iWWZQSnl0YTNhLTZTM1dxSzFXOXZ4aEZNUjlhV3JVeG01TW9GYW5kZV9kdUZod1U3MU9GMkJuSU9Sa1p1U05vSVFWRHpKSDN2YkpxQ21sN3R0czFuODZ6eFBUeEE?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:51.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The Global Movement Against Genocide: The Role of Civil Society Amid the Breakdown of the International Order",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVY1SS15YmJUZGpGaHpKd19pTi02WHJUeTlCak5pUHZTRlpmOEdTVS1ySkxZeVhKbEVHRnE2YS1EU1g4WVBYQ2RuRmJEdEM0bTBtTjFuaGFmTWw5d21DbnJuRndsaUZXd1FwSlZCV1pQeVU5NkZ6RkJpR242VzFPX0I0R2tXSHMzQnFsa0t6Z2VLVEpwZ2Zuc3NzMFcxeHZCcFJocVVIYjdVTzdTLW4zUjIyejZuNXZ6czBFa3RsZDBMUHRkdFFjNlIyLVdJRHdsajBHY2FhZFluZmc?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:51.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "The European Union and the Genocide in Gaza: Enablers, Balancers, and Dissenters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUFpVU5LRnMxZVRsODNqcF90VjJ0MFRZMXI1MURhVTNvWnFiVTBVSGhEaHNWMTBDY09VSUFqSzZOSXRlSUVFMVRFdXZ2ZV9jRGJYaDFVNkVTS3FuYUU0UzdjbHlsVGtsdkJVeDFaNkxjVmJUa0liTjVNOUJBci0wMHlHTF80dTEyd2RGOW1ha2RJTjhOX0FnNTVxaXFRRmtWME1BYVVlN3NhZlAxOHlhaVpR?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:50.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Palestinian Rights in the Democratic Party: How US Public Opinion and the Gaza Genocide are Changing Conventional US Politics",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcFpYV29qS0xvU0tNdFpsa1I0VGNNT2tZSHhzcERQUkRxUXhaODVYV3V2QjdsMXUxVHVGX3ZDeFM0cEZ5LXgwdkdCX19sZFpQZ0E5bWh6OC1RclVnLVJMV19EZThWajJrNDJsWmx1eVhBLVpqYW13QnlHanZxdGRnRlBucTVoNk5CcE13cWM3RERoZnpRZkp3ZGlFY043ekpTM3NVTUxCTVROdkRMbHlOaXJ2UjNRZHZNS1hwTk9tU1dCV1JjdG1jVmtqRjdoR21zZkJsSzU4TV9BTEM2MGo3RmVMVjlMeGl0aUdvWW5ZSUs?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
-      "url": "https://www.ksat.com/news/world/2026/12/30/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers/",
-      "publisher": "ksat.com",
-      "domain": "ksat.com",
-      "publishedAt": "2026-12-30T22:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Schumer sells out America before he has even started",
-      "url": "https://www.dailykos.com/stories/2026/12/30/800148711/community/schumer-sells-out-america-before-he-has-even-started/",
-      "publisher": "dailykos.com",
-      "domain": "dailykos.com",
-      "publishedAt": "2026-12-30T22:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "New York City Ramps Up Times Square Security For New Year Eve | Newsradio WOOD 1300 and 106 . 9 FM",
-      "url": "https://woodradio.iheart.com/content/2026-12-30-new-york-city-ramps-up-times-square-security-for-new-years-eve/",
-      "publisher": "woodradio.iheart.com",
-      "domain": "woodradio.iheart.com",
-      "publishedAt": "2026-12-30T22:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Lise Hand : As we say goodbye to an ugly 2026 , where are the glimmers of hope for 2027 ?",
-      "url": "https://www.thejournal.ie/lisa-hand-2027-new-year-column-7271540-Dec2026/",
-      "publisher": "thejournal.ie",
-      "domain": "thejournal.ie",
-      "publishedAt": "2026-12-30T22:45:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Opinion | Ex-Mossad chief owes Israel answers about Oct. 7, not another Netanyahu tribute",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVzkyMENDNmhyVFp1anVDMXVpSEFycUtaN0xNaFFRU2FCeEdOcjFwUmd3UEVZV1VKOU02QldqOUFFN2NZaUpLakFnbjhSRXN5M3pkVTcya3RFV1hmMUhHMmFXeEhXOEVuWGg1MTF0V0VnVXJRRVRsNmxGdnljZGdOV0dIWjZRbWdwSHZEWWpOVlp0dTN2ckJRRkRtTThmWXhiNkM1d0xwYmNSaGFudVQzT3JCOHNqT2tZZUZVZlR4ZVIwbmR0TkdqZXNZQlpCTXB3dTFGRmRiTVgyRDdHOTZ6SU5fUGlyVVQ4cHZXeXlpajJybXp2dWFiQWppcDFMWVdpeTRUWjN3UFZlMG5lbDYzVnJ5SQ?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2026-12-30T22:34:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
-        "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Arab News | 2026 year in review : How ousting of Netanyahu gave way to new wave of political incitement in Israel",
-      "url": "https://www.arabnews.com/middle-east/2026-year-in-review-how-ousting-of-netanyahu-gave-way-to-new-wave-of-political-incitement-in-israel-3018288",
-      "publisher": "arabnews.com",
-      "domain": "arabnews.com",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
-        "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Meet the attorney taking down terrorism networks , one lawsuit at a time",
-      "url": "https://cbs6albany.com/news/nation-world/meet-the-attorney-taking-down-terrorism-networks-one-lawsuit-at-a-time-israel-iran",
-      "publisher": "cbs6albany.com",
-      "domain": "cbs6albany.com",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "BTselem : Israel killed a Palestinian child every 34 hours on average in 2026",
-      "url": "https://english.wafa.ps/Pages/Details/178266",
-      "publisher": "english.wafa.ps",
-      "domain": "english.wafa.ps",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Israel extends military control over 65 , 464 dunums of Palestinian land through 10 military orders",
-      "url": "https://english.wafa.ps/Pages/Details/178272",
-      "publisher": "english.wafa.ps",
-      "domain": "english.wafa.ps",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Fatah Central Committee reaffirms commitment to national unity , holding general elections on schedule",
-      "url": "https://english.wafa.ps/Pages/Details/178273",
-      "publisher": "english.wafa.ps",
-      "domain": "english.wafa.ps",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "US Senate : Pro - Israel hawk John Fetterman lands critical foreign policy role",
-      "url": "https://www.middleeasteye.net/news/us-senate-staunch-pro-israel-anti-iran-hawk-john-fetterman-lands-critical-foreign-policy-role",
-      "publisher": "middleeasteye.net",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Health Ministry official briefs UN commission on Israeli violations affecting healthcare in West Bank",
-      "url": "https://english.wafa.ps/Pages/Details/178267",
-      "publisher": "english.wafa.ps",
-      "domain": "english.wafa.ps",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "Not going to interfere : Trump administration silent on US citizen detained by Israel",
-      "url": "https://www.middleeasteye.net/news/not-going-interfere-trump-administration-silent-us-citizen-detained-israel",
-      "publisher": "middleeasteye.net",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -966,154 +712,482 @@
       }
     },
     {
-      "title": "Two Palestinians killed , nine injured in Israeli helicopter strike on home in central Gaza",
-      "url": "https://english.wafa.ps/Pages/Details/178268",
-      "publisher": "english.wafa.ps",
-      "domain": "english.wafa.ps",
-      "publishedAt": "2026-12-30T22:15:00.000Z",
-      "via": "gdelt"
+      "title": "580 Gaza Patients Died Awaiting Medical Evacuation In 2026: Official",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aNUhmZm1oVDdFN3gtclhUaFgxWDRoV0d1YzB2NkI0VUJfMmlPT3RFVUhsalV0WVY4MFBYQkRZbTZqZXJBZjJ0a0dRT2NWZ011T0g1bzNLYTJvWmloZWd4aHR3?oc=5",
+      "publisher": "Bernama",
+      "domain": "bernama.com",
+      "publishedAt": "2026-12-31T14:17:11.000Z",
+      "via": "gnews"
     },
     {
-      "title": "Chicago mayor using Israel , Jews as a punching bag , City Council lone Jew says",
-      "url": "https://www.israelnationalnews.com/news/440031",
-      "publisher": "israelnationalnews.com",
-      "domain": "israelnationalnews.com",
-      "publishedAt": "2026-12-30T22:00:00.000Z",
-      "via": "gdelt",
+      "title": "Israel approves 3,455 new West Bank settlement units, demolishes 53 Palestinian buildings in 3 weeks",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdDBMRTNaZ0loN283MVdVSFl1d0VlQWJhNV82aE1fUzRsVlhHY0dUSklqS3VfSWY2ZGI3OGY1QWlWckRCOVU2MUJNR0ZZVkFxa21ZQUN4VjBnMEdIR0NRdGhsRUZYNTVxbzlELWRxUVRHWHhvT3BkeUo1NUkydTFFMkZhdm5MTFZVWWs4am54ZVI3V0VlTGtZVGc0elIxck4xa0R5WUVhd2dxc1FoRGMxQlhmalNsN2ppN01OU1ExeXhsXzVsR0h5QVhuNElTNHNGelplQUs1SEwxYWFU?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T14:11:44.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Former top Netanyahu aide: Hamas leaders survived Doha strike due to American leak",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekVmX0lFSkNyZU91VEJMWFROdFQtRWlxQnpIcUJiYmxKcHgzSlM2SlRyUmd0RUlFc3JZN3ZHR3RiUTE5LVlZakpxUnp3c1NXWkRST2ZWX0V0dWRBWGs0TGl3Q2hXVHhQU3p2NU1JRWZtdVJuaWlLeDJXWlJvWEdNYnd6aFdrQnBMS2hmamY2U09Kbnk4cG9tUXBvNDBEWFJJNk9FVUJ5eFpKWjI1eC1WX2NuTXJjODBmMGRYNkRrTWFSLUhSMVE?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2026-12-31T14:06:24.000Z",
+      "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicago_River_ferry_b.jpg/960px-Chicago_River_ferry_b.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chicago_River_ferry_b.jpg/330px-Chicago_River_ferry_b.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
         "credit": "Wikimedia Commons",
-        "author": "File:Chicago River ferry.jpg : John Picken derivative work: Georgfotoart",
-        "license": "CC BY 2.0",
-        "subject": "Chicago",
+        "author": "Avi Ohayon",
+        "license": "CC BY-SA 3.0",
+        "subject": "Benjamin Netanyahu",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Senior IDF officers questioned over Gaza ‘human shield’ claims",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXdNNVpfSG1RNy12d1hNVE1abnlmMkxIQmV3NUEzeGFLQWNHRGE4MG1obGR0cWVhdVItZklObkZjcEdxTm5BU0RmOFk4cUFTMTByR1VDMlQzVXd0WUZJR3NaakNVUlRUUnc3VVdLUVl6LUt5OXlHZ2R3bHpEb1pVU3RxdmJaNlQ5UXd0RGdzWkx5cHZneEE?oc=5",
+      "publisher": "The Jewish Chronicle",
+      "domain": "thejc.com",
+      "publishedAt": "2026-12-31T13:53:05.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "PLO calls for accelerating implementation of second phase of Trump’s Gaza plan",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS3paaS1QOWw4WF9OSUZ6VS1QTkg4aDJNUkp3VG9yN2VWYUliSjhsbFlnY0U0c1dOdU12QlBYckNYTEZIbldlVEJCSF9oWXNzZURTVEphVDBXellyeWdIOEdEWktDczZDQXZZaU5pOFFGdVBxRElqNWRMQmdvVjl4aUZqMWVhM2s4NUdSSjRtMFdaeEJJOUNjZm1Vc09wMjUwcldaaXdNaXNjN1plbS1vQnRoOEthblh3dEQxTUt30gHDAUFVX3lxTFBuWUVBTW45aXZZSW5JbFhsQllCdUlhN1V3Wml3V3hOSXdjWVF1TUUyS2k0Ynl1SHJjS0hkczZPS2Nyc2hoUk1FNGF1eGN1Ym91VF9FbmpRUnZqakY5X2dUNmR3UEdqNVBFc1UwdW13YXo2Y0dna0k2ZGttNmpFY0hyaEF3QUlwajVvY2FiblJmd2d0b0NHbjhtZ0l3OHdsUENJN1ptRVcyb0FTTnZNN3ZLWTRrYXhJM252UUVlYTJhbzRzSQ?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2026-12-31T13:46:42.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Yossi Fuchs says a leak foiled Israel’s Bid to kill Hamas leaders in Qatar",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ib0wyX24zM1E3NjExcXU1aFFjMkRZUFdaQXlzcjdkR0xCRGxnbVJHU0pUcm1KZkVMQWU1aEc4aWJUemxTNEtNODRTckNBU1FwTGdadG9oTFlDQQ?oc=5",
+      "publisher": "Israel National News",
+      "domain": "israelnationalnews.com",
+      "publishedAt": "2026-12-31T13:39:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli settlers welcome Lieberman’s appointments to key defence ministry positions",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjJES1M3OERqYXdPNTFySk1ySVhCdjd3X2djc1d0U2JVWXBWSGxQb2s0RU1mVVNUQzNzTE9DQkRQWmo2T1FNSjEtdDhEajlJckxmUUFCRGtzdFlRNm9uMUg5cV84UEtac1dCdW90a0UxQURkZ0ljcFZHOWlaVVVhb1M1empjQ1VjWjJLS0pOcExNVEF3clF1S0FRbnlneDRRcHQxdTJiLVA1Q2p6WGJkNVUwajZRYTh5RzNHay1NSHA0Slpf0gHKAUFVX3lxTE92UHdTeWJGVjd0MTRSa0paZDNzYldIdEtMU3lXbWdwNDF1TjdCa2JDcWVTMUlXV0RNaU1LM3VfSkprelJOX2kyMHg4bGNsUFY1ejFZX2xiM09qMG5XOFlNYU5jaWpyaHJHWE9mMDlveEx6MkkzUXhtTTNNbkFEOVZKX3dCb3c4VUoySEt0STdmN3N2RThSNDdqUzdaMTQyc1JPbUpPdl95NUNySElRTWZLcmNhRVhNZGlRcE9xcnlSZ0lXNF9zR184LWc?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2026-12-31T13:20:10.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Türkiye's Istanbul to host major Palestine solidarity march on New Year's Day",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYkdMdnpERXNyYTJFSHJPSTl4clppcjdINF9kdW85NWlvWEZjeDFXRTVtZTlDY29YYTNDMFJDQWg4WUxTSjFWaWIzS1lNZWdLVjhjM0tlaGV6UWhSQzNXblgwWXJDWjc4N0s3c0MzcHEybmFZS2tOc3hwMlhHalNmUlZGbWozamR6OWU4dENkcUdVdVZEdVV0ay0wbGxUWXljbEFqd1AzcTZpN2FaYnhVbnJoemViSFZUcU5vakowRUxpY0VGeU9YTXZSTWhvaUhaQU9vMzh5cDZXb21xRVFvNjdYSnNzQTJCM3lN?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2026-12-31T13:17:23.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza farmers slowly return to damaged fields",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BbXZmNi1BVjNWY0swYUxMYmFCS1V0ZmF1R3o4T3lWSVVIMFd3YnpPNlgzcWRVcEpkSVVIUFJUeUwyaFd0d0hWWnZxMmxZMEUwYVZxTEs4Zw?oc=5",
+      "publisher": "UN News",
+      "domain": "news.un.org",
+      "publishedAt": "2026-12-31T13:16:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian president says ending Gaza suffering, preventing displacement, and Israeli withdrawal are priorities",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVGlxbVlZdENQQzZIQ2hLTTZ5YnFJRXFLMC1CdjUxZWR0aEVIUDAyMk0wa2ZmSmpMZ21iWGZXSHJ5Z2JvdXpnam1SVUVHc0kxazRCLVZJRDJpei12Ymt3WHhsWkdWUHFyRTlOME9IWVBzc2IwQ0VuTXA2dXpTREh4eGFpVFJ4aGZySzVwNmVYNG0yei02NzVsYTZvOEotZFdtWE56TUltX1locmdGMS1fLVp2QU56WGR5RWJ0ZkE3MWZWSG1DeDlNZFVBRFB3LUNtN3hrWFJCTHh2ZTJRaFlOMkdrYnZiUmpITlE?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T13:08:10.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "‘We Survived for 12 Days on a Single Can of Milk’, Says Aunt of Boy Pulled from Gaza Rubble",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRS12MldENkx5RVpqUUZIeFI5U0FiODhyajRySVZIeWRFcWR1MDR0U0MtM1czY21MdWJkNTUtWThVX1JfZmFIaWxFZE9EMS1mLWg2WVQ5LXB0N0oyWkRJODhLY0ZTUWRMb2FPSTl2b1ROMlA0S256dFJEZEtDR2ZKbVNKal9EbUFGRVE4N1NKOUxYQ1FwZE9WNVd6cE5IMklqbzJYYmNoeHJ4ZTZyYnpaOHR6ZU9SRVJqcEE?oc=5",
+      "publisher": "greatreporter",
+      "domain": "greatreporter.com",
+      "publishedAt": "2026-12-31T13:07:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "‘It’s unfathomable that protections are still being denied’: Famous mums join Tyrone driver in urging PM to demand entry of mobile maternity clinics into Gaza",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQdDBRel9zX19JOTlfb2pyNVZGc1p5MmNSQzdTRnljRDNXNDRYaEtaUnpRWEE2WElzZFpROEJ5dHoyeUZXU1VZV3k3SFJLZ2NMNFg2QmpLN2xhXzA4QVhqeDFhclltYUlDX3FMWmxrOUlZNElzRFVHWlV1dTZwa2o4ZkxGbHNXZ2JXalJUOFJQemxDbEtqLUJIQ1hWdldHR3RZbUIzMWxxT09YTDNHdDBOTWFjOGFuaEhxN0ZSZ1pYSnJMQXdZTHAwNUxjQjV0MjY3aGV6RDF5UmFGbUhOY3ZNb3Z1QURJNk80bWw0cG5rWUZ3WHBQemtGaXZpYXU5MmNodjRFUG5aQUsxTXF1QVhVVHVfWVBJYTVYVWdCaEZia3BWZmZZYmdFclNuNnVGeEU0YUlwWHBVbjFGaXJ4ak9EMS1ORk1Fa3RIQlQtRQ?oc=5",
+      "publisher": "Belfast Telegraph",
+      "domain": "belfasttelegraph.co.uk",
+      "publishedAt": "2026-12-31T13:06:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeW96X1d1Znc3S2pzclV0STh3Ul9JVVd4LUtVWlVyWFdjNlRWZ2JxV3lGdmQzTUU2MXhWb0tMeHoyakJqcjJtRzFfS2Jzc1RLU2pJYnBrWGZET0hlSEVubGtEd1FPZkRBVDg1alQwVWZzcm9mTkVfc253cXlxd2paZ2dxaUtpdFRmQ054TnlqVTl0RWJqVE9jcTBDUVRyZkdLdEt2Wm9IX1BEeEFRWWU5c3NrcE9LUmxYV0k1Y2ZYWWo?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T13:02:27.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-31T12:42:47.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "Palestinian ministry: More than 12,500 women Killed in Gaza since October 2023",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXhoX1ZfSklIOUNqa1pnSDc0ZGJjNFJMN25rWDJjNGZfX1hmMlVNdmRiRTRuTjRYTFVwcjJqcFdYWVA5QTFkQTdocjM5dl80cFJFNkh5cjBWOXBBVFYwQ1NxYTNvY1gtQkZxNFVOejEtamxtaTBhODA4VnJPalhlTXczUWNUTUN0SENFVWhrbTlpNkp5ZDZvb1FHbDQ0S1dsUVFzdkh5dW1uemV0clk5eFNjTUlveER3VnQ5YtIBwgFBVV95cUxQdUZ6N3dXd2NHSWhOZmVrX3BlN0VEYVFJZXhDR1EzSHpBZC1iVnR4SXFBSEY3V21JVURueWdQbTh4VHJaMTc4VU1WVlZQS25EcmtzMHJyOGhkRnQ4cUZVSldzaW82a0VrU3F3alN5Y1BBNEtTNkJXRFFLYk1welNHQ3Zsb0t4cDkyZ0Q2Ym96di1UX0M5ZWNqOC1XQlN3eS0yRU5jNDQ3Und4TFE3V2FHS3JwVmxXVnNsUlRTU0U2aW9sUQ?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2026-12-31T12:41:37.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "What was on Israel’s bingo card for 2026? Our staff share this year’s essential ToI stories",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWXA5V1RNMHRJTmJtSTRQM2ZFLUNUYzJ0b2p3aUZ4YkZYenN1T1NjRFhZZllpWDdSbEh0b3dlcUFNM0prOVYySHFhbEtqMGdOV1ItVHhUbXk3a1J3ekdJcWliLXJfTUdiWi1uekMyOVp4cTZlZjZMRUVXLUpyRXVQNkl0TlJLdjdGam5xdm1GSmVnd1JzeW5XX0cwLUpSMnJoTFFjWm0tSjdTM2t4anMwdmdyWWZ0bE1MRVVj0gHAAUFVX3lxTFB4U1FUdjVYQ2xLV1FWQWE0OHhaUFBSXzRlbXlvdjB4VjlIYlEwRHBONDBFRTN6d1FqVFphV3N6Z2hqR04xZmtGUVdtcHN5NXVMeVIzUV9UWWdRdHhZSlJDLTVlTUZTWjNManlnWjQteThwZ3FQRHhUV0NTSEdMNm14QkloRkdBYjB1RWNFTHI4UHJzM3ZHMjRFV1RUbXdZTTJSXzB5a3duMUZadjlISWk3THJBemNJcXFVdVY3aTVnOA?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2026-12-31T12:41:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-31T12:41:21.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "Gaza priest calls for concrete steps toward peace as humanitarian suffering deepens",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTDdld3pHb0FJTnNmamFqaEVwbnVCZnpWd3lteGxTZ3pRaUM3YTQyRGNEOUFaQjNKMHdoNXl0S2ZfRjhzV0FXSnp5bXNqbjhXYmhsa0ZkRjg3VW9HelgxdktFOTE1Q1NPeWFJbS1ESWt3M21aTFNwVFlXaU9nckpOc3ZhdkxVaW1UNEdienZMY0R1Zi1od0V1emt0Q0xCWkRaT2RhQW1UNFhrNDlaaWgxNTlpYWQ2NERYU09FMXpLMEpad3A1ckY4?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T12:32:58.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnFjVWNCYUEtWkN4amVyUGJOT0ZrWDh1UnYyQjBrWUNrbGJZTG96NlZMMERTLUFnai1FSW9RNDJJV2R3VlZ1LUM1dFhlN1ZsRnNlWGp5ZEI5OVgyeUY4bVRuR19XRUN4VE5IX0gxTk9ycG9TazNRdTVDeWZGYWNqOWpJSlo4Y0taQUtKbEZLQlUtVEh1X1BPUjJiX2M0MF93VUJDNkIxMkZNTXhPM1pjV2JUaHJnd2JXSFHSAb8BQVVfeXFMTks1bmRmRENiMWhOLXk5VnNBYUFjdUVxVDdRTEtkVDdzMHlUd201UXp4Qmw3UGdLUi1GSWhRUXB1NnNRZVA1ZnZTTmlHMk1vLTBQN3RpWlljVmZQck1aakdzcktBZkR0SGdxZGY1R2RIb3lwbVY1MWlCWU5RUHlMVi1ueHUxb09YbnFJdVY0M1dXY3RGamlKa2Z5dlJXX3Q0X0ZCMjBtdGFzYTRKMmtFa1JHNEk1c1QwcXZHMWp4UzA?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T12:31:39.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Hunanuk",
+        "license": "CC0",
+        "subject": "Istanbul",
         "kind": "place"
       }
     },
     {
-      "title": "Trump Border Czar Says Well Just Deport Cubans to Africa Now",
-      "url": "https://newrepublic.com/post/219459/trump-border-czar-homan-deport-cubans-africa",
-      "publisher": "newrepublic.com",
-      "domain": "newrepublic.com",
-      "publishedAt": "2026-12-30T22:00:00.000Z",
-      "via": "gdelt",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Brandon Johnson : It the Joos Who Oppose My City Budget",
-      "url": "https://hotair.com/david-strom/2026/12/30/brandon-johnson-its-the-joos-who-oppose-my-city-budget-n3822345",
-      "publisher": "hotair.com",
-      "domain": "hotair.com",
-      "publishedAt": "2026-12-30T22:00:00.000Z",
-      "via": "gdelt"
-    },
-    {
-      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMzBQcFVlTXZFNHBHYkNqWmVUZ0NheGtDZmhaY0tCbmNSWFFwUEFBdWk0TnlwNE1CRm9YQjU5eXQwa2VVdVFqeWdTc1BYcl9OaWJUaENQM01TQTk3TjZKOG84WUxjQzh2aXpEZXlQMkpXdkZlLV9vYnJkTjI5eVZfYzNiWFNvM2JYdVJaSjhtdk5sUnFpLWJsZGVHQW1lSXdXejMzUDlRcmFtSTlHeHZ3RURnTdIBuAFBVV95cUxOYzZCWTVqMzBkWk9OQTVQQTRYZGxQWExLVXpaYUxXbThMWVd2b3VJc3p3eFhseE9UdFN1SkQtSWNVdGlISUd3VVhxT1dUNmtUMVViQjhveEtYX3JpSGNwelB6eHlBUEpZQzVYaW5DSTRnV3lybkNEQnFwZGVqUV9xc0g0QXQyMWYyLXNXMUkybGFoMGRPVWdRS0kyTkxuN1J0czJWN3ltUndNY2JEaVFZMm1NTFhlMFVm?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-30T21:11:08.000Z",
+      "title": "Quds News Network - Gaza’s Journalists Under Israeli Fire: 263 Killed, Dozens Abducted, Foreign Press Barred",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PU3dLTmItb3ZXSjFhczlwMUlKUzM0azJzcjJnbmxYVmtiM3VES2pldFZVdUFKZnlVb1J3?oc=5",
+      "publisher": "Howl.Link",
+      "domain": "t.co",
+      "publishedAt": "2026-12-31T12:26:17.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israeli Army Kills Two, Another Dies of Wounds in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN3otNEloRVhWaURhOXhmS2FmR2RDeTdublBMYlFzcG45bmhmMWRRS21tQTV4dGxsQ29nV3hVbi0zMU1qZlQyNGNraHBRclVtZHlpS2ExVGxHTGxaYWk2ZkRyTWUtOHBnU3VCbXJpbXpHc281RmxlQ29GR3BVWlNjV3dFMThQdDQ?oc=5",
-      "publisher": "- IMEMC News",
-      "domain": "imemc.org",
-      "publishedAt": "2026-12-30T20:32:33.000Z",
+      "title": "'Slap in the face' of children: Ms Rachel on Israel UNICEF seat",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYmY1enlIMDZGbEc2NTQ2cmJfWFNleDVhZFMwZGN3SFAzSEVwd0JPWl9tRjl2WmdGT09USU5RSXF1NDJGOFpvX2R6UUxWVl9faHZ5UzFxelZySHpldEdseGFzZERianh0LUh2cUtEbXA0OWdxX2Z3ZVZLM0dheEZxd0h30gGHAUFVX3lxTE5peFNBQmJ0dVIyc1huSEtrWHBPdS0xN0ZENTctREJOUE85WmstMEVEY0NiSF9DNlhIU1JUdTE0N0tIeHVEUG1CYU1OMlNZeVVGWVBoSlJDZFVoQ2VXdkhHTldLTUllRkNfWWRhOWR0aENCWF80MW04TWFPbk1Ra3UtNFR6NlN1dw?oc=5",
+      "publisher": "The New Arab",
+      "domain": "newarab.com",
+      "publishedAt": "2026-12-31T12:23:17.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israel Kills Three in Gaza as Emergency Committee Warns of More Child Deaths",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxjMTVIcXN6aFlpa2wycFlyQmF4Wjd0eE1sSGZZZ1BQTmN1OUkwV3A5VF9iSlFFSDRsaFpqemNtMDVlb0x5azc2d3FITFRhVWZOMjlxRmxhZ3AybUEtSmVNbExYcnJwS0Q1TjVXbFE1LXlYOVR1MXRVUHduTUhBY2pfeURIV0gwRnVkQmlDT1hRTFlhRGJrOE55OW5JZ2JxOEt3aU0xelktSnhaNUxIV2lR?oc=5",
-      "publisher": "Palestine Chronicle",
-      "domain": "palestinechronicle.com",
-      "publishedAt": "2026-12-30T20:06:19.000Z",
+      "title": "Liberman's Ultimatum: Hamas has until April 16 to disarm",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlTXAzSmdlR0xFcnhYYVdoelhta21PdUZxcTVWcnJZMnR6eS00enQ1UUNZZ1lRSF9hQ0NBXzh3LWNLeHlPZTFHMnRrN0hXei1ubERnUHRhby1MUQ?oc=5",
+      "publisher": "Israel National News",
+      "domain": "israelnationalnews.com",
+      "publishedAt": "2026-12-31T12:22:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israel to advance settlement expansion plans in occupied West Bank",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWlRsT1ZYcnRZNmlCYVJvdDBaSFAyOVRHb0dZcVRPYjdOM3NHYU5QTS1iQVpHWWhmbzVGV3RWV21QaDJLZjdOOS1JTW8yeWJZZUZRR2hITEdRdEVXTzNGQlgzOHZmeG91aDBzMFFUSzcxWnNDZ2d6Zk9zdVU5Z2hING5jVE8zUFV1ZkNOZmpCMlNEZzV4YUtxSzNlYWgyRVlIS09sdE1wQnhZMmly0gGyAUFVX3lxTE14QmhSSkxYWDRJWjVPNnh5aG0tb3FjMExBUVhCUWpCbjhhUHBUcjdxOVlDU3YtNGdtMjdxMm5PM0szR3RVcEU1Y2N6bGx0TERvZ1NmTGluZUJFVERwQWltdHhYZ0NSWS02R2ZrS21nMXN2R1F3cFlrMFZfc1dQR25hb2x2ZFNfR2JHOGlpTlpySGJzRUpyX21iVHRUTDdzREJiWExXYzZkU0UxYy1vNWgtTmc?oc=5",
-      "publisher": "A News",
-      "domain": "anews.com.tr",
-      "publishedAt": "2026-12-30T20:02:02.000Z",
+      "title": "A year of ongoing genocide and survival: Gaza 2026 in pictures",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnZUbWlSTzlCb01MXzJXRWZwal9JdUgxVXFKY2ZLdUl3STV4TDE4aEk4NDZZbEs3STJfeU5HdXVTb2liM0k1UFpObHRxeFBDUWtkcnVmX3lENnBaZ2NBOGM0am8tbURlRm1jMTlXSUxuUlZ4X0VST1BuMHJUQXRfU3dfalZIMzBHd2tmUXBhaWlJQQ?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2026-12-31T12:03:00.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israel’s blockade determines the fate of Palestinians in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYW5tZjE2V3NQS3BuclVYUHdKWjFrajN1VmY2VUlERnJjSVB5QWlkM2c5M2NhRENMTzZVdmVKQmt5ZDFacUZmaWgza0JwM3pjaFRoMlJ2azdjV3ZLSHMwUEhrLUNFU2ZjNC1mU3FOT2gtcE0tcDhLeWVKM2VyLWZZV0VhNWxueVduVXhySE53OWRPVmN0R1E3UGdmeW9XUURYcjZ2RG53?oc=5",
-      "publisher": "NationofChange",
-      "domain": "nationofchange.org",
-      "publishedAt": "2026-12-30T20:01:25.000Z",
+      "title": "INTERVIEW - 580 Gaza patients died awaiting medical evacuation in 2026: Official",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXpxX2cxVmZmZExCTXpxRUx1ajRReHpvMUEyYUZUMGlKMmdJd1BDT2c3TXRfT043SkpqWkVyVXlwWUJJU2NVa204MmpkbWt3alUySWI1VS12U3UxRmJFSlMtNllUS3pVYWRTTmtpbUJXVnpfQkoyRm9ZT1lQdlZhcVdHY3N5M1A2RGI0NFZiYmxiLTRvcVhnV3EwNnJOZnVOS0dETUF1RjJ0UXM2NjdWaFBfbHVrMjlqWWFiWTdDUQ?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T11:57:34.000Z",
       "via": "gnews"
     },
     {
-      "title": "Gaza Hospitals Near Shutdown as Generator Parts Run Out",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOTFaUHBxdzFiT3BoU1hLcENEdDgwQzJhMUR0Qk83emdkZlJNaHhURXA3aGxoeXlGUzBJanRic0FlRFp3eXp2dHVHTFpYTkk2QU1HdDh6MENRNVhzWUJDZUx0enoxSnB4eFBmdF9TVVpQYjFneE15LXVXZHNmUU5jeVUxVnBoM1dGYlE?oc=5",
-      "publisher": "- IMEMC News",
-      "domain": "imemc.org",
-      "publishedAt": "2026-12-30T19:57:21.000Z",
+      "title": "Israeli commanders probed over Gaza human shield war crimes",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTdYa3RQemdCTDBqLVpZQ0p3c1JWYlFEZkxsMGhHYkFPWlR2V1hTa1UwOE5UcG5QeWpuaDVPTTR0TmZIMmVvZFNxYUVSY0pMeVFKRDZxWmpldTgxa0Y1eW5nblZHWHdFb05lV1NGbHByQl9GVG1NM1Bwb0FLV0Jid08zNk8zbFRiZ2ZtNUFld1F0UdIBlwFBVV95cUxQVEFvVEhPOHlhME82VlA4N2FrTTdjR3h1MTd0SVczZ0QtbnhsSUxIMF9OcEpWRzdoczNNOE9FbnZrd2Vlc3hHbE5HZGFTY1BQZzViajdZaURoSmc0MXJsVUhtcXo2OF91ZnJvR21aWjNfX2F6dWhGUnJZQTVHV0xvbTZlR3pTNzRuNmZuRFVTS19zNnhUX0JN?oc=5",
+      "publisher": "The New Arab",
+      "domain": "newarab.com",
+      "publishedAt": "2026-12-31T11:50:05.000Z",
       "via": "gnews"
     },
     {
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSDJPZ3hEc0huSW1DTFh2bnc5YmhQRTJCdi1jblUyT1A5SFNwanBVazNmeFFzdFhBSWpHbWhsbVlvRXVmaDlvSUFEQkdsa3JRc3puNHZFOFdLLWdLZk9ReFhkRk0zdnBmRERkcVdQcTB3ZktGYVVLQ0pFeHY1d1I3ZG5sZnpkT1Y1bVdQcm5MbUcwdmVwYk1qSE5KNF9ydU95T3A3cVg3SFQ2dmNMZllHdDA2dkRwMmg3bHfSAb8BQVVfeXFMTmRwS3NSSDVkWkV6MFlpYlRXc3ZOT2QwRHF2RWNQLUJxNGR2ZFM2b0JGTkJ4V2p5MnZJVGJkZk5lOEc5bHJhTWlHWVpKYmw1eWxDMkItenZMYlBTMXIzdmpxMEg1d2l6N1JJQVI0QW5neDdfSWg5MFFEQ29tb2tsYkw1bm5UaGpldVY2MFVxNUFQcVI4SmFybl9odlRaeDdnS2tuMG1lYl9CQkl2WTVEZUdvaFE5M25odC11WWtMMzg?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-30T19:54:47.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two Palestinians killed in Israeli strike on home in central Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UMThTdDJtZ29wSFNDYjY2UnRkZGNaaDFzSnp2TlNHZTdheDNFb2FaMGYyMDQ3YklDOTZQTEpqcmUxUzZYUzdCa2VUbjV4NThG?oc=5",
-      "publisher": "سانا",
-      "domain": "sana.sy",
-      "publishedAt": "2026-12-30T19:49:55.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Occupation’s Attack Injures 4 Palestinians in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdUViS0ZoYlY2YTVqVTAzSDRjbFkxWmFZVWQ3S1lmSm8wd3F2S1duM0dYMWduRU50QnhSUWVIRld6Z3cwWFh3dVFQd0pFa2o0RjVhLWRrYWJyQWxoLXFGcDkzWHVsRWFlRm5lcURaalgxclo4bEpKcTkyZzJyU2VKNTRlN1NKYmRHNno0NDBLVHRlTnBwVmt3R2JOcw?oc=5",
-      "publisher": "Fana News -",
-      "domain": "fananews.com",
-      "publishedAt": "2026-12-30T19:32:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza Death Toll Rises to 75,004 Martyrs",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWkJlSnpmVXFkUXQ5V2RkRTJ2dWNyeGhMOWh6WWpidVdPT20teE5BVjR1aEpJTkplbUROZ20ybnNYLV9uMV9sS0tUekFFWUJUa3FBblN0MUk1X3pCVmw3VzM5X1ppQzBhdXdvSmdiU1FsaGNmN3k4Z3VfazhiSVplMFVn?oc=5",
-      "publisher": "Fana News -",
-      "domain": "fananews.com",
-      "publishedAt": "2026-12-30T19:32:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Netanyahu government froze Gaza housing approvals ahead of Israeli elections",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVnFtWk0tXzI0VE9kRFRmLW5wZFp3WnRfMDVHc0djbXlhd0JOcVZEaFVla2JsalZCa1FzSWVYZmluVmxSX1VESFdGUVhGbFdLVFdfYjh5eDg2aHVGbHlUVWFrdE11d0J5cUxseW5YeWZvTThGQ29zMVdmVmhDTFhsUGFFT0RvTnNGQXY0MV9oQVB1aV9KekZoRFBtbjJZdE9BTHlOQ2xhdjN4eGJZU1hQaE1jdVZocFVRYkxlbEZDNE91MGlpZnpSbmV1SWNkREQ1dXJsX1RvZzdXNmlEeGRTWWdObE1sU0xmZV9pT3VrQkRlVVBudTZyaVNvbG1XYTFLVFdN?oc=5",
+      "title": "Opinion | Otherwise Occupied • The lethal tactics in Gaza weren't born on October 7",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVWJacE5xOHZLYVhVNUZZQmd1cmVaaUNiVk1oZi0talBMN1lyTkpGNmZHMEVveHoxdEJvUjVFRHJQaVdzLUVGblU5V3YxWDU5YU54YWdCTmd3Ul9YZDVCTEdQVlhmZjk5cW81am45SlBhX1QxWWFhUjV3ZTJxSUNVbXZodFdkMW45akVDdkZEN2ZwQWxiNmZUbDZBcy0wTFhvYi1mc2NHblZKbC1iUFRxMlVCTWI4Mnlhb2pNT1hzRW5lby1KSXlnc0ZkZGptTjZvbkM0MFFUN0FEWUduSkFKaDBhU1paQ2dibktrT194VEg?oc=5",
       "publisher": "Haaretz",
       "domain": "haaretz.com",
-      "publishedAt": "2026-12-30T18:36:00.000Z",
+      "publishedAt": "2026-12-31T11:49:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Humanitarian Situation Report | 31 December 2026",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjlCa2tPMkpNRjQwdE1DaVVYd0M0SmVFdjZFTVFHWUlUSXBsQS1NcExjMGllWWpGREt0TWs5b1diQWo3cEhhM0laV0FZMGVUcjBCbWNzZjVpVUhGMVc3R3VQLXotYVU4dmRrTDZ5QVNVOUF3Y0Z1YTVMLUtjb29aV3hlUTk?oc=5",
+      "publisher": "www.ochaopt.org",
+      "domain": "ochaopt.org",
+      "publishedAt": "2026-12-31T11:23:19.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli government has ‘narrow window’ to show different Gaza approach – Harris",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORzBYZ0RXNTJHUFhwNGM3WUFoT0ZaRTBCamVqUzFtR0I5SFY2NHlTdVM3UTBRcXdLb1A5SVBOM2VwSmEySEdEU1BXMExoWTJQd2FpN2E5VU1VcGJXQU8teGZnZ3hjZnc2UDNsMVRZUW5oLWl3dUJSTEwwOVlmZk5OUjMtYUJ4bExBemU0ellzV1ZwS3o3ZW0xSzFURnJzMVYzU1hMYlhzSGx3NWh2RlpCcDdWbW1zd2p5TGlEaXV4Q2hVSzlkLUdKNkQ5bTB3R1F2b1ZZZnc5a054MUtacy1MbDdUeE15M3c?oc=5",
+      "publisher": "Belfast Telegraph",
+      "domain": "belfasttelegraph.co.uk",
+      "publishedAt": "2026-12-31T11:00:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli forces arrest 38 Palestinians in occupied West Bank",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNlNPZmxBazBkclNxMy1RRXowbTc1SHlZcVJMUnBRR014QlhCNWU3aXAyb1d0M3lLSmxsaXViSVdFd2cxNmhkdW8xQTZvRC1HWXhNUkgxcU5LekVtLXRCMk1DVkpJSk1mY3B3THRXUlU3LWliSzh0aTRRQ2dnVFhydHVaZXJVSE9ZVm1IdUw2QmxKckVJRXh5T2JwMA?oc=5",
+      "publisher": "Mehr News Agency",
+      "domain": "en.mehrnews.com",
+      "publishedAt": "2026-12-31T10:57:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclJ4WE9iOEltTERZRGh4a0FSd29FQW1PUWFHR1hLQnQwZ190a0k0YjVkZlNRYU9kdUNvSkZHRE93dFlVUVVhR1RzNWpCb2RSTFBBZHVVcVROWTg1WTJOYkFsNHBHV1ZheHFybDQtV3EwczRnbTllYmppS3F6dkNzQ3R6aUJuVURLdG93U2VhNms0WENBSDZYQ1NHLXdIaVcxOFpjcmdRenVGTlllVVg3OUxn0gG3AUFVX3lxTFB0YTFXSzcwSEtDU19TVkpvbGFsY0pKMTdvTnBXaU5kTjZxTHB1TEVzNFNVY1NzYl9EUDVtQ21XZ0JMbFh1Q3ZXWlhpWm5YMTU3dFdhb29XeXM3ODhHMWlvNzdCRGJrSW56QkljV0ZmS3pwaDdQdHhmN3FnaTRrQW01Y2ZGNlhobUN0MklaMzBRSmZkc00xYTBQeGNuUnFiYU1mTVYyRmZJZ25oZzdvV3NMX1F3V3VpVQ?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T10:47:57.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "‘High time’ to use powers against violent settlers, Israel’s top judge says",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNFZjIyMWlnZnZkNXppUWtacEJRb014U3ExWVlpRzRVQzRlSkNpUFV4clFKN0w4WmRzTmVqQUhHbjZlZTF2MnFzVjV3U0J3WFlTdWd4a3VZRnRSOElzaVBnVWlNMVlBRUJpdFdQVDZGQ1RXQjBQMTY4ZDliNnZSOW5QM20wbVgzWEJkQ3NCby1Na2pOeVpraURab3dCOGd4cVpn0gGoAUFVX3lxTE5RblI4clJ4XzFKb2lMNGppQnpEblptODcxMWhxTnIyMWlmVUY3b1V4b0VzVHZGWkRUdlgwYWpVYlhiQTRRTW1Da3hZdW5CZFB0RTZOMHNKN3pqNG1pdWRlV2JxTndJam55Qzd1eXI0eXBDLU8tVi1rZHUyX0NKZUNvemhCYWlHVmhodWFpLXIxT0xLZVJXN28xNXJWUnJPZmFQaWluSE54TQ?oc=5",
+      "publisher": "Jewish News",
+      "domain": "jewishnews.co.uk",
+      "publishedAt": "2026-12-31T10:42:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "3 Israeli army commanders questioned over Gaza human shields",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczRkSVVBZ1lSRFRZT3g5UDU0MnVVNTM0aDU5Smc3UnNPM0hnUHMwSFhEamh4UEV2Qngzb0FFRXBpc2xzcDdsSDdaa3VMTGw0Z3RlTzQzWjZKUFkwNXA3SmduTWtpandLcjdsLVpSd1Zlb2JyYWJqN3EyaVdWVDVZQ29Jb1RZNjlRY1RnRlVsQnppWWNDazFyZzg3MG00NldfemFMbXlaUQ?oc=5",
+      "publisher": "Türkiye Today",
+      "domain": "turkiyetoday.com",
+      "publishedAt": "2026-12-31T10:30:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli Helicopters Open Fire near Gaza School, Wounding Several Palestinians",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWk5ajNTNzVkUEdTYm5jaFFNc0FNLVh5ZDRYOGhKNzVxZk5UWkJVVkoxYmtuanRUZko4MWdBRjBjWkE1N1ZHMDktdWZTanFXUHp5RkRDT2NvcDZNdmxGX004c1ktc1BuVk5DNXZoeVlhLXpiRTBuRnNPeE9SV3JBQkdJLVBhZVFSOUdQLVBlbm1GSl9rYTZKTEJxcDZucmVMZnFId0lLaDNTdjNQbW1JU0V3?oc=5",
+      "publisher": "Palestine Chronicle",
+      "domain": "palestinechronicle.com",
+      "publishedAt": "2026-12-31T10:24:43.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUwxbG1UWXVSamJaR1RIMVZ6ckZydkMweGtEVFFrV3FjNkI3M2dzTnltV01VWWx4RS1oQlBSWV9OdHU2QldoVjlsNnZxcllkcGw0QVl0QXRvTnRHdXpOR0VFX0t0QVU5a202Tm1Ca2ZZcjM1U1YxS1NzQkpRUzhJeDZUNi1Ta1lXQUdtZkpUMUJlOGpUNFc4RGhQQzNUVlprd3FFM0xFLW41RFJTXzhwQ2ZKVldlRUtNbWp3SFJJSdIBxAFBVV95cUxNbXh2cEtxdHQ3ZHRyNW9MSHgzelp0UWNwbHZLTkhzUFFCaWdMbFRZMVFjcHpwVjRwMHhsT21hQUpIWXUxdk1ibFFMWG9CeXNGd1BSRGNDMG9CbUxZa3haZVlSZjF5VzhtUThCSjJxN05HVWxCXzZib0x0a2VaZlM4V0gzVl85S040SGd6QXVpVzloVkN5NUs0aFU5dXhBbjZLdHk0RUYwTmRRWjFhdEJEVEhkdDFBT1BGVXRleXZ4OTF5cVIy?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T10:19:34.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Unemployment affects half of Palestinians as economic crisis deepens",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVZrdmFHbFhlNzRIS3dsNm9aTXdNcm8yd3lSOEMwM21ZQVhIWFZxdmwzT21uNlM2YllKUk9KeGs4c1B6UTQ3SnduZHhsNUFGSmRjYzE2cWU5SkRSeGp3X3pSbVdEUzVLYXZDdWg3dUItNHpJYkI2Zm8wMzgwZDZUek4ycmFPUFBFb3VlYzlvZ3Z2cU1TS1FDc0FabXVGajY2dnF5MEc2OHhYQ2h5NlBCcFRn0gG3AUFVX3lxTE9ZaDJac3VfSTJuZjhSZWJFT3MwOGhPa2l3N1NkNGprekpBS0xSSVRVdVhOM012N2FidVY1aEUwR0xLRGVIaktIMGRpSXZKczdFUWxJRHhMeEtmR3dzZENsS1NOT2t5T3lJMXlPR0xadDB3OWNTUFphenhYb3RLZ1llRHZYTm1Xb2ZKVnVUY2NmVUpscUJVbkI0cXRGTnFSR3gyejFmRlMyanRUWmRUQXoxZm95NkJkNA?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2026-12-31T10:15:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-31T10:03:27.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-31T10:03:15.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "oPt: LTC Palestine (Telecoms Area) Dashboard - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "url": "https://reliefweb.int/map/occupied-palestinian-territory/ltc-palestine-telecoms-area-dashboard-december-2026-emergency-telecommunications-cluster-etc",
+      "publisher": "ReliefWeb (OCHA)",
+      "publishedAt": "2026-12-31T10:03:07.000Z",
+      "via": "feed",
+      "tier": 3
+    },
+    {
+      "title": "Israeli occupation forces detain 43 Palestinians in West Bank raids",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VOVNWalNUTzJXbWRCdm00TFVxUmJENGlYbTRHT05zVko0aFpvSElqWnZLdUdTOU5Gby1JZG4tbDBKNC05SUFqbmFPRWlPZ193?oc=5",
+      "publisher": "سانا",
+      "domain": "sana.sy",
+      "publishedAt": "2026-12-31T10:01:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "The Palestinian children killed by Israel under Eisenkot",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHR6ZDhZWFc5cTc2TUtzU1BNdVI3UWhpOU9RaXFnZkdYNzNudVpkSnlZZzc0WU9RT0RaTFpUaktKb3RreXFReVptNjJibUFUMGMwRzV3NGpMcExKbDlrNDNHVVp6ZzJBd0NDUlVGWElBdDRCUlE0ZHl5RTNQX3M0NGh3QzNsY2hjUWlfZGhQc001QTQ?oc=5",
+      "publisher": "Monthly Review",
+      "domain": "mronline.org",
+      "publishedAt": "2026-12-31T10:01:48.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
         "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
+        "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
         "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
+        "subject": "Gadi Eisenkot",
         "kind": "person"
       }
+    },
+    {
+      "title": "Israeli airstrike and gunfire injure 4 Palestinians in Gaza City",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSS1JMTBGZm0xMnBCTlYyNEItUmJJS1BkTmd2eElyRy1OLXZoZUZzOXlJUjM5c1dCUWlHUkdZNml5WnhQYS1mN1VOVVZqTmtmYU5paXY0ZXRKdW1uOEpYSGUzTEZuVElRXzRCbDBkQjg1V05EdDRDMHhPVmR0TXo1LVZwNnRLaXlONV8wVGs1dnZUQWhXcTdxOFhmMm5yTzI3Nm81NVBn?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-31T09:37:43.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg/960px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg/330px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Jaber Jehad Badwan",
+        "license": "CC BY-SA 4.0",
+        "subject": "Gaza City",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Israeli forces arrest 42 Palestinians in occupied West Bank raids",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVdGZkVDZDdTQWZtLWR4MHZnRFdJdS1HZkRiMFJQM0JBbGJydzBTNDBXQnFwTUdNMzhDNEFjYnp5dURFeTg2UFVJdVJiY0pTbWdfU3JKcjFUZWxiMHVidTFySlRVYlkxeUlJc1ZqYmNKWnFHcGtQajRwUnhEanZzR3daZzNVYklGeEpUSmJPWFRaeWNQOU9hSk1TVElQWGh4WGNxekxQbw?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-31T09:34:26.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli forces arrest 42 Palestinians in occupied West Bank",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQjFrQ3lXNXJMbHRFank2WWFyTVpPSG9ia2YzR2cyWmNQeHJieFd0Sl9VUS1PenFKVmZkWWprcldpX0lEVWZ3YnZmR1Vsc2NPM1lFUVJkQndleElsRXlWVDVNLXhlTHdNWnNJWEQ2TVc3RTRzcGVna2hFOXA2TFFjdnJCcGRJYUpsd1BJTzlxblNtbDFZTEY4aUx2MDg4OHVVU3JkbGtQM2FjdkHSAbABQVVfeXFMUElhZkM1WHpBd1NZWjI1eXFYZkNFNUJKOEFBX3hlUkRjdEJnbDlZekhRNmVHUG5hYjFHSlVGMEtjanhGd0FxN3hzMmdRZHkzWjZVSHJmdDFvLWxnUDhlQnlKdVlRWFhkOGp0c2tWRkRQVnBXVTd5U05POEdlSjlYaFZHVjZHZHdOQ3BmbVlQZERMTWIzTFJ1MVU4UVg3U05hNXAxdGJOZ2VuYl9rTkE1cnI?oc=5",
+      "publisher": "A News",
+      "domain": "anews.com.tr",
+      "publishedAt": "2026-12-31T09:27:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Displaced Palestinians in Gaza face New Year amid fears of flooding, sewage",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFZBN3FxY01xaENvMnM3RVhtS1ZhZWlYdUZpdXp1cHNBMFBucXp6NFhuakpudHo2RmppZHlKRWRYR1M3WWFiQ1BaVVkzNVV3Y2NpVklQWmNjSjJ2a251cTJxNGVIX29NZ3FUSVk4S1J2MHJCdUoweGZWTVpQTTNacnBCaDd0cXdQbmxIU2l2VXBzd3U3eXpPRHpwNEtfVmFxSGx3TGJqUTF2TEY3QWU4cTI2cGdwSUU?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T08:47:12.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli forces evict Palestinian man from lifelong home in occupied East Jerusalem",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zc08xLWJXbEdyMHVyOWRSQ2o1SS1GempmYzBGUGhXQ2swQWNIN05Gb3I5U1VQaS1kMWpMdWlzNkpSQmoyTFEyYlZENHNpeGEtaTd5dGhCVjA?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2026-12-31T08:05:57.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Kushner expected in Israel next week for Gaza talks with Eisenkot and Liberman",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EVGlaeFY2eUtLdDlXcDE3dWttX0pVTTBFSl83WTBzRGdYd21ZalBYSi1oam5GS0FOaE1PdDBvdDdETEJZZW0xdWZuM3JuaUxWdnlZLVh3?oc=5",
+      "publisher": "Ynetnews",
+      "domain": "ynetnews.com",
+      "publishedAt": "2026-12-31T08:05:21.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "license": "CC BY-SA 3.0",
+        "subject": "Gadi Eisenkot",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Up to four children killed in Gaza by Israeli forces since Christmas",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0dMblpPdURFV2RvTUMtQXk2Z1dQRWdRcjBFbWhxZDRJWkg5VVE4clFBNFpJMHRIVTlaM2ctNzNVbHRrUHV0WUUzNlB1TS1UdlFLSExoYW8zdFpya0hwLUd0dzdUU2VfWEhacWhtRzNfMFBqZTNoaTVqeFllaV9uelZfUXdEdzRQMDdLa29zR0d5VklqaTZnTlhGbzhybW81bC1DWk9XQ2pVZE9YZkE?oc=5",
+      "publisher": "The Maltese Herald",
+      "domain": "themalteseherald.com",
+      "publishedAt": "2026-12-31T08:00:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli airstrike, gunfire injure 4 Palestinians in Gaza City in fresh ceasefire violations",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR0EtYlEyc3drZUJXLVdwQURobEpDQU9CRllmMHVVZk5fZ2U1c01sQkEyWDlWMjd2TVdwdms5MGlOZDBKMm0tRFJMUTNCeWtYRkJOMW1JRFd0QVFCQjA1aXpJV05mbmpxelpKVG5oRk9uRllDRFVxbnh5ZHdGX1MyMW9vdUJKbDRTc3d6SmplV1dkX0U5a0VKb05qTENxQXY4eDZqX21HdVhZRngydHJ0SkJOcE9vaXdtQ3pibENqM0dGUkVfTGprZmhwbw?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T07:40:36.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg/960px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg/330px-Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Images_of_war_23-25_from_Gaza%2C_by_Jaber_Badwen%2C_IMG_6315.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Jaber Jehad Badwan",
+        "license": "CC BY-SA 4.0",
+        "subject": "Gaza City",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Israel's High Court urges government crackdown on West Bank 'Jewish terrorists'",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZGdaT2JKZUFQT2lYcENKa0ljMkFKeFVCdmFfOUhsaXBJZFMxdTc0bW9YWkM3V3RXdWl2eFFPaG11ZHZCRjRqalJNOEVpZFQ5bUtFWFFZdWVHdGdpYUkxWmdDS25TZ3lUWGxEMy1Fa1FhZjlRVFVPN1V4OWctdVR1Rmk4U3dYdGljdk5UQjZtNG9GR1JLSWlpYWhGVmFYM1pZT3NHMTJ3TC16V0l1a0NidURYZ3pjeGs5Yy0wcE5kODkwSHlUaG5xZGQ2RERLenRVYmtiWFYyTlZWRGhZekJuLVpBcmotdkJKWTR2WWpXT2U1WDhaMThQTjM0aGpnS0o5MWQyQWFtNlcwdw?oc=5",
+      "publisher": "Haaretz",
+      "domain": "haaretz.com",
+      "publishedAt": "2026-12-31T07:21:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ceasefire violations continue in Gaza: Shelling, injuries, and rising death toll",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83d29aNGx6em01OWZDRk9IbHcxaFdMblBWdENtS3pLQXo0WUQ2Z0Yyek5TZWVIQnpZd09KV1R1VFF4QS1vb1dpeFRJNE9paUND?oc=5",
+      "publisher": "شبكة يافا الإخبارية",
+      "domain": "yaffaps.com",
+      "publishedAt": "2026-12-31T07:10:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUW5KOFV3R0dGcV92QXY5Xy1NZmxma3VwQUhqWkFUQi1aOTR3MW1lVzVSb0VTM3lLOVVZZ29iVXZwdERYcEdpRkJ4SWpxNHpFTl9jV0dacHNydUhpRVlmNldmTHRxR0t3UXYwM25wb2I1MzNFejB3X0s3TDBmV2tlMVRwMUNYX2tLLUpSdERrNEQ0emo0UlFjalM1cHltalFDYjhMMVVWem13bjZj?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T06:55:06.000Z",
+      "via": "gnews"
     }
   ],
   "images": [
@@ -1211,31 +1285,63 @@
   "incidents": [
     {
       "at": "2026-12-31T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Ben Gurion, Israel",
-      "lat": 32.0114,
-      "lon": 34.8867,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_f540557fa0c53c25",
-      "type": "air",
+      "category": "armed_clash",
+      "place": "Gaza, Israel",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "intensity": 4,
+      "reports": 8,
+      "outlets": 7,
+      "id": "evt_0cb5f5fb907d1ed0",
+      "type": "clash",
       "sources": [
         {
-          "url": "https://wvoc.iheart.com/content/2026-12-30-flydubai-co-pilot-faces-terror-charges-over-attempted-hijacking/",
-          "publisher": "wvoc.iheart.com"
+          "url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196",
+          "publisher": "channelnewsasia.com"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+          "publisher": "The Guardian"
+        },
+        {
+          "url": "https://punchng.com/full-list-al-jazeera-honours-25-staff-killed-in-line-of-duty-since-1996/",
+          "publisher": "The Punch"
+        },
+        {
+          "url": "https://www.arabnews.com/middle-east/israeli-army-officers-questioned-over-gaza-human-shield-allegations-3018428",
+          "publisher": "Arab News"
+        },
+        {
+          "url": "https://bianet.org/haber/helga-tawil-souri-technology-is-in-the-service-of-the-occupation-the-occupation-is-in-the-service-of-technological-proficiency-326810",
+          "publisher": "bianet.org"
+        },
+        {
+          "url": "https://themedialine.org/thinking-critically/how-long-should-someones-past-define-them/",
+          "publisher": "themedialine.org"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/440118",
+          "publisher": "israelnationalnews.com"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/440106",
+          "publisher": "israelnationalnews.com"
         }
       ]
     },
     {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_clash",
-      "place": "Montefiore, Israel",
-      "lat": 31.7856,
-      "lon": 35.1948,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
+      "place": "Jerusalem, Israel",
+      "lat": 31.7667,
+      "lon": 35.2333,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 3,
       "id": "evt_24ca64a77826749a",
       "type": "clash",
       "sources": [
@@ -1250,6 +1356,58 @@
         {
           "url": "https://www.newsweek.com/everything-we-know-about-us-citizen-hatem-mohtaseb-detained-by-israel-12900682",
           "publisher": "newsweek.com"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919959",
+          "publisher": "The Jerusalem Post"
+        },
+        {
+          "url": "https://www.jns.org/news/israel-news/golan-declares-formation-of-new-anti-crime-cabinet",
+          "publisher": "jns.org"
+        },
+        {
+          "url": "https://themedialine.org/thinking-critically/how-long-should-someones-past-define-them/",
+          "publisher": "themedialine.org"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Gaza City, Israel",
+      "lat": 31.4167,
+      "lon": 34.3333,
+      "intensity": 3,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_6cbc158107ac4e78",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://punchng.com/full-list-al-jazeera-honours-25-staff-killed-in-line-of-duty-since-1996/",
+          "publisher": "The Punch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Ben Gurion, Israel",
+      "lat": 32.0114,
+      "lon": 34.8867,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f540557fa0c53c25",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://wvoc.iheart.com/content/2026-12-30-flydubai-co-pilot-faces-terror-charges-over-attempted-hijacking/",
+          "publisher": "wvoc.iheart.com"
         }
       ]
     },
@@ -1307,11 +1465,15 @@
       "reports": 1,
       "outlets": 1,
       "id": "evt_c0c22d9beb9b72e6",
-      "type": "other",
+      "type": "civilians",
       "sources": [
         {
           "url": "https://www.winnipegfreepress.com/world/2026/12/31/a-defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival",
           "publisher": "winnipegfreepress.com"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919959",
+          "publisher": "The Jerusalem Post"
         }
       ]
     },
@@ -1325,7 +1487,7 @@
       "reports": 2,
       "outlets": 2,
       "id": "evt_c1b88ff92a5e340b",
-      "type": "killings",
+      "type": "other",
       "sources": [
         {
           "url": "http://www.goskagit.com/news/world/a-defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival/article_abe22267-21b9-52f0-a5c0-0417b72d4f02.html",
@@ -1334,6 +1496,10 @@
         {
           "url": "https://www.newsweek.com/everything-we-know-about-us-citizen-hatem-mohtaseb-detained-by-israel-12900682",
           "publisher": "newsweek.com"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919959",
+          "publisher": "The Jerusalem Post"
         }
       ]
     },
@@ -1347,29 +1513,91 @@
       "reports": 1,
       "outlets": 1,
       "id": "evt_83cf03597745348f",
-      "type": "other",
+      "type": "killings",
       "sources": [
         {
           "url": "http://www.goskagit.com/news/world/a-defiant-netanyahu-draws-accusations-of-incitement-with-campaign-against-his-rival/article_abe22267-21b9-52f0-a5c0-0417b72d4f02.html",
           "publisher": "goskagit.com"
+        },
+        {
+          "url": "https://www.jns.org/news/israel-news/eisenkot-to-present-new-national-security-doctrine-within-140-days",
+          "publisher": "jns.org"
         }
       ]
     },
     {
       "at": "2026-12-31T00:00:00.000Z",
-      "category": "armed_clash",
+      "category": "mass_violence",
       "place": "Gaza, Israel",
       "lat": 31.4167,
       "lon": 34.3333,
       "intensity": 2,
       "reports": 1,
       "outlets": 1,
-      "id": "evt_0cb5f5fb907d1ed0",
+      "id": "evt_24a47922fb810f67",
+      "type": "civilians",
+      "sources": [
+        {
+          "url": "https://honestreporting.com/cuba-and-the-dangerous-dilution-of-the-word-genocide/",
+          "publisher": "honestreporting.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kiryat Gat, Israel",
+      "lat": 31.61,
+      "lon": 34.7642,
+      "intensity": 2,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_bbd4fc11f64566ad",
       "type": "clash",
       "sources": [
         {
-          "url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196",
-          "publisher": "channelnewsasia.com"
+          "url": "https://bianet.org/haber/helga-tawil-souri-technology-is-in-the-service-of-the-occupation-the-occupation-is-in-the-service-of-technological-proficiency-326810",
+          "publisher": "bianet.org"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/440108",
+          "publisher": "israelnationalnews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Yavneh, Israel",
+      "lat": 31.8155,
+      "lon": 34.7208,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f9bff2883f699dde",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.israelnationalnews.com/news/440087",
+          "publisher": "israelnationalnews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Hebron, Israel",
+      "lat": 31.5333,
+      "lon": 35.1,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_a4ce87daf46b2a8a",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.israelnationalnews.com/news/440087",
+          "publisher": "israelnationalnews.com"
         }
       ]
     },
@@ -1644,60 +1872,6 @@
       ]
     },
     {
-      "at": "2026-12-30T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Bureij, Israel",
-      "lat": 31.7333,
-      "lon": 34.9333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_4958b1f6e6049f02",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central",
-          "publisher": "Middle East Eye"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-30T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Bureij, Israel",
-      "lat": 31.7333,
-      "lon": 34.9333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_c6d6a83dfe4e6a6e",
-      "type": "civilians",
-      "sources": [
-        {
-          "url": "https://english.wafa.ps/Pages/Details/178268",
-          "publisher": "english.wafa.ps"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-30T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Bureij, Israel",
-      "lat": 31.7333,
-      "lon": 34.9333,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_1e2a166362919503",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central",
-          "publisher": "Middle East Eye"
-        }
-      ]
-    },
-    {
       "at": "2026-12-29T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Gaza, Israel",
@@ -1838,58 +2012,6 @@
         {
           "url": "https://www.jns.org/news/u-s-news/not-afraid-of-our-differences-jewish-and-catholic-us-federal-judges-say-on-israel-trip-with-law-students",
           "publisher": "jns.org"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-29T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Tel Aviv, Israel",
-      "lat": 32.0667,
-      "lon": 34.7667,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_4c1dd88763a6bbc4",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://wrp.org.uk/features/sharafs-killing-will-have-repercussions-for-the-whole-region-mourners-told-at-funeral-of-hezbollah-commander/",
-          "publisher": "wrp.org.uk"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-29T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Gaza, Israel",
-      "lat": 31.4167,
-      "lon": 34.3333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_3b84b459504ab0c9",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://wrp.org.uk/features/sharafs-killing-will-have-repercussions-for-the-whole-region-mourners-told-at-funeral-of-hezbollah-commander/",
-          "publisher": "wrp.org.uk"
-        },
-        {
-          "url": "https://aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
-          "publisher": "aa.com.tr"
-        },
-        {
-          "url": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
-          "publisher": "Middle East Eye"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "url": "https://www.jpost.com/israel-news/defense-news/article-919724",
-          "publisher": "The Jerusalem Post"
         }
       ]
     },
@@ -2702,27 +2824,27 @@
       ]
     }
   ],
-  "sourceCount": 846,
+  "sourceCount": 864,
   "outlets": [
     {
       "name": "The Jerusalem Post",
-      "count": 84
+      "count": 86
     },
     {
       "name": "Middle East Eye",
-      "count": 45
+      "count": 48
     },
     {
       "name": "israelnationalnews.com",
-      "count": 43
+      "count": 47
     },
     {
       "name": "Al Jazeera",
-      "count": 36
+      "count": 39
     },
     {
       "name": "english.wafa.ps",
-      "count": 35
+      "count": 30
     },
     {
       "name": "aa.com.tr",
@@ -2734,7 +2856,7 @@
     },
     {
       "name": "Arab News",
-      "count": 24
+      "count": 26
     },
     {
       "name": "theyeshivaworld.com",
@@ -2742,7 +2864,7 @@
     },
     {
       "name": "jns.org",
-      "count": 16
+      "count": 18
     },
     {
       "name": "bignewsnetwork.com",
@@ -2758,6 +2880,10 @@
     },
     {
       "name": "Al-Monitor",
+      "count": 10
+    },
+    {
+      "name": "ReliefWeb (OCHA)",
       "count": 10
     },
     {
@@ -2789,19 +2915,19 @@
       "count": 8
     },
     {
-      "name": "worthynews.com",
-      "count": 8
+      "name": "The Guardian",
+      "count": 7
     },
     {
       "name": "wrp.org.uk",
       "count": 7
     },
     {
-      "name": "Haaretz",
+      "name": "The Express Tribune",
       "count": 7
     },
     {
-      "name": "The Express Tribune",
+      "name": "worthynews.com",
       "count": 7
     },
     {
@@ -2810,10 +2936,6 @@
     },
     {
       "name": "the-star.co.ke",
-      "count": 7
-    },
-    {
-      "name": "dailykos.com",
       "count": 7
     },
     {
@@ -2829,7 +2951,7 @@
       "count": 7
     },
     {
-      "name": "Arab Center Washington DC",
+      "name": "Anadolu Ajansı",
       "count": 7
     },
     {
@@ -2838,10 +2960,6 @@
     },
     {
       "name": "clevelandjewishnews.com",
-      "count": 6
-    },
-    {
-      "name": "The National",
       "count": 6
     },
     {
@@ -2857,7 +2975,15 @@
       "count": 6
     },
     {
+      "name": "dailykos.com",
+      "count": 6
+    },
+    {
       "name": "newsweek.com",
+      "count": 5
+    },
+    {
+      "name": "themedialine.org",
       "count": 5
     },
     {
@@ -2870,6 +2996,14 @@
     },
     {
       "name": "news.az",
+      "count": 5
+    },
+    {
+      "name": "Haaretz",
+      "count": 5
+    },
+    {
+      "name": "The National",
       "count": 5
     },
     {
@@ -2886,10 +3020,6 @@
     },
     {
       "name": "americanisraelite.com",
-      "count": 5
-    },
-    {
-      "name": "The Guardian",
       "count": 5
     },
     {
@@ -2911,6 +3041,10 @@
     {
       "name": "cbn.com",
       "count": 5
+    },
+    {
+      "name": "honestreporting.com",
+      "count": 4
     },
     {
       "name": "en.shafaqna.com",
@@ -2969,6 +3103,10 @@
       "count": 4
     },
     {
+      "name": "Middle East Monitor",
+      "count": 4
+    },
+    {
       "name": "winnipegfreepress.com",
       "count": 3
     },
@@ -2990,10 +3128,6 @@
     },
     {
       "name": "clickondetroit.com",
-      "count": 3
-    },
-    {
-      "name": "themedialine.org",
       "count": 3
     },
     {
@@ -3033,10 +3167,6 @@
       "count": 3
     },
     {
-      "name": "honestreporting.com",
-      "count": 3
-    },
-    {
       "name": "jewishpress.com",
       "count": 3
     },
@@ -3070,10 +3200,6 @@
     },
     {
       "name": "tribuneindia.com",
-      "count": 3
-    },
-    {
-      "name": "freemalaysiatoday.com",
       "count": 3
     },
     {
@@ -3117,14 +3243,6 @@
       "count": 3
     },
     {
-      "name": "- IMEMC News",
-      "count": 3
-    },
-    {
-      "name": "middleeasteye.net",
-      "count": 3
-    },
-    {
       "name": "wvoc.iheart.com",
       "count": 2
     },
@@ -3134,6 +3252,14 @@
     },
     {
       "name": "internationalviewpoint.org",
+      "count": 2
+    },
+    {
+      "name": "The Punch",
+      "count": 2
+    },
+    {
+      "name": "bianet.org",
       "count": 2
     },
     {
@@ -3257,10 +3383,6 @@
       "count": 2
     },
     {
-      "name": "humanevents.com",
-      "count": 2
-    },
-    {
       "name": "justsecurity.org",
       "count": 2
     },
@@ -3289,6 +3411,10 @@
       "count": 2
     },
     {
+      "name": "freemalaysiatoday.com",
+      "count": 2
+    },
+    {
       "name": "naturalnews.com",
       "count": 2
     },
@@ -3298,10 +3424,6 @@
     },
     {
       "name": "dailycaller.com",
-      "count": 2
-    },
-    {
-      "name": "news.crossmap.com",
       "count": 2
     }
   ],

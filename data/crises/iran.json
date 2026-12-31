@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-31T06:58:47.061Z",
+  "generatedAt": "2026-12-31T15:32:21.540Z",
   "countries": [
     {
       "fips": "IR",
@@ -24,15 +24,15 @@
     37.26
   ],
   "stats": {
-    "last24h": 3,
-    "last7d": 43,
+    "last24h": 11,
+    "last7d": 51,
     "prev7d": 89,
-    "last30d": 209,
-    "change7dPct": -51.7,
-    "reported7d": 15,
-    "outlets30d": 180,
-    "corroborated7d": 10,
-    "score": 40,
+    "last30d": 217,
+    "change7dPct": -42.7,
+    "reported7d": 21,
+    "outlets30d": 184,
+    "corroborated7d": 14,
+    "score": 56,
     "level": 4,
     "daily": [
       {
@@ -153,24 +153,24 @@
       },
       {
         "date": "2026-12-31",
-        "count": 3
+        "count": 11
       }
     ],
     "categories7d": {
-      "armed_clash": 25,
-      "aerial_strike": 3,
-      "armed_assault": 12,
+      "armed_clash": 28,
+      "aerial_strike": 4,
+      "armed_assault": 15,
+      "siege_blockade": 2,
       "violent_repression": 1,
-      "violent_unrest": 1,
-      "siege_blockade": 1
+      "violent_unrest": 1
     },
     "categories30d": {
-      "armed_clash": 124,
-      "aerial_strike": 18,
-      "armed_assault": 45,
+      "armed_clash": 127,
+      "aerial_strike": 19,
+      "armed_assault": 48,
+      "siege_blockade": 14,
       "violent_repression": 3,
       "violent_unrest": 4,
-      "siege_blockade": 13,
       "mass_violence": 2
     },
     "hotspots": [
@@ -178,7 +178,13 @@
         "name": "Tehran, Iran",
         "lat": 35.75,
         "lon": 51.5148,
-        "count": 70
+        "count": 72
+      },
+      {
+        "name": "Minab, Iran",
+        "lat": 25.7893,
+        "lon": 61.1025,
+        "count": 12
       },
       {
         "name": "Hezbollah, Iran",
@@ -187,16 +193,10 @@
         "count": 12
       },
       {
-        "name": "Minab, Iran",
-        "lat": 25.7893,
-        "lon": 61.1025,
-        "count": 11
-      },
-      {
         "name": "Gulf Of Oman, Iran",
         "lat": 25.4489,
         "lon": 57.7939,
-        "count": 10
+        "count": 11
       },
       {
         "name": "Qeshm, Iran",
@@ -225,34 +225,44 @@
     ]
   },
   "status": {
-    "en": "43 armed incidents reported in the past seven days, 52% fewer than the week before, most of them in Tehran, Hezbollah and Minab.",
-    "nb": "43 væpnede hendelser meldt de siste sju dagene, 52 prosent færre enn uken før, flest i Teheran, Hezbollah og Minab."
+    "en": "51 armed incidents reported in the past seven days, 43% fewer than the week before, most of them in Tehran, Minab and Hezbollah.",
+    "nb": "51 væpnede hendelser meldt de siste sju dagene, 43 prosent færre enn uken før, flest i Teheran, Minab og Hezbollah."
   },
   "summary": {
-    "en": "Trump ordered air strikes on Cuba while claiming extremely good talks with Cuban leaders, and Iranian state media released a video threatening his assassination. Iran accused Israel of assassinating a chemical weapons scientist and is supplying Hezbollah with weapons from Syria and increasing arms and cash flows to an Iraqi militia aligned with it, which faces government pressure. Saudi forces struck a Red Sea port city in Yemen, killing dozens according to the Houthis. 123 battle-related deaths occurred in 2024, according to UCDP.",
-    "nb": null,
+    "en": "Trump is weighing new air strikes on Iran while Iran says it is locked and loaded for war. Saudi forces have struck a Red Sea port city in Yemen, killing dozens according to the Houthis. Iran has accused Israel of assassinating a chemical weapons scientist and is moving weapons to Hezbollah from Syria and increasing arms and cash flows to an Iraqi militia aligned with it. The crisis now involves direct threats of large-scale attacks and proxy escalation across the region. 123 battle-related deaths occurred in 2024, according to UCDP.",
+    "nb": "Trump vurderer nye luftangrep mot Iran mens Iran sier de er klare for krig. Saudi-styrker har angrepet en havneby ved Rødehavet i Jemen, og drepte dusinvis ifølge houthiene. Iran har anklaget Israel for å ha myrdet en kjemisk våpensforsker og flytter våpen til Hizbollah fra Syria, samt øker våpen- og kontantstrømmer til en irakisk milits som er tilknyttet dem. Krisen innebærer nå direkte trusler om storskalangrep og stedfortreder-opptrapping i hele regionen. 123 dødsfall knyttet til kamper fant sted i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2026-12-31T06:58:47.061Z",
+    "writtenAt": "2026-12-31T15:32:21.540Z",
     "sources": [
+      {
+        "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+        "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+        "publisher": "France 24"
+      },
       {
         "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
         "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
         "publisher": "The New York Times"
       },
       {
-        "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-        "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-        "publisher": "France 24"
+        "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+        "publisher": "Reuters"
       },
       {
-        "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5",
+        "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
         "publisher": "The New York Times"
+      },
+      {
+        "title": "Oil rises as Trump considers new strikes on Iran",
+        "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+        "publisher": "Financial Times"
+      },
+      {
+        "title": "Iran probing whether Khamenei adviser was spy in lead-up to US-Israeli strikes — NYT",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3JvYnM4RmZndi1oSWdfbDFKZS1NNGpHRnBCd01sOHhLZ0M4OTAyTlpVamQyXzFGMmxQdXI0SGptMHRuYnNqQTRtM3p5X2k2SS1ueHFEbjRBalMyaDVSNG55TWJGUEpiWGRMOHFmVmV3elpyN1pTZ3pWY0oxZ3cwZWVLcTdBV1R2VWxzWm9CSVg2RUZib2hZc3hMNWZvYUpVMUw5QXhLTkwwMlNRLU9pWnphc9IBuAFBVV95cUxPVFdlVlJFZ2ViUEJ2N29BVGg1WU1sbkloWFhFQjZZLXVCa05tZTVjaVNrVnhyemdPZ3NPTmVzeGdjY1MwRnU0bmhHNkZhVEtBMnAwNHZmUkNzcGhEc2x2YmhGeGtMZXBaaU50RmlnOFpscFJCTk9nczFLWFVjbkhCMUR2R1c4aTJ5TDMxbzYyR29IUS1naXRHSzJBNkpseGltcTF0OXp2aEk2eThrdVJ5aUluUmhDNG1w?oc=5",
+        "publisher": "The Times of Israel"
       },
       {
         "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
@@ -260,54 +270,44 @@
         "publisher": "The Guardian"
       },
       {
-        "title": "Iranian media broadcasts video that depicts Donald Trump's assassination",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQem9iSVFZVm5reU5TdlRDbk9fRTJhS244WENGQkdjRGs2eFgzdF9ETlhpWUxRLVB0d2JDb1otc1VBeXUwQmhDQk5nNjhjYXZFVDVHTDZTdmJsemJuWUtDa2R5Q0RGaFVoZ3VJTU94WVkwZ2Z1cGVVU29MMU1qT1F5aHl2NklIV01BNDdob0tncTlIWk5lekRnUlU2LVJrZw?oc=5",
-        "publisher": "Sky News"
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News"
       },
       {
-        "title": "Oil rises on fears of fresh Iran attack",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5",
-        "publisher": "Financial Times"
-      },
-      {
-        "title": "Israel on high alert as Trump huddles with aides on whether to renew Iran strikes",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWlQRllDQkFnZE9EbjZ3bXhmY1piOGpmdF9ta3NmUDlRNmFvY0tZQmhKYzUwWXluc0NFaVpXYXVfdjlGR1E3amdZSWhJSlA0SW9jaUR6UGRmYS16TV9TT1dNazBWRm5xRnVOS3FSWWtUV1h3T3JjeXlnWVMtd20zbFdGLW1MOWlpQTZNRVhBaWlEZnkxZm1MTkprczVKNzR5UEhHZ25KNk1Kek9pRGFQYzh30gG3AUFVX3lxTFBWUENndTBHcWN4OTcta0VzV1BmX1NlZEJnYnMxdTFPa3cxdkFIZVlJMy1QZlpUVk5NWEEyYlp2Z25zZ0VBTjNTWU5ib2luX0RTVDgtTThKNGs0b1loQ0pLNDZIa2FYaHJGRmlsVTJ1VEd5QUFuSVdBS3FpbHFRZm11b1BaRTJBZjdvUFlsWFlpT2stYlNzcFMzWU4wa0ZMeVd5X1l1WHl3QUFEb1YyZnByM25uYkVlUQ?oc=5",
-        "publisher": "The Times of Israel"
-      },
-      {
-        "title": "Trump Weighs Fresh Round of Major Strikes on Iran, Report Says",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkNkX1kyNHRIZEFYemhpcEpKSTZiTXFHSExEMG5kYjJJR1pJY3o4Zm1NcU9mTDVwZzlvZWJJaWVldGM1TzJmZWFCVlFyOTZ6QTloajdjQW1oTXFzeXB6eTFmand0S1lfbU4tdmY3dC1MTXF1Sk1KcjQ4ZzgwSjk3MkFuVURBMFFnZXBKaHpPb2M5NWp3a1lFQTA5dzYzc2haUFZxeklhQ3dCWm5naXc?oc=5",
-        "publisher": "Bloomberg.com"
-      },
-      {
-        "title": "Trump reportedly mulling new attacks on Iran",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
-        "publisher": "The Guardian"
-      },
-      {
-        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
-        "publisher": "The Guardian"
-      },
-      {
-        "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-        "publisher": "Reuters"
-      },
-      {
-        "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXJvOGxyckY4QTNMQXdqZ0REUkpReFNMY25XWTJpZTNOQXBvRmJOUHk4LXBYZThtOFhSWkRpenU4Skt0elBfdEMzaG5MTVM4SnpMRHJ1WURtSjI1ZmY5SUYtUTNIem4tOHNvUktybTBHN1JvSjNDTTMzMzVqU2x5QjAxYUsycjB5a183b0tZeDhETC1wVlZsN0l4NkwxcHVJU29nNk5HMTdCdXBBVUdLX3NYV0J6d9IBuwFBVV95cUxPRkxpM0dPbzN0dHZDQlAtQndidy1iMzhONnhJaWpaSFRobHB0MUxMMEhfY1k2Y1BXcGJuQ0h0SG9JSFVKRG80NEc2dVlMVzJMSVBPMzNfd0xYVEhtSGREd2tSMElNVDN3QWg2MnZBNENocXJCWXBLb2wyNUZOc0tCQ0h1ZjBvai1xSXZWcVZVYzYtb1dhdnZMQ2JCZk1EZExQNWdVYTNhZGtXaGE1bjRBU29wdGZ0VVRXckpR?oc=5",
+        "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLThPVjFMT1ZPdFl4bkc2N0RMZjZOR1NWZFRrcGNiUm1FVlpIajAzRkV6anBGWnp0UTVmRmV0XzVicXJhX05sdHg3bGx2VWpUcmdNRUdaZmljZ1pRWDNFWjRWamFlRnVybDJvc3NfYmlfaTh4TmYwZk1HRkhwQ1pUbW5XRUo0LWJSYUU1QXhINm5IVTkzRmJjUGxRWWp4UVphcUF3RlZodnNCNW8zdWZzOXpjRXVMQdIBuwFBVV95cUxNQmFtVl8wazJfcm9OZ1d1ZmZuMlZxOWMyWDhRaXlXX3RjUE56RXdwRjU0ZWY1VUZhU0VKYjU1SmM5bWZ6ZHdJMmtJbmtIcF9FM3hTWUlYNTdQdzBHTW9FOWtPN2kwSVl0Um9jNTFYX2ExOG5FZ1lNdDV5Q3VVUklxSFcyb0ljQXZ2TVBoaUdUTzNlMzg3c2ZYTWR4NWs2b29waS1UYjFyeUxnUTZzTXQzLXFXTkNXWXVJQzlj?oc=5",
         "publisher": "Al Jazeera"
       },
       {
-        "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-        "publisher": "The Washington Post"
+        "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
+        "publisher": "Bloomberg"
       },
       {
-        "title": "Iran accuses Israel of assassinating scientist",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcndDX3FBbGNhVlF0Z040RVdkY3dEX2tZWmxxUng0ei11NFl5MmVxazA0SUNaXzZfcnExdWx2VXQ2UlcySmRXdDJoTWk4amFZQ3l2ODNIX1libkVyZ3ItRzBTbHRZNm1DZE4zeXV1aEVFOVdNQnhON1pETVB1VG5RQUNOSmo?oc=5",
-        "publisher": "Financial Times"
+        "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+        "publisher": "The Guardian"
+      },
+      {
+        "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkNrRC1jOWtrQUFIVHRHX0xnUWt1d05NU2JhWk9RZUZaNjlGTndZMUJBMkpydFktWGY0RGEyblpqeTNVX0hPQzhjdjNkWU5OTGpudUY0by05cndhcm4teUQ2b1NVLVVwRWFMRldvNGtJN014ZFRoSUhsZEI0NkZJMDEtUVljYkNLam1lLXB6a1R6bDlwYk9B?oc=5",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+        "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+        "publisher": "Euronews"
+      },
+      {
+        "title": "Trump reportedly considering new attacks on Iran, US media say",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakJGX2JQS0dXTVp5a0VZQmhEV0c0SUpkRjh4eVhWZTBGOEhZNlZaOFBuNGdLNmxpby1wS3Qwd0ZVeVhHUlhlOXQtSWtNN056S1BaTWhSOG9xTXBBYzZEZmdWM0dLYV9pRWtXTFJHM0NmNmNORVdjVTIzaDJmQ2NfQS1zYlRxNWxISVpaeUI0Y2hXLXEtblNtNk4tR2dIYlJFR1EteUxNZ2dodTBSNldwb01QLXdtOWc?oc=5",
+        "publisher": "Euronews.com"
+      },
+      {
+        "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
+        "publisher": "Al Jazeera"
       }
     ],
     "promptVersion": 6
@@ -505,8 +505,79 @@
   ],
   "headlines": [
     {
+      "storyId": "story_350a532b2054c045",
+      "headline": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+      "lastSeenAt": "2026-12-31T15:08:31.000Z",
+      "articleCount": 7,
+      "outlets": [
+        "Al Jazeera",
+        "Euronews",
+        "The Guardian",
+        "BBC News",
+        "Financial Times",
+        "France 24",
+        "The New York Times"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2026-12-31T08:39:21.000Z"
+        },
+        {
+          "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+          "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+          "publisher": "Euronews",
+          "publishedAt": "2026-12-31T09:38:04.000Z"
+        },
+        {
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "publisher": "The Guardian",
+          "publishedAt": "2026-12-31T11:43:09.000Z"
+        },
+        {
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2026-12-31T12:33:17.000Z"
+        },
+        {
+          "title": "Oil rises as Trump considers new strikes on Iran",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2026-12-31T14:44:10.000Z"
+        },
+        {
+          "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+          "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+          "publisher": "France 24",
+          "publishedAt": "2026-12-31T14:47:30.000Z"
+        },
+        {
+          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2026-12-31T15:08:31.000Z"
+        }
+      ]
+    },
+    {
       "storyId": "story_b2f386e079f98f55",
-      "edition": "2026-12-30",
+      "edition": "2026-12-31",
       "headline": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
       "publisher": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
@@ -530,92 +601,15 @@
           "publishedAt": "2026-12-30T22:30:00.000Z"
         }
       ]
-    },
-    {
-      "storyId": "story_f48850d9e0afbbfa",
-      "headline": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-      "publisher": "France 24",
-      "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-      "lastSeenAt": "2026-12-30T11:46:40.000Z",
-      "articleCount": 4,
-      "outlets": [
-        "Euronews",
-        "France 24"
-      ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      },
-      "articles": [
-        {
-          "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-          "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
-          "publisher": "Euronews",
-          "publishedAt": "2026-12-30T07:55:19.000Z"
-        },
-        {
-          "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-          "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-30T11:35:36.000Z"
-        },
-        {
-          "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-          "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-30T11:38:11.000Z"
-        },
-        {
-          "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-          "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
-          "publisher": "France 24",
-          "publishedAt": "2026-12-30T11:46:40.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_bdfc6f5e807ee2b7",
-      "headline": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-      "publisher": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "lastSeenAt": "2026-12-31T00:00:00.000Z",
-      "articleCount": 1,
-      "outlets": [
-        "Al Jazeera"
-      ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      },
-      "articles": [
-        {
-          "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-31T00:00:00.000Z"
-        }
-      ]
     }
   ],
   "news": [
     {
-      "title": "Trump Weighs New Military Strikes Against Iran Amid Rising Strait of Hormuz Tensions",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnB4RWVhZG5qcjg5dmcxMl9Md3V5OFZrbGJCUThFZ0VCYlVPb1dxeWs2NnlfUlp5ZTZfaUFVVzhwOC1RZXhlOGNfUkdQRmM3cGM5R1IwSEFQMldUeVJCbTlDNGtTSmlFRGFWU0ZWVTBZcmkyS3lIN2gzcmlZa2NJeVpqR0RlLTVMSGhHeExSbUM1QlJi?oc=5",
-      "publisher": "The Diplomatic Insight",
-      "domain": "thediplomaticinsight.com",
-      "publishedAt": "2026-12-31T06:53:46.000Z",
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-31T15:17:02.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -629,115 +623,219 @@
       }
     },
     {
-      "title": "Oil prices surge as Trump weighs fresh military action against Iran",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWNZR19KbzJST0c1N1NXVGJRMEpya1J1eEs0eUJ3TmZLdEVfcEYyRmw2Rnhmb3BSbEp3dkI4WVV4c3BVZXRWSGJOVG11LXgtNmQtd2xMNkRiMUZIQkFzYU9uOHNCV3ZGanBSZUdSempiQlhZTEZwUVNMWjhuaVZNZnl0Q3RXUlhMcjlyLWNjdnRjQQ?oc=5",
-      "publisher": "Latest news from Azerbaijan",
-      "domain": "news.az",
-      "publishedAt": "2026-12-31T06:47:03.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran’s military chief vows ‘definite’ revenge for martyred Leader’s blood",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTJjSVhSa0lSdEtzN2ZIRk4xVDF5S2hQYWFaOVN6aDN2UXdqT0t3bmNpVWNoa2lBelhEWDlRaHZXRjEyTDVxY3FvcmFRWHRnR3RKb1k4MFpDWV9EVmJkamVpbnFVU29fXy1VVExSRGRBUXlLNkJnX0lqV1VrRWZfTTkxRkEwUThzY3dPRi16eHRsN0QxSEwwXzFjMkFqTEtfVjFjLTROQzg0WVNMZ3M5dWR5dndHaTlwalpvRA?oc=5",
-      "publisher": "PressTV",
-      "domain": "presstv.co.uk",
-      "publishedAt": "2026-12-31T05:57:43.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump Iran strikes: Pickaxe Mountain among targets after Cuba attack",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNFJwaVdVQTlsX09ZcFlGcl9tcTdmbXJqRDRpYU85STRHb01yY2hsSWljZFBJSnMya0dvWkRteXZscVRCNzNoOUZyMllrSkd6d192Uk51NHRtOEdpejFnVGNfQkxjQmd4eHF2WDVlYmJUTDUxd0xqS0JVUV9jX2Q5VUJyb05CVzJFTWc?oc=5",
-      "publisher": "Israel Hayom",
-      "domain": "israelhayom.com",
-      "publishedAt": "2026-12-31T05:42:59.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "New U.S. Strikes on Iran: Why Trump Is Considering a Military Option",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGZwdnBHOFlVVENpYzRqamNXbnVxWUJSR1ZwcldLLWg5NFp4cU5TRnpIX1hrWFViOE5sREs5eEN2NnNqTGowMm5oZ0dMVldvNXpKWEo3RUVwRXNPNThreXQ4MDR0clRXcnkwdjRQak5WMHBqdDU5Z3d5NG9nTmMzamswQUtlNGhN?oc=5",
-      "publisher": "Прямий",
-      "domain": "prm.ua",
-      "publishedAt": "2026-12-31T05:40:31.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Israeli Military on High Alert Amid Possible US Strike on Iran...",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVVURUp4X0lKRWdWaURVUjE5ZTRyNF9lNXRHMjRHdl9RNHhNcjA3UThKU3NWWUJDUkphbjljYXhNMVJJY3RQc3JaNm9ValMyUEdpVEQwUE9fc0x1cmRROFhPU21kSWFNVTNxcFJ2UUJhZDE5WXZiY0lLNGtvN0VLVnoweWZuNGxhVE9QNWpkWFVTV3N4c0RwVEs5SlpQWEN4TXJlaEd2b1BjeEFBUUlrSzZqVVo5WEJJ?oc=5",
-      "publisher": "www.jordannews.jo",
-      "domain": "jordannews.jo",
-      "publishedAt": "2026-12-31T05:36:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Shafaq News..Oil prices increase 4% after US Iran attack reports",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUlQV1VYdVpvTDRSV1NIYmZvS2NnbmRpLVExeUMyWnN2b3RGaU9iMXc2d056VGdyc0VJT0pESTdMLUVkTUo2S0FwX2JRZEtUUlZ0VVNmczhDQTRyaGN0akp4VkRhTDFhd2Jrd1JWZU5RamZXVzB6OGJOeF9fM2JzM2NVM2FaMzg?oc=5",
-      "publisher": "شفق نيوز",
-      "domain": "shafaq.com",
-      "publishedAt": "2026-12-31T05:26:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump weighs strikes on Iran's Pickaxe Mountain nuclear site as advisers divided",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hd0tMTGRDRUpEelVfQXRyLUxFck1vaXdrMThldm9YcHU5VVBwWGJscWRwb21VN19FTFhRczJQbVN3R1Y2cGlRT05EUXdUY3FQQ25IdHl3?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-31T05:01:28.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5",
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
       "publisher": "The New York Times",
-      "domain": "nytimes.com",
-      "publishedAt": "2026-12-31T05:01:22.000Z",
+      "publishedAt": "2026-12-31T15:08:31.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "‘This is in Trump’s hands’: Israel on alert, poised to join US strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWFVNOXhNb19NdXB4TFNic1BmZWM0VmhyYmRLc2dtMXp0VWk4bE1kRWdEWU9kUGtPTVhKRGhKYUJGZ0ZwSGZ6blV2SWF3UU5FX3ZHNjBsdEZQMFp6b2N6VC1adE9hTlJxWDZZRWs4b01faEN5Q01PY215OWR6NVM5Vnc2dlN4ZERPeWJTTWJJLXFCOXlzaUFFYmdON3lKUlk?oc=5",
+      "publisher": "Al-Monitor",
+      "domain": "al-monitor.com",
+      "publishedAt": "2026-12-31T15:00:21.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran warns of renewed war as Trump weighs military strikes, oil prices surge 6%",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXU0Q0JlUDZ4clpKWFVEQVRpVTRPd1RPTnNFcHBQTWhGaVM5Mk5OMG5YcGVPOXU3Wnk5REEtVzhwNHNpcFE5VjI3aElHS2JvdG5VdmRHNEk4N29UYUx1SHB0V3V3aXI2M2x5V1JKSXM3QXlnLUc2NWFOamFCeDMwODhaV3NtSGREbVhzNFg5bG5xVjYtTVdHempXbERDMTBLUGhSSm9qdU94XzZqZlJsLUJOMWxfRUh2MVlxM1Z6ZnnSAcYBQVVfeXFMT2FxeXVlNUJKVDk2eGZyWTZmYUE0YmxtT1piS1pSWGZtNkhhdWdjOXZhWGpxdGctQV9SYzlyLWdXY0M1NVFVLWJlY1VhTkhsU29aMmh4ZnRTV0tDQ0lwaWFEcERCYlo1YVZCWUVEblh1NzFIdlkwUE96RmxuOUxSZjVZaVFQOE1VNTNVSUlxTzNMX29FNkM1Zl8tR2MyOGY5QzVsRkhRVmEzbnRmVnlqbk5COWRENEhfek40RlZZRnRNcHM4TXd3?oc=5",
+      "publisher": "Firstpost",
+      "domain": "firstpost.com",
+      "publishedAt": "2026-12-31T14:53:01.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran declares ‘we are ready for war’ in response to Trump’s new threat",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUsxeVNxYndwcEFUMndtRHdUdTh0YmtKTzhZQUFrSjJvMHI4djBJeWRWQzN0aW85bUtKNmxpOGJqdmUzTUVBTDk0bVNzdHM5Q2xfRzhuZnk4clZNa0JLWmp5NENJaHNVNjNhQ05WT1hBMjlOOW5sMFA2dDJORVVUeVBYZ2pUaEZ4dXlWeVVn?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2026-12-31T14:52:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Pickaxe Mountain: What Is Iran's Underground Site and Can Trump Legally Strike It?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZRmFlS2ZZREliN2ZyRFpVbmluVWoyRDA3Y0xQU2xxNjZlZkpTUGpvU05nUEpqSVFQQ2R6b1ludFAyeWhiWWtTbUdSN2VuNDhHYjhVNmgwZkxfVG9iSjVrZ2pMdw?oc=5",
+      "publisher": "Diplomacy and Law",
+      "domain": "diplomacyandlaw.com",
+      "publishedAt": "2026-12-31T14:51:12.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+      "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+      "publisher": "France 24",
+      "publishedAt": "2026-12-31T14:47:30.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Oil rises as Trump considers new strikes on Iran",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "publishedAt": "2026-12-31T14:44:10.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran: Any Country Attacking Us Will Be Within Missile Range",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHlJSnpHVGNaaW5TRWV5Q29QSzZvWVRORnEwS2VtT0ljWVdvT0VZbTREYkFmM1VRR0xJNjIxMUJGNUpvbDJyLVl0aWVhWXB6Rk8zNE1XQ1kyYVdpNk9OX190S2hwaDc3aDRqUnZTdmZ3eDZtWW5WM2Rueko4b255NTR1Ql8?oc=5",
+      "publisher": "WANA News Agency",
+      "domain": "wanaen.com",
+      "publishedAt": "2026-12-31T14:32:26.000Z",
       "via": "gnews"
     },
     {
-      "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ3ZnRkx5Qy1NU09TUzUzVDgwa19fbU5UdmxlaWlvM0RHMmFsZGFfMjU1am9ra2o1VmIzVGN4ak5SNGtCUWRDS2ZidW5ZQTVVSmY4V0VmRjJhZnpEZDN1cHBRcFZkVkdsZVpnVVhyMlJoRlBFbFVidDV2SDFiSnVQUHBxZmZtckxfUDdjZkVmSGo5T0NqZDBOLTJsb0V5c3RlT1FjXzBzMlk4bW5mc3RTXzBnLTYzd0FVczFYd0xoTjVnWXhZTlpwbmpfUQ?oc=5",
-      "publisher": "Investing.com UK",
-      "domain": "uk.investing.com",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "title": "Crude Jumps 6% on Iran Strike Report as Nat Gas Tests the Bottom of Its Channel",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTFMUmM3djBKLVM3UEs5SFpCdUZWRlJHZUtacXpOQjJtcnN4TUF3RENwYThzYjN1eGU0ekUzRVlCMHhnUV9JUWt1MWVfUUtTUGRXcEdVRjZQWkx5LUhsTjFvZnhPa0JTOTlmZ1NXTnZYclg3blQ5eWhRUmliYndFVkRoLTRPUkJLdjNKQ01wVk41NjItZ3MxYkI1Zm10WUFKdXJfSnVfbHRvelM1V3h0SFEyYXloclFOSlB5cE1hTQ?oc=5",
+      "publisher": "Barchart.com",
+      "domain": "barchart.com",
+      "publishedAt": "2026-12-31T14:30:12.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran probing whether Khamenei adviser was spy in lead-up to US-Israeli strikes — NYT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa3JvYnM4RmZndi1oSWdfbDFKZS1NNGpHRnBCd01sOHhLZ0M4OTAyTlpVamQyXzFGMmxQdXI0SGptMHRuYnNqQTRtM3p5X2k2SS1ueHFEbjRBalMyaDVSNG55TWJGUEpiWGRMOHFmVmV3elpyN1pTZ3pWY0oxZ3cwZWVLcTdBV1R2VWxzWm9CSVg2RUZib2hZc3hMNWZvYUpVMUw5QXhLTkwwMlNRLU9pWnphc9IBuAFBVV95cUxPVFdlVlJFZ2ViUEJ2N29BVGg1WU1sbkloWFhFQjZZLXVCa05tZTVjaVNrVnhyemdPZ3NPTmVzeGdjY1MwRnU0bmhHNkZhVEtBMnAwNHZmUkNzcGhEc2x2YmhGeGtMZXBaaU50RmlnOFpscFJCTk9nczFLWFVjbkhCMUR2R1c4aTJ5TDMxbzYyR29IUS1naXRHSzJBNkpseGltcTF0OXp2aEk2eThrdVJ5aUluUmhDNG1w?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2026-12-31T14:09:38.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "khamenei.ir",
+        "license": "CC BY 4.0",
+        "subject": "Ali Khamenei",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Israel on high alert over possible US strikes on Iran within days",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOai03Xy05dTJyZFBTeVdPWEt5TXd1QS1yR1M4Uko0cTY4eDZlNVM2dS04cTBLTGMxd09udEdwRFBOSEJSSXEtZVp1dTE5YXpkZ29RZ3ZlTl96ZklpWWRXRGZGQjc5S055WGUtN01udEpYeUtRQ1dndWVlaTlKSXdwRFFYRzA5NUEzNFd5amdPaFQ1R1I1RExWZ1NSSzFBc1h2QTRycTVEWQ?oc=5",
+      "publisher": "Yeni Safak English",
+      "domain": "en.yenisafak.com",
+      "publishedAt": "2026-12-31T14:08:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel on High Alert as Tucker Carlson Warns US Attack on Iran Could Begin within Days",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjJKNnY4Rk03Y0hYVGNDUVhWNVIxSFl5bnM3X3BQSTU1Y2NOTmZDbUpNVnRTRFZvYTZzOXhHbnhHRmpNbmNIdU4wVGhQU0J2RmJvbXJDenBmUHhjaGJCV0hQdEFMNVdYSXlDVU5uTTkzMzZ4ejBDM2xzWUJvTHhSRVYzclFPVGpUSnN4bDY5VFVNQ2Fya3RlaWJCV3JlcEhSbEQxS2NUOHphN1dfRXBaSG4tWXh5YlMxajd1Y1JjUQ?oc=5",
+      "publisher": "Palestine Chronicle",
+      "domain": "palestinechronicle.com",
+      "publishedAt": "2026-12-31T13:41:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran Warns Renewed US Attack Would Trigger Full-Scale Regional War",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmxUWTFUZUY1UGQ0emRFWERUcGRLaGtEaHlsaGVwZVBDNlNuQ2VJOWV0UjUyZnl2enowTnJRamxuNFI5b0JQcjVrNzdKeUFkRWFqekNiNWQybVN3MlVZaG1kVGtBaWxlS04zY3l0OWEyVzRXYzFlaFBDd3RaaTNhdmhyaEZIYmpwMHNHRERyRQ?oc=5",
+      "publisher": "WANA News Agency",
+      "domain": "wanaen.com",
+      "publishedAt": "2026-12-31T13:37:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US naval escorts alone won’t reopen the Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUVlwSlc3MTgwZXcwaUpDdm1aMWpWa3RsZFByd0cxd3dLSUlUYmlQSVFWZ0ltSVBXUEJuSHl0aW1YbVA3X29LVnREMjhHd0wxVjhIeHFySkJFOGJuMnhnZURWSDU5NVJXU09mdmVaNHJtWTBZY1NGb3U4d19uRXNDQ0lVazU0LXJUdV9mZG9EVQ?oc=5",
+      "publisher": "Asia Times",
+      "domain": "asiatimes.com",
+      "publishedAt": "2026-12-31T13:19:59.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Opinion: The U.S. and Iran are at a stalemate. Here’s a solution.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd1RzVVhzVVR2NWg5emlMQ3JHX0lybTlxSWFlTjM1QUtNUjE2NFpsRWdlZXFabzdiMl93UllMZ3RmeUpFZmlzSXdsbXF1MG1pOGw0bGlCYlN0MnVhQlFQWTlPeEZIdFBHdFVHU08xV1NKRnU0cFlmTUlOLUdITE5KOUhaMkhqV0hVVk44?oc=5",
+      "publisher": "The Salt Lake Tribune",
+      "domain": "sltrib.com",
+      "publishedAt": "2026-12-31T13:01:42.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iranians mock state TV's 'new image' of unseen leader as AI-made",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QUmU3MW9kTXI3dHg0RHZDQ240MWJjb2U0Z0dhdzN1MTBaWGZ5dVZ5b2QzV0g1X2MtSDRDNTJ6VEQxVzNuSmR2NXM1cmRfeG02UGc?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-31T12:59:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Brent crude jumps 5% to $88.77 amid Iran strike threats as FTSE 100 repeats historic record",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RalhzWGtrZ0lyZzE5X0hpRkNFd1ZFLXlnc2lxVTItd05ScnNVVVBjaEZRZ3U3SnltWnAwUkxKeHVva0NVTkRKM05PMnhEdnh6SE1LaTJRZHAwcTAwclhCdG5aT3BEb09TVjBsRThkZnVIczJBeWtCbUptS2g?oc=5",
+      "publisher": "UkrMedia News",
+      "domain": "ukrmedia.news",
+      "publishedAt": "2026-12-31T12:53:36.000Z",
       "via": "gnews"
     },
     {
@@ -745,7 +843,497 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
       "publisher": "The Guardian",
       "domain": "theguardian.com",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "publishedAt": "2026-12-31T12:39:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publishedAt": "2026-12-31T12:33:17.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Senator Giulio Terzi: Iran Is \"No Longer a Regional Crisis,\" Calls for Overthrow and Dismantling the IRGC",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUUdjazNCaDlmWnJmVDJLZnIxY3lNa0dHU2Zhd2JPc2JOUE1FN0hYTXlfTXpzaDFBZEhrcFMyWW5aSExpY3RmZ19oanh3WnJmMGtUOUVpV2JSMkVTR1paYUt3ZU9UZWN5VVpTVW05TjZIY1lLWTZGeUJpMmxwRHNhaWdVUV9OSjlRbWpLYUp6SkIwdjdzMW15M3hoa2pIZEU2bEhIdklKQnlYa3g2SUtpMXNZZjRyTWRnSmZjRm83azQySEl2OGdPeWY3bElMQmlhTG9GcUxvMmxyenJQaWk5dS1YdHZmUQ?oc=5",
+      "publisher": "National Council of Resistance of Iran - NCRI",
+      "domain": "ncr-iran.org",
+      "publishedAt": "2026-12-31T12:32:07.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "IRGC Warns US of Heavy Costs of Military Action against Iran",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGpBYjhjUnMxaElBVE40N2hGWmpKRkdMWlE3U2pVY2xuSURFLW5hdTBqMGNuMDVyTEZmNG1ISWM4Z01iZ3BtMDl0RUFkUnFpd2ZUYzhPdWZ5Q21FRHdod0lCNWZrN0FXYWhmeHl4akNZWnhjSW1ISnRvdWg3TVFpb3ZCcnNEVmxURVpiZ293NGg1TjBkbVRvSkMwWlhzNlh4SkhHUExPRHUxN0FsRl92U3Rqd9IBuAFBVV95cUxQRjNjS1FYTTNkR1BieW1tdU1TXzR6a2UzNHRHdVAxWWh4Sk8wVU02VXpjeHRZcjhvN0VObkdmR1NrSWZicW52VzVHVEt0NHNuYzhmcDZzTV9LRWNQMnI1Zm1jOFNZc1B5RmlWWl9uZU1Yd3IybEx6UXUyaVZlbHN2YWxwWnV1RTJVUHJCSkcxLU15VGRHLWNsaFlJdDdsb1JueS1fT1IzMVdIaFE4dHNEZ29HakJQZkJS?oc=5",
+      "publisher": "Tasnim",
+      "domain": "tasnimnews.ir",
+      "publishedAt": "2026-12-31T12:27:12.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLThPVjFMT1ZPdFl4bkc2N0RMZjZOR1NWZFRrcGNiUm1FVlpIajAzRkV6anBGWnp0UTVmRmV0XzVicXJhX05sdHg3bGx2VWpUcmdNRUdaZmljZ1pRWDNFWjRWamFlRnVybDJvc3NfYmlfaTh4TmYwZk1HRkhwQ1pUbW5XRUo0LWJSYUU1QXhINm5IVTkzRmJjUGxRWWp4UVphcUF3RlZodnNCNW8zdWZzOXpjRXVMQdIBuwFBVV95cUxNQmFtVl8wazJfcm9OZ1d1ZmZuMlZxOWMyWDhRaXlXX3RjUE56RXdwRjU0ZWY1VUZhU0VKYjU1SmM5bWZ6ZHdJMmtJbmtIcF9FM3hTWUlYNTdQdzBHTW9FOWtPN2kwSVl0Um9jNTFYX2ExOG5FZ1lNdDV5Q3VVUklxSFcyb0ljQXZ2TVBoaUdUTzNlMzg3c2ZYTWR4NWs2b29waS1UYjFyeUxnUTZzTXQzLXFXTkNXWXVJQzlj?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2026-12-31T12:22:07.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Pezeshkian says oil sales halted, rial falls past 3 million to dollar",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QaF9tTi10aDF5QUFqWFJFTWE4SjB1YUpjemFfNFlxRC0wQ2gzMWF5bmVOSG81Z29peExCRFoxNENrczFRaWtPRDg3YzFuX3FjeWc?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-31T12:20:30.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Masoud_Pezeshkian_2025_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Masoud_Pezeshkian_2025_%28cropped%29.jpg/330px-Masoud_Pezeshkian_2025_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2025_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "khamenei.ir",
+        "license": "CC BY 4.0",
+        "subject": "Masoud Pezeshkian",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
+      "publisher": "Bloomberg",
+      "domain": "bloomberg.com",
+      "publishedAt": "2026-12-31T12:16:32.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Could Trump's military strikes on Cuba lead to a renewed US offensive in Iran?",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWG1FeUM3NFliU3VKQ2pRbWZRaXItOWtYWDZmd0dZajhGOGU2bXhCS0pBMjZPQnJUaHM2X05zdTM2R3VSLV9uVGM2cHVUemxfR1NzcGRUcmtEZHVYS3lRUGZHM1hMOUdQakE?oc=5",
+      "publisher": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "publishedAt": "2026-12-31T12:04:23.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "US lacks ‘seriousness’ in efforts to end regional war: Araghchi",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQzlpcWJmOS1OdDhPc01ma0VMeER5LVpyQmVTU0xZMTZoZVBIQnBjVlVkSzZERGxyZDdhSS1zaXhiSVFJcTVOVFJpVQ?oc=5",
+      "publisher": "The New Region",
+      "domain": "thenewregion.com",
+      "publishedAt": "2026-12-31T12:02:50.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Abbas_Araghchi_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Abbas_Araghchi_2026.jpg/330px-Abbas_Araghchi_2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Abbas_Araghchi_2026.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Foreign Ministry of Oman",
+        "license": "OGL-om 1.0",
+        "subject": "Abbas Araghchi",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran probes IRGC official in Ali Khamenei assassination probe over suspected spy links",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0lDTzZSN1JsUm8zTFFLTXByTXFhMmhXZEh6ZGEyUkp6ZEdGVjNxSktncGVlOXFDMm55WTloTU5UUjQzc3l0MHNROGxtQzZLZllhR05kdmJvcl9Ob2ZFRE1uWHhUa2JlakJGb3VZWWpla2JNUlI1NVdQY2Z3Y1d5T2RnbXcwMm0teG1KX3BvLWQ3N1VzTHNXU01TLTJDZVFnbm5uSnRDLU91M2JZbXFROFhUdC1HcVgzZ2l2WFVTNGt3UGhXLS1IOFpSY2vSAdIBQVVfeXFMTnktQS1HRkEzS2cwNGVfMjYxa1h3UGVlV3Q2aG13MGxXTlAtMFZYMVpkcUxhMDI5a1Exa0hBVjlJUkt0Yl90Yl83UVNya3RGR0pxT3BOOENqaFBONk9NUmQ2NlBQeWtPclk4RVh2MDRRYkc0MTFnQi0zbFc0VFF0bkNQM0dGN2VrUmN6ZWpHYjdxdndBdEtpYzJaOXI4RGUwZXgydHM1dHhzYUtKdWJaSF9mUE5LOVQ3RHdLVUJCaUswX0QzdDlFRVVKV3hmbUc3UEFB?oc=5",
+      "publisher": "Firstpost",
+      "domain": "firstpost.com",
+      "publishedAt": "2026-12-31T11:58:20.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "khamenei.ir",
+        "license": "CC BY 4.0",
+        "subject": "Ali Khamenei",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran-linked plots in Europe more than tripled in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mYlY4R1lLV3JQM1IydmV3VU9iTmdyWG9MUzNjTlpReWZiUWRRN2U4N1FwSnpuWGkyV2Z4cEplNGgxakI3amZZeHVQXzdEczdwclE?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-31T11:56:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5dGk5MlJBbDlheGRjdm5sRFRKMW9nRGp2UmxnZ2JuS215M21vbEhvRkFsNWk2LXBXWHRONGdxWnBwdmJ5b3pCejk0eHJYUVZvaFJOZk9QaGpEZXJGaXBteEVlZTVnbFJ4UHhUUVZR?oc=5",
+      "publisher": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "publishedAt": "2026-12-31T11:44:03.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-12-31T11:43:09.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Israel Katz: Israel must strike Iran as soon as possible",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpc3FLRW94bjd6cmpMT2ZJamdrckZfZVdBYjMzejNaQkhLbGZkQ2p5Q3NwbDg3Z3JiVzNaZVFYWE1aeDBrdW1pcko1RTJjai1lU01hWTFPVUxsZw?oc=5",
+      "publisher": "Israel National News",
+      "domain": "israelnationalnews.com",
+      "publishedAt": "2026-12-31T11:35:05.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Israel_Katz_on_July_3%2C_2024_%28cropped%29.jpg/960px-Israel_Katz_on_July_3%2C_2024_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Israel_Katz_on_July_3%2C_2024_%28cropped%29.jpg/330px-Israel_Katz_on_July_3%2C_2024_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Israel_Katz_on_July_3%2C_2024_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "U.S. Embassy Jerusalem",
+        "license": "CC BY 2.0",
+        "subject": "Israel Katz",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Israeli municipalities keep bomb shelters open over Iran attack fears",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSEJfa0Y5ZGUxZlJPMzdWbTBJekNzY3FNRGczUEcyem9qdTVQMndtOW5KRlpGWmRhWWRUSEtIZUlQZ3k5aXIwaGQ3TVIyZGhnQjNBRnJvaXFwenZGNUVYSXZsck9nRkR6U0ZaejVoZm9sU0Z0OXpqWUNqdFg0M3VtNmNrRlZ5bG01NkpmTVVudWROYjgxR2hPd0dPNDNiR1U2dGxZSEk2R0kxa3ZEUEZ4aUZjS2NKejVWR3Rsc2hsMTBjR0tH?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2026-12-31T11:21:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "'Complete demolition': Trump outlines 4-hour attack plan if Iran deal isn't reached by 8 p.m. ET Tuesday",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZGltUFRuUS1BMURfRS03WmV4dkprcE5rOER0YVozRERrYWVkYlJwZThQSVRHMVlFdlB0NUtfVC1ZQVk1Zm5JZllHb2hBUzhOMFJqMkl5LXBwRmxKMnRIY0s5c184VmVLRVVzYkIxMF9PSlBKLWpBWmhDTXJwaTEzelZfeEM4MUd6ODU1WXFMbnRIT1NaMWU2Wmc0LUhTSVgtbW42ctIBqgFBVV95cUxQOUZNOFlWUHFaRVlmRVBMS3FldGU0ci14NjEzS2hNT1dsbnp6YlJNX2ZyR1Iyck1hTlRYQW5UdVlJWlppMXpRNG9Fd296dXNod3dYdkFGOEpKT0lVTElQaWVveXZKLWFnSUt1Qmt1QjZIRUhfRERqNFpLZ1lnWjhVTi1VbjhRY0k3Und3ZHN5S0xXS3FKUjlkMmxiYU1BUFRrbjdXUHVMaVdyUQ?oc=5",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "domain": "abcnews.com",
+      "publishedAt": "2026-12-31T11:15:37.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump ‘discussing fresh attack on Iran’ days after Cuba strikes",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbWJSRlQ4VngxY3hhUTRZemJFRDRCOHVzY1FFNVdKdlBvamp2X3MzcXNDajFmQllCS0w4RFNiWDRaQWk5VUtLNlZ6cWZxLWltaHFvM3Ntcy1zVnNjVjlKOUZpSkItTFJEcTllNElVT0poX25GS0hEMHVkNklSUUZDZHllS25sSWNNTWVxUklGa2ZKdXlo?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2026-12-31T11:03:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump weighs fresh round of major strikes on Iran, report says",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmZZQnJqdlNZUHRGNThuckt6Q2RfSk41VkZMUjZJNXBONUNxNnlNdnVpTGpyZkVxSlZYOHhmSHhMRDJlTnRTWHdWanBwMmhKa290UmNhUmI3emt6c0xsXy05bXlZVS1VMzdlVERnMG82Y2ZTc1RaR3dRblROWm0yS3NvZ2VSbWJTd1ZUd2N0VmtQc01lc1UyMWZvODluMHhjRXJlWnZSUWNQQQ?oc=5",
+      "publisher": "Luxembourg Times",
+      "domain": "luxtimes.lu",
+      "publishedAt": "2026-12-31T10:52:13.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran says new U.S. attack would threaten the whole region",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakRvTDNONXFlRDNCcF9oOXJrejlpYk90elE2aUFkZ05EbVFrcjROZnlROWEyWXU0clNvRWRGTDNVT0lxVk51NWNTeHAxd0pLNHJ4dVhjZVd0SlAyc3RacGt2UHB1MUJyOEItNWtIRWFHTklyNi1SUF9YWk84akZpWGRxdVNneWdKdDZ2TVhNd0E1XzcwbUVnVjREY0I4Nm8?oc=5",
+      "publisher": "NBC News",
+      "domain": "nbcnews.com",
+      "publishedAt": "2026-12-31T10:49:43.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Do not threaten us; Iran capabilities to astonish you in case of new aggression: FM Araghchi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUNoay1Ra3daUDFDMnNkZFpaaG1nSWhfXzY5Z2VsWGl4OUtaeXhhNTB0cmRzdmlndzVoNkdES1dOaUo4bGZJWDBBSmVNQUUwWkxJSkpERFRNYy1GSmM4WjRUa1RTOEhreDZuanFNQWlXZHZaVFdYTkhkTEsydFBkS29nUE1CODByNHZ1bU1uaDY2bG1hbE4tazFodDlqb1hTaHppa3c1SXBVRDVHRkdScVhlazVMaC1GcVZIZlRoV1JSMlFGaHRZMWlYVWpKTmtfc3E2ZUVWYXBLVjZvOUE?oc=5",
+      "publisher": "PressTV",
+      "domain": "presstv.co.uk",
+      "publishedAt": "2026-12-31T10:47:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump ‘considering new attacks on Iran’",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVhmaFhoQ1hHS1JtWWNRSExPNm1SSW4tM1puQVhScURIcEEwOGtmTDE2V1JpSExzdE8xWk43NW9Xa3Q0ZGZadERwa3YxU1RKek9uc29BcnczRzd5b3VBVVVUYXlGTGVkS3lyclBqY2ZSZlIxbUo5T0dNTDhiTmo5Zk8tbWYydw?oc=5",
+      "publisher": "Bangkok Post",
+      "domain": "bangkokpost.com",
+      "publishedAt": "2026-12-31T10:45:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Pezeshkian says Iran has lost oil revenues and cannot import gasoline",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TdjFLSFBPVm9KYmQ1YlFzOG01OUk3ZmdNQktPUENmdU1maDBBMWQ2UG9Ibkdma3NwLW0zQ082cWxOcjM0ZXBoemJYWms?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2026-12-31T10:44:13.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Masoud_Pezeshkian_2025_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Masoud_Pezeshkian_2025_%28cropped%29.jpg/330px-Masoud_Pezeshkian_2025_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_2025_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "khamenei.ir",
+        "license": "CC BY 4.0",
+        "subject": "Masoud Pezeshkian",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw?oc=5",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "domain": "abcnews.com",
+      "publishedAt": "2026-12-31T10:43:03.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump mulls major new strikes on Iran as Tehran vows retaliation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWNVbVpWRy1aTzAzZWp0RTlWLU8yNFJsSm5UVnZfN0hKa0IteWpmUzVRaDZEYVNPUXhnQ3otcnROYkZvNFR2OGhOSVFRU0wzWm5jdHlyZl9iYkRPNGFoRGtkd3RnVnNobTkzZ181MFJDRThEVzhuZ2Mzb0FDMDVPWjRWa2dwSDUyUUVId2ZPNXfSAZYBQVVfeXFMTnVwU0V5RFJhWU11MzVYN1J6TGJpX1VQaTc4ZTdLWDFEVUw4dTFwX0JyUlM2NzF2RjFEWU03TkN5ZjFoZ3lwZTdlckhJY2paRE1Pa1ItR1BMeFNod3FSNTg5cjFzUERuNEU3V1ROaU04Z29sUGxOVE5zcWoxeWJ6dG5EWVh0QWwzYVhSUnZ4cHZIYTdqbmtR?oc=5",
+      "publisher": "The New Arab",
+      "domain": "newarab.com",
+      "publishedAt": "2026-12-31T10:43:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Israel on high alert amid prospect of US strikes on Iran within days: Reports",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2hWLXEyMldmeXowcHh1V3dvd0dfc3B2cEprMHlNRjBkd0lLSi1JcHRSMmg2SjFfOV9fVTA1U1ZtcTVjTUpDbFhwQW5TQ292U2ZfR05BMmNsVmlIbHhaZk1HQ2ZXNTlpb1UwU1ltQkc5dlFJWEVzdC14TFZ6U3gzd05scGpYck9ncUZaYUFpUDQtQnhacFJWbzRYSFhBM00tV1VyLWVzTndzdnBTcHBHSEF0SWV3cWE4?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T10:42:28.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran says Israel behind assassination of scientist near Tehran",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVU1jaU1xQlZmcjF1WF9UU1dNX2dnV1oxMS04c3ZQLU05amtXY1hjMmgxUHYxSFY1RnhBWC1ta0Rmb3hLam9kaHBTXzdrMmt5c1lJUUhxOU5faHI2VS1TR21rOV9zMnZsU0QtbXhGa2kwT3Q0T1VxdHdqQ2xIZS1ncTJzQkVpRUVfa09SWGUyRHg2bTNDOXg4cjBzdmVKdGpVczB30gGoAUFVX3lxTFBaNXhlNWNuLVcycUNUOEtYa09vSUxBZFE1QTBlOHNnREo3X0dOQllNTFktYjJxREdDSC1sTENibjZIMC0tSXFGRWlGbFlGd0JUcVZyTHFIaWlLOG5uM2hEQVItcHZkU0xBbkQxT0padDM0UG42MXFPbzVOLThEZ1draGlhSTN2Slh3bnEtNlUyX2pKSHg4MWNuS29Jb1VtOTRGb0NQYmdGRA?oc=5",
+      "publisher": "Africanews",
+      "domain": "africanews.com",
+      "publishedAt": "2026-12-31T10:39:03.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkNrRC1jOWtrQUFIVHRHX0xnUWt1d05NU2JhWk9RZUZaNjlGTndZMUJBMkpydFktWGY0RGEyblpqeTNVX0hPQzhjdjNkWU5OTGpudUY0by05cndhcm4teUQ2b1NVLVVwRWFMRldvNGtJN014ZFRoSUhsZEI0NkZJMDEtUVljYkNLam1lLXB6a1R6bDlwYk9B?oc=5",
+      "publisher": "The New York Times",
+      "domain": "nytimes.com",
+      "publishedAt": "2026-12-31T10:23:26.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump says he's 'willing to live with' final US report on deadly missile strike near Iranian girls' school",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM3h1ZU5xZTdVZkctejZnVk93cGxRX3RqZndScThpVk0xdDlEc1NMX0JKbEJiUE9wbTdOMzJsR2lVOEtrUFA0alIwN0ZZRERDWTUzYm9EalRuM1NLWDkyR2ZJM1ZuamVtV2hIWm9Ib1RweXpveEx5OHpjSnUzUXZVamNVSm1fejlJMmJaWTRFLXR4Ni1EY3RpQ0UzRkbSAaIBQVVfeXFMUFN5MjYxeDVlckhhekM3OWZ6djZOanpPTW1FN3BWNWZITkdqV20tOFJnQkloRFJfVF9mMjRvM1EyNkFNazJwQzhLc00tNUxUYkxsbkhlTVdTc2psb3lvV2xGMWtjSld0bTI0RnNZV2NETmh5YVFrV2hCa3RsZmo2YkJWWXp1ajQxdG5yamNoczUzT1U2eDJRRWxCWkF0OUtTakZB?oc=5",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "domain": "abcnews.com",
+      "publishedAt": "2026-12-31T10:20:16.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iran’s Energy Crisis as Described by Officials and State-Run Media",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUIyV0ZvSC1oeV9VcVhfR1dONUZwQXhWek9neHV4M2NBaGhKVWExaWpmVF9QZ1FlcE1odThGMEdPVV9wSS0wZFdRd0cyRHJTSmZ0bkJwUkdvcng0bzAyQ01BNTNUbmtEeTg1NUFFM2hlNGhTV1FjMkI5M192Ymh3Y0VuUHBjZjZHdUI1Q1RfR2RsakZGanVLSDA0ckxJcjFv0gGmAUFVX3lxTE1JdDh0cjN0aGNiSWVERmpISDIyRTFSd3psMG13ejd5X2tydnFJMlpWOV8wOW9oWjg0THEtc2w2OENETjlBR3dnSnJISVBQLXlLNzYteHR2cWRmZzRUa21vMHk4TWNoaFBiSXNCeVFMSEpmNUF0dEJrWGQ2WFgyaG9mbVFHZnRjMlNURVd4Y0kzZ3plWklldkNlNlJHbnFfWFVNbzF0RUE?oc=5",
+      "publisher": "Iran Focus",
+      "domain": "iranfocus.com",
+      "publishedAt": "2026-12-31T10:10:21.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Netanyahu announces support for any attack on Iran and reveals a military plan that was postponed six times.",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fcFF4eTdqZTNaNVdyWVJxM29nX1l2b00wbllaMFY4b3pPRFpiMWV3LU94RU5LSEpsV2drbkFMVkJrUklkWTA2Nk9MQWZ0RXl0?oc=5",
+      "publisher": "شبكة يافا الإخبارية",
+      "domain": "yaffaps.com",
+      "publishedAt": "2026-12-31T10:05:23.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Avi Ohayon",
+        "license": "CC BY-SA 3.0",
+        "subject": "Benjamin Netanyahu",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Channel 12: Israeli Concerns Grow Over a Possible Preemptive Iranian Strike Amid Rising US Threats Against Tehran",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HdDdMeDNKX0FpWHZTOVB1bHd3OUZpc0NFQXZqQUdFWm9aZTAzZ1R0Z2R1RUU1anpOS0xnbXgyLWVvcXVkQ205WWJzd01KTUN4?oc=5",
+      "publisher": "شبكة يافا الإخبارية",
+      "domain": "yaffaps.com",
+      "publishedAt": "2026-12-31T10:05:23.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Europe gas jumps on Iran strike reports as 2026 prices more than double",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZG9JNDJ2OTRhMTZvdzNfOGd3Z3p6Y1gtUV9mLWFLajBELW1TSlVBdmY3X3NFUUZCc1lZSFFJb0NZSTh4SVp5akFYMWh6MEpkaV9CSGljTm9xZW85RXJHX2o2Y09NQ29EWHNXc29XUElKQlV4UlZkNzZ1MnhPcEpMQWlJUURNOEU5b010a3J0a2FSZlVsVl9nWVB0Wkp1dw?oc=5",
+      "publisher": "PrimeXBT",
+      "domain": "primexbt.com",
+      "publishedAt": "2026-12-31T10:02:08.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iranian Regime-Backed Kataib Hezbollah Faces Difficult Path in Iraq",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRkN1pPSnNIV0xBTDhRZkNVQ1lINFlHR244bWJvc2RLSVBUdnVxSUxBT3NlOWRKREV4ZTdKS01Fdk9LRlVsMHZReFJGbUVWRjUxN01rV0wzdzZJTEI0UXFXMWQzdnUwVDhSTnBFVjJLd3JXMll4ODd3SUdZNGFTd3dOV3dmTXR2YmpJMGZQYThGWnZWTW5PN0NCak43WndzRkE40gGoAUFVX3lxTFB6ajA5WUZLLXhOWHpfNnB0WGRuTzZ5c2FOeWdLYzkxTzFUU0ZlU2ZBVGtNYV9tcXIzUGR3amd0VzJ6czVRekpUaktMZlZDSHUweHg0SWY2VkVNS1ktdmFhVl9nVTZ1Yk5kcWlGeklxUXpadTlSc3FCMFhyeC1iUzJUdTFycUlXUVNCX2VERG9LVnRndzJ5MTRPSlRXM0Utb0RKemo3MV8tRQ?oc=5",
+      "publisher": "Iran Focus",
+      "domain": "iranfocus.com",
+      "publishedAt": "2026-12-31T09:54:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran blames Israel for killing of IRGC-linked scientist near Tehran",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGNndm9zb3BpMWVfVU5pcnJiZ05RbmNMQTRkUFdlb1Zjc0w0dElneDVIVUxuR25rcVhfOHZPbVdJbFpCaVJGSTNCbDg5RjlaWWRMREI2eUhCamRfUlJ0MGlEQXJYLXQtQlZpTmNtOV9veWlIWThoc2hVcDJvWHhYZ3lzcjZWLWNmSlRPOFhUWXIxVDhoTWJTNTB2aFl0cDFRRThCSW04VWljWE5EMk03dA?oc=5",
+      "publisher": "Türkiye Today",
+      "domain": "turkiyetoday.com",
+      "publishedAt": "2026-12-31T09:47:18.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+      "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+      "publisher": "Euronews",
+      "publishedAt": "2026-12-31T09:38:04.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump reportedly considering new attacks on Iran, US media say",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakJGX2JQS0dXTVp5a0VZQmhEV0c0SUpkRjh4eVhWZTBGOEhZNlZaOFBuNGdLNmxpby1wS3Qwd0ZVeVhHUlhlOXQtSWtNN056S1BaTWhSOG9xTXBBYzZEZmdWM0dLYV9pRWtXTFJHM0NmNmNORVdjVTIzaDJmQ2NfQS1zYlRxNWxISVpaeUI0Y2hXLXEtblNtNk4tR2dIYlJFR1EteUxNZ2dodTBSNldwb01QLXdtOWc?oc=5",
+      "publisher": "Euronews.com",
+      "domain": "euronews.com",
+      "publishedAt": "2026-12-31T09:38:04.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -763,15 +1351,15 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFFxTl9XZ2c2NmpzSE1mWVROUldQYlRsczFLMnBxVldPd3pkNDlRM25FVElQand5WXhKbjVkSmNXRGtpbHF0REYxY0EwR0U1OEsyQ3dnbkxZbTRCVlE5eTNzSGtYWlluTVZ4MWt4c3ZaNmh3Z3NQdk0wR1FZc2xyazY1OXVHVEtDNlV5WGNOWEZDNktzTHN1OS1MZ19kQmVZYlNhZEV5MTFRVTR5RWlGZGpqRk0zVWxhUi02eFdmbw?oc=5",
       "publisher": "The National",
       "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-31T04:58:21.000Z",
+      "publishedAt": "2026-12-31T09:37:57.000Z",
       "via": "gnews"
     },
     {
-      "title": "Iranian media broadcasts video that depicts Donald Trump's assassination",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQem9iSVFZVm5reU5TdlRDbk9fRTJhS244WENGQkdjRGs2eFgzdF9ETlhpWUxRLVB0d2JDb1otc1VBeXUwQmhDQk5nNjhjYXZFVDVHTDZTdmJsemJuWUtDa2R5Q0RGaFVoZ3VJTU94WVkwZ2Z1cGVVU29MMU1qT1F5aHl2NklIV01BNDdob0tncTlIWk5lekRnUlU2LVJrZw?oc=5",
-      "publisher": "Sky News",
-      "domain": "news.sky.com",
-      "publishedAt": "2026-12-31T04:53:39.000Z",
+      "title": "Trump considers ‘more destructive’ US strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0RqSjdTQmluajBfNlRHNG94YzdOYTk4R18tdGdodDhUUm1WaklrUExQU25xOFlJUnFtc2lJeExpZFhrbG9wbUNXVkxxOUhsMFhmWHNoNXVyLU5ERjdLZ2w1eDhGN2R0ank0eDU4aXNwUDF3Rmx1NHIwcnhCWTRCcXdzUDFhR0dQWU5rMTFXN2VKc1NmQ0VOeg?oc=5",
+      "publisher": "The Times",
+      "domain": "thetimes.com",
+      "publishedAt": "2026-12-31T09:28:43.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -785,531 +1373,27 @@
       }
     },
     {
-      "title": "Oil rises on fears of fresh Iran attack",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5",
-      "publisher": "Financial Times",
-      "domain": "ft.com",
-      "publishedAt": "2026-12-31T04:47:44.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iranian military chief renews threat over Khamenei's death",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KWC1yaW8wUUU2azZiZFNSajIwMTJuOFktV2lPV3ZOT0I4UU5Wd2F3LWhWRkp3RHg4bWlEdE1RQjBpOTNQRmdtNW5vMWlyVV92b2ljNUZuOF9xQQ?oc=5",
-      "publisher": "Israel National News",
-      "domain": "israelnationalnews.com",
-      "publishedAt": "2026-12-31T04:29:23.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "khamenei.ir",
-        "license": "CC BY 4.0",
-        "subject": "Ali Khamenei",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump mulling fresh military strikes against Iran: reports",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFB2NXRKUVZJbUZEU3ZqVlluY2FKcFo4UDN1NVFqZ1dwRVpVR2VLamJsRkVrRDZNVENlRUY5NWtRS2tVcUxFV0VFdlo1V0x2S3NUQ1VoYkF5bHowRkpfckxxZEFlaHRGajdYNnU0ZW1nRllTLTZPWkNQeHF5Yzk1aXVmY3hkbnZFc25NUnFDVjROWTY0?oc=5",
-      "publisher": "Geo News",
-      "domain": "geo.tv",
-      "publishedAt": "2026-12-31T04:29:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "US Treasury says it has sanctioned more than 319 Iran-linked targets since August",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CdDB2UTBJdWtRcUZEMEdVM0ZwaGJzTXhXcENfTDF2U3BpLVFiZ0JPa05SWjc3a2ZraWppYnV2a2VtUDNKN0xKZ3FPTkk0a0FvN0E?oc=5",
+      "title": "Iranian hardliners dismiss US overture as others warn silence could mean war",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Dc3Q2YVZQWkFkSklLYzJCVGVJbWoxRnBUb0Vlay1EUHk2Qm93MDdFQUpkMUsxT0tiU083UnRsbFpOMmRSdkNmMWdmNDd6ZzFNMVE?oc=5",
       "publisher": "Iran International",
       "domain": "iranintl.com",
-      "publishedAt": "2026-12-31T04:20:22.000Z",
+      "publishedAt": "2026-12-31T09:15:15.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israel on high alert as Trump huddles with aides on whether to renew Iran strikes",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWlQRllDQkFnZE9EbjZ3bXhmY1piOGpmdF9ta3NmUDlRNmFvY0tZQmhKYzUwWXluc0NFaVpXYXVfdjlGR1E3amdZSWhJSlA0SW9jaUR6UGRmYS16TV9TT1dNazBWRm5xRnVOS3FSWWtUV1h3T3JjeXlnWVMtd20zbFdGLW1MOWlpQTZNRVhBaWlEZnkxZm1MTkprczVKNzR5UEhHZ25KNk1Kek9pRGFQYzh30gG3AUFVX3lxTFBWUENndTBHcWN4OTcta0VzV1BmX1NlZEJnYnMxdTFPa3cxdkFIZVlJMy1QZlpUVk5NWEEyYlp2Z25zZ0VBTjNTWU5ib2luX0RTVDgtTThKNGs0b1loQ0pLNDZIa2FYaHJGRmlsVTJ1VEd5QUFuSVdBS3FpbHFRZm11b1BaRTJBZjdvUFlsWFlpT2stYlNzcFMzWU4wa0ZMeVd5X1l1WHl3QUFEb1YyZnByM25uYkVlUQ?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2026-12-31T03:50:48.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump weighing resumption of major military strikes on Iran: Report",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZDZlak5HbmJCazdRclQ4eEFRNUhOVngxN0ZNZWFZLTIxUlQ5THdKR2FnQzhaUEZNX2d2ckVMVmNPb1owSFAxY0R4ajk4WVQ5d2EtRk5ocTkxczgwQWlrcEtwdGRCWnRGU2x2U1gwLXVvNnRKTHlWUTNQVkZFTXA5Ylp2UGl3dnfSAYwBQVVfeXFMTVdOeXZNWTJLU3VPcThVQmg0VjJEcUZHZkIwZlQybkVSR1B4REhic1lZWFVUQkVrbEl3ZmhWWjVWLXhBa0hSQmgxUktGZlFtVE45VjRzV2Jrc243THpmZXJjTTQ4eWJZbmk5SUhZZlRPWkZJdGpPbnJoeWVnY1psbVBMNkd5cTFiZTU1X00?oc=5",
-      "publisher": "The Hill",
-      "domain": "thehill.com",
-      "publishedAt": "2026-12-31T03:36:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump Weighs Fresh Round of Major Strikes on Iran, Report Says",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkNkX1kyNHRIZEFYemhpcEpKSTZiTXFHSExEMG5kYjJJR1pJY3o4Zm1NcU9mTDVwZzlvZWJJaWVldGM1TzJmZWFCVlFyOTZ6QTloajdjQW1oTXFzeXB6eTFmand0S1lfbU4tdmY3dC1MTXF1Sk1KcjQ4ZzgwSjk3MkFuVURBMFFnZXBKaHpPb2M5NWp3a1lFQTA5dzYzc2haUFZxeklhQ3dCWm5naXc?oc=5",
-      "publisher": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "publishedAt": "2026-12-31T03:33:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LSTVHajFQb2M0Qm9oRzcxdXAyeVQxeDllQzl1R3NmMHZSc2xXTHNFa0k3SVNUUmtYRHpPYkl0MjNmU3ozTGJTMUtLVkM4OFo5RUE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-31T03:24:37.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump weighs fresh military strikes on Iran as US national security team reviews options",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdGlaT09LN1hCOGxfZ1l0SFc5Rlp5OTNYOXhBT1J1b1NCTThZMnNSRTBGWmdrT0RFQUxGazBMaW9jek43ZlU0OG1Ra3k4ZDhhUUJrVE1nNDBhTGM1OG9jd25jUzlYaVpHOS1yUUZ3ZDlxMnBIdTljX2RSNTZkVURPVVZjV0x3XzZXdEY5ZUZyTzB2VmMzXzJCVGtWZXdvRkFXSFV1NEhuQTM4aVRvZDhBZTc0YjhqajVsNGRsVXNuV0lFWHVRS29TWHplNU1ITlpxeGJZR0NoMGlRbGFhSHJEc1k2T2tNeHBPVW5nSlNzaEtuQdIB-AFBVV95cUxNQVl0SF8wMDYxbXRCdENFa1E2TV9yZkxWWks1Uk54WTJMNGJybXd6QUlRZzlkUnRBc1JuNjRhS091clpIa09rY2JlVDNGZWpEdFA5ZzZHNzVUN21UVklGWm5qYV9vblRhdzR1LTNTRlBTbDJRbmUtbDZFam9XaWtBalU2aW1JOGI0T3NnWEpYUTJTZ2ZUZmExUmJSWnFveHRCcWtNTFppcG1nUFVLMXpsVzR0YVBoR1N0TkplaEhOUXQta2d6elRoXzdGZktVVE5ibWtMRktMMkU3LUVoUkdXMGgtT1ZMVjN6eFMtX0Zjbm5uc0czMGNkbQ?oc=5",
-      "publisher": "BusinessLine",
-      "domain": "thehindubusinessline.com",
-      "publishedAt": "2026-12-31T03:21:47.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-      "publisher": "Axios",
-      "domain": "axios.com",
-      "publishedAt": "2026-12-31T02:57:57.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran releases AI video depicting Trump's assassination",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHMkNId3VZWXlpVW43S3JjRThQSS1naFJaTk1vcW1abjdVdFEwalhTS01oYi1LRE90YzJiZ2RMbFBCcmpGdGM2czJuUzg3WkxMcjZKRVFB?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-31T02:38:38.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
-      "publisher": "The Guardian",
-      "domain": "theguardian.com",
-      "publishedAt": "2026-12-31T02:32:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran hits oil tanker as December attack toll grows",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZV9oSlluSzdQSEkxajVLOEI5UEE1eTIybmFIdGRiTS1SNzVydkQ1TzZNcWdJODh1OXlwR1JnVElGMlI4QklITFpIODVnNHBWWThxQmExb05SWDdUaTRUZURNQ1o1c3luSk4yZmE5VGsxRFRhZXNaVWF2RW9ZUmVuSkxHXzc3T2F5T29GQWlvZlUtTFNkREg1YjlON2FKWFRKT0JYaGhtT1FwZnRmZHc?oc=5",
-      "publisher": "Upstream Online",
-      "domain": "upstreamonline.com",
-      "publishedAt": "2026-12-31T02:26:12.000Z",
+      "title": "Iran ‘ready for war,’ has capabilities that will surprise adversaries, foreign minister warns",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0hOR1ItNWlMWmsxLWNSZG83WkxrZlE4dWd5a0Qxb3QtYS1hS01XRy1hOUZBRy1kbGpqa29sMUFqcWM4dkppS29UYVhFZ2t1YVE0RTZqM2pSeVo2U3cyYU5pcm1Oem1LRDY4TE5DbGRaekdlNjJaR21scmhnWnNndGZUVnplaDlHTkUzMjVWZHo5Y0lfOE1YelhkSUJHajNETzFjNzJDYzBnTlZla09tNE9sYTQ3MUZEc2l1aEVrc0NPdWZmMVpjR0dRZW1VblMzM1BV?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2026-12-31T09:05:54.000Z",
       "via": "gnews"
     },
     {
-      "title": "Is Trump preparing to bomb Iran again? US president weighs major military strikes as Israel goes on high alert amid Strait of Hormuz crisis",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPc3BqSDlBZnFOQ2w0SFcyTnpOUnRXdEJZbktlVjZqSlpxNzVHZmI0N0hTVmxDdzlqNGJ3cHA2dGtNYzU0RFNWTVRtUjdsemZaa0pkTFptZDU4VkxiaE10dWZQcUJEend3czBsaVVOUml0dEp3WGJweE5KOGJORVpRMGxoTHlUV284MGNuLTBNSTZKeVR6ODhaY0p4SGhNdDh0Zy1oMUc3dk9sTjVKekllWVBVdWRFU0xfRS12bTFRSDAtTUp3Qk9uTFlXMkV0NTdUQmtXVnkxTWJlTjFWRXo2N2JpblNVLUhxR3Mtckdmb1VKUl8tSUJ4Q3ZybW1SLVRHVzFZVVZPalpRaGpIdC1z0gGUAkFVX3lxTE5mTTJzY0ZSbjBNTjBXUGZqcUN2Z3JvME41MU0xNGsyWjJCc3poU1NtNnVnR201R3VOMVIzREtKRXlHbEJrbmhCcW9qUEtfQW9yOC1OelhJRVc1blZpYy1QamdTbENuVEhVUGlNOVVRQ3ZPU0thaHNmZ1ZPeF9NcWZ1TjhhY0dUMlFjX0ZZcW4tLUxPcFBsNWNxd1JHR3gwOGpYc1l3VXRaV3NPYTNZOWlWN1FHcnJYXzRVOFdnTjZOZ19JSVdZMWxhR1B4OG0yWDJfSlZ1Ynp3TE9kS1Y4U1lkV2hJOGpSSFQ4VjcwNzdYbm5zc1lwTjNFY2R1eFdzTWJ2NWZjVkdBMEx1RktYdXNYN01vNQ?oc=5",
-      "publisher": "WION",
-      "domain": "wionews.com",
-      "publishedAt": "2026-12-31T02:21:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
-      "publisher": "The Guardian",
-      "domain": "theguardian.com",
-      "publishedAt": "2026-12-31T01:36:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump weighs major strikes on Iran as Israeli military goes on high alert – NYT",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtQ09ZRE8tQmktUVJKY1FBX3JZcWRBSTNOOENrcGdGaS1iTEFPV3lvbVZta2NmRGNJQ3ZrZkVBUmFfbEtvbE1DT2Y5Z09keC1FQ2c?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-31T00:53:47.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publishedAt": "2026-12-31T00:00:00.000Z",
-      "via": "feed",
-      "tier": 1,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump says Iran may be source of ‘powerful’ Cuban weapons",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV2s2N204Qkc0bTVSd2szZDBCajV3MTVtSWRPUlFhc1Y4Q2N3SDRmUTNxaVRJd2hGdUNNNnNwOWFZZVZSN09iZkY2X2dkOEVyVkNxbklqSGVoOE4wMkJUWDJUTnVkV3l2ZGZkTXNrREgwa0VFWmtsWlZpSXBtdTBTTTBCSldNa0N4b2M3RkxCcEMzV0RoNU5jY2pzbEJmNUZ6ZGxYSVh5cFk?oc=5",
-      "publisher": "Luxembourg Times",
-      "domain": "luxtimes.lu",
-      "publishedAt": "2026-12-30T23:31:04.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran retains 70% of missile stockpiles despite US-Israeli strikes, intelligence report says",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3lubzNxM3ZGU2VZLXlhMXlJQ3FZTVVxbkZxQ0tYT1BnZDQwaldlbkJ0a19sXzhSdjBTeXdodnE1bnBFcnNFM0xVRGV4ZUQ5UEtJY3VXTWhodEN1VGZ5NWRPcWNBWHEyX1VzMkROU2ZQT0gwbmFhXzJuQUduMjAyOUx1b2J3dnBKMmUzMXhLNWFmMFdlOV9UN0tCeURsZTJwMFhfLWV5VW5FNGhVdzhEMnE0U0h1ajgyekQtZzB4aHctcEM5SzhSSFBOY3pXd9IB4AFBVV95cUxPZGwwbjJRZ3VMZzNGeXV2amZtd0xUQnpRSE9WNzVzZXFmeFV2MDdDbFoxOTc0ZC1xUXNJeTI1RjhHNjRaU01qUlZ0ekVlSkF2ZWFoWWdxSlpOcGZINEloQWY0aHhhcHdFUzJlZ0psQlhHTWg0cjlkc2JTeHZJVEhuYnNHWVlfSlNucVp4ZmNaQ0xZWXZXOG9oUURRQkxHTWFqVDViN3NVb1V4R3FNU3c5aW9jTW9LR3lEcGhYWEpycnZGdE0zclhkT1B1LU5MTXhzR3dYWU12MU9OVlp0dDRCdg?oc=5",
-      "publisher": "Gulf News",
-      "domain": "gulfnews.com",
-      "publishedAt": "2026-12-30T23:28:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump Gathers Cabinet Officials to Consider New Iran Strikes: Reports",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoYUh5MTl6TXVIUjRpc055Yjdua2lVc0ctZW5XcFJ6cl9GYWcwSjBUR2hZN0h4QVJHV2ZfV2V1WU5jV0lzaWdPUWdOOU1SYWc3eEtpZlRZTmhENTdGNGY2S2tWNGQydzZ3c0FDU2NXSWxmN1lYbnVja1JCd0g?oc=5",
-      "publisher": "NOTUS",
-      "domain": "washingtonsun.com",
-      "publishedAt": "2026-12-30T23:26:55.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran and the Gaza War: Tehran’s Two-Pronged Approach to Palestine/Israel, 2023-2025",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2xHNXFsY1VqaFdMMzlFV1l2WXFHMGI3VFc4Y2pHOGdfSU1kODJDSi1fYzlRb1Fab2JTUTRrX1R5b0FaNWJPR05qWU5sODVQQlZKamFPTWpPOUVzWnZkdzJmcXUxWTRUSlJsa2hRdVF4LTVibkIwNVlEVGo4MWxMbFJBcU5uTjZReTEwZXhMTDYyQzQzajdtSm9EYjJrM29wZ1RVNHNKcFJhRnZhNDZNN0RLVDdzZw?oc=5",
-      "publisher": "Arab Center Washington DC",
-      "domain": "arabcenterdc.org",
-      "publishedAt": "2026-12-30T22:51:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-30T22:23:13.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump considers resuming major military operations against Iran, Axios reports",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaklDWF9fdk9HeTVwZ3FILUNqaS1OQ0tYdDRlQXZTcFJ2SlJZdFRjS1EwQ0YtZjA1WmVqWlVtekhJOHBmOEVoT3VWUjFncHg2TERmN2ZFS1BLQ0p3SjhSUlNXVFlhMDFYSHJIWXQ1bHhBVGxaRGRBMUVOcmtfYmN1VFFra3g1OFhuMEYwa1dvaklMeTFKN3pGUDJzdThtWEpaNGZoQXlUVHI4VHVCTlE?oc=5",
-      "publisher": "Oninvest",
-      "domain": "en.oninvest.com",
-      "publishedAt": "2026-12-30T22:10:33.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump Is Considering the Possibility of Resuming Hostilities in Iran — Axios",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1pMa0pDLWE1UGJ5UjJJZEF6c1lRNW5qbUg5YnRadW92OS1Ba1Y1WkVEMjZjdmRBOUVLQ3NFM1A3aV9sTG9hYi1ya1liWXRMRkxHdjI3ekNOdExjLTEtMmpZaVA4MWkzclNYQ1FSdkRhZHZNcVRBOUlIOTBOb0U3dlRZWXRVVEMxYzdYQXhLZUlESkpxWWI1cEdPUm1JcXNCOGlrbEFmSGplZw?oc=5",
-      "publisher": "Oninvest",
-      "domain": "en.oninvest.com",
-      "publishedAt": "2026-12-30T22:10:33.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iranian state media publishes AI video of Trump being assassinated",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjZhYnRQYVRlR3V6RFJBTXJzeHM0aGRaVzRfN3lzT0paMUJSUlRrVi05dTdHOHdJS1p6aXRCd0xGdDR5NmV5NjQ1SU1hVmFCSlFEU1d5UmJCX0dsLU14TVhGaGw5aDExSDF0M1FTaHVWa0RTUWhCQkJ0TkNjODFaU0lXc0NqWTFndTdnN05NU2piMkFraFZqWGx4RWFYYW9aZ3ZZTFRNbV9RNWVyUVRvMVZCak9JUVBPb1BRdzRna9IBvwFBVV95cUxNa0J3TEt0czI5b0Q1LVNwTE5lZnVaMVZOdmJBUENuY0E0dnUtSFR5VFVhbk4td2VHOWxHNl9OYVVsWGJhbDRSazJQZFloaFlrc0JKNHc4eTJZM1NvbFhrbkYtREhTUVg3SER3V1gtdmcyODFGcHRPYTc3X3ktUUdablFyc2c0OFBwdDlPTXlDbmM4MVBvVVNvbTliV1hwUGtmelAwUzB4QVpkaFp6QzVOSWxvVGZzTmYyd25fQjVMdw?oc=5",
-      "publisher": "South China Morning Post",
-      "domain": "scmp.com",
-      "publishedAt": "2026-12-30T22:09:22.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iran Shipping Update – December 30, 2026",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVlxOXVxOHlSSl9SMzN3WkZfX0N5dUxnek9KeEpWVy1nZmZFUUlTM21yRGNZQnRERHVrRDZtZk9hRXFkR2VEblN4d1JrMWVjZU5MUEhFSy0zampUMGxXY0l4VFlzOHBXdUJnMkhHMk4xWHY4T1VvRy1KangteEs5NGQ5cFhUSWFiVldvQ3cwWEs?oc=5",
-      "publisher": "United Against Nuclear Iran | UANI",
-      "domain": "unitedagainstnucleariran.com",
-      "publishedAt": "2026-12-30T21:56:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Naghdi: Military Deadlock Leaves adversaries No Options",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSEFfdmVVTkxGXzJKZFRoTW1LVlNlUEE3Uk5RdllPd05kQ19sRVdVRG00UmtNRXF0UmZvN1c4WGFNVnpyYUxiZW81bkdtRlhLSnFIaVRRSWUxVjN5X3EwUGdBTnZYZERyWlBxeVYyYU5DRkJKVFRlMEZBZzVGa2M?oc=5",
-      "publisher": "WANA News Agency",
-      "domain": "wanaen.com",
-      "publishedAt": "2026-12-30T21:54:44.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel on alert as Trump weighs fresh strikes on Iran",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlFFT0U3TTR0enZNNTFSV2lsMzNuMUVGQXB5TnB5ajdxbHE3YnlJbXc5Q19FM3JyWTBLR0ZDNkI1UDFsT0o3OFRaUWYtejRQQVRINjA0eEt5SnFZSnRac1VlckdITVQ4WS1JNFE3cE1qbTgyVzdfX3J3TnAtX0NadU1zSlhqVDQzaElUU0Zkb2UyM0lNRE51WQ?oc=5",
-      "publisher": "Israel Hayom",
-      "domain": "israelhayom.com",
-      "publishedAt": "2026-12-30T21:28:16.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump to discuss Iran with top national security advisers",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04bW5HeDdMUWxiZVRmeVpaMTRhSEtmSGxDRUlXWjVkTHZnVjhFVE11ZjBlR2tKbnJhcGlrRWcyNlE3YnZqOV9MS2ZtOC0?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T20:35:26.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump convenes Iran talks as Israel goes on high alert over possible US attack",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cGYycGVyOHEzZjI5TjFZNjZzVjNMZU1GYnlJcHZMNEF0V3pOM0ltakMyaXBBYUQzeGZZb3huZVdiNk9oUmdQeXB4bVBLYXFjNXA5UWJB?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-30T20:33:07.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "US presses Turkey to halt all flights to and from Iran",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zaGFZeU02RDJ5QXZVS3hreGFLVi1mNWRwaGY1NTczZURWZXhUbXpJMzVWWktDRy1qZU5zaDhqU05pTEQ4aWg4S0hJY29xN1R6dlE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T20:21:27.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran’s security authorities demand footage of mourners at protester’s grave",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tZHliYzhObU9aSmsxVkVIaTRUME54dVJDcHdkdF9pUmE4Tl9GZGNhanU4dlR1Y1otY1hpeGJvRjVXNzAtUWg1a3pOSWM?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T20:19:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US Strikes on Cuba Threaten Another Iranian Foothold in Latin America",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ0hPbWRabk93LTRFN2R3eVQ3MTJnSHJjVkdCTVFta0hKaWtYY2p6cWVHNU8zN2xLV3hCQk5OQ1NvVzdKRGFpeUhvTEpHNnVUOXo4UEkyeXpWRFQ0XzBxZmJ4TW1SdU5ObENjMzVKVFBCQ0MyZ0lxQ3c2TlJ1eWJWVkU3Nzl2alh4cnJtWllhaGd5eVB2ajItWXlQZWNEd2pvMWF2bjJFYk1ub3pO0gGvAUFVX3lxTE9CWUd3emhZN1lmdVRaaHdnc256WDF4WUlhYVFYR1NTLXFLVXE1aGFWZkZzZ0tTMVBnVzhRLVBFUE1hSTd3aVRoT2o0NWRnWXRBc0piTUE4M2JhQTVlanFGQ0ZaRWVGcldjLUF0TG80eXdCWjV1WXdTY3lERXlJQ2xJNVo4ZGI1dFZzREdWVlRKRFp5eWtUVVlMTTdzblJFeG9XRDRzRy1MWVMxZElHUkk?oc=5",
-      "publisher": "VOA - Voice of America English News",
-      "domain": "voanews.com",
-      "publishedAt": "2026-12-30T19:28:42.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran seeks to hold US accountable for Minab school strike",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1obWh4YnA5NTNYMnlxbUx5eEhxOTY1MjFBQVV3Zm1PV3liTVktNFVmWVY1bkZudDhwc2Q2WFNiU3FLNUN4R3BMR0ttUWhjY0tjTVE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T19:20:01.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/BANDAR_ABBAS_%283%29_%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%DB%8C%DB%8C_%D8%A7%D8%B2_%D8%B4%D9%87%D8%B1_%D9%85%DB%8C%D9%86%D8%A7%D8%A8_%D8%AF%D8%B1_%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86.jpg/960px-BANDAR_ABBAS_%283%29_%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%DB%8C%DB%8C_%D8%A7%D8%B2_%D8%B4%D9%87%D8%B1_%D9%85%DB%8C%D9%86%D8%A7%D8%A8_%D8%AF%D8%B1_%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/BANDAR_ABBAS_%283%29_%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%DB%8C%DB%8C_%D8%A7%D8%B2_%D8%B4%D9%87%D8%B1_%D9%85%DB%8C%D9%86%D8%A7%D8%A8_%D8%AF%D8%B1_%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86.jpg/330px-BANDAR_ABBAS_%283%29_%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%DB%8C%DB%8C_%D8%A7%D8%B2_%D8%B4%D9%87%D8%B1_%D9%85%DB%8C%D9%86%D8%A7%D8%A8_%D8%AF%D8%B1_%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:BANDAR_ABBAS_(3)_%D8%AF%D9%88%D8%B1%D9%86%D9%85%D8%A7%DB%8C%DB%8C_%D8%A7%D8%B2_%D8%B4%D9%87%D8%B1_%D9%85%DB%8C%D9%86%D8%A7%D8%A8_%D8%AF%D8%B1_%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "نادر مظلومی",
-        "license": "CC BY-SA 4.0",
-        "subject": "Minab",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXJvOGxyckY4QTNMQXdqZ0REUkpReFNMY25XWTJpZTNOQXBvRmJOUHk4LXBYZThtOFhSWkRpenU4Skt0elBfdEMzaG5MTVM4SnpMRHJ1WURtSjI1ZmY5SUYtUTNIem4tOHNvUktybTBHN1JvSjNDTTMzMzVqU2x5QjAxYUsycjB5a183b0tZeDhETC1wVlZsN0l4NkwxcHVJU29nNk5HMTdCdXBBVUdLX3NYV0J6d9IBuwFBVV95cUxPRkxpM0dPbzN0dHZDQlAtQndidy1iMzhONnhJaWpaSFRobHB0MUxMMEhfY1k2Y1BXcGJuQ0h0SG9JSFVKRG80NEc2dVlMVzJMSVBPMzNfd0xYVEhtSGREd2tSMElNVDN3QWg2MnZBNENocXJCWXBLb2wyNUZOc0tCQ0h1ZjBvai1xSXZWcVZVYzYtb1dhdnZMQ2JCZk1EZExQNWdVYTNhZGtXaGE1bjRBU29wdGZ0VVRXckpR?oc=5",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
       "publisher": "Al Jazeera",
       "domain": "aljazeera.com",
-      "publishedAt": "2026-12-30T19:10:04.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
-        "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump officials to meet on Iran as Israel fears possible Iranian attack",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPMFRyYTNOQTJhTXpQekVLOHIyZVRLTmtXUU5BekwwX3VqOWs3VWVzdmdSZDhVLXdFcXFITVJhcHhWU2pUd29NcGZxbW9EMEhnQndXOXRwR05xUQ?oc=5",
-      "publisher": "Israel National News",
-      "domain": "israelnationalnews.com",
-      "publishedAt": "2026-12-30T18:32:00.000Z",
+      "publishedAt": "2026-12-31T08:58:38.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -1323,111 +1407,11 @@
       }
     },
     {
-      "title": "Iranian daily publishes 'new image' of supreme leader",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9neXgzRWVabzBpbFA4aFQ0TFE2RVNsNWFxQWlDX0FVanhVdVBzMmVIQm5hTmVpQWFRRHNuRlpPMEk4VmhVcUZ2US1EMTVmZDQ5Ync?oc=5",
+      "title": "Iranian rial falls to 3.01 million per dollar on fears of renewed war",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkVEJsbTd2TkhLczBSbnVFN1Q2d2Q0eGhfVUstLS1KOHQxeGZPdkpoUEZBbVdpOFZ5ckRwUmtUb3NhMi1SM0U1MnV6UVM?oc=5",
       "publisher": "Iran International",
       "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T18:06:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-      "publisher": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "publishedAt": "2026-12-30T18:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Bessent says US helped ground commercial flight with Iranian military aboard",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnU1MFRlMGtKWmc2alRwREhyU2Z3M2FwR3B3Zjc5bnNUY2NVdlFWWFltODlLRk84WFpwVXpwUEdKQ2g4QW9qTzdjT3dGX1haUGpRc3BpbmlBVThSX09GWDZvcm1CRUwzZk9laEZVREFLbGhRSWdJU1RoSVNYd0U0RXdZdjZJa2k2ZURZLTZxRFFRNTNpZ2fSAZsBQVVfeXFMTVF2MmlhMGxTc3FaZTBEUG1RQ3RtNHQ4QVNwSVJQTHdIempFM3R1a1NIZ1lyeDV1SV8xOVRvckJqcDBLWWFmXzRDZ0ZCaWc1VEdTallBaVdOdklJM0M0ZVlxMkZlMC16dHlfNHNkZ0FmYUZ6OHNfVXZ1alRIRVF5VWh6bjl6dFFrdm5MMDFydzE2RDVIcGtjOVNmd0U?oc=5",
-      "publisher": "The Hill",
-      "domain": "thehill.com",
-      "publishedAt": "2026-12-30T17:38:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel prepares defense plan against potential Iranian chemical attack - Ynet",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1b1FMUXg2WmxzeUJad1hEWXpwV3IzdXF5RWFWcmNUbm9KNi1qVV92M3JIMV9KOXpQbklWcGVRU1JlcDNyZmdaWkR5enAyMDFKTXc?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T17:35:55.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump misled Americans about ‘nearly every element of Iran war,’ damning report says",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUV2Wjc5SV9lSWowSnFPeDl0RDd5cXdxZmpKMDRQcmZLVUQyaUxBNUNrVHVpMHNyVGRYajFkZ1lXNjJUdW5GV0hKNFROcDQ5SW9pakl1ZWV0RzZUY1g1MFprMzJKQTA5MG4zODlTc2lPbkhHSGxwVjYzdUsycGJZN2lJLWg2VWt1eFdibWxOTy0wZUZGU19hZTVaNDNhVUtNSjlzZko3Yi1rdGhMRllmQm1oTnk?oc=5",
-      "publisher": "The Independent",
-      "domain": "independent.co.uk",
-      "publishedAt": "2026-12-30T17:22:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "US Air Force was unprepared for Iran war, secret report finds",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkhnZHV2N21MMzlBazdzSHZWZFlWS3NBaFQwR0lqc21wZG43SzVtOFdHek1wYVQ3UHVaYU9GNUp0UmV4WnRZeW41MS13QlVGbEtLcngwX0ZFN0F5dm0zVkFUMlREUDJYcTB0cmVPTHJrdUotQVUtQVZZQl91dXlaRkxRRmtuUUdKNXoxTW930gGTAUFVX3lxTE1TbWEzRWhXRFlsbnlLcXVqSF9tRDh6NGRPZXBXRWUxR3d5Y2VFcE9OdHFVU1BqRkZ3MmZETl9tNTRyRXRGWUIwVEJCTUJFSlF0Zi1zSFJLanJ0OFZsQ1djVGRHU05EQXJYb3E1VEdVcDdCNjJkelVXWV95SExFZWhpRzMyZ2hTM3pFeUdZejRtNmlrOA?oc=5",
-      "publisher": "The New Arab",
-      "domain": "newarab.com",
-      "publishedAt": "2026-12-30T17:20:06.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran condemns US attack on Cuba, calls for global action against Washington",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkFoUWo5blBCeGI2NE9kczNpOTdfaHVxUjZVRm1FQW44RDl0MEM3NHF3RmgtblF4Zk0wX19LbTdtVWtCU2xtTktseDBrVWlRNU1hRVpGaXRZbzRncVZVNXJIMmRURmNwMjJCVDJYZVBXNWRuSWdjR3JOYkQybUNVUl9KUkVvQ0NLWkFNaDlsTE1iNzIxV1EtajFROWdZNkY3bGdkbkdB?oc=5",
-      "publisher": "Tehran Times",
-      "domain": "tehrantimes.com",
-      "publishedAt": "2026-12-30T17:16:46.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ghalibaf aide says Witkoff met Marashi, links talks to alleged unrest plot",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRmNsOERiYnl5ZUVpRVpnbDREU1JybjR3QTZMc0lFRDNZRVdUM0lGMEI1LThCdUszVXRKdExxQTZrLTd0Nlh2d1M1VWxMV0xSR2c?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T17:14:13.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mohammmad_Bagher_Ghalibaf_2025.jpg/960px-Mohammmad_Bagher_Ghalibaf_2025.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Mohammmad_Bagher_Ghalibaf_2025.jpg/330px-Mohammmad_Bagher_Ghalibaf_2025.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Mohammmad_Bagher_Ghalibaf_2025.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Mohsen Ranginkaman",
-        "license": "CC BY 4.0",
-        "subject": "Mohammad Bagher Ghalibaf",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Israel draws up defense plan against potential Iranian chemical weapons threat",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZG9BWXdZZEFCSlU3TUw3VDAwekp1amNMOHByOFJyenR5RHBERUsxcGx4cHJMTDlheUNnTjlsTGRpcEVRX3daMFByaExqbkVYQUl0T0N3?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2026-12-30T17:02:56.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran central bank gains exclusive oversight of cryptocurrency exchanges",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKWU1ZWkhtR1lYbzNFVkloTHJSeVhzM0hmcWZwaGQ4VllkNExfVFFIcHd5M2hpaURLWEhNS3BEUUJVSDYwcE1wTTZNMkM5RTdfT3c?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T16:54:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran accuses Israel of assassinating scientist",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcndDX3FBbGNhVlF0Z040RVdkY3dEX2tZWmxxUng0ei11NFl5MmVxazA0SUNaXzZfcnExdWx2VXQ2UlcySmRXdDJoTWk4amFZQ3l2ODNIX1libkVyZ3ItRzBTbHRZNm1DZE4zeXV1aEVFOVdNQnhON1pETVB1VG5RQUNOSmo?oc=5",
-      "publisher": "Financial Times",
-      "domain": "ft.com",
-      "publishedAt": "2026-12-30T16:46:02.000Z",
+      "publishedAt": "2026-12-31T08:52:07.000Z",
       "via": "gnews"
     }
   ],
@@ -1445,51 +1429,90 @@
   "videos": [],
   "posts": [
     {
-      "author": "The Guardian",
-      "handle": "theguardian.com",
-      "text": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-      "url": "https://bsky.app/profile/theguardian.com/post/3n5wwgzq3o72l",
-      "postedAt": "2026-12-31T05:14:44.580Z"
-    },
-    {
-      "author": "FRANCE 24",
-      "handle": "france24.com",
-      "text": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
-      "url": "https://bsky.app/profile/france24.com/post/3n5ww236in32j",
-      "postedAt": "2026-12-31T05:07:29.000Z"
-    },
-    {
-      "author": "The Guardian",
-      "handle": "theguardian.com",
-      "text": "Trump reportedly mulling new attacks on Iran",
-      "url": "https://bsky.app/profile/theguardian.com/post/3n5wntfjoh42b",
-      "postedAt": "2026-12-31T02:40:36.000Z"
-    },
-    {
-      "author": "The New York Times",
-      "handle": "nytimes.com",
-      "text": "In @nytopinion.nytimes.com\n\nDonald Trump “has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies,” Ben Rhodes writes in a guest essay. “Yet while the president seems to think he can ignore history and consequences, the rest of us cannot.” nyti.ms/4g3mVaJ",
-      "url": "https://bsky.app/profile/nytimes.com/post/3n5wlkwwyll2t",
-      "postedAt": "2026-12-31T02:00:02.288Z"
-    },
-    {
       "author": "Al Jazeera English",
       "handle": "aljazeera.com",
-      "text": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines https://aje.news/w0igfi",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5wgjzjdnf2s",
-      "postedAt": "2026-12-31T00:30:05.186Z"
+      "text": "Tehran says scientists assassinated: Israel’s history of killings in Iran https://aje.news/7tqcdz",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n5xqh5g2sl2l",
+      "postedAt": "2026-12-31T13:00:05.569Z"
+    },
+    {
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "The challenge for Secretary of State Marco Rubio is turning a few dozen airstrikes into something meaningful at a time when few Americans believe Cuba poses a threat to the U.S. and much of the country is already weary from the Iran war. https://wapo.st/4kl1l2N",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5xlg6ppek2p",
+      "postedAt": "2026-12-31T11:30:04.893Z"
     }
   ],
   "incidents": [
     {
-      "at": "2026-12-31T05:30:00.000Z",
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Tehran, Iran",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "intensity": 3,
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_fd48ef4878701c2a",
+      "type": "air",
+      "sources": [
+        {
+          "url": "http://www.israelherald.com/news/279534772/trump-considers-new-major-attack-on-iran-media",
+          "publisher": "israelherald.com"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.chicagotribune.com/2026/12/31/column-donald-trump-foreign-policy-depetris-2/",
+          "publisher": "chicagotribune.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Tehran, Iran",
+      "lat": 35.75,
+      "lon": 51.5148,
+      "intensity": 3,
+      "reports": 5,
+      "outlets": 5,
+      "id": "evt_9a3591b490056aef",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+          "publisher": "The Hindu"
+        },
+        {
+          "url": "https://www.jns.org/news/israel-news/eisenkot-to-present-new-national-security-doctrine-within-140-days",
+          "publisher": "jns.org"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/12/31/784522/iran-fm-solution-can-be-found-to-end-war-if-us-shows-seriousness",
+          "publisher": "presstv.co.uk"
+        },
+        {
+          "url": "https://www.africanews.com/2026/12/31/iran-says-israel-behind-assassination-of-scientist-near-tehran/",
+          "publisher": "africanews.com"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Tehran, Iran",
       "lat": 35.75,
       "lon": 51.5148,
       "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
+      "reports": 2,
+      "outlets": 2,
       "id": "evt_63f015a1f25bed5a",
       "type": "clash",
       "sources": [
@@ -1500,6 +1523,14 @@
         {
           "url": "https://bdnews24.com/world/americas/7rc95l94wl",
           "publisher": "bdnews24.com"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+          "publisher": "The Hindu"
         }
       ]
     },
@@ -1522,24 +1553,140 @@
         {
           "url": "https://www.presstv.co.uk/Detail/2026/12/31/784492/press-tvs-news-headlines",
           "publisher": "presstv.co.uk"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/12/31/784520/araghchi-in-new-year-message-iran-ready-for-war-with-astonishing-capabilities-dont-threaten-it",
+          "publisher": "presstv.co.uk"
         }
       ]
     },
     {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "aerial_strike",
+      "place": "Gulf Of Oman, Iran",
+      "lat": 25.4489,
+      "lon": 57.7939,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_2d3f732e818db69c",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.odnako.org/trump-considers-resuming-bombing-of-iran-araghchi-ready-for-a-resumption-of-the-war-with-the-usa/",
+          "publisher": "odnako.org"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Basij, Iran",
+      "lat": 30.608,
+      "lon": 53.1874,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f53d8e10fa8fd0c5",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Basij, Iran",
+      "lat": 30.608,
+      "lon": 53.1874,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_bcbc5f24fd3ccf60",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+          "publisher": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Shahed, Iran",
+      "lat": 28.5934,
+      "lon": 52.2295,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b04c8937efc7098c",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.jns.org/news/israel-news/israel-upgrades-iron-dome-amid-iran-war-tension",
+          "publisher": "jns.org"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Bushehr, Iran",
+      "lat": 28.9684,
+      "lon": 50.8385,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_8c6428b4afdd1423",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/12/31/784534/decades-after-us-aggression-iran-expands-production-at-reshadat-oilfield",
+          "publisher": "presstv.co.uk"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Minab, Iran",
+      "lat": 25.7893,
+      "lon": 61.1025,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_bafbb2e1f640fc04",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.presstv.co.uk/Detail/2026/12/31/784522/iran-fm-solution-can-be-found-to-end-war-if-us-shows-seriousness",
+          "publisher": "presstv.co.uk"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T00:00:00.000Z",
+      "category": "siege_blockade",
       "place": "Tehran, Iran",
       "lat": 35.75,
       "lon": 51.5148,
       "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_fd48ef4878701c2a",
-      "type": "air",
+      "reports": 2,
+      "outlets": 2,
+      "id": "evt_1af89166998141f3",
+      "type": "other",
       "sources": [
         {
-          "url": "http://www.israelherald.com/news/279534772/trump-considers-new-major-attack-on-iran-media",
-          "publisher": "israelherald.com"
+          "url": "https://www.aol.com/articles/iran-says-us-attack-threaten-085154000.html",
+          "publisher": "aol.com"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html",
+          "publisher": "yahoo.com"
         }
       ]
     },
@@ -2194,24 +2341,6 @@
       ]
     },
     {
-      "at": "2026-12-27T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Eskan, Iran",
-      "lat": 34.358,
-      "lon": 48.5929,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_59a0d9d08ba8ef50",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.journalismpakistan.com/for-press-freedom-a-troubling-end-to-2026",
-          "publisher": "journalismpakistan.com"
-        }
-      ]
-    },
-    {
       "at": "2026-12-26T20:00:00.000Z",
       "category": "armed_clash",
       "place": "Tehran, Iran",
@@ -2250,60 +2379,6 @@
         {
           "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/iraq-s-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
           "publisher": "internazionale.it"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Tehran, Iran",
-      "lat": 35.75,
-      "lon": 51.5148,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_0850861e6dc2a51e",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://eaworldview.com/2026/12/trump-camp-cuba-to-ukraine-russia/",
-          "publisher": "eaworldview.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Shati, Iran",
-      "lat": 31.6143,
-      "lon": 48.5643,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_3c3dad9e8da1112c",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.cjme.com/2026/12/26/at-least-10-killed-in-gaza-and-yemen-as-middle-east-tensions-rise/",
-          "publisher": "cjme.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Jask, Iran",
-      "lat": 25.6439,
-      "lon": 57.7744,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9ad0573c9baa670f",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.zerohedge.com/geopolitical/iraqi-counter-terror-forces-scramble-protect-us-embassy-after-resistance-militia",
-          "publisher": "zerohedge.com"
         }
       ]
     },
@@ -2356,93 +2431,25 @@
           "publisher": "odnako.org"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Qeshm, Iran",
-      "lat": 35.4421,
-      "lon": 47.3506,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_dc3a56be1946ea12",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.arabtimesonline.com/news/iran-claims-it-shot-down-us-drone-near-qeshm-island/",
-          "publisher": "arabtimesonline.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Jask, Iran",
-      "lat": 25.6439,
-      "lon": 57.7744,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_5e92ffb76b5f2af4",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.oneindia.com/international/wont-be-around-too-long-trump-warns-iran-on-christmas-eve-claims-us-controls-oil-strait-of-hormuz-8299713.html",
-          "publisher": "oneindia.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Karbala, Iran",
-      "lat": 25.7269,
-      "lon": 58.8531,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_b343d53b14c190f6",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.arabtimesonline.com/news/iraqis-plan-protest-outside-iranian-embassy-over-attacks-on-oil-tankers/",
-          "publisher": "arabtimesonline.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Tehran, Iran",
-      "lat": 35.75,
-      "lon": 51.5148,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9f7c94cc8a3f78cb",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.samaa.tv/2087362879-iran-thanks-china-for-support-amid-us-sanctions",
-          "publisher": "samaa.tv"
-        }
-      ]
     }
   ],
-  "sourceCount": 439,
+  "sourceCount": 445,
   "outlets": [
     {
       "name": "presstv.co.uk",
-      "count": 36
+      "count": 40
     },
     {
       "name": "The Jerusalem Post",
-      "count": 24
+      "count": 26
     },
     {
       "name": "ncr-iran.org",
       "count": 15
+    },
+    {
+      "name": "Al Jazeera",
+      "count": 14
     },
     {
       "name": "Arab News",
@@ -2453,16 +2460,8 @@
       "count": 13
     },
     {
-      "name": "Iran International",
-      "count": 11
-    },
-    {
       "name": "Middle East Eye",
-      "count": 10
-    },
-    {
-      "name": "Al Jazeera",
-      "count": 9
+      "count": 11
     },
     {
       "name": "aa.com.tr",
@@ -2505,12 +2504,28 @@
       "count": 6
     },
     {
+      "name": "Iran International",
+      "count": 6
+    },
+    {
+      "name": "Al-Monitor",
+      "count": 5
+    },
+    {
       "name": "bignewsnetwork.com",
       "count": 5
     },
     {
       "name": "The National",
       "count": 5
+    },
+    {
+      "name": "The Hindu",
+      "count": 4
+    },
+    {
+      "name": "aol.com",
+      "count": 4
     },
     {
       "name": "rawstory.com",
@@ -2533,10 +2548,6 @@
       "count": 4
     },
     {
-      "name": "Al-Monitor",
-      "count": 4
-    },
-    {
       "name": "rockymounttelegram.com",
       "count": 4
     },
@@ -2549,15 +2560,11 @@
       "count": 4
     },
     {
-      "name": "Ynetnews",
+      "name": "The New York Times",
       "count": 4
     },
     {
       "name": "foxnews.com",
-      "count": 3
-    },
-    {
-      "name": "aol.com",
       "count": 3
     },
     {
@@ -2617,11 +2624,19 @@
       "count": 3
     },
     {
-      "name": "France 24",
+      "name": "ABC News - Breaking News, Latest News and Videos",
       "count": 3
     },
     {
       "name": "rigzone.com",
+      "count": 2
+    },
+    {
+      "name": "odnako.org",
+      "count": 2
+    },
+    {
+      "name": "jns.org",
       "count": 2
     },
     {
@@ -2642,10 +2657,6 @@
     },
     {
       "name": "aol.co.uk",
-      "count": 2
-    },
-    {
-      "name": "The Hindu",
       "count": 2
     },
     {
@@ -2737,11 +2748,15 @@
       "count": 2
     },
     {
-      "name": "Israel Hayom",
+      "name": "Firstpost",
       "count": 2
     },
     {
-      "name": "The New York Times",
+      "name": "The Independent",
+      "count": 2
+    },
+    {
+      "name": "France 24",
       "count": 2
     },
     {
@@ -2749,15 +2764,27 @@
       "count": 2
     },
     {
-      "name": "Israel National News",
+      "name": "WANA News Agency",
       "count": 2
     },
     {
-      "name": "The Hill",
+      "name": "BBC News",
       "count": 2
     },
     {
-      "name": "Oninvest",
+      "name": "Anadolu Ajansı",
+      "count": 2
+    },
+    {
+      "name": "Iran Focus",
+      "count": 2
+    },
+    {
+      "name": "شبكة يافا الإخبارية",
+      "count": 2
+    },
+    {
+      "name": "Euronews",
       "count": 2
     },
     {
@@ -2766,6 +2793,18 @@
     },
     {
       "name": "israelherald.com",
+      "count": 1
+    },
+    {
+      "name": "chicagotribune.com",
+      "count": 1
+    },
+    {
+      "name": "africanews.com",
+      "count": 1
+    },
+    {
+      "name": "yahoo.com",
       "count": 1
     },
     {
@@ -2885,10 +2924,6 @@
       "count": 1
     },
     {
-      "name": "odnako.org",
-      "count": 1
-    },
-    {
       "name": "lhrtimes.com",
       "count": 1
     },
@@ -2998,38 +3033,6 @@
     },
     {
       "name": "wnd.com",
-      "count": 1
-    },
-    {
-      "name": "Haaretz",
-      "count": 1
-    },
-    {
-      "name": "ksevradio.com",
-      "count": 1
-    },
-    {
-      "name": "balochwarna.com",
-      "count": 1
-    },
-    {
-      "name": "mainemirror.com",
-      "count": 1
-    },
-    {
-      "name": "thepeterboroughexaminer.com",
-      "count": 1
-    },
-    {
-      "name": "algemeiner.com",
-      "count": 1
-    },
-    {
-      "name": "warontherocks.com",
-      "count": 1
-    },
-    {
-      "name": "intereconomics.eu",
       "count": 1
     }
   ],
