@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2027-01-01T11:33:42.819Z",
+  "generatedAt": "2027-01-01T20:11:52.187Z",
   "countries": [
     {
       "fips": "CG",
@@ -32,11 +32,11 @@
     1.56
   ],
   "stats": {
-    "last24h": 1,
-    "last7d": 8,
+    "last24h": 3,
+    "last7d": 10,
     "prev7d": 20,
-    "last30d": 44,
-    "change7dPct": -60,
+    "last30d": 46,
+    "change7dPct": -50,
     "reported7d": 1,
     "outlets30d": 24,
     "corroborated7d": 1,
@@ -161,15 +161,17 @@
       },
       {
         "date": "2027-01-01",
-        "count": 1
+        "count": 3
       }
     ],
     "categories7d": {
-      "armed_clash": 7,
+      "armed_clash": 8,
+      "aerial_strike": 1,
       "armed_assault": 1
     },
     "categories30d": {
-      "armed_clash": 42,
+      "armed_clash": 43,
+      "aerial_strike": 1,
       "armed_assault": 1,
       "violent_unrest": 1
     },
@@ -181,28 +183,28 @@
         "count": 8
       },
       {
+        "name": "Kinshasa, Democratic Republic Of The Congo",
+        "lat": -4.32972,
+        "lon": 15.315,
+        "count": 5
+      },
+      {
         "name": "Kivu, Democratic Republic Of The Congo",
         "lat": -2.5,
         "lon": 28,
         "count": 5
       },
       {
-        "name": "Kinshasa, Democratic Republic Of The Congo",
-        "lat": -4.32972,
-        "lon": 15.315,
-        "count": 4
+        "name": "Kivu, Burundi",
+        "lat": -3.2684,
+        "lon": 29.2409,
+        "count": 3
       },
       {
         "name": "Sange, Democratic Republic Of The Congo",
         "lat": -3.08333,
         "lon": 29.1167,
         "count": 3
-      },
-      {
-        "name": "Kivu, Burundi",
-        "lat": -3.2684,
-        "lon": 29.2409,
-        "count": 2
       },
       {
         "name": "Ruzizi, Rwanda",
@@ -225,23 +227,18 @@
     ]
   },
   "status": {
-    "en": "8 armed incidents reported in the past seven days, 60% fewer than the week before, most of them in Kivu, Kivu and Kinshasa.",
-    "nb": "8 væpnede hendelser meldt de siste sju dagene, 60 prosent færre enn uken før, flest i Kivu, Kivu og Kinshasa."
+    "en": "10 armed incidents reported in the past seven days, 50% fewer than the week before, most of them in Kivu, Kinshasa and Kivu.",
+    "nb": "10 væpnede hendelser meldt de siste sju dagene, 50 prosent færre enn uken før, flest i Kivu, Kinshasa og Kivu."
   },
   "summary": {
-    "en": "M23 rebels are continuing attacks on health facilities in eastern DR Congo, worsening an Ebola outbreak that has surpassed 14,000 cases and 7,000 deaths. The DRC government and the newly declared FRN rebels, led by former President Joseph Kabila, have agreed to a one-month humanitarian ceasefire to allow aid delivery. Despite the ceasefire, a UN report says Rwanda has deepened its military presence in the east, expanding troops and support for the conflict. The conflict caused 1,158 battle-related deaths in 2024, according to UCDP.",
-    "nb": null,
+    "en": "M23 rebels continue attacking health facilities in eastern DR Congo, worsening an Ebola outbreak that has exceeded 14,000 cases and 7,000 deaths. The DRC government and the newly declared FRN rebels, led by former President Joseph Kabila, have agreed to a one-month humanitarian ceasefire to allow aid delivery. Despite the ceasefire, a UN report says Rwanda has deepened its military presence in the east, expanding troops and support for the conflict. The conflict caused 1,158 battle-related deaths in 2024, according to UCDP.",
+    "nb": "M23‑opprørerne fortsetter å angripe helseinstitusjoner i Øst-DR Kongo, og forverrer et ebolautbrudd som har overskredet 14 000 tilfeller og 7 000 dødsfall. Regjeringen i DRC og de nylig erklærte FRN-opprørerne, ledet av tidligere president Joseph Kabila, har blitt enige om en ett-måneders humanitær våpenhvile for å muliggjøre leveranse av hjelp. Til tross for våpenhvilen sier en FN-rapport at Rwanda har utdypet sin militære tilstedeværelse i øst, og utvider tropper og støtte til konflikten. Konflikten forårsaket 1 158 dødsfall i kamp i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2027-01-01T11:33:42.819Z",
+    "writtenAt": "2027-01-01T20:11:52.187Z",
     "sources": [
       {
-        "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-        "publisher": "UN News"
-      },
-      {
         "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREF5RHBBc3hPUXpBbmZoWXpuWnp6YVQtb21zLUU5WUtzdWg2cndkQnJuOW1GUEZCdVNQNERTejFUYWdHVld5Yk1XUjlUT29XYjhnc1dpZDFEa1phVFEwaE5zQmpnSHNFRkRZd2U1dEdtUlFKRFhqU2tKUk5OVE90TlRnYw?oc=5",
+        "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
         "publisher": "The Guardian"
       },
       {
@@ -255,59 +252,64 @@
         "publisher": "Reuters"
       },
       {
-        "title": "DR Congo and Kabila’s rebels begin month of truce after fighting in east",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzl1c3VTY0hsWWlDYXU3SmZXUGtVUTAzM0Fack1FbkFHU3Z5TkFxTWJXT3c5Tm5CamJNRDUtLTZKUjhTekpvM0M1M3Nfb01ZSjdtZzl3V0x4WjV6d1d3VnFaTVJFTGNJajVTZWtwbFFweEtON1BKbldlM0NYY19vSHgwZFJBSDl0N2RjWm5LUUFGWk56ZEdWeHc2UzNIb01xT3VmNUF0b3ppWWFzLURn?oc=5",
-        "publisher": "RFI"
+        "title": "Congo and rebel groups agree to one-month fighting pause for aid delivery",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXpUVWJvUGlwMWZ2RHNleWRPZVAwOTZBalVVYmV4SnBzWUQ1YnBZamNTU29oMzdPRElQbFgxUUdFMlZSZ2ViX2hzRWRhRkdLdXRJb3o0S1ZncTFCQVNoRHJqWlI0RmZWVmZzdmhkZjFjSmdNaDN1akUzXzQzMTBVRjZ2MGwybG5aaENscFZKLTFqTHBoc0ZzakNOZGFORkJFS3p5RjBiWDZ4MFdiVGhMcXlR?oc=5",
+        "publisher": "Arab News"
       },
       {
-        "title": "Two killed in separate incidents in Cumilla",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93UndlTWZTWUFZclRkVGNscGp3QXhRSDc3TkRrd2cyV0FDOWJnRUFxa3Rnc1hrckt3TVdjME1PbzJBY2NRX3F3NWxGWnVCQ3ZjbGhocVk2ejhhRDh6bGhDdnBaQW95XzVBZkhSc2dB?oc=5",
-        "publisher": "Daily Times Of Bangladesh"
+        "title": "AU hails humanitarian pause between DR Congo gov't, FRN rebels",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQmc1eERTQklfNWhjemlRWVlVa0tHQnBRNkxEel85M01tTENsODZkQ0RjUTlHTGJ2SWU2MGhVdTJaUXZUSS1UdzBPbw?oc=5",
+        "publisher": "www.nampa.org"
       },
       {
-        "title": "Congo, rebels agree to month-long truce to allow humanitarian aid",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd0RlYWVMdWNlNE1YYnYzREdzU0FvY2ZGY1FTWHU3YjVzdGRBaUhDX0ZkYllvRWNmRmF3eG9sSTAtU182bFhxem0wYy1wRlNiZmI5YUY0Vk0ySFozTW5uLWh4MEwtVE1UNzA1elkyZEtkWjdEaDdIZnUxelVyNWkwbFpTYmVaOGxqNVE?oc=5",
-        "publisher": "Daily Times Of Bangladesh"
+        "title": "Humanitarian pause: 1 month in eastern Congo",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiNHI5WWNGdzhUUjlWZjJzQjdoemh6Sy1OWl94VUphaUh6WnhyR3Z3ZmN4Sk15SkY2aldMM2VxZ2duMk5XbVFJSVFHajk2ZmpEazZmT2FlakJlX2ZPZWJkWm9HSmsyOGpUdDF3S25uaw?oc=5",
+        "publisher": "DNE Africa"
       },
       {
-        "title": "UN Report Accuses Rwanda Of Expanding Military Presence In DR Congo Despite Peace Deal",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFN3VVNvWnVsZjAybXdTb0x4UE5PN25oZi1icFRFMnN0MVJIUk1JMWk2Z3I5X3o0S05HNWliWXRJMlBsSWN1T0pFdlVfZXFNSWxwTGh6Y19Va1EzRWNGTnNVbVpTWXpzS3FZVXJGTEJXZDRqekY0T0ZTaVRjSmtFMnoxSEVBLVVZa3lxbEIyUm5ITXBPQlpYOU13bzE2VmFvU1JldHo5SXJlS2NJ?oc=5",
-        "publisher": "Arise News"
+        "title": "Congo has agreed to a month-long \"humanitarian\" ceasefire with rebels amid an Ebola outbreak",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWNRb2U0VXh3dUFKaHhwZ09LZThnOWlyd0xZQ3BzTHd6LU9ZY2lNNFJIZ1pXTnRMSmRIRjlCQ0xpb0tUUzhnaU4xMHBhV08xeFlCY1dfU0VCdnZkeFkyVWxOcVBMMEZTZ25kSzVtbUxCQ1RjeW9mNnpsSEJjYUtKMktNUlQzdVNRQ2tqNHh2Z3YweUp2ZkJrbWZSZWl0MlZRTGZja3FGcjRkZ9IBqAFBVV95cUxOX2FhcThOX2J2TzRLbGxiRlNmOE0zMjUtN09TekE0V3dHa2FEWWdabmkxYVFITmpKX2lkbDVNWEtZaWpzZG40Y19QV085TFkycWxpZ19iUjBsU19PMFIyV00yWTdtVTI1ZEZyWERPdHlVWElRbkhLdUQtUHMyRXloWGc1TGNtWUNCczlQQjNjTmZONFNRam9zV0EtY2FTNHNMdTd6VTNhMko?oc=5",
+        "publisher": "Українські Національні Новини (УНН)"
       },
       {
-        "title": "Rwanda deepens role in DRC conflict despite peace push: UN Report",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRy10eE9GbUd0MWZ3aHljSDVBZHg4YU42MDFBUkNfdGxuTzJGcUJrYVI4Z1I2Yy03cTB5anNLTTJ2aGUySHhnUGdUUmtyMzZIRWRoV2NSX0ZaT096UDJ3OXVTYUIxS0tPVWVka2VnQjJ1YmZtSHhFdEduT2dhbXdWcC00azRZZWNGQ0tEUkpKaGtiOTR6cWFHYWFIVllSSGFwbkhLSS11UjBFU1VUaldURm5HYS1EVzA?oc=5",
-        "publisher": "Channel Africa"
+        "title": "Today in Africa: Zulu Nation Mourns Queen’s Passing",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQam9RSGFCUVB2eGZ1MldlTGRvNmhnVzZJSm12WUhQamR2bzBkZjZkQVpTeGZ2N1ZsUy1mV1gyUkEtZDdJTENsNHNTT3lYM0VJUmY5WFVNVDhTOF9jSkRQbmxMcnpRREJ1NTZJYl9yUVRxb3hZT1RpSGFlYzFhN3NFRTROdzRPXzRoZ3h1OQ?oc=5",
+        "publisher": "OkayAfrica"
       },
       {
-        "title": "Congolese government and rebels agree one-month humanitarian ceasefire",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXNObEJsbS1xbUlTNElCNkZHMlp1MWZqZ0hMR0pJUER2SjdPVzB1ZU9xYjNCNWl4a3NkaXFuU1dKdVB3VzFlT21RVWkzeXY3ampWN3RNLXRtLWRwb3gxbld4ZmFiLW14MGxTT3NhNjgxR2szbmJGVVROR2YzR1NhelFoMmZ0MXktbHM0bnB4MDJqQVFiWHBGeDRmWTJlc2d0d1lKRFllbVQ0bmpyZm1rM3JTN3E2TzZwbmxYRVNibFRaVV91V1BVemh3NFIzWHRubnc?oc=5",
-        "publisher": "Belga Share"
+        "title": "DR Congo: Government and Rebel Group Agree to One-Month Ceasefire to Allow Humanitarian Aid",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2RiOFB5Mm40V3UycjV5UXhtMEx1LVNpWFlMOGMtQUU1bzZZODNpdmJyeElTaGZmSmdqb3pNYXJUVE5oTWFEV25IMkZ3MWVFRDBodVgwTEQwY2kwYk1pXzJvSWNKYTRhNXF3V2F3RkxjS2VDU1lETDNrakNfV3ZKWHpydWI5N1FrLXRQV0xDS3NlRXJYTU9QNGs4M3d0WFNvUGp5aE5sVGFTbU1IZXdCTXp6Qkt3ZHBIV2p5aXlsbnFYbUl1bjQ4Vg?oc=5",
+        "publisher": "Pan African Visions"
       },
       {
-        "title": "Congo, rebels agree to one-month ceasefire to facilitate humanitarian aid",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlpRRWhJQ3BrdDJNQUxtMEhuYnRvanF4R0hNWHo5aGJmVWpGQjh0WW1oUFhzN0RkdGx2RnhTM0RsZndRNllNVktyS1hfVkd2TnRONEl4MlVXOV8yTTJEUFh6aGhfOTZqQkx4dzJnQmE5b2UzSjhDLVJFM1VJZGxaZGxRaGpMOTdmQjh0aVFSUEhoU2RzMjVFdldKLThmRTE0dkotNlFINWF5VHFlMEQ3aFMtYw?oc=5",
-        "publisher": "United News of Bangladesh"
+        "title": "One-month humanitarian ceasefire in eastern Congo to open the way for aid",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lITnl3TVBtSW81c0lrcUVsUzZXN2Frd3l4V3hnRE1qdWp2ZkhsLWw4dEtuREc0b0xFeXRNaW5ObWNzaWpWbmlLVGx2dFJ5M0JJZGYxUFdHUl9fb3JNOFc0THdiZzliZjRSeWtUR0w0V1lxQkdLeTg0ZEZOY3ZSVzRENkhKX0dNcTg0czZ1QzhvNE8xaVJ2TVgwMEJ5Y1ktVjB4YzQwRzBoUUlYdGVR?oc=5",
+        "publisher": "arabcanadanews.ca"
       },
       {
-        "title": "DR Congo government and FRN rebels agree to month-long truce as fighting displaces 600,000",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb2FCWDlXMVVRd3BwbFZNc2NLWjRLNzJZaG1ZX3Zxd0hiUzVLWmpkRG1DWlNEWHZ2T3lHUjBwSk0tcDJ5TVhZX25hZmRTUGo2VkJvR1NOX3NoOFZNN0o2d29KLTMzU1VhZEx5dWFvUXR5UUFVdFlETGRrYi1IVl9VdEI1TVNGOVVBc1JoX3pEQVdSbkVKU29NQVBkMDZpcVJwTXpTSmlrMkF4MHJ5ZDkzNzM5T0VORllnaEZfaVpIZGNUdkRBZmJaUmswT1RNM1Q0OHJEYTNrYjlCNHhMdnlWeDVWV0E5Q2NtaWc?oc=5",
-        "publisher": "The Eastleigh Voice"
+        "title": "DR Congo and rebels agree to halt fighting for a month",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEhnb2RoczB1ZFA1eW9La3d1Z1FpaUpKTDYxMzhQdmc5WWg0X0lWdGttQkFoUHR1TXRXVGJCX1dMd2lyb2xhRS1vNGdZZ3Z1UXAyaTZnemsycnhReE1OZGEwZ3hoUlpTMlJZMmR3SmR1dEVrdUoxeHJXOEtMcjQ0R1Z6UzBIWGw4c1E?oc=5",
+        "publisher": "Antigua News"
       },
       {
-        "title": "Former Democratic Republic of the Congo (DRC) President Joseph Kabila openly allied with the M23 rebel group in October 2026, taking leadership of a new politico-military coalition called the Front for the Refoundation of the Nation (FRN) in Goma.According to the coalition's founding declaration, the group aims to pool its forces and resources to \"put an end to tyranny by any means, including force,\" directly challenging the government of current DRC President Félix Tshisekedi.",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMVRZVFprT20teVRYMWtSR3hCY0UwdjRiUzhtX2V1akRVX2pHNE94R0lKQ2JFa1oxTkt6aHluUmF0M05Fb3E0YjN3ZjJVekZmbU5ObDRZLUs2bG84TFZjT1JyVFphNHNCeGJFdTZ2cW9nNEVaQnh1VHhQX1FTd19BektHM2RDZ2ZPQVYxVDhDbnRuZ0ZBRUQzaGRBel9kaFVOSTRtTF9kOFJGVFFkRkFsb0EyZjZONWxMMERvLVhCOS1oZk5ZWG1kQjlUMHVaTWM2TDJVekVIeDdFRVF0dUhZVjYxYw?oc=5",
-        "publisher": "Facebook"
+        "title": "DR Congo and FRN agree one-month ceasefire in the east",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDMyNWJVWTVyYzFmd0ZVN0FHcGdEMDFJVVVic082Tl9rS1VJWG9aNFRncGNzeHlmdlpUSWlHUzlzTXAycnItMDBKR1RNYkZNajBlZl9CczZQa3FSQkpYeFh2NkQyUGFjOEZzWEZ2WDhBZTlBQWlJRGxESzVFckZkRmNB?oc=5",
+        "publisher": "dukagjini.com"
       },
       {
-        "title": "Congo government and rebels agree one-month humanitarian pause in eastern Congo",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQml6RGphM1pWcDhxZ3FUbHFkaGFOME1nUUszTHlPN0pwNUowekxscWt0WTJJbnhDLWcyek0weXlOb0dzZUpYbXEySnhCeXA5eEZUVlN0bXJ2TGVFRmhyZDl3YVBRcVk1by1CNVRPdTVTcUk1X2NwTG93WmpMMkd4bE1UWmJKaXNHZnBEa19zX01sbW52YkMyVHZPLUgxaVNGcUJQeE0tZEUyTTA4WDZTT3ZZcHdtQ2hHUVHSAboBQVVfeXFMT0JpekRqYTNaVnA4cWdxVGxxZGhhTjBNZ1FLM0x5TzdKcDVKMHpMbHFrdFkySW54Qy1nMnpNMHl5Tm9Hc2VKWG1xMkp4QnlwOXhGVFZTdG1ydkxlRUZocmQ5d2FQUXFZNW8tQjVUT3U1U3FJNV9jcExvd1pqTDJHeGxNVFpiSmlzR2ZwRGtfc19NbG1udmJDMlR2Ty1IMWlTRnFCUHhNLWRFMk0wOFg2U092WXB3bUNoR1FR?oc=5",
-        "publisher": "Social News XYZ"
+        "title": "DRC govt and rebel group strike deal to pause fighting for one month",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkdWV2dXeXE0NHJ3bW9tMGd2SGNySVREUGF0LUtSclVhbGpobi11bWc4WUp0MFZOcXNLb2hfWEJXRS1saGktM1dWblpGU3cwQ2gtNHlXU0Rabkl1eVZSN2xEcmZ4T0R5UC03U3h3Q0hWb0c5dnZHaElJQTZCWHBnTDcySC1zZzFRM1BhTEY2WE9qVG03aFBTRFdTVWIyNWszclpr?oc=5",
+        "publisher": "People Daily"
       },
       {
-        "title": "DR Congo and rebels agree to one-month humanitarian pause — Anadolu",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1NnWUZWUXd2aHFQWVEyWGpBZ0cyY3dOcHBxZHprWUxjRHdSay1FSlUtQ2tvZVp6cWgyckxMWlVrcG1TcC05UzVvYUlwazhoajdiT1N4VWV1aTF3MjlHWHh5b2dmT2dhVVVFRjlJd3RHdFk2RmZwSU9ZUUJFWVBYR2J4eFNYVGdnRWJWd1dTNnE5WjJzS2lZdFotZjI3Z01MTFE?oc=5",
-        "publisher": "UA.NEWS"
+        "title": "Rwanda’s FM Nduhungirehe Blasts Kenneth Roth Over Ceasefire in Kivu",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObk82RUxXUVlSODZ0WFhxbDdXTE1BdWpnbG1GZkdtSTl2b3ljUjI3WGpldzB5ek1WQXFuZS1RdTV6WUczenVIbW81SjNKM1k2MW5FcWRJTFRQckY1STRwQ2dUbjNZRE9GQlZhZnlmYkxqbDd3Y3c2a2dSV2RxeHVCMlJ4RDdvSTBTOTlxeEdBQTZWeTFxUEptWVZCemFzUQ?oc=5",
+        "publisher": "Taarifa Rwanda"
+      },
+      {
+        "title": "DR Congo government and FRN agree one-month ceasefire in the east",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzUzTUxXcXFFd2hJd0hMczZZeTZPOVBlX20yUlZxOE9QSHgyMFR3b3ROcUJVblgwUkczaXlKMDZheGVYYVpyTEk5bUZ4TjZFY3FOUXhvX2RDdnBRT1RhM1dPdXhsUlBpLXdhZ2pXY3B5RFl3dHB5ZHhXYnVOZWM1UXVuS2JHUkJENEE?oc=5",
+        "publisher": "Periskopi"
       }
     ],
     "promptVersion": 6
@@ -720,33 +722,130 @@
   ],
   "headlines": [
     {
-      "storyId": "story_1627b754ec7fd665",
-      "headline": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "publisher": "UN News",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-      "lastSeenAt": "2027-01-01T10:45:20.000Z",
-      "articleCount": 2,
+      "storyId": "story_04cdca0372d53a9f",
+      "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "lastSeenAt": "2027-01-01T15:49:49.000Z",
+      "articleCount": 1,
       "outlets": [
-        "UN News",
         "The Guardian"
       ],
       "articles": [
         {
-          "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-          "publisher": "UN News",
-          "publishedAt": "2026-12-30T12:00:00.000Z"
-        },
-        {
           "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
           "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
           "publisher": "The Guardian",
-          "publishedAt": "2027-01-01T10:45:20.000Z"
+          "publishedAt": "2027-01-01T15:49:49.000Z"
         }
       ]
     }
   ],
   "news": [
+    {
+      "title": "Congo and rebel groups agree to one-month fighting pause for aid delivery",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVXpUVWJvUGlwMWZ2RHNleWRPZVAwOTZBalVVYmV4SnBzWUQ1YnBZamNTU29oMzdPRElQbFgxUUdFMlZSZ2ViX2hzRWRhRkdLdXRJb3o0S1ZncTFCQVNoRHJqWlI0RmZWVmZzdmhkZjFjSmdNaDN1akUzXzQzMTBVRjZ2MGwybG5aaENscFZKLTFqTHBoc0ZzakNOZGFORkJFS3p5RjBiWDZ4MFdiVGhMcXlR?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2027-01-01T18:52:22.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "AU hails humanitarian pause between DR Congo gov't, FRN rebels",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQmc1eERTQklfNWhjemlRWVlVa0tHQnBRNkxEel85M01tTENsODZkQ0RjUTlHTGJ2SWU2MGhVdTJaUXZUSS1UdzBPbw?oc=5",
+      "publisher": "www.nampa.org",
+      "domain": "nampa.org",
+      "publishedAt": "2027-01-01T17:54:22.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Humanitarian pause: 1 month in eastern Congo",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiNHI5WWNGdzhUUjlWZjJzQjdoemh6Sy1OWl94VUphaUh6WnhyR3Z3ZmN4Sk15SkY2aldMM2VxZ2duMk5XbVFJSVFHajk2ZmpEazZmT2FlakJlX2ZPZWJkWm9HSmsyOGpUdDF3S25uaw?oc=5",
+      "publisher": "DNE Africa",
+      "domain": "africa.dailynewsegypt.com",
+      "publishedAt": "2027-01-01T17:38:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Congo has agreed to a month-long \"humanitarian\" ceasefire with rebels amid an Ebola outbreak",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWNRb2U0VXh3dUFKaHhwZ09LZThnOWlyd0xZQ3BzTHd6LU9ZY2lNNFJIZ1pXTnRMSmRIRjlCQ0xpb0tUUzhnaU4xMHBhV08xeFlCY1dfU0VCdnZkeFkyVWxOcVBMMEZTZ25kSzVtbUxCQ1RjeW9mNnpsSEJjYUtKMktNUlQzdVNRQ2tqNHh2Z3YweUp2ZkJrbWZSZWl0MlZRTGZja3FGcjRkZ9IBqAFBVV95cUxOX2FhcThOX2J2TzRLbGxiRlNmOE0zMjUtN09TekE0V3dHa2FEWWdabmkxYVFITmpKX2lkbDVNWEtZaWpzZG40Y19QV085TFkycWxpZ19iUjBsU19PMFIyV00yWTdtVTI1ZEZyWERPdHlVWElRbkhLdUQtUHMyRXloWGc1TGNtWUNCczlQQjNjTmZONFNRam9zV0EtY2FTNHNMdTd6VTNhMko?oc=5",
+      "publisher": "Українські Національні Новини (УНН)",
+      "domain": "unn.ua",
+      "publishedAt": "2027-01-01T17:29:28.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Today in Africa: Zulu Nation Mourns Queen’s Passing",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQam9RSGFCUVB2eGZ1MldlTGRvNmhnVzZJSm12WUhQamR2bzBkZjZkQVpTeGZ2N1ZsUy1mV1gyUkEtZDdJTENsNHNTT3lYM0VJUmY5WFVNVDhTOF9jSkRQbmxMcnpRREJ1NTZJYl9yUVRxb3hZT1RpSGFlYzFhN3NFRTROdzRPXzRoZ3h1OQ?oc=5",
+      "publisher": "OkayAfrica",
+      "domain": "okayafrica.com",
+      "publishedAt": "2027-01-01T16:28:42.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "DR Congo: Government and Rebel Group Agree to One-Month Ceasefire to Allow Humanitarian Aid",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX2RiOFB5Mm40V3UycjV5UXhtMEx1LVNpWFlMOGMtQUU1bzZZODNpdmJyeElTaGZmSmdqb3pNYXJUVE5oTWFEV25IMkZ3MWVFRDBodVgwTEQwY2kwYk1pXzJvSWNKYTRhNXF3V2F3RkxjS2VDU1lETDNrakNfV3ZKWHpydWI5N1FrLXRQV0xDS3NlRXJYTU9QNGs4M3d0WFNvUGp5aE5sVGFTbU1IZXdCTXp6Qkt3ZHBIV2p5aXlsbnFYbUl1bjQ4Vg?oc=5",
+      "publisher": "Pan African Visions",
+      "domain": "panafricanvisions.com",
+      "publishedAt": "2027-01-01T16:13:52.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "publisher": "The Guardian",
+      "publishedAt": "2027-01-01T15:49:49.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "One-month humanitarian ceasefire in eastern Congo to open the way for aid",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa1lITnl3TVBtSW81c0lrcUVsUzZXN2Frd3l4V3hnRE1qdWp2ZkhsLWw4dEtuREc0b0xFeXRNaW5ObWNzaWpWbmlLVGx2dFJ5M0JJZGYxUFdHUl9fb3JNOFc0THdiZzliZjRSeWtUR0w0V1lxQkdLeTg0ZEZOY3ZSVzRENkhKX0dNcTg0czZ1QzhvNE8xaVJ2TVgwMEJ5Y1ktVjB4YzQwRzBoUUlYdGVR?oc=5",
+      "publisher": "arabcanadanews.ca",
+      "domain": "arabcanadanews.ca",
+      "publishedAt": "2027-01-01T14:18:09.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "DR Congo and rebels agree to halt fighting for a month",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEhnb2RoczB1ZFA1eW9La3d1Z1FpaUpKTDYxMzhQdmc5WWg0X0lWdGttQkFoUHR1TXRXVGJCX1dMd2lyb2xhRS1vNGdZZ3Z1UXAyaTZnemsycnhReE1OZGEwZ3hoUlpTMlJZMmR3SmR1dEVrdUoxeHJXOEtMcjQ0R1Z6UzBIWGw4c1E?oc=5",
+      "publisher": "Antigua News",
+      "domain": "antigua.news",
+      "publishedAt": "2027-01-01T13:42:05.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "DR Congo and FRN agree one-month ceasefire in the east",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDMyNWJVWTVyYzFmd0ZVN0FHcGdEMDFJVVVic082Tl9rS1VJWG9aNFRncGNzeHlmdlpUSWlHUzlzTXAycnItMDBKR1RNYkZNajBlZl9CczZQa3FSQkpYeFh2NkQyUGFjOEZzWEZ2WDhBZTlBQWlJRGxESzVFckZkRmNB?oc=5",
+      "publisher": "dukagjini.com",
+      "domain": "dukagjini.com",
+      "publishedAt": "2027-01-01T13:31:14.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "DRC govt and rebel group strike deal to pause fighting for one month",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkdWV2dXeXE0NHJ3bW9tMGd2SGNySVREUGF0LUtSclVhbGpobi11bWc4WUp0MFZOcXNLb2hfWEJXRS1saGktM1dWblpGU3cwQ2gtNHlXU0Rabkl1eVZSN2xEcmZ4T0R5UC03U3h3Q0hWb0c5dnZHaElJQTZCWHBnTDcySC1zZzFRM1BhTEY2WE9qVG03aFBTRFdTVWIyNWszclpr?oc=5",
+      "publisher": "People Daily",
+      "domain": "peopledaily.digital",
+      "publishedAt": "2027-01-01T13:13:55.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Rwanda’s FM Nduhungirehe Blasts Kenneth Roth Over Ceasefire in Kivu",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObk82RUxXUVlSODZ0WFhxbDdXTE1BdWpnbG1GZkdtSTl2b3ljUjI3WGpldzB5ek1WQXFuZS1RdTV6WUczenVIbW81SjNKM1k2MW5FcWRJTFRQckY1STRwQ2dUbjNZRE9GQlZhZnlmYkxqbDd3Y3c2a2dSV2RxeHVCMlJ4RDdvSTBTOTlxeEdBQTZWeTFxUEptWVZCemFzUQ?oc=5",
+      "publisher": "Taarifa Rwanda",
+      "domain": "taarifa.rw",
+      "publishedAt": "2027-01-01T13:05:13.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "DR Congo government and FRN agree one-month ceasefire in the east",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzUzTUxXcXFFd2hJd0hMczZZeTZPOVBlX20yUlZxOE9QSHgyMFR3b3ROcUJVblgwUkczaXlKMDZheGVYYVpyTEk5bUZ4TjZFY3FOUXhvX2RDdnBRT1RhM1dPdXhsUlBpLXdhZ2pXY3B5RFl3dHB5ZHhXYnVOZWM1UXVuS2JHUkJENEE?oc=5",
+      "publisher": "Periskopi",
+      "domain": "periskopi.com",
+      "publishedAt": "2027-01-01T11:37:12.000Z",
+      "via": "gnews"
+    },
     {
       "title": "DR Congo and Kabila’s rebels begin month of truce after fighting in east",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzl1c3VTY0hsWWlDYXU3SmZXUGtVUTAzM0Fack1FbkFHU3Z5TkFxTWJXT3c5Tm5CamJNRDUtLTZKUjhTekpvM0M1M3Nfb01ZSjdtZzl3V0x4WjV6d1d3VnFaTVJFTGNJajVTZWtwbFFweEtON1BKbldlM0NYY19vSHgwZFJBSDl0N2RjWm5LUUFGWk56ZEdWeHc2UzNIb01xT3VmNUF0b3ppWWFzLURn?oc=5",
@@ -756,30 +855,12 @@
       "via": "gnews"
     },
     {
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREF5RHBBc3hPUXpBbmZoWXpuWnp6YVQtb21zLUU5WUtzdWg2cndkQnJuOW1GUEZCdVNQNERTejFUYWdHVld5Yk1XUjlUT29XYjhnc1dpZDFEa1phVFEwaE5zQmpnSHNFRkRZd2U1dEdtUlFKRFhqU2tKUk5OVE90TlRnYw?oc=5",
-      "publisher": "The Guardian",
-      "domain": "theguardian.com",
-      "publishedAt": "2027-01-01T10:47:00.000Z",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups · EIA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15YzloamNEV3VDclZBQS1jTTFYNWdmQ203R1BVWEZmYWxCRER4Z0VSSTFtS2xlV0FIM1QxYUhSYU1Wb210WmR2eThHS1JvZkhGTGpsY21sdnlES2EzNHVvd0RJRmlfSzhXUnRGYjdxZE5BZUtK?oc=5",
+      "publisher": "eia.media",
+      "domain": "eia.media",
+      "publishedAt": "2027-01-01T10:45:20.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Two killed in separate incidents in Cumilla",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93UndlTWZTWUFZclRkVGNscGp3QXhRSDc3TkRrd2cyV0FDOWJnRUFxa3Rnc1hrckt3TVdjME1PbzJBY2NRX3F3NWxGWnVCQ3ZjbGhocVk2ejhhRDh6bGhDdnBaQW95XzVBZkhSc2dB?oc=5",
-      "publisher": "Daily Times Of Bangladesh",
-      "domain": "tob.news",
-      "publishedAt": "2027-01-01T09:23:38.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cumilla_City_Night.jpg/960px-Cumilla_City_Night.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cumilla_City_Night.jpg/330px-Cumilla_City_Night.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Cumilla_City_Night.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Nayeem79",
-        "license": "CC0",
-        "subject": "Comilla",
-        "kind": "place"
-      }
     },
     {
       "title": "Congo, rebels agree to month-long truce to allow humanitarian aid",
@@ -790,11 +871,27 @@
       "via": "gnews"
     },
     {
+      "title": "DR Congo and Rwanda-Backed Rebels Agree to Month-Long Humanitarian Pause",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hQW5tdU53b1FMRGtnQkZva3VmeFZGTEg1ejVVQ1BHYnpDMjFqbWpyYVN5dk1STktGWUhwSklmY0R0VEFqTWpZM0kyWVZxdUM0Yk9Z?oc=5",
+      "publisher": "PUKmedia",
+      "domain": "pukmedia.com",
+      "publishedAt": "2027-01-01T09:01:00.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "UN Report Accuses Rwanda Of Expanding Military Presence In DR Congo Despite Peace Deal",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFN3VVNvWnVsZjAybXdTb0x4UE5PN25oZi1icFRFMnN0MVJIUk1JMWk2Z3I5X3o0S05HNWliWXRJMlBsSWN1T0pFdlVfZXFNSWxwTGh6Y19Va1EzRWNGTnNVbVpTWXpzS3FZVXJGTEJXZDRqekY0T0ZTaVRjSmtFMnoxSEVBLVVZa3lxbEIyUm5ITXBPQlpYOU13bzE2VmFvU1JldHo5SXJlS2NJ?oc=5",
       "publisher": "Arise News",
       "domain": "arise.tv",
       "publishedAt": "2027-01-01T09:00:09.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Congo, Kabila-led rebels agree to month-long pause in fighting",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1iNzIzLVN1Rm1JSU1xVG5aYi1pb0JfUzVXeVhzdnhGdk82U1lyX3FqU2RTZ1ZMSDBKcDVTY21ZN25RZUxabVY5S1FMajF4cHRncDBLTmlqN0tPcUlZR2s3aDZXdlBDXzBxdnVxeElHdGtFaGR2aTBMYmhZY0dDS0VJdHBfX0ZnWWFQTWEtUTMxbG5mREpsUlJmNTlCUjdRTWxZNW5POXY5VXBOQ05IZ1RVa2xWU3hWM1cyOUgxMmFyZw?oc=5",
+      "publisher": "The EastAfrican",
+      "domain": "theeastafrican.co.ke",
+      "publishedAt": "2027-01-01T08:15:00.000Z",
       "via": "gnews"
     },
     {
@@ -807,10 +904,18 @@
     },
     {
       "title": "Congolese government and rebels agree one-month humanitarian ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXNObEJsbS1xbUlTNElCNkZHMlp1MWZqZ0hMR0pJUER2SjdPVzB1ZU9xYjNCNWl4a3NkaXFuU1dKdVB3VzFlT21RVWkzeXY3ampWN3RNLXRtLWRwb3gxbld4ZmFiLW14MGxTT3NhNjgxR2szbmJGVVROR2YzR1NhelFoMmZ0MXktbHM0bnB4MDJqQVFiWHBGeDRmWTJlc2d0d1lKRFllbVQ0bmpyZm1rM3JTN3E2TzZwbmxYRVNibFRaVV91V1BVemh3NFIzWHRubnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDhsTzU3Z2p1RGQ2bXk1aEhwc3BMNGpwVi12RjV4TVZ1b1RvTnAtR0dUbHRaRk1QRG4teEVtZ19qNWVrc2c4ZFgyNFJVTndjUDZTQkwwNlNHckR1OGlJVldsaGx3VXlKMjZXSDdIMU0xTFE4RmRuMmcwcmR2dUlHeDdENlZQa1dwcVg4WGt5VmdtTHpwam5uN3IzdDlDV0l3U3lrMVlqc0ZiWWh4RFZNcU44aU9vVzljeEhVLW9vTDM?oc=5",
       "publisher": "Belga Share",
       "domain": "belganewsagency.eu",
       "publishedAt": "2027-01-01T06:58:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "WHO chief visits Ebola epicenter in eastern Congo as fighting disrupts efforts to contain Ebola",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSGFxbGIzYnZ6WXF4dnVvLTJfbi1KRGRUTTZNS091ZjRVSlVGVTJIYnBzbDR0YXNhWE9IMEVJWWM3RlRJVkJyRzJoOE1IRkZlU2poWEpkcDBnOE5CWjQxSHVpOWEtWWxSRmdHRE0xQTUzZTBtdjFZb3VYLTg0ejZ3SjZzWXdFR1dPTHgtZlZ4MmJPUXVTZGV4QlN6azFsRV9yQzMybmZkSFZkRDAwN1dDRG4wbFExbE9raFhOWFRSQTZzZXloM1NTS0czQlFyQW84Ym15ZmRYd1ZwSk9IMzBnZTF1MnRmMmRpU0UwelE0RlRLUQ?oc=5",
+      "publisher": "The Killeen Daily Herald",
+      "domain": "kdhnews.com",
+      "publishedAt": "2027-01-01T06:43:48.000Z",
       "via": "gnews"
     },
     {
@@ -921,18 +1026,10 @@
     },
     {
       "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPb21QQnFHRk1XbmsyWHVtcFQtTnhjRThKUGxBdk1OSHhYdWF6ZDZHTVgwbFV3RlZGZG1HbnUxaEJtSnA0WUdUcG5kM1dxWmN5bERTdWxiQ3VyY2FwYzE2X0UwTGhObm5KZFl0TDJVcGVDM1dIM2hiZXd2aGY2YlVrVFpuMnB4WHV6Wnp2SVRjaUhFSWhQbk1aeWp2OXE4VF9lZUNGZy1NcW1VU3p2QUhSNWZULU4yZ2JOUEFya3d0bjNQM29ZUzJOOVRreEs5NFVyVTdVa1YwOHhTdzVoMkFfOTVLeC15Um1qbGdOaXgzN1hRUmtmdk8tQWd5aWE1TWZDUm5rSzJ4WXJ0NTdqYWw5N085VGJLT0pq?oc=5",
-      "publisher": "Ottumwa Courier",
-      "domain": "ottumwacourier.com",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVTd2THlBb0lvTTZjdktXZ1M3U3FSZ1N2cklqN2UtNVZTMXJVY3VGQzZfbDhsTzZlaHpmS1R2VlVYV0lUa0VBUjdxOFNPRi1qV0dkT01OS1ZHT0RWdDFESFA5c013UVQ0LXpLZkJvV1JIRTc4NXBKbTExQjUyRHl0ZTZHYS1RbGdiTGt0Z2R0WklVcm4xc3dOX2JkbE5TQmNya1dBNlVVTGczTHhqTUxCUHJRN0h1VDhRa293Ti1rNUdtOXhUSG5iSHNJb09HeFFBWHdUUXM5QkR4a25MTTY1OWlDaE5aSHNTNWNiMWJFMnRaMEVWR0tlRlZiX2s1LU10dTJPUDdpdEJ3cjZ1U3lYRXVGOA?oc=5",
+      "publisher": "Goshen News",
+      "domain": "goshennews.com",
       "publishedAt": "2026-12-31T21:16:44.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmFhbnFYZ01kYVViejA0SWo5bVFjZlByaWtqRjlOUEZvdTktYmRCN3pTLXRHeE5SX2dqVU9UTm5xQzZsQ2NVRzREblFuX0RfTzV5MmxJQjhoQV9fS0dTOWphTzRMQUdRakVUVXIxZmRsVUFzNE1sNnFHZV81c3g1Qk02Tllhdnl2dFJHSEpZZlQteWJtUEVPQTJaaFU?oc=5",
-      "publisher": "SRN News",
-      "domain": "srnnews.com",
-      "publishedAt": "2026-12-31T21:12:22.000Z",
       "via": "gnews"
     },
     {
@@ -967,6 +1064,14 @@
       "publisher": "Demócrata",
       "domain": "democrata.es",
       "publishedAt": "2026-12-31T20:38:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0c0bEtMREdxT1IwdHI4MERQaktVVlBzUXZ4OVNZLXVMdUtUTmVMQ1dEM2YtWFhESzNZZzc0MDVxQjJnVmdLcGdJRWtkbmlnNzVoVEpmUTYzcHkzTUh5bjJEQ09kUlA5MUxmMEdSWjZsZ3ljV2FjZGtBbVdWX1pUSEdNOXBjQ0Zra1hoazFBQUdOMHFsY0xRQmRFVllWVVdwTmcxMWhPeXdBMXFqUWdqc2pmZXg4blczemx1TjJuaHlJUUlaZWpzRy1zR0xHTUNXdTdwaDFR?oc=5",
+      "publisher": "Internazionale",
+      "domain": "internazionale.it",
+      "publishedAt": "2026-12-31T19:37:45.000Z",
       "via": "gnews"
     },
     {
@@ -1017,32 +1122,6 @@
       "publisher": "Antigua News",
       "domain": "antigua.news",
       "publishedAt": "2026-12-31T14:17:05.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "World: UN mission chief in eastern DRC city of Goma: AFP",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeF9xeVA5NHp5VDNzZnU5SjMzMkdjOGJRZHpMQjR4Qi1GVGdRNzdqcnZGS2tSTFdTSEV0cTNNczlodzIwR2RYcDN1ZExfUkttTzYtdVhZU2Z5bjk3angzM2tYLW1OdHhfYWxEaTlES211MDhuU2RHMVU2YnhtNl9naF92QXFRYVNLVkxLUzl0Wlp3Z3ZCX0lxdGs2RFpIaHdPdktjdUNUaw?oc=5",
-      "publisher": "NewVision.co.ug",
-      "domain": "newvision.co.ug",
-      "publishedAt": "2026-12-31T13:00:05.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ville_de_Goma_vue_a%C3%A9rienne.png/960px-Ville_de_Goma_vue_a%C3%A9rienne.png",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ville_de_Goma_vue_a%C3%A9rienne.png/330px-Ville_de_Goma_vue_a%C3%A9rienne.png",
-        "url": "https://commons.wikimedia.org/wiki/File:Ville_de_Goma_vue_a%C3%A9rienne.png",
-        "credit": "Wikimedia Commons",
-        "author": "Dieulaisevambesa",
-        "license": "CC BY-SA 4.0",
-        "subject": "Goma",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Ebola Death Toll Hits 5,904 In DR Congo As Fighting Disrupts Response",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTk5RblV5SEdsaXRsMHBHTDlPeG9fRkRpdTdPNHd5R2NVQkh6Nl9xMlBmQUI2SVlZWFdrd3hnWUtkS3FqeG8waHBrVmx1eGM3SXdMYmZZb3V6c3dFSndTa2ZvOVRzdFhIREhwOTNzS0s2YU1wWUFxX2ZaOFJsUXpnOGNJRzhGUnB6bFp4SWc0MkthNjJWY3c?oc=5",
-      "publisher": "LEADERSHIP Newspapers",
-      "domain": "leadership.ng",
-      "publishedAt": "2026-12-31T11:01:24.000Z",
       "via": "gnews"
     },
     {
@@ -1120,14 +1199,6 @@
       }
     },
     {
-      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-      "publisher": "UN News",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "via": "feed",
-      "tier": 3
-    },
-    {
       "title": "Residents request reshuffle in DRC Army as Kabila's rebels near the capture of Uvira",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa05pV01TX3ZRdEVsdk1ybHNmSUxvRmFVYlhVZ3BzSlV1TDVPaXFiS0JqMGtLNEpGOTVPb1ZTLUo2Mko4U1BMcnd4ZnFEQTg1cldhVGRJd20tc3pRUFFQWjlBZ05oTzFjaGJsN2N2dk9RSnpuWDN4UThPRzVYX3V1QnozSkFGNmNrMGxFZ1lHSmFFQW9oNTZYRFk4SWswS0lJaTFj?oc=5",
       "publisher": "bwiza.com",
@@ -1183,32 +1254,6 @@
       "publisher": "UG Diplomat",
       "domain": "ugdiplomat.com",
       "publishedAt": "2026-12-30T00:36:38.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gunfire as rebels target key DR Congo city despite Trump peace deal",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUhfZWE3QXI0NzBETl9XNjVvVkI2d1FjUkF0VXdSN0l3c1Q4UTB6NFhsSjBoOFVwai1LbVRCb29yWHBBRzlsTUdTVVBld01lSDloaHk1VENsNDdlT0FFQlJkMmtFTGJPUnZ6WFl4SDdXTjZjSlpvZ1UyZW1yQzVpODNYZ1N2aGdWY2pfSWdDbXRodnlRMzItTFhhWkU5bGt3OWU3VmNqOFF6WFVpMXZZUnVVM053bURKUk9TczZ1dVppNW5TbkJWZkNmWQ?oc=5",
-      "publisher": "GhanaWeb",
-      "domain": "ghanaweb.com",
-      "publishedAt": "2026-12-29T11:59:30.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "DRC – Fighting in Katoyi forces hundreds of families to flee",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSUgwTE0yeVdMWjJDcl9tMVkwTUhsTVh6T0dBUlJ1d1dqTEpfQkNMQkJXNE80YzU0eTJNV0ZnX0lURV9Kc0pFcVM5YkgzWklfdXpjalhyUEJQV2ZNNnU5a19CREcyT2ZGb1NZLWN1ME1iZUpZX0VVanpyeHJwemVSYmtYMGpwb0xwT0p6NHdn?oc=5",
-      "publisher": "beninwebtv.com",
-      "domain": "beninwebtv.com",
-      "publishedAt": "2026-12-29T11:54:28.000Z",
       "via": "gnews"
     }
   ],
@@ -1305,15 +1350,7 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "The Guardian",
-      "handle": "theguardian.com",
-      "text": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "url": "https://bsky.app/profile/theguardian.com/post/3n5zzubbpxp2q",
-      "postedAt": "2027-01-01T10:53:49.000Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
     {
       "at": "2027-01-01T00:00:00.000Z",
@@ -1330,6 +1367,42 @@
         {
           "url": "https://www.aol.co.uk/articles/dr-congo-agrees-one-month-104520000.html",
           "publisher": "aol.co.uk"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Kinshasa, Democratic Republic Of The Congo",
+      "lat": -4.32972,
+      "lon": 15.315,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_21892a9c5921071e",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
+          "publisher": "africanews.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kivu, Burundi",
+      "lat": -3.2684,
+      "lon": 29.2409,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_dcf9c3a8b65eb839",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
+          "publisher": "africanews.com"
         }
       ]
     },
@@ -1464,11 +1537,15 @@
       ]
     }
   ],
-  "sourceCount": 85,
+  "sourceCount": 94,
   "outlets": [
     {
       "name": "allafrica.com",
       "count": 9
+    },
+    {
+      "name": "africanews.com",
+      "count": 5
     },
     {
       "name": "riotimesonline.com",
@@ -1479,19 +1556,11 @@
       "count": 4
     },
     {
-      "name": "africanews.com",
-      "count": 3
-    },
-    {
       "name": "africa-newsroom.com",
       "count": 3
     },
     {
       "name": "english.news.cn",
-      "count": 3
-    },
-    {
-      "name": "GhanaWeb",
       "count": 3
     },
     {
@@ -1515,11 +1584,19 @@
       "count": 2
     },
     {
+      "name": "www.nampa.org",
+      "count": 2
+    },
+    {
       "name": "The Guardian",
       "count": 2
     },
     {
-      "name": "Daily Times Of Bangladesh",
+      "name": "Antigua News",
+      "count": 2
+    },
+    {
+      "name": "Taarifa Rwanda",
       "count": 2
     },
     {
@@ -1535,7 +1612,7 @@
       "count": 2
     },
     {
-      "name": "UN News",
+      "name": "GhanaWeb",
       "count": 2
     },
     {
@@ -1595,11 +1672,63 @@
       "count": 1
     },
     {
+      "name": "Arab News",
+      "count": 1
+    },
+    {
+      "name": "DNE Africa",
+      "count": 1
+    },
+    {
+      "name": "Українські Національні Новини (УНН)",
+      "count": 1
+    },
+    {
+      "name": "OkayAfrica",
+      "count": 1
+    },
+    {
+      "name": "Pan African Visions",
+      "count": 1
+    },
+    {
+      "name": "arabcanadanews.ca",
+      "count": 1
+    },
+    {
+      "name": "dukagjini.com",
+      "count": 1
+    },
+    {
+      "name": "People Daily",
+      "count": 1
+    },
+    {
+      "name": "Periskopi",
+      "count": 1
+    },
+    {
       "name": "RFI",
       "count": 1
     },
     {
+      "name": "eia.media",
+      "count": 1
+    },
+    {
+      "name": "Daily Times Of Bangladesh",
+      "count": 1
+    },
+    {
+      "name": "PUKmedia",
+      "count": 1
+    },
+    {
       "name": "Arise News",
+      "count": 1
+    },
+    {
+      "name": "The EastAfrican",
       "count": 1
     },
     {
@@ -1608,6 +1737,10 @@
     },
     {
       "name": "Belga Share",
+      "count": 1
+    },
+    {
+      "name": "The Killeen Daily Herald",
       "count": 1
     },
     {
@@ -1651,15 +1784,7 @@
       "count": 1
     },
     {
-      "name": "Taarifa Rwanda",
-      "count": 1
-    },
-    {
-      "name": "Ottumwa Courier",
-      "count": 1
-    },
-    {
-      "name": "SRN News",
+      "name": "Goshen News",
       "count": 1
     },
     {
@@ -1671,19 +1796,7 @@
       "count": 1
     },
     {
-      "name": "www.nampa.org",
-      "count": 1
-    },
-    {
-      "name": "Antigua News",
-      "count": 1
-    },
-    {
-      "name": "NewVision.co.ug",
-      "count": 1
-    },
-    {
-      "name": "LEADERSHIP Newspapers",
+      "name": "Internazionale",
       "count": 1
     },
     {
@@ -1716,10 +1829,6 @@
     },
     {
       "name": "New Vision (Uganda)",
-      "count": 1
-    },
-    {
-      "name": "beninwebtv.com",
       "count": 1
     }
   ],

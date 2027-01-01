@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2027-01-01T11:33:42.819Z",
+  "generatedAt": "2027-01-01T20:11:52.187Z",
   "countries": [
     {
       "fips": "IS",
@@ -32,11 +32,11 @@
     33.77
   ],
   "stats": {
-    "last24h": 12,
-    "last7d": 116,
-    "prev7d": 102,
-    "last30d": 361,
-    "change7dPct": 13.7,
+    "last24h": 13,
+    "last7d": 117,
+    "prev7d": 101,
+    "last30d": 362,
+    "change7dPct": 15.8,
     "reported7d": 65,
     "outlets30d": 322,
     "corroborated7d": 43,
@@ -161,7 +161,7 @@
       },
       {
         "date": "2027-01-01",
-        "count": 12
+        "count": 13
       }
     ],
     "categories7d": {
@@ -170,8 +170,8 @@
       "siege_blockade": 9,
       "aerial_strike": 16,
       "mass_violence": 3,
-      "violent_repression": 8,
-      "violent_unrest": 8
+      "violent_unrest": 9,
+      "violent_repression": 8
     },
     "categories30d": {
       "armed_clash": 141,
@@ -179,15 +179,15 @@
       "siege_blockade": 28,
       "aerial_strike": 38,
       "mass_violence": 20,
-      "violent_repression": 31,
-      "violent_unrest": 18
+      "violent_unrest": 19,
+      "violent_repression": 31
     },
     "hotspots": [
       {
         "name": "Gaza, Israel",
         "lat": 31.4167,
         "lon": 34.3333,
-        "count": 100
+        "count": 101
       },
       {
         "name": "Jerusalem, Israel",
@@ -234,59 +234,89 @@
     ]
   },
   "status": {
-    "en": "116 armed incidents reported in the past seven days, most of them in Gaza, Jerusalem and Tel Aviv.",
-    "nb": "116 væpnede hendelser meldt de siste sju dagene, flest i Gaza, Jerusalem og Tel Aviv."
+    "en": "117 armed incidents reported in the past seven days, 16% more than the week before, most of them in Gaza, Jerusalem and Tel Aviv.",
+    "nb": "117 væpnede hendelser meldt de siste sju dagene, 16 prosent flere enn uken før, flest i Gaza, Jerusalem og Tel Aviv."
   },
   "summary": {
-    "en": "Israeli airstrikes in Gaza have killed at least 13 Palestinians in one attack and 14 in another, including children and members of a single family. Israeli forces and settlers have clashed with Palestinians in the West Bank, with settlers attacking motorists and blocking roads after outpost evacuations, while the IDF reports a decline in terror incidents. Tens of thousands gathered in Istanbul to rally in support of Gaza. The conflict continues to generate violent protests by Israeli settlers and soccer ultras. Battle-related deaths totaled 21,440 in 2024, according to UCDP.",
-    "nb": "Israels luftangrep i Gaza har drept minst 13 palestinere i ett angrep og 14 i et annet, inkludert barn og medlemmer av én familie. Israels styrker og bosettere har kommet i konflikt med palestinere på Vestbredden, der bosettere har angrepet bilister og blokkert veier etter evakueringer av utposter, mens IDF rapporterer en nedgang i terrorhendelser. Titusenvis samlet seg i Istanbul for å demonstrere støtte til Gaza. Konflikten fortsetter å utløse voldelige protester fra israelske bosettere og fotballultras. Dødsfall knyttet til kampene beløp seg til 21 440 i 2024, ifølge UCDP.",
+    "en": "Israeli airstrikes in Gaza have killed dozens of Palestinians, including children, in multiple attacks that also injured civilians and destroyed family homes. Israeli forces reported killing five terror operatives in a strike that also caused child casualties, and are investigating another strike that killed seven family members, including two children. In the West Bank, Israeli settlers have attacked motorists, blocked roads after outpost evacuations, and clashed with Palestinians, while soccer ultras have been involved in violent protests. Kushner noted that 2026 was the first year in over a quarter century without Gaza rockets fired at Israel. Battle-related deaths totaled 21,440 in 2024, according to UCDP.",
+    "nb": "Israels luftangrep i Gaza har drept dusinvis av palestinere, inkludert barn, i flere angrep som også såret sivile og ødela familieboliger. Israels styrker rapporterte at de drepte fem terroroperatører i et angrep som også forårsaket barnedødsfall, og etterforsker et annet angrep som drepte syv familiemedlemmer, inkludert to barn. På Vestbredden har israelske bosettere angrepet bilister, blokkert veier etter evakueringer av utposter, og kommet i sammenstøt med palestinere, mens fotballultraer har deltatt i voldelige protester. Kushner bemerket at 2026 var det første året på over et kvart århundre uten raketter fra Gaza mot Israel. Dødsfall knyttet til kamper beløp seg til 21 440 i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2027-01-01T11:33:42.819Z",
+    "writtenAt": "2027-01-01T20:11:52.187Z",
     "sources": [
+      {
+        "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+        "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+        "publisher": "France 24"
+      },
       {
         "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
         "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
         "publisher": "The New York Times"
       },
       {
-        "title": "IDF Touts West Bank Terror Decline in 2026 – While Ignoring Settler Attacks",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSl9kTWpuTVZiX1d5aUhoOWZuRmNrN1FXOHcyTUdyejdDZU4tRVVGdUFhMWRuMlV0VjJ4QUNkbkFDZ2xhdHVJc1lMZUtuMTg3bFlsQzl1S1NWa1VBeF9kc0JwcmZmUXJ0WXp4NGFEdmRvYTJ6cEo0Ry1TNEdPUWh1cUtMdW1lY1M5ZDR6bGRHeTJCV2hsc25ScVJ4TDdqLUQxNHpjWW01eW8wTHNyU3pzaXpnNGJQVlY1cEhiQkg2a0JfQmxlR3BSRHNSLWtPNDd2YUhvRDNuS0ZlSm1qRXA5MGREUHRYeTlaVUZ2azZWVHdrQUJkcE5MeTgzSzVpbXlZdklyYmhR?oc=5",
-        "publisher": "Haaretz"
+        "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+        "publisher": "ReliefWeb (OCHA)"
       },
       {
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85b3djVmJYTHRuR3dxTU9qNW0xQ0JOYUNpbzZGTUMxd3NsOWRETFRVajhHc2tLdDFIRzVvNkhNRGtYX0tab3otS3JReUhqc3B2SEp5R0k5UG1QSktaZ3c?oc=5",
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News"
+      },
+      {
+        "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Israeli Attacks Kill 20 Palestinians, Gaza Officials say",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMzZQVnhnSFFVdDBVQl90QXU2MXJmZlRHQkFKTHU5emJSQWJFZFdyblJNdVhfd2V5dy1Mak5fR1BJLU1FR2lKOWpZcEh6X2s4YUk5aUxXcGxWcHczblh4bFB0UXpvNnFVb1ZBcE5Qcm1VbGVRTFRndk9oUlF0TkJkWW50OW9wb0NGYTJwU3UtUi05alZQdHVSWlU5Y1BsZHlBdkpWT3l3?oc=5",
         "publisher": "BBC"
       },
       {
-        "title": "Tens of thousands join rally for Gaza in Istanbul",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUxlVEo4WHBqbDB6NjJhMmpSMnhTQkY0TzlkSkl3NDhzVm9pRFFUalBSUFhELXQ3ZWdSYko5TkxUVXk1SWFiNWRySHdack1sVWtrOHhUZGJGazFLVWZINEFhWF80MWU4WVVTOG9BblRPMU9oS3dvZDM4ZzVrNURhRG1HRmRkZzRXVnZmZjNMLUFJd1VoYVVWbnJWQQ?oc=5",
-        "publisher": "The Times of Israel"
+        "title": "Video. 18 Palestinians killed in Israeli strikes on Gaza on New Year's Day",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjFlQk1nbHRQMkdJOHNiTHlKeUdQSEdrRkhZMXZaWFY1UVNIaEI4ck5xOTN4eGVFeURQcUdsVWluSmptU2M3eWNGRk1EOWEtS0Q3LWVlc0UtWTRxRjl0dnhJSjhfdDVXUTJCQmRsY0R2SzVWdDNWd0hsYnVyYTVJX0xXbDBqZkF2V2dBUFhHQVc5OXhmSHFBNWpLQTVEcEttdlhQcmpRY3pScFdGYnJmZkJnSWE1N2ZvWDBnRXc3RGRmcXRBVWhkcXB6ZGQ?oc=5",
+        "publisher": "Euronews.com"
       },
       {
-        "title": "Israeli Strikes Kill 13 in Gaza, Including Seven From One Family, Medics Say",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHM2ZGlMbUFTdkJtdjVrLXo4bktNU1dubXV6dEhxUmxKdzlBSU8zN0pRR1h5U3Fkd1VpRUhiVWJUZFd2VzJtOUN5M3h2YUFHMW5QZUtMOVowcGZRQ3RVUk91SVhVYXBFV3k2ZmJPWVhVMEVueDZuQlVRU3p1X1EtY3h3dXlkbjlORlRscDByS2EzUkR3dlROcWZwY2Z5TXd2WjduQXZyekRKS1VmRkRrYkNKZ2V6RjZRX0VXRzNlbzNubmhkaW5xdXJKR2lpRFFzRGFIcl9sWUpfNVdyQ1BPT3dSeWx3VnNRS2xuYkdxU09RZw?oc=5",
-        "publisher": "Haaretz"
-      },
-      {
-        "title": "Israeli attacks in Gaza kill 14, including two children",
+        "title": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
         "publisher": "Al Jazeera"
       },
       {
-        "title": "IDF says 2 Hamas operatives killed in strike earlier this week in central Gaza",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzlyTXJXUFVTZ0Q1TE5sY0g3NjhRVm1aWmxGaFRaSFVrMGl6bHBLcFZYMHYxcmZLSHFVZUdxa0FIbXIwT19tQTZJQl9Ua081MldwaEtNRXc0cFg0WkxON05XS24wM1k3blVwX1oxbnllV0dteVoxZ2xBWjF1dG9UVmdZZVlkYU9zaFVVektCbjdhTGNzVU91WG9qZW9nallWcTVxcUZPdGNPUDZfVm9kV0wtWENER3BWcFVJSGFsRENTdw?oc=5",
+        "title": "IDF says it killed 5 terror operatives in day’s strikes that also killed two children",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNm9VNGZmRjRkUjV4Z1VPbkVXNFR1aWJic0ZvMVhaaVQ2dFh1MldpREtjUmFBNzFpTUduc3lJenV4NVZqMGNyRHQ2bzZucWZhTk9GT0tPUlFpQWJKb1V1dHhGQTNwT3JMVW0zUzZXUnU2UDJOTWhITXhnRERjOWw4dE9QcDdDUV9sNUJnUGRiMFBmREUxZTBLanBOcXd6UjhHQkRMRGx5M1J1dlZvRWRJd1hKck1nN0lOZWM0aVg2a09aS1YzVG1JaExB?oc=5",
         "publisher": "The Times of Israel"
       },
       {
-        "title": "Israeli strikes, gunfire, reported to kill 10 people in Gaza Strip",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWRJeXJEaHZWTjk3R1RxRG5fRThoandwTXVTdG1QQ3N1cC1STG9HTnBPNUlnTFJqMWZ6QWxmTWpxOFRpY0ZRTWJ3WXNhS2tyaUNYRDg3ekxob1oxVjNiNzRUNUlrY2J0UFpFbDAyU1NJb1RteGVOa3RjUG9Tb08tTEVVUm9zUHFVVmhPcWVOTkhNX0dTRm1LQkt3T1lNQjVqcldOOG9kX1IwY3dFMEVn?oc=5",
+        "title": "Death toll from day’s Gaza strikes climbs to 20",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmhQcnl3ODlIRlNXUHh4Z0xZa2wtYXJXR3dJbDRuU1J6Z2VRbFlLeGJkVGpRMzVncU9UMG1LUlVGdFhmY1dhdlFvOExBMUY1Smhhc0YzSllKbDdfWm5ybnljOW1CV2NVbk1DS2pITEttY1hFVDd0alIzcDBxNlhXek9QQVU3NEthTXA4REVNSTZ2RHFrdGZj?oc=5",
         "publisher": "The Times of Israel"
       },
       {
-        "title": "Gaza families live in dire conditions as world ushers in New Year",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUW8zVHdjMzFUTDJLMmxRZnFUZENNLXYwZ1N0X3d0X3ZfZFN6X2NQWERITTVzbjJDM2lxa25UNVZPclJuZlVfOWlBcEhwWWFCeE14dHpqSzhXSVFiVjE5OGktZnhoWnpkWFlWS3UxRGF4UGUyWFVQWDBPZXRwRGFXTUt1Wmh1MjNaVjkwcGxXMzBrM2NScUdwcVRoZWMxRksyaEgtMmpTQUpVRUg4QlJhckdEZXkzZ9IBuwFBVV95cUxPYzFfemF0SG5Cel9NTkhUY2dxc2RvNlZ3V0FNUXJlRHpVZHNNVG02eXpEcjBjLXVYNk0tQUtJREhWZFBpZEE4ZzJhRWVEQ1RIOXhSLTNodGlHODlsaXZpMHVGeWhmMlZvSGVacG1yRjhUZGZJUnEyNXBod2pQQXR0Qmc3ZVVGa2t3SVNPRUJma2lxZWdnbG9nejAtald6a2ZxOUhXeWV1S0VDZ2pBaGtnUHdZN29mcXU0OHNn?oc=5",
+        "title": "Kushner touts 2026 having been 1st year in over quarter century when no Gaza rockets were fired at Israel",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOWRJNUhLN29idTdiZC1HMXc3YktJcTQwZ1diX2xqRFc5TTNod3U3QVFvZFhJU0ZZMjZsdTlITHJvdWc2VXRSTEExejdDbU5nM0JsUUZHTjI0bG1GUGd5TFYwYTV1V2V1LVllanlKUU84N3pOT3JxWGtwcEp5X2kwNk03NUtVcklnMHhqU3VSWmIweXRLMG1rSzJRbnlWeVREVGRCaW1xeXg3UXZ0YzAwUGVrM1RXZnFWSHVlak5aMFBscEJULVVndmdrNk8xMW9nMl9UMFFPaWlhUWJFNnVVUTlySXBmUQ?oc=5",
+        "publisher": "The Times of Israel"
+      },
+      {
+        "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVhRaFFwQk9DazFxMExrUXloak5zNlJsekZScnZpTmw0OGFWUnd0MXBGcFNMWnhvTDJkWDFmdzQ5OGVLMERVb3d5Qm9HMG01VThNQjZ3cFR1OXBqTkZNVjNSMHhpZXJlR2l3NVFxVGpaVzV6ZmxIVG5ic0oybi1OcVVjSWk2V0x5VlBOZ0h5dS1pSTJ3VHJmcjRSNDk3UGt1UHVxWE9mdXR0dnZQNkhNTGlOX21VQdIBuwFBVV95cUxPMHZTeE1UV1k2MWlVbFBWMFQ0eGJ4YlFGbWpvdGlQeDdfYjJIcXNSTm9obWdhdjZ2QlJEQ1R2N2Yyd2RMWWFSYndHZW9GSVRDTGx1MVAyeHBhQ0dfckI4NEdhVHJvc0RubnY1YjFTQzdxaVhuajRLZENpZUlOZl9pVVctQkZwYWF5N0lrTUlTRlMyeTFveGozdl9aVFprdWtkUkN1VElMODlMS0lTSFNPaE84MzFuamhUUnRv?oc=5",
         "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Joint List says new government’s Gaza strikes belie its ‘repair and change’ pledge",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDJJd3VVb2NidXBFbEFCVzgzaVRUdkRhMzBZVFdjeXlzSVctWDNwXzVMOXlMZHc4VDlXTlR2M2hINGhZLUlfMjhZY3RmWktfcW9VNFlYS2VKZFFXcW5fX2RFOXhRbGZWYzZXMU16R25nbmRyX052Q0NfN3E0c2Y5QnQtbDV2VVRYWGNPdW04UTBNTmlsNm5HMmd5R1IxOUF4dlJRMFI5dGtTR1pib3M2UzFyUlJTOU8wbVVJMWlSdkR2ck0?oc=5",
+        "publisher": "The Times of Israel"
+      },
+      {
+        "title": "IDF says it’s probing Gaza strike that killed 7 family members, including 2 children",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDdfUFg1SkQtUGtrVXoyZWVJeGVTbmJvNFVHWE9hNmczV0dKaExsV3RqQ2E2SkxMc2ZqVW4yRUozdTJ5WnktOGpfY0w1RjdFWXRXQ2hYaDI5RlNkRDJXUGZUMGRoeUhKUDY0azhOci1uc2hHUkFNTnVWS1daXzlUbDZHZWEteFBSWGk0TEMwYzFtYVBnbEp1TEJ5Wlo0T09uSlAtQWpHZ3ZFeV9tNk12OHRIMFhlYkdDTTNNTDBvRzM2V21xc3hV?oc=5",
+        "publisher": "The Times of Israel"
+      },
+      {
+        "title": "The Blogs: Hamas Must Answer for Rocket Misfire Deaths",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzV0eXUwbVduSkNVNk9fQVI0LXo5S21Ebk45TW9FT1REOFE3MU1TTUQwNWpyU2Q2QVc0ZlpBYXFyNnJYRVM1TVltSGhvUDBNb0szVjY1OUsyNlJ6bk1lUkZna2pXUjlacEFwdHFpaks2eWZXa1hTSnJsN0MxUnBMZ0Z3?oc=5",
+        "publisher": "The Times of Israel"
       }
     ],
     "promptVersion": 6
@@ -555,7 +585,61 @@
   ],
   "headlines": [
     {
+      "storyId": "story_81504489fa2b019e",
+      "headline": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+      "lastSeenAt": "2027-01-01T20:09:27.000Z",
+      "articleCount": 6,
+      "outlets": [
+        "France 24",
+        "The Guardian",
+        "Euronews",
+        "The New York Times",
+        "BBC News"
+      ],
+      "articles": [
+        {
+          "title": "14 killed in Israeli strikes on Gaza",
+          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-01T11:43:12.000Z"
+        },
+        {
+          "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-01T13:34:34.000Z"
+        },
+        {
+          "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-01T15:56:35.000Z"
+        },
+        {
+          "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+          "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+          "publisher": "Euronews",
+          "publishedAt": "2027-01-01T18:28:11.000Z"
+        },
+        {
+          "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-01T20:00:17.000Z"
+        },
+        {
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2027-01-01T20:09:27.000Z"
+        }
+      ]
+    },
+    {
       "storyId": "story_a16ac39c3af51fe7",
+      "edition": "2027-01-01",
       "headline": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
       "publisher": "The New York Times",
       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
@@ -572,335 +656,96 @@
           "publishedAt": "2027-01-01T09:59:03.000Z"
         }
       ]
+    },
+    {
+      "storyId": "story_f23736c38b6a1344",
+      "headline": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+      "publisher": "ReliefWeb (OCHA)",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+      "lastSeenAt": "2026-12-31T17:44:14.000Z",
+      "articleCount": 6,
+      "outlets": [
+        "ReliefWeb (OCHA)"
+      ],
+      "articles": [
+        {
+          "title": "oPt: LTC Palestine (Telecoms Area) Situation Report - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-situation-report-december-2026-emergency-telecommunications-cluster-etc",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T10:03:15.000Z"
+        },
+        {
+          "title": "oPt: LTC Palestine (Telecoms Area) Factsheet - December 2026 | Emergency Telecommunications Cluster (ETC)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ltc-palestine-telecoms-area-factsheet-december-2026-emergency-telecommunications-cluster-etc",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T10:03:27.000Z"
+        },
+        {
+          "title": "oPt: Humanitarian Situation Report | 31 December 2026",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T12:41:21.000Z"
+        },
+        {
+          "title": "oPt: Reported impact snapshot | Gaza Strip (30 December 2026)",
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T12:42:47.000Z"
+        },
+        {
+          "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
+          "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T13:44:57.000Z"
+        },
+        {
+          "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
+          "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
+          "publisher": "ReliefWeb (OCHA)",
+          "publishedAt": "2026-12-31T17:44:14.000Z"
+        }
+      ]
     }
   ],
   "news": [
     {
-      "title": "IDF Touts West Bank Terror Decline in 2026 – While Ignoring Settler Attacks",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSl9kTWpuTVZiX1d5aUhoOWZuRmNrN1FXOHcyTUdyejdDZU4tRVVGdUFhMWRuMlV0VjJ4QUNkbkFDZ2xhdHVJc1lMZUtuMTg3bFlsQzl1S1NWa1VBeF9kc0JwcmZmUXJ0WXp4NGFEdmRvYTJ6cEo0Ry1TNEdPUWh1cUtMdW1lY1M5ZDR6bGRHeTJCV2hsc25ScVJ4TDdqLUQxNHpjWW01eW8wTHNyU3pzaXpnNGJQVlY1cEhiQkg2a0JfQmxlR3BSRHNSLWtPNDd2YUhvRDNuS0ZlSm1qRXA5MGREUHRYeTlaVUZ2azZWVHdrQUJkcE5MeTgzSzVpbXlZdklyYmhR?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2027-01-01T11:26:00.000Z",
-      "via": "gnews"
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publishedAt": "2027-01-01T20:09:27.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
-      "title": "Rescuers say Israeli attacks kill 13 Palestinians in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVRVT2FxdFBTR3pobFM5dnZhVHlWWTl3X0JEOE1RWkw5X1M1dkVhbG1iUlNidTRqVFF6a041ZDc2MUlyUDhDLThPX2FzZ3VoUmoxVy12TFJGNlZWMWRzV1g3cEhjelB4b3RFSVZCeDVva25Jb2E1TWFwZi1QY3FoX2psTi1Wb19DQlV3T2pPUnA?oc=5",
-      "publisher": "dukagjini.com",
-      "domain": "dukagjini.com",
-      "publishedAt": "2027-01-01T11:25:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two children among 13 Palestinians killed in Israeli strikes in Gaza on 1st day of 2027 - Region - World",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjJPLURBT3B2OUI2TW1zbkMzVVJVd2pma0JlWUkxWDlaU1hfWjljUEpOZ3ZNZWl1VDVvTU96UXNFbjVtbEZHQzlwWFphR0xKZ2p6WGo5NWFaR2t0RUpaUVhQRkpUN0h0ZjRJbThQbElLUzJRSFVTMlZzdlk1RHN5SFpmSllPa0VIZFFyZ1F4WEd0QVJuSHpQU2ZXcy1tQWNXZDNlWGdPYTlGLTZtcFQ5b2pZR195anZNSnljcg?oc=5",
-      "publisher": "Ahram Online",
-      "domain": "english.ahram.org.eg",
-      "publishedAt": "2027-01-01T11:20:32.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Palestinian Woman, Child Killed as Israeli Attacks Continue Across Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWxJRkF3cWxYTDFDQTZWV0x3OUNYQ3Q4Y05OUjZyWUprOGI1MjF0Z0laM3BTRndhbEZYMjI5NXIwTXF4MXpMUVZrOXVVeWtjV0VDSXFwVWdOdDdYSXpGZ0ZjY3lhZm1mclB4cWdpbnY0U3VqOGZhN2NwUU9rWjFMWU4wUVgwYmNlQ0dzckxqLXdSZlJ2aGNWVnFMQi1sZHJmcUJWbkY3LVJMMUU0dzYxT253VmtKc2Nwa0J2bk5yQzLSAcYBQVVfeXFMTzA2eVhmX3ZFbTBiUmV4SWctVE1CVXl1T0RjLXg0ZW9sRldkWHZlV0FTdWpDQkF4TTNRa0tWNjBlTDhfZDVZa3RBVzRUbEJIU3NnNEpwSkpyYVkzcld3WVJvbWNDOTNLbTVqY3UxaFBmd3ZfMV9oUkRhampPQ0w5UnlvS0lqOFdUN0dUV2xXbE5ZXzU5WDFmYk8xT2pEb1NmQzFKR2xIMWgxSEoteFdBb3I1T3NJTWoyV2F1TVBYYUcyXzFWV3Rn?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-01T11:12:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Occupiers Injure Two Palestinians in West Bank Attack",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUpMdUU5OUl5aEVESFBlLWllaWRSWnptNTVtWDRjRHBFSkJqWlhJSFNfRGxTYy1uUU1EdFQ4Q2Rjd1NhMlRxajZyanVJRGZJel9NbUc4bmQ3SWV4LVo0SVJjdHZPUkYyMjdtWXBRdFV5UV8tRUQwa3dVQ0pPV2pUQWRVSlhBMVUtUnZhemQyaWw3N1RPNnBuWDZycWlCUFkxUTVOT2JYTFREaHhaSXE4c0NnS1XSAboBQVVfeXFMTnoxRjBMekIxSDhnN2ZpaERGXzdDWGRxMDB2S3lMVjdHQWdSeWRQREdtbURMS1piRjlIOEVHYURNWC1majJoYXJBRjVvRXBuczZFdWlxLVRlV2FTOXd5UzJBYnFxenRrX1BMUDhmd0pRM29yRW11dDNzYVhmTTF6dWczNlhmTkUtZFNweTdoY0s2N0ZhbWxnbE1yNXF0MlVnX0I3aG9OQngtUVVJNS1rZjVTSTdOTHZPRDh3?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-01T11:12:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli occupiers loot Palestinian home, set vehicle ablaze in West Bank",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDFST2RQeXhwSFpIMGNNNW51aUpLV3FvMUdrbllYZ3B0QWNVN2NhVVBza1lVOF9UZ1FwSC1HaUV4dzZqU0JBWWlqc19LRnptYTd5Si01Z1pLalMtb2haNV9kRGw0c093ZFJ2cElLNVpTcUg1djNaeXd2TG5UTmttR2x6ZTV3WE1xb1A3Zy1OX1VIbExDSUVBME5RWEpVY3B2V2Mxd2pFVGJVMkZvYW1kekJWLVNwdXc?oc=5",
+      "title": "Türkiye condemns Israeli attacks on Gaza in violation of ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckxQUmlZaHo1amM1TXVmUVhzU3ZWeFRMYmNJeGNZT2ZUZ193WDlUX1lVcm9kdXNyOWlJVmUwX1NyUnVVREtKRnJRVURSYjRneXBwYm9wb1hiaXNvT1JJYUdnb000VTZwTWRkMlZXY3ZRTXVkczNjWjFVSnVMSEVWeUlzQVkzSzhMM1lXbzVuUkF4YWNpTDF1NTlldGhoWXF1dk11X0xhM1dkSWM?oc=5",
       "publisher": "Anadolu Ajansı",
       "domain": "aa.com.tr",
-      "publishedAt": "2027-01-01T11:06:14.000Z",
+      "publishedAt": "2027-01-01T20:08:55.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israeli Attacks on Al-Aqsa Intensified Throughout 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejdERGNUOGNfbUVEV3RSU1pHeGExc0RQam1xVmxTSnRheUlGd2NxdjZ1NEh6SG56Zm43YmdDSWtITHFZb2Y4eDdkQ2ZpbUpoQTNuWk5hZHNiWWVpUmhrSDRpbmhnUmlOWFBvV1dWbUs5bGtYME1Lalc0dkhiN19OOXFpSkd2SzRjYmRTamp1WU1YOUlIWTJhVlVrV0JsNDFoQTcyemF3a2FobXPSAbABQVVfeXFMT1didjFHTkE5QWJkOTBBRlk1d21aanBPWHlWSWgxYTQyeTI4UERIY0xBQ2FDanM0a1dJbkZCWUp4bVhqLVlOUnZWZkdxRWEwSnNuVGdIR2c5bEM0UVZKS1QtOVBQRmV4SEh5MG1EQnRUM0N2eDU5VTZfWTlrYVM0blJ3cFlEQWRyQmtYMVl6d0UxSDZZM1VoRWp2RExsQng3UmE2MzliVk9nM2ZLbVBDTkY?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-01T11:05:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "‘The Year of Settlement and Displacement’: 104,655 Israeli Violations in West Bank",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORDRuakJBdXBJYTJoY2pzaHZ4c1BpclZpS05LWFU5OEhUSFFMN1o0X2M4eDJNN3hGSHVMZXE5N25mNDI5V2RwQ2FqOFJEajRYTE4wcGg3STJUeEJDTGo5U3lxcS1HaU9pUmFjUE5maHJUallzMkxLSGx6OHp0dE96OXdLMi1obHFKalhYZnBPOG8xY2tnUjNKUE1JTmROTTh4ZEpTVFVWMEVSaTBhQVJjZjVRbWk?oc=5",
-      "publisher": "Palestine Chronicle",
-      "domain": "palestinechronicle.com",
-      "publishedAt": "2027-01-01T11:05:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85b3djVmJYTHRuR3dxTU9qNW0xQ0JOYUNpbzZGTUMxd3NsOWRETFRVajhHc2tLdDFIRzVvNkhNRGtYX0tab3otS3JReUhqc3B2SEp5R0k5UG1QSktaZ3c?oc=5",
-      "publisher": "BBC",
-      "domain": "bbc.co.uk",
-      "publishedAt": "2027-01-01T11:03:29.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUHhpZzZRUnZrZi1HWk5UUHdEa1RERUhoNUV2S3dQTHZmd0g1cXVrS1Z0SnlWT3JoWjl5NWs4WmgtTmM5NFRYU1VieVpPempUU1A1UXBoc1lmdU5ZTy1aWlJhaWlEQ0JFSkJYV05XbjVweHdiNWV5c29R?oc=5",
-      "publisher": "CBC",
-      "domain": "cbc.ca",
-      "publishedAt": "2027-01-01T11:01:32.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Why Won’t Egypt Open Rafah?",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fTHN3NTdJZ0xuMlRNXzd3ZGdsZTk2M3NBRUJVRXdDb1Z6UVV5RjhHTXNYV1JsT0FZY0hlLVFkZWhmMnRlUkhoVUc5YWxDVl9Say13NUx3OVBfSkctN00ya2RuTEdtemQyRXBzRG5STQ?oc=5",
-      "publisher": "Middle East Forum",
-      "domain": "meforum.org",
-      "publishedAt": "2027-01-01T11:00:35.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold%2C_Gaza_Strip.jpg/960px-An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold%2C_Gaza_Strip.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold%2C_Gaza_Strip.jpg/330px-An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold%2C_Gaza_Strip.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:An_aerial_view_showing_destruction_in_Rafah_after_Israeli_forces_withdrawal_and_as_the_ceasefire_took_hold%2C_Gaza_Strip.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Ashraf Amra",
-        "license": "CC BY-SA 3.0 igo",
-        "subject": "Rafah",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Tens of thousands join rally for Gaza in Istanbul",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUxlVEo4WHBqbDB6NjJhMmpSMnhTQkY0TzlkSkl3NDhzVm9pRFFUalBSUFhELXQ3ZWdSYko5TkxUVXk1SWFiNWRySHdack1sVWtrOHhUZGJGazFLVWZINEFhWF80MWU4WVVTOG9BblRPMU9oS3dvZDM4ZzVrNURhRG1HRmRkZzRXVnZmZjNMLUFJd1VoYVVWbnJWQQ?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2027-01-01T10:51:31.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Hunanuk",
-        "license": "CC0",
-        "subject": "Istanbul",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Israeli strikes in Gaza kill 9 on New Year’s Day, Palestinian officials say",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPang0QzhaTmp4WW50UnZ5Q1Bnb3VUaDFEUUFzWEFENnJSRUtaT3hHN0JSajVqak4yMnpyTzh0NXhrLVJiZk16aVdXQUhrX3ZhcXNlWUJyOHIyUlB6d0hYRWNXMDh4bXducEtYVWZFX0E5bmFpLUVUbC1fWW9pcU5EQ0Z6WlFZLTd4UlRLZ1M3OXlHaTBtQTV2bDRhN01nb2J0TmJEY0l1Xzl0Y1REVENDeHNsYw?oc=5",
-      "publisher": "NBC News",
-      "domain": "nbcnews.com",
-      "publishedAt": "2027-01-01T10:38:44.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Tens of Thousands Join Gaza Rally in Istanbul",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX3R0YXh2YVJhUWM2bktSc1NobG5jVU1RTEdKcl9rY09pT0hkM3dSakRObGtLQkhNSm5nTEx1Njlpdi1fc1E1Tl9rbi0xX2w2ZFk4QmZzZUpGWnlhRXRBc214UmVqREhlWTRLMXJmdUNOaEZtX3NBYnk3TzduZWVRVWZRX2hvOTg?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2027-01-01T10:38:11.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Hunanuk",
-        "license": "CC0",
-        "subject": "Istanbul",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNGpTZkhzZThfTzV3Q1ZycFU0UzVleVNOMlVfbXE5LU5JMzktX3NPS29obFhIUEFLelIweFk1bHl0c3lwQkNEUm04clhva0lnWElqYklHczg1dHU2YXBaWkdkTEFqdGRjVS1ZeDBUYUdkNUtMS3FpcjA2MzlKU3NZZkVpVkpnc2NTNW90UUx5WXhWWmM3ZnJlcHBaSXVKX08yTDgtREtoUU1PRGNHMW92LWtfYjdXN2J4MVNfVzVuamd0M3N1Z2xSMzhR?oc=5",
-      "publisher": "WKMG",
-      "domain": "clickorlando.com",
-      "publishedAt": "2027-01-01T10:36:24.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "At least 14 killed in Israeli strikes on Gaza",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1ZtQl8yTEpWZG4xRUZSdmw2SFZXS3k1RW1LNExCWE92ZEtoVHFyTWtFWDMxanNRNHRNdGxhNDRJSE05U2VFMU9pOEZZTWdPakVJbU9MeGJCWm1EMmp1NWk2ODJyLUlaRG1TMEJvQnN0cXhQX2VXd2dNOXhGdnd2eGJBZDM3bFFNZGl6aWpPVDY2VEN4OWlXWlphcVDSAY4BQVVfeXFMUFRrZE1wOXRyXzBpZUloQklFeDI1Y2R3ZnIwbmE4WE5lSUxQdVdfbjI3dFBxNTdrRy14UXI4Mm9ZenNnakNYcDNrOUJpN1Y0ZVhuaGI1ZkY0VHBZdmZFUEwyU3M5d3RUT1JHNXBESEdzYkd5eWgtY3didGZXdURRMTZUN0hxX3BBV29ZbkprZw?oc=5",
-      "publisher": "vijesti.me",
-      "domain": "en.vijesti.me",
-      "publishedAt": "2027-01-01T10:36:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "5,200 children in Gaza await permission to travel abroad for treatment",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVYxZThVZVg0S0NSU29UQk9rNW5ZMjVUWnJwNjdYWVNtYVNWdkNUb3dOcXNteHZicEtxM2NWUDhpTXlEUmVtN3VRNDFBNUdBMFpGaFFWcU0wbXFCMVlhYlhZNHBZcXJhZVI2TlYyc1VidlEzY1J1eTh1alNEU2gxT3dLeldpQXJXcmx2Zk9ETnN5YjI1LTRzaXFfaDMxLWtPUWFTM3hZLXlFbFNzeHpRV3Q4c9IBuAFBVV95cUxORjVEMWE4Umk5b1k3U0FxWExtZElsaTd1Y3Zva3VfcklUY1lqVFFrZUZXbmhVRzQxSmQtRTYwVGJycExtdjQ5RlZCbThGS1htYVNVVG5kRklaQ2hWMUF3UWdlMWdqQjlwTjhwaktmbU9Sc3ZfaVVWVzZoaVVyc3BOSW50eGlkUWRReU5FX09SOTgxMGw4d3ZCcVd2ZzhleXgteXd5M2pRLW9hUUNRY19OaWNGZWJsMXJi?oc=5",
-      "publisher": "Middle East Monitor",
-      "domain": "middleeastmonitor.com",
-      "publishedAt": "2027-01-01T10:29:57.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "New Year’s Day death toll from Israeli attacks in Gaza rises to 15",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdk5tX19OQndYYmt1OWZ5SXBEOXpxVjg3Z242ZWExUjQzVy1wZFNXcGotUlJ0emZTbFItd3BFbXdZMkJ2UDJXOG82YnFWZ2k5b25XLUd4TzRwLWVHTnc4SGNYSmNBVlc2Ri1vbDMtcTlXVDFiQkFzRU1JVnNxM1hwWExseE5DNmozZ0VxV1pCdTQyUnZsWE5xX2FOdEMtOHdwZkY1eFF6b3pocms?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2027-01-01T10:24:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli forces kill child and woman in Gaza within an hour on New Year’s Eve",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1RxMDR6cHBlRWp5R25uaC0zNWFzeWx0dE9kU3NCWFBsWGRxMUVHMjZXQ3dGQ1ZGRVVYVjZ5NlkxbnJlUWlpWUUxMFBiX3Y5bDNXaUNUeXZ0UzlKOFZ4X0NVZXpCeXVKU0tNa1U4V0hLNlZCY3VyTGQtc1ZhaDNwUlN0MWFQekdiN1p5b3ZfSjdyeVZvZlJLTW9DN2hQb1hOdTg1Q25zVHp4dG5fOVd0V2tRcnN4RkxtQlZV0gHAAUFVX3lxTE45SDhQOVVnT05LdHR4Slo0Z2VGRTdKb1BuS1hkNUQ2OFUybEE1R3ZnUzlqczFJREIyblBQVjVvOU9YYjc2MG45UHRWQWJYTjFNejB3Tkpnc3p6bVVsYVNUUzZHZWpuZnFfVDFyTktGcEFORjVHRU55S3k5aGNadDFpV0swMHdWZHBralhOVHh1SUdBVG1FUlNaLWNQdU1RVHhlOFNESnk0SHhORnRBZS1zVEVEejdBRDg0U0JfYjV3Vg?oc=5",
-      "publisher": "Middle East Monitor",
-      "domain": "middleeastmonitor.com",
-      "publishedAt": "2027-01-01T10:19:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
       "publisher": "The New York Times",
-      "publishedAt": "2027-01-01T09:59:03.000Z",
+      "publishedAt": "2027-01-01T20:00:17.000Z",
       "via": "feed",
       "tier": 2
     },
     {
-      "title": "Woman and child among 12 killed in Gaza strikes, officials say",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFM5LUdrZHZiLVQzaVROcWFlRGIxTVF1M2ZzREJVd3M4dTRabHVUMUo0UnF0VnctaGRMdzJqWHoxdzZzQ195NHdFUlM5OTRRU01XbnVPNW1wX1dRUXJRSHp0M0hnRExheXVWaTdPZGYzMDFUa0IxNW1EV0ZlQXI1RzhVdU5uX0FmdEdPaUdR?oc=5",
-      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "domain": "abc.net.au",
-      "publishedAt": "2027-01-01T09:58:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza Enters 2027 Amid Continued Israeli Strikes",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41V2V3MmRwZXdDUnNJV3dXWEZzSlVwRk1fLVVobGh2Q3F5NUR0ZWhYRlBHdXA5MkRIUHdVckVjWml5Tm1zMklIR2ZJdlI2YXlJOUprcy1wQjEtWlE0VjNrYTJhWG1hWVXSAVxBVV95cUxOOHZMWDNTR0x1Z3hMUUZpWG5YQVI4b3pJX0QxYXgxNG9wbjhWejdyNVYySjVGcGFHRnJuQlF5dDNTZGk4V0VhUE9Xd0lGcV9lWDVBcXBoQmJ1ZlllYg?oc=5",
-      "publisher": "Modern Ghana",
-      "domain": "modernghana.com",
-      "publishedAt": "2027-01-01T09:50:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes kill 12 in Gaza, Palestinian health officials say",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1FDWnQxOGh3SnlGejNGSjdSZzVqZ3psZFVQMUVxQXlPaHJUd2pidDN1Tmc2ZzBMdHdIR01GeDlZSy1MZWEzMndUWXpaQnhFWGVJblJjZS1fcmtrV2RJX25iVkhMTkFWdG5na2tMeXpnTGlWX1BaZzhUcW13eEphZC1lQzhYV0ZiekswTTB6NHZrQU1MSEpUMXBaMUVzcGo0Zl84ZVFRVDZDNGNJM1lMSnlxUmhIQQ?oc=5",
-      "publisher": "Dubai Eye 103.8",
-      "domain": "dubaieye1038.com",
-      "publishedAt": "2027-01-01T09:44:33.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IDF slays two Hamas terrorists in central Gaza, including Oct. 7 attacker",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSkJTaVVhWlB3RmtzRzVrLXp0Xzl5cEdMaVdjVWcxQXNnY1gtejVybjR5Zzh4WTJYVy1ZOEFvb2ZhQV9yc0lMbzY0aWdzLVlSSXlUZTZiSWdMZk80LUdjVWUzazJ3cmNiV3VJdEI3UlltWVk5V0Nrc1NIMS1rZE1NcTFaUGRjaTBaYWlnbHpLdkUtTENtQkRNdEJ5R0U1UE00RnZJY0tFa3hVRFpE?oc=5",
-      "publisher": "JNS",
-      "domain": "jns.org",
-      "publishedAt": "2027-01-01T09:33:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPczF1OVdPWGRFNFRka1AxOUxVdkRfbFBVbENRQWV2OFBmbWNhZkVNa195dEN3X09HZ3VlRlZFMktwZ0NZMUd3WXJrZXdnb1RJTzMxeHZRb1U4RzI0YzJaTjdLeFQ2NElobTJUcjc3WC1PM1ZUUlNXTGV0bkVVR2dtQ2xGRXlaUVo5cEVQc1pTMWlBdE1pSTlod3BKQlFheWxydXV1c3BlUGV3dw?oc=5",
-      "publisher": "Al-Monitor",
-      "domain": "al-monitor.com",
-      "publishedAt": "2027-01-01T09:32:56.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Shafaq News..Israeli attacks kill 15+ in Gaza, West Bank raids continue",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjRNOXVFdDJNekJyTXBmSElQM05LamlYNVdrV1JtOFRIWnRWS0Q0bVQxVEx1dGd6aXpxMFBteFN6X1hBQVVUZlFfWXpyZ2t2b2cyYTlmUDBDaW1PVzduNGZOdEcwc0o2RU1sQ2o0Mm1rOEpUSVM2c3hSOWdFWVVXWjJVME9FX0hWZG44RzhxU1BiSjNo?oc=5",
-      "publisher": "شفق نيوز",
-      "domain": "shafaq.com",
-      "publishedAt": "2027-01-01T09:32:43.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "West Bank in 2026: 125 Palestinians Killed, Settler Attacks Surge by 42 Percent",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUV2WnVUQ3liT1BKX2Z0OWZzVHV2enpjVW50aDVBYTd6U2I0Y2YxcDVnNWZNMHlQSzB4Z1RVb3ZZNlUyV2hmV1JmWHliRmxwdFR4czJhaW94QkQzMGRSbWRaRWx6eXloRndLN3BVQXJDTEN0TVRYY2xURVYwaGtnNll3N0ttc3NCZkVvSXZFcDJabDlFTzNHWU1iVzV1MTQ1UUNPejlWM211clA3N05YSXBuNA?oc=5",
-      "publisher": "Palestine Chronicle",
-      "domain": "palestinechronicle.com",
-      "publishedAt": "2027-01-01T09:17:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "New Year Massacres in Gaza as Hamas Accuses Eisenkot of Continuing Netanyahu’s Genocide",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3VxaXVtOVhGdTNOSEQwYWVyRWhDbnM1VzBXMlR1RGNZeEtDMGtUNGc5Y0syRENaYjhfVXp5NE1zQXdSb3g2b095UkNlUGZnbElhOGNWZjdBOXU1Vko1RTFFcEZvT1pFRmxaR0lZckhVN0taRXFIUkZkSlVPMUU4QXJJRV9qQnZKci1lY2N2QW1sR1NXdHRKS3pTQzhCekhiLTFaVk1zTEFuSGp1blRIaWJnVFhlU2hJVEpmOEhWcw?oc=5",
-      "publisher": "Palestine Chronicle",
-      "domain": "palestinechronicle.com",
-      "publishedAt": "2027-01-01T09:17:16.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/330px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu%2C_February_2023_(cropped)(b).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Avi Ohayon",
-        "license": "CC BY-SA 3.0",
-        "subject": "Benjamin Netanyahu",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Israeli Strikes Kill 13 in Gaza, Including Seven From One Family, Medics Say",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHM2ZGlMbUFTdkJtdjVrLXo4bktNU1dubXV6dEhxUmxKdzlBSU8zN0pRR1h5U3Fkd1VpRUhiVWJUZFd2VzJtOUN5M3h2YUFHMW5QZUtMOVowcGZRQ3RVUk91SVhVYXBFV3k2ZmJPWVhVMEVueDZuQlVRU3p1X1EtY3h3dXlkbjlORlRscDByS2EzUkR3dlROcWZwY2Z5TXd2WjduQXZyekRKS1VmRkRrYkNKZ2V6RjZRX0VXRzNlbzNubmhkaW5xdXJKR2lpRFFzRGFIcl9sWUpfNVdyQ1BPT3dSeWx3VnNRS2xuYkdxU09RZw?oc=5",
-      "publisher": "Haaretz",
-      "domain": "haaretz.com",
-      "publishedAt": "2027-01-01T09:15:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes kill 14 Palestinians, and other Mideast news",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWZyV3B1NkZVcTZBb2wwaEl2YWZfUm1RNEtTUXlOblhPMEw0R2VrWHY3SHZ3Q3JPNnU1ZFhabTZSbGw2eEdJNEJVdjVaeElmZEk0MkFhX0ZhVDFBNmp6Wi12VHQ4c3ZfenNrRHlGMnMxV2wzMGRNTVRoVVQ0V1E2Y1JBYUo3TGxqQ0dqQ0RKZmQ4V3RRdGNPNw?oc=5",
-      "publisher": "The Independent",
-      "domain": "independent.co.uk",
-      "publishedAt": "2027-01-01T09:14:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "15 Palestinians killed in Israeli attacks across Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hUTc5MmdBejQzY3BPaEQ2bFFEbGM0WFZfSEt4bjZSbXRCSGtWTHF4MkNyaTB2VndEY0xweGIxR3lXM203ZmY5N21ydFMwQlF1RnJDVGN6NA?oc=5",
-      "publisher": "WAFA Agency",
-      "domain": "english.wafa.ps",
-      "publishedAt": "2027-01-01T09:11:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Two children among 10 killed as Israeli attacks hit Gaza at start of 2027",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5bnk0al8zZWRvWUp2dWxJaVphU2NMVTc4di1uRS1fbEtoS1VoZklvSFBtdnF6T01UaGR6VXpqaUtvQV9jZGJOdExPZ1FWN29iQ2hKVDlNT1Y?oc=5",
-      "publisher": "TRT World",
-      "domain": "trtworld.com",
-      "publishedAt": "2027-01-01T09:00:58.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli attacks in Gaza kill 14, including two children",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T08:47:46.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Can the Gaza Ceasefire Hold as Israeli Strikes Continue to Claim Palestinian Lives?",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDByeE1fLThkVWtpc3hDUksxU2o3WkVpYlo2RWxXMURBM244ekZXNzVzTzFPZ0I2UjU1LXA3YzRQV1o5R2hEY1oyOHhoYTBIMzNTNDJ2di0xMXNHd0hUMExwXzZfbXY5RGdGQ2JGWGxxc1NnM09ET3ZTMGZhbkMySHl2RkdBTFdjLTNndmxJQ1lpdFF5ZTl5UWxrWU1aaVJtQUFXbzJVVjMtMDRIR0xJV05ENzAyUWxCaG43UWlR?oc=5",
-      "publisher": "Modern Diplomacy",
-      "domain": "moderndiplomacy.eu",
-      "publishedAt": "2027-01-01T08:43:18.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill 10 including 2 children - rescuers",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSkFpRktITi1qVnBuV2N0MUJYTVpwMVFna1lTeVllZXRGeS1JTm9LU1VjeEQwVExLLTlWUzd1VG9sX1hCYzRvNkE2SloxNk5ieVV4SW5QTC1fUS1mU1lBeGpUaVBVclAwUGE0?oc=5",
+      "title": "At least 20 people killed after Israeli strikes in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBERDdOWTdWT29qdTNmSi1DeUs0RDlIS1Y3WnRjc2pZak45M2dPZjVkMTE5V0JzMXk1dXNyN1dXQ2lTMlZPaUstWVNxT3lhUGFQU3ZjTVRYYnlja3BHU0pnOXpYNkVsdGJpRXAwMU15Nm5NdElFdV9hNHRVMA?oc=5",
       "publisher": "RTE.ie",
       "domain": "rte.ie",
-      "publishedAt": "2027-01-01T08:33:13.000Z",
+      "publishedAt": "2027-01-01T19:56:48.000Z",
       "via": "gnews"
     },
     {
-      "title": "Gaza escalation shows Israeli government continuing genocidal policies under Eisenkot: Hamas",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRXA3OTB1RkduUDdXTzFKaEFoLWMtcGw0YTJFMWNFSEFkNDRkZUhZMFBLV1o0MjMyM1oxTzVwamZiZUtqemxvaEFVQjcyTUhoUzN5TENpTXZXeHV1YjJFWnBqdnhKMXNaX1JHeWx4WlB6WDdhbi12VFl5ck9uTUViRmlWY3gxRVF6TXdFaFV2ZkFFOHdkZjF6cG03ZHpMY0lTbVNxVmNFMGROMGZncmdHV20zcG9lWXlfR3hKblJ2OXFYYzFtYjhfVmRKeWFHWDR5Znc?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2027-01-01T08:17:27.000Z",
+      "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSnh0TE1UazQ3S0NQQVU2Um13akdlQ29VTnRHaEd0c2pIU0NlZWRUQ2R2NXdjM0NzdkZkODdodm03UWU3RTR2dlpZNmk3cjY5enJuMm9TYnp6MTM2cXl3RG1McU5kOTA3Wl90N1o1dVdFMUNvMFdZdWZTTmlHazVsQkpkT09wemVJT213QW1VdGRaN2FzcHZ6RnZhZmFTd1NndjQ1RGhPWkx0QQ?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2027-01-01T19:54:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg",
@@ -914,206 +759,484 @@
       }
     },
     {
-      "title": "Arab Knesset member calls Hamas attackers terrorists",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPejFPYTZ3Ry1wb3ZyRUxNMjhRVGZObFBqRVRWaGZoM3Bsby01M09nRkRZLW54alRPMXI0Ml9GMmluVUotRXF4ZWdLTVkxQ295d0hBUTFGaDNwc2Iwbl8wQWVJdGZtUTJBR0xocjlZMkdYN2xRRlJYNzBZOE0zSi1KUGRfMldYUkN5bmU4dXhnYWVjb3lVYmw1alRDWQ?oc=5",
-      "publisher": "www.israeltoday.co.il",
-      "domain": "israeltoday.co.il",
-      "publishedAt": "2027-01-01T08:17:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ten Killed in Gaza Strip Following Israeli Strikes",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUUg3dFVjbm51M1VuNmR6blJCS3BzeDlyRV9HRUpjREotUzFOYm1hcFYydDF3SHRmMjRZeTBLM0tSRnRzVGE2RDNjeEYzbU5BYVc2WUQySXRnbXJXT0VqSG5Fb2tobWNtbkNTRUgzSWlrZV9XcmV4cVBfN1lpdERUazRldjBMNW9IaHJwUlBiX2d2UFAxVkJGel8ybzZZSlU4VWc?oc=5",
-      "publisher": "Global Arab Network",
-      "domain": "english.globalarabnetwork.com",
-      "publishedAt": "2027-01-01T08:13:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli occupation forces kill 10 Palestinians in Gaza, WAFA reports",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56UmxnaHloZUNMQXFfT016UjRWUk01RzdjbkpTcXdaWFh3VFZmM0hONGw3WmZUNmtHSUQ2V21SX29NcGdLOEw0YXRqYS1zNGNR?oc=5",
-      "publisher": "سانا",
-      "domain": "sana.sy",
-      "publishedAt": "2027-01-01T08:09:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IDF says 2 Hamas operatives killed in strike earlier this week in central Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRzlyTXJXUFVTZ0Q1TE5sY0g3NjhRVm1aWmxGaFRaSFVrMGl6bHBLcFZYMHYxcmZLSHFVZUdxa0FIbXIwT19tQTZJQl9Ua081MldwaEtNRXc0cFg0WkxON05XS24wM1k3blVwX1oxbnllV0dteVoxZ2xBWjF1dG9UVmdZZVlkYU9zaFVVektCbjdhTGNzVU91WG9qZW9nallWcTVxcUZPdGNPUDZfVm9kV0wtWENER3BWcFVJSGFsRENTdw?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2027-01-01T08:06:31.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza: Israeli Attacks Kill 13 Palestinians, Seven From One Family",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZC00anlIV3I1MDJ6Q2RtVkVzcXhiYUdyLUJJU1dKa1hUcWRHbHczYjczd3RhcjRyaUZiUDI0SXBiT2Rub19RWmlyeVM1NFl5TDJiQjBkYmJuMElWLTZlUVhiZVg0RFV6TzVHUGp5WUlCWFdjS3dyRm12QWRGMlpRd190aXVQeXNUV3ZMMHNPUlhIU0NKS1pialUzeGJKOVZQMHhCeVctb0NFMkdwUmJHdnFUdmRCQQ?oc=5",
-      "publisher": "ClashReport",
-      "domain": "clashreport.com",
-      "publishedAt": "2027-01-01T08:06:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes and gunfire kill 10 in Gaza, say rescuers",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUG5NV3VvLWgzOUh1bVVMd0QtdFpKQUlnMmdCLW82ZHJkMXlRdFFLakJidk8tVm9ZdGhXWGttQWVkYUdKWEpPbFQ0ZXp5SFJOVUtCMUtpeXlLbUVJY19DcnVDYkowdUpadHBWU1FVUU94RkZ1dFpwU3ZmWXNxNXQ1cFZUYXJJQlNSR3ZjRmxKdDdjWmNCSnl0aVlsMnR2Um44bjBzM9IBqgFBVV95cUxPSUVCWWtZR21JMk9KTXZpbThFZnY3aHdCS3E3VFdpbXQwYThoUGFxLXhsaWpGZ0VZanhhS3RnT0c3T1JnWUc5ajRpOEoyeGxFdldxZFk0elRLSVhPR0dyeDV3UGF4VXB4d3dqc2xyMDFjZDhvV3pXMVhsekpLdUVvNm5JSnI0TGE1UmF0S2xBNXdnYUF3bVdVQjV1SUZuRHktcHA3b3VaSzZyZw?oc=5",
-      "publisher": "Firstpost",
-      "domain": "firstpost.com",
-      "publishedAt": "2027-01-01T08:02:19.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "BREAKING: 10 Palestinians Killed in Israeli Attacks on Gaza",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lVmFzNW1UNHRSLWU1RmtadllPTHZIWEVPM09sVEJkRWJTZkY5V0NuRXhsbzAzdHZpd1NV?oc=5",
-      "publisher": "Howl.Link",
-      "domain": "t.co",
-      "publishedAt": "2027-01-01T07:50:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill 10 including two children",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlh5Ri0xWkdJZUpzVko4MGUwNzJ1ZjdtTER1dTl6X0hvZjhNbDBDUnlhM285cnZra2lwbnNIRUtacE5fc1hnSjg3ODZ3VUpPQ3duaFNvelNTcjdEX1hsc0VJUVo1SWlmeHRMLUlDSWN2NnJieUx3VVU5NkFMdTYzMmkybVdDS2h0YmdmdGt3LWdYOEY0QjQxYTY2bkpjYTA1?oc=5",
+      "title": "Palestinian leadership demands halt to Israeli killings, aid blockades",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc29FNVh6NkdvTUc1aDJwNnoxaExzZVA5akVWd0Y0X082V0hDYUJFLTJLb2FWNlUxTXdJcXVqR2o4Zmcxd3ZxWVdiNW4yNGJPcFZWUjdPTTBpWGg0ME1JQWItZm8yTGpOdkRRTS1OQWEtcnVCeklXTzVXZ1FxSTdSZklRYzA4NERFS3IxV05fV1ZYWEhYM25YbWhlQXVjMFJXTVhwRG1QSVJwdklpM2c2cTFSekc?oc=5",
       "publisher": "Arab News",
       "domain": "arabnews.com",
-      "publishedAt": "2027-01-01T07:47:06.000Z",
+      "publishedAt": "2027-01-01T19:34:24.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israeli strikes, gunfire, reported to kill 10 people in Gaza Strip",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWRJeXJEaHZWTjk3R1RxRG5fRThoandwTXVTdG1QQ3N1cC1STG9HTnBPNUlnTFJqMWZ6QWxmTWpxOFRpY0ZRTWJ3WXNhS2tyaUNYRDg3ekxob1oxVjNiNzRUNUlrY2J0UFpFbDAyU1NJb1RteGVOa3RjUG9Tb08tTEVVUm9zUHFVVmhPcWVOTkhNX0dTRm1LQkt3T1lNQjVqcldOOG9kX1IwY3dFMEVn?oc=5",
-      "publisher": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "publishedAt": "2027-01-01T07:41:31.000Z",
+      "title": "Gaza Death Toll from Israeli Aggression Rises to 20 Since Dawn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWG5PdGY5LUt5T2xpcHg3RVBpLUU5Y19yU3BPMzd1bDVWbFgzVFR6dUNZbUc1YmU1NDBNa3NXZmUzOG94Xy1MbzI3aHNELVJ4bGFldjJYNGNndHVFbmNCWGhEakpGeWNpMVBEWXpKSC14UnpzdkpWcnQwSmtDRWFmUTh1MnktaHl4cm5MMDFIbmlZNzVSLWhzN1hJZndSLVdVZmc?oc=5",
+      "publisher": "Fana News -",
+      "domain": "fananews.com",
+      "publishedAt": "2027-01-01T19:26:53.000Z",
       "via": "gnews"
     },
     {
-      "title": "Gaza enters 2027 under fire after year of mounting Israeli violations",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSHQxbGF5clc3RVZaS2tuQ3lhdlRhOEpVdXAwNWgtSDNsTm5ZbmVzZXVuLVdEN1h2bUtYdTFiNC1odXI3Vmd6alBXUUNaVUw1NmhuLWhUek9zdWw4OVB3eWlraHNOVDdySG9iOEdVMWxoTERPMW9nMmNnNzFzbWQ0TDlrNGNjc3NPMm9IbHYxQ01TQUVCdGZKYkJXSS11eUNOX0E?oc=5",
-      "publisher": "Middle East Online",
-      "domain": "middle-east-online.com",
-      "publishedAt": "2027-01-01T07:28:29.000Z",
+      "title": "PIJ calls Gaza ceasefire a cover for genocide, urges mediators to act",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44VE4yV0F1VGkyZ1YtcjVLd3l2YXRIUEZ1bVdoWFd5endKclMxcEU0cFdkRHg0UC03bFRJ?oc=5",
+      "publisher": "Howl.Link",
+      "domain": "t.co",
+      "publishedAt": "2027-01-01T19:14:09.000Z",
       "via": "gnews"
     },
     {
-      "title": "Mansour Abbas: Hamas 'absolutely' a terrorist group, Israel a Jewish, democratic state",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ieG9rZDNwOGNfNmpsb2tWd3JHNUlqalhsUEluMmxrZUZVdGlrZU1DTzNBOHNRV0FHVkwxS1BELWxWT3JxbldDajNFbVRVd3VwNnJ0WmVMeGxRMy1femNyMktHS0VoLWhLYl9GOGdUSnRTeGJ6Ni03dnVYUQ?oc=5",
+      "title": "Gaza begins new year with deadliest day under Israeli PM Eisenkot",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhNE5oeENPNDFSTERBU01EN0hOY214UXNUd0I3aXYzVTBGMGZGdlNISG5oMDBBcC1fNmN4T1d4cEEzbHFZQjk1am95RklHQTVyTmRibnVMQS1jUUFKSzRxT9IBXEFVX3lxTE1kM3JwYW9KS05rX1N4NTVtR0xnTlNoZDVCOVdZMUtVWjZOYXFjRWRhdjJvLVM2REU2OURMWVE1d0dWbHl3R2ZXZTZFUzdqdlFfV1JEMFRQZEdaYXZK?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2027-01-01T19:10:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli Attacks Kill 20 Palestinians, Gaza Officials say",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMzZQVnhnSFFVdDBVQl90QXU2MXJmZlRHQkFKTHU5emJSQWJFZFdyblJNdVhfd2V5dy1Mak5fR1BJLU1FR2lKOWpZcEh6X2s4YUk5aUxXcGxWcHczblh4bFB0UXpvNnFVb1ZBcE5Qcm1VbGVRTFRndk9oUlF0TkJkWW50OW9wb0NGYTJwU3UtUi05alZQdHVSWlU5Y1BsZHlBdkpWT3l3?oc=5",
+      "publisher": "BBC",
+      "domain": "bbc.co.uk",
+      "publishedAt": "2027-01-01T19:07:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "18 Palestinians killed in Israeli attacks on Gaza, medical sources say",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcldiRHVST3M0ME5XRHM1ZV9tRWxMaWtUblpuSGpuRG14WV9vZGphMTNtNGxLd0tjNHpPX3BqenBoVFZoX3piZU5xdTBWdTdYVzdnSjlmVVhfTFRVVEtmVkN2cl9KTnlqV1VNRXNPYVVvWkNzTE9HcFp2ZWtJdEEtRXNJY05BbkxpbXBGZlYydk5seEti?oc=5",
+      "publisher": "Latest news from Azerbaijan",
+      "domain": "news.az",
+      "publishedAt": "2027-01-01T19:01:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UPDATED: Palestinian Authority, Hamas condemn Israeli attacks in Gaza as New Year massacre death toll reaches 20",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kcmpJdzFlZnhYUlZoWUdNRWJFbFBNTGRQSkhNdUJsV3VvSTh3MVo3N1A0U0FqLWlBQmk2ZjZid2dWVk94bXB0bHcxWnVtb3RaVUhzQlJlbDM?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2027-01-01T18:56:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WSWFuemVjSGRZUENPdkx4aXZSa0VIWlBEZE9oNnN0MElocm9vem5tbUR2WUVRRjRFZ2tzRjgyU3NvbE5ZM3Y1SndOSjlJcE1kZ3E4SGxrNi05NGI4cHZMXzI1ZE10Yi11dVRvazEybUJJUWx3ZmpobHUtQzdzUQ?oc=5",
+      "publisher": "Yahoo News Singapore",
+      "domain": "sg.news.yahoo.com",
+      "publishedAt": "2027-01-01T18:38:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Five Hamas, Palestinian Islamic Jihad terrorists killed in New Year's Day strikes",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LejhFQW41OXQ2SVVNRlhORlZFU3ltWFBNVlpaOWtNZ0d3bXBjeHkyWks1OVBxZmM4eWJNeGxUZDh4bjQyTEVjS05SdmVpdGtJUlZZVUgtdUdLSncwVFNBeTFqRUZQaG9jdkJiSGNn?oc=5",
       "publisher": "The Jerusalem Post",
       "domain": "jpost.com",
-      "publishedAt": "2027-01-01T07:17:43.000Z",
+      "publishedAt": "2027-01-01T18:32:18.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "For Gaza’s children, the new year doesn’t bring new hope",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONG9IellyUFVJcTFfS0lNRUhBRXk2OUlWQS1INEQxSi02dHBnRDQ5cklfbW85d3VWUDNjY0xETnA5c3otRlNlSEIwZUhoTDY0UlFXc1lsNTRiSWdic2lYU1M4U0dKX0h6ckcwZFVLQW9qOW1PYkdid2RZYWozSVJaZ0pndktCMnF4U1pjU2tDcFFOZmhUN1REXzhDVFZLNkMxRjJ4cXZZdEdlUm1ZXzhXNw?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2027-01-01T18:31:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza Death Toll from Israeli Aggression Rises to 18 Since Dawn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEsyNDY1NV9tUzVrOWpkaV9RSktGTV9EaFB0Xy1WMEt3allkSExRNEU1dE5WY29CSVg5QzhDelYyN3VjNUROcG4xbUg1WmZ4RzRxV0VhQzFlS2d5Tlh4ZHNRT3Y1Zlo5TXZzbGppeWw2UlJIcm5fM2IzRXVwMmNVVWJzMXNhdDRfb0o4Tk1taHlEczEzdVFlQUZJTFoxV21qVFE?oc=5",
+      "publisher": "Fana News -",
+      "domain": "fananews.com",
+      "publishedAt": "2027-01-01T18:29:08.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Video. 18 Palestinians killed in Israeli strikes on Gaza on New Year's Day",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjFlQk1nbHRQMkdJOHNiTHlKeUdQSEdrRkhZMXZaWFY1UVNIaEI4ck5xOTN4eGVFeURQcUdsVWluSmptU2M3eWNGRk1EOWEtS0Q3LWVlc0UtWTRxRjl0dnhJSjhfdDVXUTJCQmRsY0R2SzVWdDNWd0hsYnVyYTVJX0xXbDBqZkF2V2dBUFhHQVc5OXhmSHFBNWpLQTVEcEttdlhQcmpRY3pScFdGYnJmZkJnSWE1N2ZvWDBnRXc3RGRmcXRBVWhkcXB6ZGQ?oc=5",
+      "publisher": "Euronews.com",
+      "domain": "euronews.com",
+      "publishedAt": "2027-01-01T18:28:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUHhpZzZRUnZrZi1HWk5UUHdEa1RERUhoNUV2S3dQTHZmd0g1cXVrS1Z0SnlWT3JoWjl5NWs4WmgtTmM5NFRYU1VieVpPempUU1A1UXBoc1lmdU5ZTy1aWlJhaWlEQ0JFSkJYV05XbjVweHdiNWV5c29R?oc=5",
+      "publisher": "CBC",
+      "domain": "cbc.ca",
+      "publishedAt": "2027-01-01T18:26:06.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian American held at notorious Ofer prison begins hunger strike",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVi1MdWNSaVlxb0t2WHRmdXlkVVM0S1pZekpEclFsOTlNSVIxTHl0dGJ6REJZaVhXeU9KWGNyQXlJOEctWjdoNFlUOU5HU0ZicnY2Ql83dXBHMDlDMm8wRVJBdF9Zc0YySG8yQjk0Y3I5el90cTZuQnBNcEpxMklSb2Z5VVdibFN1d1VIMGl3eDNKanhTemtZcmFaNFpTWGhCT0FpSjh3?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2027-01-01T18:24:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "OIC Secretary-General Condemns Escalating Israeli Atrocities in the Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PUkhReHdQdmNnQklpWTluR0I3Q09YMGxpX2E2b0tyVkV0c3V4QWtKMEl3VnItb09tWEJadlNvMTlPTVlJLWN6UnFMcF8?oc=5",
+      "publisher": "Organisation of Islamic Cooperation — OIC",
+      "domain": "oic-oci.org",
+      "publishedAt": "2027-01-01T18:21:03.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS1JxVk9fTHdXTUl2NE0zbDl4QmQxWFZpbm9xcFQwcjRQaDI4bE1WX09Odk8zbklVQ0g1c2FsNllqWS1YWS11Q1lzRFo4Q1d0My1zZWl5clJMb202YnpYaTI0bHYzWDlxOHpJNUh2WjFwZ3FSRzVOeXdCUlhmbDhZamxjcmNjOUtQWDlMVmZqUFBBNEd4aTFNUmVWVjZxbVNGb2xnQTRFQmNXdFRteThTbFUxb2d2Zw?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2027-01-01T18:21:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel kills medic and children in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSFpDcDlWMlYwNXE1SURzcVl1VlUyWlhGVXZIeG9IVzY3TDFmcUkwZVhpaXliN0JFZl8zQVdyOFExdDJoY1p2OEMzdjZNOERlZnJpOUI2N0ViZjlNaExnMTRJdXhQMktNMmFQYkZpZkpFSkJPTENOMUhtVzVaWWRYRVVmSXA2MzUxd2thMlBFcnBwSUhu?oc=5",
+      "publisher": "The Telegraph",
+      "domain": "telegraph.co.uk",
+      "publishedAt": "2027-01-01T18:08:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "New Year’s Day death toll from Israeli attacks in Gaza rises to 19",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWlCSjFycFAycnh2QmZ0MTR0NmZRZnlxUFRvMUc1bktMcmpFU1JmcUk5R3VQTXNIRjFkQTBFTHNHUDZHNFFwRnh3SGVIV2loSlU3WnQ1eXBWT1VyTjlBZVg3THZ1dDg0cHRRUEI3Nkh6YnZPa1RET3lBcHh4ZTBwUkR6RFZzRXV2ejVObjR0YjBsRHc1VjVmN1p2Q0NSRDhVOWZSWTVDWnNpQnhsZlHSAbMBQVVfeXFMTjZaV0F2WldqWWNzeGcya0FWSk1kck5KTEJMaHV1TlpLaUhpMWIyTVJUMXMyb2tHbGIzN083bzFmQ1ZZZlBZcWdCS3FKZlBFX0tDRGxSNlJSOFJCUER4cmpSYkduVkI1a0tnUXlJbnlLUC1yczY4N0JlVlpKY3dIM0dYQWkyXzk1X2s4bXhoWng1TDBoRkluM0J4T3NxSGE0RHhRcHZJRnhQcnk1UDU2cmt1S00?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2027-01-01T18:06:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 20 killed in Israeli attacks on Gaza",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44UHlySS12UDlfVlh0WF95RGZnR01WaFpSSC16Rk92eEFoYm5Reko1SjZsUEJpR2steFZ6T3FrSy1tMHd4R0FwczZaTjU5SklzVFo4ZzNqaWd5di1hSDBuOGRTX0pUVVJ3SWE2bk5TYjl5RkRwRUE?oc=5",
+      "publisher": "dukagjini.com",
+      "domain": "dukagjini.com",
+      "publishedAt": "2027-01-01T17:51:12.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T17:47:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "CAIR Says Israeli New Year Massacre of 20 - Including Children - in Gaza Shows New Government Just as Genocidal as Old One",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWlhBcnFPZ0EwLWV3VDJSd2lRaDUzOUdrZXhXT3ZZY2dVSFZZaDV5T0R4ODFNendZMS02NS0tbmdpT2V0d2xyc2lFbnd3LXVEMG41RWVzOFRjRG1ROG53M1NmbV9HSzFzdjRKLS11X04wVEZOM3RlN2hVWVY5QVI4MDU3amNtckVuUVpvbnBZc2FUMGJwVDQtcmttZmZHX1FoN1BwQjNEZzY3TXBZZkRMSnNvR2pUOUhmT0lKUnpOd01TR3FLbWFXZHJSMzRJLW51MTJXeGJITDhCQjBiVWo3UXFQOWFLSlJ2aVpz?oc=5",
+      "publisher": "CAIR - Council on American-Islamic Relations",
+      "domain": "cair.com",
+      "publishedAt": "2027-01-01T17:36:53.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "IDF says it killed 5 terror operatives in day’s strikes that also killed two children",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNm9VNGZmRjRkUjV4Z1VPbkVXNFR1aWJic0ZvMVhaaVQ2dFh1MldpREtjUmFBNzFpTUduc3lJenV4NVZqMGNyRHQ2bzZucWZhTk9GT0tPUlFpQWJKb1V1dHhGQTNwT3JMVW0zUzZXUnU2UDJOTWhITXhnRERjOWw4dE9QcDdDUV9sNUJnUGRiMFBmREUxZTBLanBOcXd6UjhHQkRMRGx5M1J1dlZvRWRJd1hKck1nN0lOZWM0aVg2a09aS1YzVG1JaExB?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-01T17:26:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Death toll from day’s Gaza strikes climbs to 20",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmhQcnl3ODlIRlNXUHh4Z0xZa2wtYXJXR3dJbDRuU1J6Z2VRbFlLeGJkVGpRMzVncU9UMG1LUlVGdFhmY1dhdlFvOExBMUY1Smhhc0YzSllKbDdfWm5ybnljOW1CV2NVbk1DS2pITEttY1hFVDd0alIzcDBxNlhXek9QQVU3NEthTXA4REVNSTZ2RHFrdGZj?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-01T17:26:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Kushner touts 2026 having been 1st year in over quarter century when no Gaza rockets were fired at Israel",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOWRJNUhLN29idTdiZC1HMXc3YktJcTQwZ1diX2xqRFc5TTNod3U3QVFvZFhJU0ZZMjZsdTlITHJvdWc2VXRSTEExejdDbU5nM0JsUUZHTjI0bG1GUGd5TFYwYTV1V2V1LVllanlKUU84N3pOT3JxWGtwcEp5X2kwNk03NUtVcklnMHhqU3VSWmIweXRLMG1rSzJRbnlWeVREVGRCaW1xeXg3UXZ0YzAwUGVrM1RXZnFWSHVlak5aMFBscEJULVVndmdrNk8xMW9nMl9UMFFPaWlhUWJFNnVVUTlySXBmUQ?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-01T17:21:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UPDATED: Death toll from an Israeli New Year massacre in Gaza rises to 19 - Region - World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Da0l1T2JGYVJKMGhhSEpVeFg5TWdhcUNCc2s5eTlRclBFYlEwWG5EUFJnMjB1ckN6LXo4SUpjaVduUWRqbG9vRTFrcmJFWERKNnFzcGNnT3c?oc=5",
+      "publisher": "Ahram Online",
+      "domain": "english.ahram.org.eg",
+      "publishedAt": "2027-01-01T17:21:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQVhRaFFwQk9DazFxMExrUXloak5zNlJsekZScnZpTmw0OGFWUnd0MXBGcFNMWnhvTDJkWDFmdzQ5OGVLMERVb3d5Qm9HMG01VThNQjZ3cFR1OXBqTkZNVjNSMHhpZXJlR2l3NVFxVGpaVzV6ZmxIVG5ic0oybi1OcVVjSWk2V0x5VlBOZ0h5dS1pSTJ3VHJmcjRSNDk3UGt1UHVxWE9mdXR0dnZQNkhNTGlOX21VQdIBuwFBVV95cUxPMHZTeE1UV1k2MWlVbFBWMFQ0eGJ4YlFGbWpvdGlQeDdfYjJIcXNSTm9obWdhdjZ2QlJEQ1R2N2Yyd2RMWWFSYndHZW9GSVRDTGx1MVAyeHBhQ0dfckI4NEdhVHJvc0RubnY1YjFTQzdxaVhuajRLZENpZUlOZl9pVVctQkZwYWF5N0lrTUlTRlMyeTFveGozdl9aVFprdWtkUkN1VElMODlMS0lTSFNPaE84MzFuamhUUnRv?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T17:12:36.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Joint List says new government’s Gaza strikes belie its ‘repair and change’ pledge",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDJJd3VVb2NidXBFbEFCVzgzaVRUdkRhMzBZVFdjeXlzSVctWDNwXzVMOXlMZHc4VDlXTlR2M2hINGhZLUlfMjhZY3RmWktfcW9VNFlYS2VKZFFXcW5fX2RFOXhRbGZWYzZXMU16R25nbmRyX052Q0NfN3E0c2Y5QnQtbDV2VVRYWGNPdW04UTBNTmlsNm5HMmd5R1IxOUF4dlJRMFI5dGtTR1pib3M2UzFyUlJTOU8wbVVJMWlSdkR2ck0?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-01T17:11:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Gaza’s Ceasefire Is Failing the Test of Protection",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0RnWEpOSWFMbmVhMGxTaHFzc2ZwNkVWbFZ4TV9BdXJEdkxnM1BWSDc3YUR6WnlDWVBseTRpRGMxTU1BZEl3MlVYWWpUTVFDR2ZVTktpUmNHUWx6XzB4OUhROFp1ZUhTQnRUdlBEZk4wamUxMHd0bkcycGVuWmxfLU1YZHBjdENoU2V1eDl3Zw?oc=5",
+      "publisher": "Countercurrents",
+      "domain": "countercurrents.org",
+      "publishedAt": "2027-01-01T17:02:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli fire wounds child in southern Gaza Strip",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTllSlNyaWlqbTE3eU9zOGllZWxLQ0doQ2lvcmhkUEZMd2lPRVM0d01QellOX210S1dsUzk3UXpDWEVYejZKdnR1X0xoTk9SSFJxdmprdms2UWFqd3paRzB0UlhoMllUQVJ0SHIyUTVmVGJMNmF5MVpTdUpnaDNnN1dEUnQwZDZ4b2tvU0FTSUVtRGxiZUk1VjM2NjlQbTFNdzlWRw?oc=5",
+      "publisher": "Middle East Eye",
+      "domain": "middleeasteye.net",
+      "publishedAt": "2027-01-01T16:55:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "At least 18 killed in Israeli strikes on Gaza",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzFKSWhBTG91ek1YZ3duVG1XY185WlU5d0kwZFYyNE5SaWkxVzl5Rm5HdGJlOHRHcDFVcUlYeTNEMUo5RUtsV3dQdnE2dmEzbENpQUZEQS1sQnJnQ2dOYmI4QVFVZklkTjFOeHZLQU1UQkREdGVCQnZnd0lQNlNtY3RMQzFXSDRyMk9nYTdGTHhKWWt4OTk4Qg?oc=5",
+      "publisher": "Hexham Courant",
+      "domain": "hexham-courant.co.uk",
+      "publishedAt": "2027-01-01T16:41:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "IDF says it’s probing Gaza strike that killed 7 family members, including 2 children",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRDdfUFg1SkQtUGtrVXoyZWVJeGVTbmJvNFVHWE9hNmczV0dKaExsV3RqQ2E2SkxMc2ZqVW4yRUozdTJ5WnktOGpfY0w1RjdFWXRXQ2hYaDI5RlNkRDJXUGZUMGRoeUhKUDY0azhOci1uc2hHUkFNTnVWS1daXzlUbDZHZWEteFBSWGk0TEMwYzFtYVBnbEp1TEJ5Wlo0T09uSlAtQWpHZ3ZFeV9tNk12OHRIMFhlYkdDTTNNTDBvRzM2V21xc3hV?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-01T16:41:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "The Blogs: Hamas Must Answer for Rocket Misfire Deaths",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzV0eXUwbVduSkNVNk9fQVI0LXo5S21Ebk45TW9FT1REOFE3MU1TTUQwNWpyU2Q2QVc0ZlpBYXFyNnJYRVM1TVltSGhvUDBNb0szVjY1OUsyNlJ6bk1lUkZna2pXUjlacEFwdHFpaks2eWZXa1hTSnJsN0MxUnBMZ0Z3?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "blogs.timesofisrael.com",
+      "publishedAt": "2027-01-01T16:35:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli strikes kill at least 15 Palestinians in Gaza, rescuers say | BBC News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00S0haTUtTZ0FoM3JoeVdDTXJkSDBtV2ZzU0kweERoZGNXdGJBYUF2RWppVGlZMF9qWVMxSmNtbVBneWpkanVqZTFPWjRQUTUzRmNNS2QxQ2lKZk1CRmVv0gFcQVVfeXFMTVIySWxQbmcwejhmRTVoVHh4UE55enNPV3JTR3E1OEJzZWhPc29Eanpkc1lORC1HVERmMVh0WWtPY1FsR0E0MnlETWptZW1ySEllYWlORldfdkRYTnA?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2027-01-01T16:30:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli strikes across Gaza kill at least 16 Palestinians and injure several others",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZZWQ0MHpOUlZrQnlyeDdrU1NWYVZJVWVITHlBOGdTd3F2a1RtdG1sVHpraGhXdm5URGgwOFBHVkZNNkJhX2FUcjJScWRxelE5ejNKdWJtdk8wbjE0UXhHVDIzWGFNNWfSAVxBVV95cUxNM2hrVXJnY2JfQ0ZMV2QyV20zRzUxdGpKenRVbHpmajZZTUE2Rlk3T2F4cUZqQWJDcjJrSTJkMlE0ZEtPWmNmNXRxTFFfMU1PNmtYYmpUYWhYaTY4MQ?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2027-01-01T16:30:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "New Year Begins with Israeli Strikes as More Palestinians Killed",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkV2UzNncVdBaGJSeEljTVlPbXpVN2VsWmx0aHIwd0c1UGhKWDg2ZDd2MmhJSGt6MTdzZkpkSUVJWjg1NTI1TnNILUtCdW5FQk1NbGp3V3hzazBnaUl6anlQbVBNRUFNdGVRcndUd1hpczJfcE40a3pxUWtYM1JlTzVQbWQ5amttN2hwWkhhTFB4MHpjVmpwNWIxUWVWdmVzdmcxZF9tLXVjNzZ4cVRJTl82cW9hZzVa0gG-AUFVX3lxTE9qQ2RXa1RCOWZBMlU4R3dzX3FtZm5kUHF4NjA5S08wX0lDaUJTdWRtVkFYSjlTTnIzcmxLQ1l4RlRqWl95V05nZHAzcGVlZ2c2WTB5ZHZaQWJ4NnlZSGdnMVJlMzV2Z29rRDBwa2U1dTdjSXZFWEc2bzJCMDJlQkstN2tRVi1fUXdIMGlFb3RjaGJnX1FQNUtXMmIxaGhUWG5renlwYUxWcWoxa1FMa2o5NHBVU3FrX2NCYnhnLXc?oc=5",
+      "publisher": "Tasnim",
+      "domain": "tasnimnews.ir",
+      "publishedAt": "2027-01-01T16:24:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Hundreds of thousands protest for Gaza in Istanbul",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13RTV3eUJ0OGZJVEZ0c21aVk0tSTJpVTR0a3VhT013Q1dfMnN3TVVVR2s0SnN6RUpCc2dOb1NsRHdUYlpSMUhDTjFESWhSUUlhbWJrbVJGY2lYaHo1TUt0RFJpQ0M5NjJKYkdQNnFMTU82b2xMVkVtQdIBfkFVX3lxTFBfbWU2M3M5ZmRoUnR2b3gwV1l5V1RXel93UDhTMFVjaXJaN2dra3VISWppTHdZTV9LZktwemFGNnQtVlo1Y0FYYnlDVjA3Z185TkwyUWl1VVN2VkNubERZQ2pGODM4YUpuaXNOMGVzT2VhRlFrZE96NjdDTHlNdw?oc=5",
+      "publisher": "The New Arab",
+      "domain": "newarab.com",
+      "publishedAt": "2027-01-01T16:11:38.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mansour_Abbas_2026.jpg/960px-Mansour_Abbas_2026.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mansour_Abbas_2026.jpg/330px-Mansour_Abbas_2026.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Mansour_Abbas_2026.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
         "credit": "Wikimedia Commons",
-        "author": "Sharon Gabay",
-        "license": "CC BY-SA 4.0",
-        "subject": "Mansour Abbas",
-        "kind": "person"
+        "author": "Hunanuk",
+        "license": "CC0",
+        "subject": "Istanbul",
+        "kind": "place"
       }
     },
     {
-      "title": "Israeli attacks kill 9 Palestinians, including 2 children, in Gaza on New Year’s Day",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkY0TWRjV0RaaXRUUkFZM0JQRC1LZkpyVVNCazlEV3NCcGFZUGVESUZZaERaYlNvMGMyS3NNZmRWT3JxcmQxOXpJbXctYU11UFZHc0U2ZGZvUnJoWE5YVlVaU0ZKRmp3ZDl5aVZhSTZRNWF6LTRSRUZNaVBFZ3pOLUtrWjQ2VWF1ZHFaVVA2V2w2dnF6U0U4V0p2bVBZT3Y2U29TTmhNbmN6Zk5aa3AtdjRESm9HWll0dmZFRUtlX0s?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2027-01-01T07:10:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "‘Save our children’: 5,200 sick children in Gaza await medical evacuation",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wa0c3WXpFcmpOSTltbldKYXB6WFJWZ0gwNWhQeDBkT3pZM0hoNzRoTDdGdTJvb3NDek84RGpMVFdqbkNCSEVfNGotT0pQR3FxMEl4ZFowOVY?oc=5",
-      "publisher": "TRT World",
-      "domain": "trtworld.com",
-      "publishedAt": "2027-01-01T06:15:32.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Celebrity mums call for an end to Gaza blockade",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmh2YWYtSHp5bVk3UjJHN2FIb3VnQTVseE1jYlpkTTZhREdZTXlqYThXVnQzZjBRWVVleEdKZnlQMlQxQ3JyNmtCZk5OeUlta0lsOWhod2FuemVOQWg0VFQ0T2tYUWd6aGlFazZOMmYtdmJITlE1RHFmNGtZeG5FWmc2VnlaNkFo?oc=5",
-      "publisher": "Morning Star | The People’s Daily | Morning Star",
-      "domain": "morningstaronline.co.uk",
-      "publishedAt": "2027-01-01T06:14:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel’s Military Backs Commanders Questioned Over Gaza Human Shields",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWZWRzA2TzcxZ1U5ZWcxUkpjbC1IaFFEaWl3dEZISXRvNVdvOEZVTnFvS2pYdVhVazlacUhEMWQ5WEJMOFVPNzh6d2UwdGcyNHBtbEtodE1BRWl6Yzdjc1NyQXkxQ1lXZjJYQjM1WUU5em0zR2RsOHFsOHdfT2plLVJCNGRJTnRkV1lmRWhDZ0thNzRubEpoaUtQbGRjenRVOFhGSEJFampQREk?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2027-01-01T04:14:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Crowds pack Istanbul’s Galata Bridge for Gaza rally",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFNRNWtXbGxFV0xQb1I2cXpwU1ZHeE9GZEo4Z01XZnkwZHdscDNRNWd2Ym83QmJPandNNy1UWDk5TGd6Y3c2eWY3Ty1Rd1BWRTFfYTRLNG1lOEN5TkREV05pM2xpMVZ0RlpkN3lvY2RqYW5nUUJBUkdfQXRsdE1TRjVzc3pVbmxUaHFIWDFaSHQ0ZlhCUXc?oc=5",
-      "publisher": "Hürriyet Daily News",
-      "domain": "hurriyetdailynews.com",
-      "publishedAt": "2027-01-01T03:32:38.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Gaza families live in dire conditions as world ushers in New Year",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUW8zVHdjMzFUTDJLMmxRZnFUZENNLXYwZ1N0X3d0X3ZfZFN6X2NQWERITTVzbjJDM2lxa25UNVZPclJuZlVfOWlBcEhwWWFCeE14dHpqSzhXSVFiVjE5OGktZnhoWnpkWFlWS3UxRGF4UGUyWFVQWDBPZXRwRGFXTUt1Wmh1MjNaVjkwcGxXMzBrM2NScUdwcVRoZWMxRksyaEgtMmpTQUpVRUg4QlJhckdEZXkzZ9IBuwFBVV95cUxPYzFfemF0SG5Cel9NTkhUY2dxc2RvNlZ3V0FNUXJlRHpVZHNNVG02eXpEcjBjLXVYNk0tQUtJREhWZFBpZEE4ZzJhRWVEQ1RIOXhSLTNodGlHODlsaXZpMHVGeWhmMlZvSGVacG1yRjhUZGZJUnEyNXBod2pQQXR0Qmc3ZVVGa2t3SVNPRUJma2lxZWdnbG9nejAtald6a2ZxOUhXeWV1S0VDZ2pBaGtnUHdZN29mcXU0OHNn?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-01T02:52:25.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel killed 125 Palestinians in occupied West Bank in 2026: Health Ministry",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNk9HdklwaFdEbG1iMGdtMk0tVmxMRm8wb3RKMl9IWkNVUFdNSTBXRmNDRXpMcWxjcTR6N21sNUpiOWN1aVd6SkhXbzRPWFhkbGhqQ2pzdnVOckZYNVVzX2JWQ1lYa2pGMmpJZjBIZF9fN2ZwTVV0c1Frdk9xRnFVUnpLd0ZDUlRPZlJrZ1V6WjJwaThSUGR1SUx2SDcyZGxILXRUTktHV185ZXNsaTgyZXlhNi1fRWtRbURSTzFB?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2027-01-01T00:17:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "2026 among harshest years for Al-Aqsa Mosque, all of Palestine: Mosque preacher",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWXNCNWZMUmI2Y2dzeC1yX0pPcWhwdFhOWlFRR05zTnBvVnRlYkxoMkdkQzU2U09RbzMtaVRYVmd4NW9xVnNReXN1LS1pMXRLdWdCTFozWWNTUzhYekVnYllqUWZRZzNtejFVWGlwZjVxSzRtX3IxT3pNUG04dGpIMk92cklxVkxES0VQampDaHNYR2xuOXZ4cUtGeEZJTzlvTnptRzBnZ1NiVk5zMjI0NHRudTNnNmhZNGhVel85Yw?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2027-01-01T00:12:47.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel seeks UNICEF seat after devastating childhood in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEE2QWZrYnRkdVZ2VmtwcjA4bmxuNTdhUDBfX1pmTjJIY2hBWWZJTFlWNWxLTGRfVlZpdWVxMjI2a3A3M1RQN3RxblhBblJLVjUzWHFhcE44eEpLWXNyeldvczlpWkF4YzJlUGIybEdTanJockJ0NjN4Z05wRmVDSFEtekk4YnB2ellwUk95V0lxU1hTV1dfNF8xMW5OUzViQVRHRHBTRi03WWxGRlhfSw?oc=5",
+      "title": "Israeli settlers loot Palestinian home, set vehicle ablaze in occupied West Bank",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0w0TDc4Mnk2NUQzVlJwNHdIYUxtalFiX0FIQzNULVZVMXNWSEdtTVIxb2F1RWJGeklBREttWWY4UWNLSXU3N1F4akxMZlVVNEJzdWRITThKaW40b3VWUGc5ZHFKamlXQk1iQ2g3N3pZejBxRzBpc0xyWGJ1OUwwRGNBZ1JrQWtVOGFLcFI5RHlVQnhoVEc0ZDZoMXRvOWNETjEzVzJxMWZLVm1DaUJNUXZlb3lfVFlnSVJDaHZUcHhSSHJTTEFxTFFB?oc=5",
       "publisher": "PressTV",
       "domain": "presstv.co.uk",
-      "publishedAt": "2027-01-01T00:04:05.000Z",
+      "publishedAt": "2027-01-01T15:58:57.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israeli Airstrikes on Gaza Kill Palestinian Woman and Child",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanVmRC1Mbm9RNVNOWkZ2dzFMYjNwVFF0X083R3FySURkdW9lVTF5eUJLbDFab3VsVVhmdXpLSXVocXZQdW9IRmxDZ19XRkpyZVpkSkItQjlFWHQ5MmRwYWdHZDgxbTNBVXVaaGMzcXdNbkszME1HZlZWYlhfTkdhcXYyYkMycVd6N0w1RFJob3RfeU1QZDBXM1FBcjVsUQ?oc=5",
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "publisher": "The Guardian",
+      "publishedAt": "2027-01-01T15:56:35.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "‘My hope for change in Gaza has faded already’",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmstTGdaQURyeUZST0JTdjZrYmIyYzVNUy1QRzhvOXV2b3RyUFlrRkRhZUFoUGlpMnIxODJkN1JzM0xMMFY2VHQ1WUtqRWNkenhnWVhHUzg3alptRkRMRDQwLWNDTHBPRXoyNm9ZQ2R3aUhlN0FYdGJRWmxSa2E5STZIT2RDWG9nMXZCNWtGa2dXSGlHRV9EN0hwWEgyaFVwNnFxMnlRR3hkZw?oc=5",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "publishedAt": "2027-01-01T15:56:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israel airstrike on Gaza hospital kills 6 people, Hamas-run health ministry says",
+      "url": "https://news.google.com/rss/articles/CBMioglBVV95cUxNS3lMdDJYOER1S2VXcW9UeDlSZ2pvZHhlVmc4RjNpeFlpYnhsTHZKUXdoOVd6U2dRbjRHN3FGcjJ6OXFwY0RUc2MzNkFXZXQ0VTdYVUQ5cmFBeFMwR3YzLTUzUjdvT2lndFNBV25XbmltOXVVQ3RPejZYWnRiUWF3X1ZFMjlxVXlFaWpXZXVOS2ZvNHJJN2dxVXl3cU5mUzBqTnF5bm5XWmlFUTdTV1lyVWZUeU5sTG9YMlAteTdUR2Rac3hnZ3k2RWdOdXd0WUVGcXhZSHZxTzhGU3V2cXdHcmt4aF9hckVDeVBwb2NoR0lPZHJTdFBRQjloVFJ4X2JpMGZoSFlMMnNkN3ZoaEl1XzRNVkRYME1WZk1rTmhTZE5hUzJwbEZUNG9jcU9UNkVwTzdlM3N1UkswYmRXWGp6eGZMZW9PSVpzZlptWnU1QVRlRHBmYkxKcE5nZi1HMS1ldW9YWkNmOXJWX3hCWW9VT1VUcXgtYnQ2N3FZaVBDQmlvdXhncTBSYlV5c2d0cHpXRzN5OVNqOWtPOHdKd0hYU1ZuZUJORlU5dk9QZnN0Yk1rSEc4TlNFOHRtSkFLd0VvdjEzcnJ1SEpKY09OZjFXenowUzhfalJMTzdVZEVlTHRlTVhHQkc4aXI2Mm0xQlpqUWFzLWhic0dGdU82a3FEYUJRX3BSSWthRWRJU1VheDBRWG9aN2tDdDFjOWhodlBpV3FWd3BMaUZMXzNEUEdwS3pCQWxuWFR1SzJNU3dHME1TRUN3SFFGZFBfM1FTR1JzTTBIZnBMNDVhSF9aUTY1Z1ZtX2xBSmE4T0hBUTVOY18xOVdhTFJkaEZZNnA5Y0VMQ3k3ZmJGd19IUnUzZmJ1VERDSnRTT2stUnpzRV9OeXgzR21JMzdIazhZLU1uN3RWdGx5ODRBcUFVSk1UcHpRNjYtT2g2NGItR0FrNG0yNHRpRVRGZUFIN0E3aTlTUzVxQ2cwVzZaLS1FTHRGeDhjR2tnczZGQ2ZmYXROOEMxTndWZ0haY0hRNVhGUm90T0NhTFFYSTJNbEFYRG9OMXBCUmlDQUV4SXJBakVGUGVySWQ2QXl6OGFPSEZUTVJWcjIyd3FRUXNqZC10bHFDcWVfYnB2cDJDVXYzc0RJc043cm1UWnNWRjI0QTBoQ003VEJsUU5RZ0xzVk9IT1NzUU5ZTEh5QVkzZ2FVLTdQOVgwS0FfNmpLU0FqRkU2ODYyOXVRRU90ZGxGNnpEbE92VnJKc3UyR3ZZZHFvcU0tVHFodVJrS09pRWlSNzRRdXV6c1doTWJEWXZQcU1qNkRXMnlPN0hXOVdtRUhObGtKcHVaWWNQMHloSmswOFlMZTdpNU1kZS15N1loampvSzdvMXU4c2dwa1NxVDZibzJoNWV2TDhVMnNWMXNQYjBLSjY4ZkZVMENjUjBoZnJobFNyVHRmN3FiUVhaTlBnZEhnSS1oWlE0R0pVWkdCOXpUdWJ5dUlOOWZBY3VCNmZsT1Bfb2thVGFHLWxDTDhzbS0yQ09peFBLeUVKSWQ0R2tfc1F5R29Gb3hLck5DV21pYWwtN3VkMnZn?oc=5",
+      "publisher": "ABC13 Houston",
+      "domain": "abc13.com",
+      "publishedAt": "2027-01-01T15:37:51.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2NibEVQNk9TemRnMWEtendTNzdYWHk5THhDYy1Fb29YcnhoSTl0cE1ua29yVzRmY0NfTHBOcTZCNlJGVG1MVGF1aGlpZ1Rnd2RJTlZibDE5Mm11MGs3Y2R2b3NqLXJaZW5VQVB5cjg4aWFlVnp3WlMzSHl5cjg3dXFUVDF3Q19PWk5XeGVVVXQydzBrOGwtZUVyQTJGRzlD0gGmAUFVX3lxTE9jbVN3OFBaelRCcEZtUmxXU0c2SHYzMTRRRlhtWHRET3dCcXJJUDlrekZEY0dyNThGYWY5N05PcWotUzVLVnAxVnRaUDUzYzdVaEVfZzNxbktfdWlhdnpRNkxScDBmcmNsMGRjMWx3LVBhOW1GNWJtMmktTmRJSF9CMUFnZ0VZWkVQcHFRZ0pHODhBU1VlZEVGUkI5dmNwMXR3VzlTamc?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T15:22:35.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Hunanuk",
+        "license": "CC0",
+        "subject": "Istanbul",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "At Least 17 Palestinians Killed in Gaza as 2027 Begins",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqaTFzYzRpSDZYVkdUcGxKNEJoVFV4cHp2MGdMc1p2OTRxV2ZBQTlwVFM2dVFsenVfYkV0dU9Xd1JCZmFRMmQ1QVBaMXQ2QnM?oc=5",
+      "publisher": "thekabultribune.com",
+      "domain": "thekabultribune.com",
+      "publishedAt": "2027-01-01T15:07:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli strikes kill 2 municipal workers, Deir al-Balah mayor’s son in central Gaza",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb01NbC1KZlhBUkdLZVdyX3VfVVVfdVZOYzBJOTdKaU1Yd0dGS1c3anhwS3JnZW5YR1ZDNFQ5RF9pbkYzMlRqRzhvN0h5SmUxWFhxUE5HUkN3a2Z0OENjSGhTd01sNTBlNUFCb0pjTUpFbnNmeExNQk5Cd2JFTnlUdGFWSnpLX2RoZHdvSGpGck5XcWhmaFFNZDVSOVMwVDlYOEZJcS1kV21UeldwNC1QVXNWRGk3VjRGN2ZWYlJYdFRUVDYxMHc?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2027-01-01T15:05:31.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2027-01-01T15:01:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say. #Gaza #Israel #BBCNews",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SZWViemRPWEFtTU40b1o0ajVfNWpHRzEyRWJHeE5ray1DeHE5UEswajdtME5BTGFEUndkckFYeHdHR0VQQ3JMNUlQejBmQTdjREVhZUdhSHNRUzRySl9z0gFcQVVfeXFMTjlweGhXWjhlT0dieW1lSFpaeF9LRlVQbVR0RkpEOEJOWkRhVVFVdTd6UW1qMnNkZ19UbEVRY0xMSnBrVUYwWkR1QmRKM3M4Z3lTaVg0UDI2TUQ2YnE?oc=5",
+      "publisher": "Modern Ghana",
+      "domain": "modernghana.com",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli oil firm in joint Falklands drilling project accused of financing West Bank settlements",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakg2WV9uOExvbVRUblVRbXFDMlh1NmF2a2hjRnMzWVB6Tm9rbUxGSHFkdjRVU2VVcW5POVkzZTdZaVNXOTBHcHdON3JuVmd0U1BqNUZlbnVra25ldEhKTGdlOHNPS29GT3U1cnAxX0VVcDN6TDh4bVdtN2tPaGRIU2gzVndrNnFxdVNPMkYwWTlZVU5tWnRxLVFxWlFmSUtJNTFWeEs3T3pLOGFDaXlJdUNaTTVBQy1EeTFMWlFDNm5nd3FzNDhMNFVVWVBMa28?oc=5",
+      "publisher": "Arab News",
+      "domain": "arabnews.com",
+      "publishedAt": "2027-01-01T14:57:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "20 Palestinians said killed by IDF strikes in Gaza, including at least two children",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUVFRndFeHczWXNJR3pxT1BEV3pfdmt5T2gzVzJSMjNoeXpNdzRMMTYzcnFueVE5MFZaVEdzeXBmdFo3SW1mbWR4ZHZ0bnZmV2U0dTZtN3BlZlhRMkFtR21GWTR0anJqV1JGUENrNjdmbVFrUDM4UXFvWVJVYjBYcGhCNzcwbTV2N1JQLU1NWWY4WUl3SnV0UnZnRXVsYllKcDBSRFlMVGJxMFJDN19waFJZONIBuAFBVV95cUxONUFPZjlKVmZENnMtUVdCUXhCUFZ4YmNfSmxSRG5ZMG9zZ21FcHAtWHZOU3hvRXlIS0pqUUlRQm5RaHhQX1JoMVY5OUFvamtwWmlyQTd0WjJiaE9qSjBwaUdGMjJfT0hpRHhVVGVUSm1WWTVSbHFRZ0JLQmxzWVZTQVRXbjZGR1hCdm1SVUNvVFlGN0tOcGdnQjYwSnFFdVU2VnlZX19nbndQa0NINmdodUxMNlk1R3g4?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-01T14:56:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Palestinian Presidency Condemns Continued Israeli Genocide in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlQ0bzNyZHhuVU5FREJNM0tHeDVNMnFnSkhUQWlrTEg0OUlSaWFjVEZON1RKRXVMclBBR2Y5UF9qNkFlajBkcUtRT1JPUHV2QlNVVHF6TVlKaVFHajRvUzdobHJfcEJpMGZvVjR2MnNmTzljRmJsaTNtbzFBQlVuZVNnV3NMVEUxZS04d05CYm5RQjhyMHhEc2FveXFzZldmY3NIYzBEUQ?oc=5",
       "publisher": "Fana News -",
       "domain": "fananews.com",
-      "publishedAt": "2026-12-31T23:40:46.000Z",
+      "publishedAt": "2027-01-01T14:56:39.000Z",
       "via": "gnews"
     },
     {
-      "title": "Five Palestinians killed by Israeli forces in Gaza over two days",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHVOS29YWlhVZXZVNFhhV3RlV3I3c1BwaVNfTUhpcVNBaDh1VmdwUXdxSkF1V1BkUnctV3BCUTJFWi1xNlg5Yk1HZDhxUlU2MXhZOUJuczU1Z0IyYnN4V1FVUE9OaDNoVzhSRk9FcG5qZE5VMVFwUkw2VTFoa0p6aDhCc05GSlpDNmFRNkw4RVJUWnNKMWhCeWtSWQ?oc=5",
-      "publisher": "The Muslim News",
-      "domain": "muslimnews.co.uk",
-      "publishedAt": "2026-12-31T23:36:03.000Z",
+      "title": "Israeli strike kills 7 members of Gaza family, leaves 14-year-old boy without immediate family",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdkxKdDlUbmtSWnc0X3RrZUtVbUNfa1pqZk5pUE1MR2hzV3ZoZmJLZ3pQUWxmUmI4N3dHSVg3aUw0UlN5TkJpWU5ZMFpWR3BhVk9VbE0teWNEa0RtSlRxMC04dlA3dkIyQzA3WFlGX3FGRnZaUmp0RFBHMzRnUURtN0tFMEJsRXFGWWpjZVk3WS16Z0V5T3RacW40VGpYT2xYRUlzRWF2aHFCY0hQS2JBdC1GbDZqalVUdG9kUXprakZVTkxmYmFvTzRBZ0R5TFJZRUVB0gHYAUFVX3lxTE0xSm5UcjRUNzdTVkc4MWVWQkRfZURuVGVFVll3NUQ3VHlzMWhyYTlzNE9keEsyYnA4RlBFYUthNEdvRmp6NEROMWZQLXJPT1duRnZxODR4MWdMLUxINWduUUNkQ1VzQy00bUF5TGlleWhjQk53OTAtSWdxaDluQ01NWDBYYmtqTkJtQnZRT28wQng4c1ZMb0ctV19UQTIwQTFzZmpXcXdlR3VpMjhGRWJTVUd2RF9WRV9FbVVibmJzVk1Pc0tReERWUEQtWEZzVFhYeXU5c2l5Zw?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2027-01-01T14:47:46.000Z",
       "via": "gnews"
     },
     {
-      "title": "Israel sets April deadline to disarm Hamas in Gaza",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOXdKRWlOSXRXQWxLRkUxbDRRcVE1aWlzTXNjei1wUEJmXzRuWmhUa0dDY21aY0Y2UFRpZWxGZzR5RnpyLThMbFV2Ny1mU09ZSE1QWXR4dkRmeFlrSjRNTnlSUjY3U1RjZkVmVlJSeVd4XzkyVjdzV2o3SGEwVmxETjJpNElGS3I0SXYtR2t1UQ?oc=5",
-      "publisher": "Egyptian Gazette",
-      "domain": "egyptian-gazette.com",
-      "publishedAt": "2026-12-31T22:31:26.000Z",
+      "title": "Israel’s killing of Gaza paramedic, 6 relatives shows genocide continues: Barghouti",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV0h3azhGYk9zR0pVaDRKVnZ6MEFrb1JIdklXTTdjeTJQMlZ4TDZjWk0tTmZyM3p0WkhnTGd5SUt5bVpDNnpTWWh6Z3h5NldhS0d2eFMyM1RVOGVnRVZ2eGZ0cFo3YVNSaUdNODYtZWdFQ2M3Q3A2V3Y3SEY2R0lRaHljVUR2WkVDRENMMWxkazFjcmdUTWRCby1mTEpMcDg3dVkxOG45dk5DMmUxVzRlNVI1T3VxRVo4VklaQWwwQQ?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2027-01-01T14:41:03.000Z",
       "via": "gnews"
     },
     {
-      "title": "UN reports 'all-time high' Israeli demolition of Palestinian properties in 2026",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GcEJBTVJuRzJIZUFkck50Q1VTeFkzOGFQdzIxWHJrT09qNWlncGFBWXNxYzNQLWk5UHJDX0pMV0c2SXdLOFI4U1hvdmcybF9hT3p1UG90ank?oc=5",
-      "publisher": "TRT World",
-      "domain": "trtworld.com",
-      "publishedAt": "2026-12-31T20:31:37.000Z",
+      "title": "Pro-Palestinian demonstrators forgo New Year celebrations in solidarity with Gaza in Stockholm",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGdEYVpyaUJUbU1QTkhMWjNGYUpxQzZQcjZkaWpwWTVZSVVXWlZ3QmRuV2NvTkxpUzQzcTlEdnFWb3drTm42bkNRRENBaE5sVlVLQXpCVW8yVS1RN0RidTZOTEc0bGRDR3lIZUJNNjNuWVROXzh2WVY5TjkxQk96N0xsQV9EZnF2SWY0OXJJaDNhM0NuZkFfbXpkc2hKRlEwVVNqc0FmQkFWMkRZNmRrVWt1TWRSZ1BFbE9GWHNqc1NVZWtJNUU0RTJlM1Y0VDhSaFV5MdIB2gFBVV95cUxQRWowVXRBZWVjLXZncWplLVlTNFlaczFwbGFyZVd2cEJDc3owNVdSQ0VvS213bWUxNkJoMmdaQ2VkUFhXWTBkVGlzb0QxSjhEVi1ibGE3ZWVSeTZGQnd5RUxBNUhUSWFfYzhjRk1VSGdmRUdSREQzNmlNS1Vqa2ZUQWNMUFFzSHFIcUNYOWxHaUxmMW1GRk5xdjBJVVVscks0eEliYWRjSXd5WmRidV9GeVU3UlZMNnVhN0FaNjFxWTNiSGNIWG5YWFc0YkJUZlFpNEM4T0tmUHVKdw?oc=5",
+      "publisher": "Middle East Monitor",
+      "domain": "middleeastmonitor.com",
+      "publishedAt": "2027-01-01T14:23:58.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg/960px-Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg/330px-Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "OleNeitzel",
+        "license": "CC BY 4.0",
+        "subject": "Stockholm",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Palestinians Killed in Israeli Strikes in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wY2Q2S2thak5zUjdCb3VwaGhYa3JXbUVQQTMyajdsSno1WFd1R1ZzUEZkekRzcm80NWdCTnA4UDJGTkJwenJDU3VXdFBjYzlJeGhkaA?oc=5",
+      "publisher": "Yemen Online",
+      "domain": "yemenonline.info",
+      "publishedAt": "2027-01-01T14:20:53.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Three Palestinians killed in Israeli strikes on central and southern Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJOWFYajZsc05VM25rY041RXhMOFNGdHZUYTR1RDVTZmlKWEQ2YWt0NFV6MUFwUTBXb29FcnVwVndRQVczZzdOQ25SWFNCS1BsOWdpSTFYMA?oc=5",
+      "publisher": "WAFA Agency",
+      "domain": "english.wafa.ps",
+      "publishedAt": "2027-01-01T14:06:11.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Hamas: Israel begins 2027 by 'shedding blood' of Palestinians, killing at least 16 in Gaza",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE42bGJFeWVzeHo4blJFT1ltelRGQ0RTOVJBLWtsVTNjTTVIRmJ6TnpQMzVScGxZOVJLMXRFUVRlTllTak1XUlVQTFNYbkFxczFORnNKTV80LXJoUDg2NEpGUm1GazN4M1NkcUg1c0x3XzFYbmJRQWk2UlNVRUNGMjEtcFpESlRGWlF1bzJGN0kxTVBDSi10YTZhTjdneFp6NzIzQU5famtmSi1neUppcVIxLWhMd0dwemk0?oc=5",
+      "publisher": "PressTV",
+      "domain": "presstv.co.uk",
+      "publishedAt": "2027-01-01T14:05:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU044RVg4eEtLMTQyTDlyVTNyN0ZBcTBrTzVYZzhkZXlYc2ctUXpZblk3TW05UzNkb24yaEM2cnhXaHBuaVBCV2tXLVRHZ1VXbmRnWkNRME5JUXhiQWpOU2ZqdFFheE1XNzU2SE5wclZPbjRacTdVOWVKT1llWmExandFenhzcXBxRlY0M2JPNmpEQWFadVp6czgxYUxNZTdOdjhGemRQNzZKOUtROHdrcnBZWUg0d9IBuwFBVV95cUxQU2FKZWg0dG50NFd5S2RIZmxvS2Q4SElIRGFSSEdHbDBRUFpZYWtWU0x1SkZOczRzeFFybHJYZFR1d2hQZ08xX1pWb19NSGpmM3ZCTDJIQ2lJZFRWZlJGOWN1T0JoYkp3ZllIMXA5ZVNlOXNUM1ZUZkM3WVMweW5RLTEyWnJKM0lOeFpoRUdYcldreGdvTWhFc3pGUFpfZzFXeHFLQnlWTHNjd2JkblFXNFVyRXdYZUFZdXc0?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T14:05:05.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Hunanuk",
+        "license": "CC0",
+        "subject": "Istanbul",
+        "kind": "place"
+      }
     }
   ],
   "images": [
@@ -1208,20 +1331,41 @@
   ],
   "videos": [
     {
-      "title": "Gaza Enters 2027 Amid Continued Israeli Strikes",
+      "title": "Israeli strikes across Gaza kill at least 16 Palestinians and injure several others",
       "channel": "Al Jazeera English",
-      "videoId": "IWvku833rpg",
-      "url": "https://www.youtube.com/watch?v=IWvku833rpg",
-      "publishedAt": "2027-01-01T09:32:08.000Z"
+      "videoId": "RwP8V94hl1w",
+      "url": "https://www.youtube.com/watch?v=RwP8V94hl1w",
+      "publishedAt": "2027-01-01T16:14:45.000Z"
+    },
+    {
+      "title": "Israeli strikes kill at least 15 Palestinians in Gaza, rescuers say | BBC News",
+      "channel": "BBC News",
+      "videoId": "tlVHB1LPRxQ",
+      "url": "https://www.youtube.com/watch?v=tlVHB1LPRxQ",
+      "publishedAt": "2027-01-01T16:00:29.000Z"
     }
   ],
   "posts": [
     {
+      "author": "The New York Times",
+      "handle": "nytimes.com",
+      "text": "Israeli strikes over the past 24 hours have killed at least 14 people in Gaza, according to Palestinian health officials. The death toll was one of the highest from attacks since Prime Minister Gadi Eisenkot assumed office last month. nytimes.visitlink.me/_VYABu",
+      "url": "https://bsky.app/profile/nytimes.com/post/3n62jl5hqll2s",
+      "postedAt": "2027-01-01T15:35:00.905Z"
+    },
+    {
       "author": "Al Jazeera English",
       "handle": "aljazeera.com",
-      "text": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n5ztiutpwu2m",
-      "postedAt": "2027-01-01T09:00:04.131Z"
+      "text": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n62jccaxrs2k",
+      "postedAt": "2027-01-01T15:30:05.959Z"
+    },
+    {
+      "author": "FRANCE 24",
+      "handle": "france24.com",
+      "text": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+      "url": "https://bsky.app/profile/france24.com/post/3n62b2nqhc72c",
+      "postedAt": "2027-01-01T13:02:39.000Z"
     }
   ],
   "incidents": [
@@ -1276,6 +1420,26 @@
         {
           "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508",
           "publisher": "abc.net.au"
+        },
+        {
+          "url": "https://www.yourdemocracy.net.au/drupal/node/62411",
+          "publisher": "yourdemocracy.net.au"
+        },
+        {
+          "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+          "publisher": "euronews.com"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784608/7-members-of-gaza-family-killed-in-israeli-strike-leaving-teen-without-immediate-relatives",
+          "publisher": "presstv.co.uk"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784596/israeli-settlers-loot-palestinian-home-set-vehicle-ablaze-in-occupied-west-bank",
+          "publisher": "presstv.co.uk"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784581/a-shaken-security-umbrella-decline-of-american-influence%20aria-hidden=true%20tabindex=-1",
+          "publisher": "presstv.co.uk"
         }
       ]
     },
@@ -1310,6 +1474,10 @@
         {
           "url": "https://dailypioneer.com/world/israeli-strikes-gunfire-kill-civilians-children-gaza",
           "publisher": "dailypioneer.com"
+        },
+        {
+          "url": "https://sana.sy/en/middle-east/2373107/",
+          "publisher": "sana.sy"
         }
       ]
     },
@@ -1348,6 +1516,14 @@
         {
           "url": "https://www.theyeshivaworld.com/news/israel-news/2644065/draft-crisis-three-yeshiva-bochurim-arrested-overnight-24-lomdei-torah-to-spend-shabbos-in-military-prison.html",
           "publisher": "theyeshivaworld.com"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290",
+          "publisher": "abc.net.au"
+        },
+        {
+          "url": "https://sana.sy/en/middle-east/2373107/",
+          "publisher": "sana.sy"
         }
       ]
     },
@@ -1468,6 +1644,10 @@
         {
           "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news",
           "publisher": "winnipegfreepress.com"
+        },
+        {
+          "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+          "publisher": "euronews.com"
         }
       ]
     },
@@ -1499,7 +1679,7 @@
       "reports": 2,
       "outlets": 2,
       "id": "evt_2bba702381a53de6",
-      "type": "other",
+      "type": "killings",
       "sources": [
         {
           "url": "https://www.siasat.com/netanyahu-accused-of-incitement-in-campaign-against-rival-3611633/",
@@ -1508,6 +1688,10 @@
         {
           "url": "https://www.jns.org/news/israel-news/idf-slays-two-hamas-terrorists-in-central-gaza-including-oct-7-attacker",
           "publisher": "jns.org"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2027/01/01/784596/israeli-settlers-loot-palestinian-home-set-vehicle-ablaze-in-occupied-west-bank",
+          "publisher": "presstv.co.uk"
         }
       ]
     },
@@ -2790,7 +2974,7 @@
       ]
     }
   ],
-  "sourceCount": 894,
+  "sourceCount": 913,
   "outlets": [
     {
       "name": "The Jerusalem Post",
@@ -2798,7 +2982,7 @@
     },
     {
       "name": "Middle East Eye",
-      "count": 50
+      "count": 53
     },
     {
       "name": "israelnationalnews.com",
@@ -2806,7 +2990,11 @@
     },
     {
       "name": "Al Jazeera",
-      "count": 40
+      "count": 42
+    },
+    {
+      "name": "presstv.co.uk",
+      "count": 33
     },
     {
       "name": "aa.com.tr",
@@ -2817,12 +3005,8 @@
       "count": 30
     },
     {
-      "name": "presstv.co.uk",
-      "count": 28
-    },
-    {
       "name": "Arab News",
-      "count": 26
+      "count": 27
     },
     {
       "name": "theyeshivaworld.com",
@@ -2837,10 +3021,6 @@
       "count": 13
     },
     {
-      "name": "Al-Monitor",
-      "count": 11
-    },
-    {
       "name": "i24news.tv",
       "count": 11
     },
@@ -2849,7 +3029,19 @@
       "count": 10
     },
     {
+      "name": "Al-Monitor",
+      "count": 10
+    },
+    {
+      "name": "abc.net.au",
+      "count": 9
+    },
+    {
       "name": "wsws.org",
+      "count": 9
+    },
+    {
+      "name": "The Guardian",
       "count": 9
     },
     {
@@ -2857,7 +3049,7 @@
       "count": 9
     },
     {
-      "name": "abc.net.au",
+      "name": "sana.sy",
       "count": 8
     },
     {
@@ -2913,15 +3105,11 @@
       "count": 7
     },
     {
-      "name": "sana.sy",
-      "count": 6
+      "name": "The Times of Israel",
+      "count": 7
     },
     {
       "name": "middle-east-online.com",
-      "count": 6
-    },
-    {
-      "name": "The Guardian",
       "count": 6
     },
     {
@@ -2945,8 +3133,12 @@
       "count": 6
     },
     {
-      "name": "Anadolu Ajansı",
+      "name": "ReliefWeb (OCHA)",
       "count": 6
+    },
+    {
+      "name": "euronews.com",
+      "count": 5
     },
     {
       "name": "breitbart.com",
@@ -2977,15 +3169,15 @@
       "count": 5
     },
     {
-      "name": "Haaretz",
-      "count": 5
-    },
-    {
       "name": "The National",
       "count": 5
     },
     {
       "name": "dailyadvance.com",
+      "count": 5
+    },
+    {
+      "name": "BBC News",
       "count": 5
     },
     {
@@ -3041,10 +3233,6 @@
       "count": 4
     },
     {
-      "name": "Hürriyet Daily News",
-      "count": 4
-    },
-    {
       "name": "gdnonline.com",
       "count": 4
     },
@@ -3081,7 +3269,15 @@
       "count": 4
     },
     {
+      "name": "Modern Ghana",
+      "count": 4
+    },
+    {
       "name": "cyprus-mail.com",
+      "count": 3
+    },
+    {
+      "name": "yourdemocracy.net.au",
       "count": 3
     },
     {
@@ -3101,7 +3297,15 @@
       "count": 3
     },
     {
+      "name": "Hürriyet Daily News",
+      "count": 3
+    },
+    {
       "name": "clickondetroit.com",
+      "count": 3
+    },
+    {
+      "name": "Haaretz",
       "count": 3
     },
     {
@@ -3145,10 +3349,6 @@
       "count": 3
     },
     {
-      "name": "BBC News",
-      "count": 3
-    },
-    {
       "name": "odnako.org",
       "count": 3
     },
@@ -3185,10 +3385,6 @@
       "count": 3
     },
     {
-      "name": "euronews.com",
-      "count": 3
-    },
-    {
       "name": "slguardian.org",
       "count": 3
     },
@@ -3209,19 +3405,23 @@
       "count": 3
     },
     {
-      "name": "Tasnim",
+      "name": "Anadolu Ajansı",
       "count": 3
     },
     {
-      "name": "Palestine Chronicle",
+      "name": "The New York Times",
       "count": 3
     },
     {
-      "name": "The Times of Israel",
+      "name": "The Independent",
       "count": 3
     },
     {
-      "name": "TRT World",
+      "name": "Fana News -",
+      "count": 3
+    },
+    {
+      "name": "Middle East Monitor",
       "count": 3
     },
     {
@@ -3270,10 +3470,6 @@
     },
     {
       "name": "deccanchronicle.com",
-      "count": 2
-    },
-    {
-      "name": "yourdemocracy.net.au",
       "count": 2
     },
     {
@@ -3378,18 +3574,6 @@
     },
     {
       "name": "business-standard.com",
-      "count": 2
-    },
-    {
-      "name": "original.antiwar.com",
-      "count": 2
-    },
-    {
-      "name": "sitkasentinel.com",
-      "count": 2
-    },
-    {
-      "name": "Radio Free Europe/Radio Liberty",
       "count": 2
     }
   ],
