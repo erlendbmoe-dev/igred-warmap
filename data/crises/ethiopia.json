@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "ET",
@@ -14,7 +14,7 @@
     }
   ],
   "center": [
-    39.5,
+    39.17,
     12.97
   ],
   "bbox": [
@@ -24,21 +24,17 @@
     13.5
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 15,
-    "prev7d": 3,
-    "last30d": 28,
-    "change7dPct": 400,
+    "last24h": 0,
+    "last7d": 12,
+    "prev7d": 6,
+    "last30d": 27,
+    "change7dPct": 100,
     "reported7d": 2,
-    "outlets30d": 21,
+    "outlets30d": 20,
     "corroborated7d": 1,
     "score": 4,
     "level": 2,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 1
-      },
       {
         "date": "2026-12-03",
         "count": 0
@@ -154,14 +150,18 @@
       {
         "date": "2026-12-31",
         "count": 2
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0
       }
     ],
     "categories7d": {
-      "armed_clash": 13,
+      "armed_clash": 10,
       "armed_assault": 2
     },
     "categories30d": {
-      "armed_clash": 21,
+      "armed_clash": 20,
       "armed_assault": 4,
       "violent_unrest": 1,
       "siege_blockade": 1,
@@ -219,13 +219,66 @@
     ]
   },
   "status": {
-    "en": "15 armed incidents reported in the past seven days, most of them in Tigray, Amhara and Addis Ababa.",
-    "nb": "15 væpnede hendelser meldt de siste sju dagene, flest i Tigray, Amhara og Addis Ababa."
+    "en": "12 armed incidents reported in the past seven days, 100% more than the week before, most of them in Tigray, Amhara and Addis Ababa.",
+    "nb": "12 væpnede hendelser meldt de siste sju dagene, 100 prosent flere enn uken før, flest i Tigray, Amhara og Addis Ababa."
   },
-  "summary": null,
+  "summary": {
+    "en": "Al Jazeera cameraman Eltayib Hassan was killed by a drone strike on a hotel in Sudan, prompting a UN condemnation and a call for investigation. Ethiopia is accused of launching drone attacks from its territory into Sudan, including strikes near the Gadarif border, while Sudan has presented evidence of Ethiopian drones to the UN. Trade tensions have risen between Ethiopia and Sudan amid concerns of broader instability. Fighting between federal forces and the Fano militia continues in Amhara districts and central Oromia, and 2,824 battle-related deaths occurred in 2024, according to UCDP.",
+    "nb": "Al Jazeera-kameramann Eltayib Hassan ble drept av et droneangrep på et hotell i Sudan, noe som førte til en FN-fordømmelse og en oppfordring til etterforskning. Etiopia blir anklaget for å ha lansert droneangrep fra sitt territorium inn i Sudan, inkludert angrep nær grensen mot Gadarif, mens Sudan har fremlagt bevis på etiopiske droner for FN. Handelskonflikter har økt mellom Etiopia og Sudan på bakgrunn av bekymringer for bredere ustabilitet. Kampene mellom de føderale styrkene og Fano-militsen fortsetter i Amhara-distriktene og sentrale Oromia, og 2 824 dødsfall knyttet til kamper ble registrert i 2024, ifølge UCDP.",
+    "model": "groq/openai/gpt-oss-120b",
+    "writtenAt": "2027-01-01T02:58:27.834Z",
+    "sources": [
+      {
+        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC News"
+      },
+      {
+        "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+        "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+        "publisher": "Reuters"
+      },
+      {
+        "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWk1BWUhaUlplUEh2cW9YM1NGQVVjcGFBSUZyQkZxZlBEelJuOXVOV1Q4dmJuYU5RQlFHLVhxQmpEZFk4clE1TUR6NHdCZ1ZEUkVYdzB5YWtGdWtOZmRacjlhVmZEdVpxZGVic2s4SVJlZ2dYRXRUUHotTFlzQkRFQlJ0NXlOZlF5UkFQaFg5dk9VY0xBODdBVjVzcGlZZldWV0hybWdYeFc1bWtlNDJkaWRB?oc=5",
+        "publisher": "Bloomberg"
+      },
+      {
+        "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUFqQXlzemRSMm1wWWJzVTJ2TmZUNkpja2w0OERUek1GZy1MTDZYWVZLMWVBcnhkaV9vZlZ3TWx1RzBsNW9LaUQ3czhxZi1weTRGdEltSmNXZ2NjZnNyN1gydGpZa3ZZaGZ6ZkQtR1JlZ1I2Q2d2eGx6ZjVialprLWo1VTYwSlJpd25sVU5hdGg4UGF5aC04b245dmxrTFFyYjRNNkRXVnVNUzJwRXNJRV95emU0bmxmMzJoaWFoQdIBxgFBVV95cUxOYW9PVEdtUThvN1pGejhwTXE4clZnLWxtSHp5YXE5ekw1MFZSM193bldaY2lsaHBtbUs2QWdsd09zVzFXTDZ1WVowWXJMV1AyYTBPcHV5Q2FsRE82cGpsZ2M5azlmRWxrRW9HTEpZMWhWU0RFeGl2M1FzSEFkTVRYZzIzaXNGSUpOeElmb00zLXYwVkctOFJiS0pKbTFVQlp4a1QteVhUdlRHZHdvejd4ZHFnUWY0c3h2emdicFpTX2FnV3djWGc?oc=5",
+        "publisher": "The Hindu"
+      },
+      {
+        "title": "Why does Gadarif matter in Sudan’s war?",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmVLXzFiYWVpNjhjN3V5VlNva1NEbDY2VmNGaTBlMXM3M3JOaFpEUFhURjdHMFh1T1ZzQkdEemc1b0p3d1VybDhLZVI2NENPWFNZY21wUk5lYnVXTUo3c0pPb1diaWs5NWkxa2U3b1dZRUd3aUpsNk5nMkJ3NkhXaWs3angyZ9IBiwFBVV95cUxNMVBHYUI1c3RPdVBxUFQtWl9CVGtYUnpxVWdIOEFTMVBMazFnS3hjNjdYQ3N6aC1uQlpHMVEtQk9BbE5RdXQya2pYSnZKX3dNTkdpajlMZ25MRUYyVWtUN0J1ME9ldC04MGNJV0d4YlgxOTVGaENXc1lSOG5sakU3U2ZTa09sUFRxdEQ4?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFAwOUhBU1lxTnN6TlpFUzRFazYyTm8wbjZ6bVpaMWVLeTRHYVBUd0YyaXNlMHlqRFhiS0p3T1JlM3owaDhiYmM3a01NZUYwdGd3bFBvWE84b0RMNHBySFFvVFV3aWN1akNRVnhWcHJ2bTVGVGJZZktHTFZBbXhMblppZ1VLM1MzT3JIdGx2aDBIaVFkNDloT1E3eU1Nd9IBowFBVV95cUxNbmxKeTBvZDFQM08tVWZ2NkpCLTFtSFhyZ1hPbHNZY25kNDB2enBnMGUwRWJ3SVJFXy1yOEFmUWxRRUF1XzhCZUpoMlhyZUthb2xlTENBejFDZWRncllFUWh3Qk4xR3dhaFhiNXI4d09iZnpiTmRKLVI0SkRKeUNJckFQMUNVRXFlUERQQkY1NkRWc1JFTUhvTkYtTWtaNV9kTS1J?oc=5",
+        "publisher": "Al Jazeera"
+      }
+    ],
+    "promptVersion": 6
+  },
   "nearestRoute": {
     "id": "bab-el-mandeb",
-    "distanceKm": 418
+    "distanceKm": 454
   },
   "ucdpFatalities": {
     "battle": {
@@ -503,11 +556,11 @@
       "publisher": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "lastSeenAt": "2026-12-31T21:17:56.000Z",
-      "articleCount": 4,
+      "articleCount": 3,
       "outlets": [
         "BBC News",
-        "Al Jazeera",
-        "The New York Times"
+        "The New York Times",
+        "Al Jazeera"
       ],
       "articles": [
         {
@@ -517,19 +570,13 @@
           "publishedAt": "2026-12-31T10:52:37.000Z"
         },
         {
-          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2026-12-31T16:12:15.000Z"
-        },
-        {
           "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
           "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
           "publisher": "The New York Times",
           "publishedAt": "2026-12-31T19:18:08.000Z"
         },
         {
-          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
           "publisher": "Al Jazeera",
           "publishedAt": "2026-12-31T21:17:56.000Z"
@@ -539,7 +586,7 @@
   ],
   "news": [
     {
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "publisher": "Al Jazeera",
       "publishedAt": "2026-12-31T21:17:56.000Z",
@@ -635,14 +682,6 @@
         "subject": "Donald Trump",
         "kind": "person"
       }
-    },
-    {
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publishedAt": "2026-12-31T16:12:15.000Z",
-      "via": "feed",
-      "tier": 1
     },
     {
       "title": "Ethiopia's FM Decries Double Standards Over Ethiopian Lives in Reactions to Sudan Conflict",
@@ -1117,6 +1156,14 @@
       "domain": "facebook.com",
       "publishedAt": "2026-12-30T16:04:39.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "UK, Germany voice alarm at RSF attack on Sudan’s El Gedaref from Ethiopia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2czS1dlSDVxQndlUXRqWjdIWUVSVzFZeTljVUdvdm1ZMXp4TUFXSEZZVHowcjhldVcyLXB1WTczRHU3ZEpFT0lYd21HOF9fcEp1TkdPZkJWa2pOLXRrRDQ0Ny1ncWZTYTRrUUZuR2ZsOFdaaGR2M2dHUFBwa3NPTFA3NnJYQVpieFRlczVLM0QzbW1jZ05wcDFFemJ5U3I5QXRTZjJxaUJqUFlWbmk3ODJkWFE?oc=5",
+      "publisher": "Dabanga Radio TV Online",
+      "domain": "dabangasudan.org",
+      "publishedAt": "2026-12-30T15:42:45.000Z",
+      "via": "gnews"
     }
   ],
   "images": [
@@ -1377,67 +1424,13 @@
           "publisher": "Arab News"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Amhara, Ethiopia",
-      "lat": 11.1667,
-      "lon": 39.1667,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_864033b69ddfe7f8",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://kenya-today.com/report-sudan-army-claims-it-repelled-rsf-incursion-from-ethiopia-47760/",
-          "publisher": "kenya-today.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Gallabat, Ethiopia",
-      "lat": 12.9667,
-      "lon": 36.2,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_158005c3badba2a8",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://horseedmedia.net/en/sudan-closes-gallabat-crossing-after-attack-it-says-rsf-launched-from-ethiopia/429304/",
-          "publisher": "horseedmedia.net"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Tigray, Ethiopia",
-      "lat": 13.5,
-      "lon": 39.5,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_eff93f69fa87dbaf",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "http://www.parisguardian.com/news/279524788/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
-          "publisher": "parisguardian.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 87,
+  "sourceCount": 86,
   "outlets": [
     {
       "name": "Al Jazeera",
-      "count": 7
+      "count": 5
     },
     {
       "name": "Borkena",
@@ -1516,6 +1509,10 @@
       "count": 2
     },
     {
+      "name": "Dabanga Radio TV Online",
+      "count": 2
+    },
+    {
       "name": "news.az",
       "count": 1
     },
@@ -1553,10 +1550,6 @@
     },
     {
       "name": "english.aawsat.com",
-      "count": 1
-    },
-    {
-      "name": "eurasiareview.com",
       "count": 1
     },
     {
@@ -1681,10 +1674,6 @@
     },
     {
       "name": "Morning Star | The People’s Daily | Morning Star",
-      "count": 1
-    },
-    {
-      "name": "Dabanga Radio TV Online",
       "count": 1
     }
   ],

@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "NI",
@@ -20,25 +20,21 @@
   "bbox": [
     3.4,
     5.55,
-    13.16,
+    13,
     13.03
   ],
   "stats": {
-    "last24h": 19,
-    "last7d": 157,
-    "prev7d": 177,
+    "last24h": 3,
+    "last7d": 119,
+    "prev7d": 186,
     "last30d": 567,
-    "change7dPct": -11.3,
-    "reported7d": 77,
+    "change7dPct": -36,
+    "reported7d": 62,
     "outlets30d": 89,
-    "corroborated7d": 9,
-    "score": 36,
+    "corroborated7d": 6,
+    "score": 24,
     "level": 4,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 3
-      },
       {
         "date": "2026-12-03",
         "count": 2
@@ -154,18 +150,22 @@
       {
         "date": "2026-12-31",
         "count": 19
+      },
+      {
+        "date": "2027-01-01",
+        "count": 3
       }
     ],
     "categories7d": {
-      "armed_assault": 51,
-      "armed_clash": 95,
-      "siege_blockade": 2,
-      "aerial_strike": 3,
-      "violent_unrest": 6
+      "armed_clash": 72,
+      "armed_assault": 42,
+      "siege_blockade": 1,
+      "aerial_strike": 1,
+      "violent_unrest": 3
     },
     "categories30d": {
-      "armed_assault": 173,
-      "armed_clash": 354,
+      "armed_clash": 356,
+      "armed_assault": 171,
       "siege_blockade": 14,
       "aerial_strike": 11,
       "violent_unrest": 9,
@@ -198,21 +198,9 @@
         "count": 15
       },
       {
-        "name": "Lake Chad, Nigeria",
-        "lat": 13.3285,
-        "lon": 14.1217,
-        "count": 11
-      },
-      {
         "name": "Fulani, Nigeria",
         "lat": 12.2658,
         "lon": 6.63738,
-        "count": 11
-      },
-      {
-        "name": "Kaduna, Nigeria",
-        "lat": 10.5231,
-        "lon": 7.44028,
         "count": 11
       },
       {
@@ -220,12 +208,24 @@
         "lat": 13.0609,
         "lon": 5.23902,
         "count": 10
+      },
+      {
+        "name": "Kogi State, Nigeria",
+        "lat": 7.75,
+        "lon": 6.75,
+        "count": 10
+      },
+      {
+        "name": "Benue, Nigeria",
+        "lat": 8.31667,
+        "lon": 8.51667,
+        "count": 10
       }
     ]
   },
   "status": {
-    "en": "157 armed incidents reported in the past seven days, most of them in Abuja, Lagos and Plateau State.",
-    "nb": "157 væpnede hendelser meldt de siste sju dagene, flest i Abuja, Lagos og Plateau State."
+    "en": "119 armed incidents reported in the past seven days, 36% fewer than the week before, most of them in Abuja, Lagos and Plateau State.",
+    "nb": "119 væpnede hendelser meldt de siste sju dagene, 36 prosent færre enn uken før, flest i Abuja, Lagos og Plateau State."
   },
   "summary": {
     "en": "Gunmen linked to a Fulani militia killed a pastor and his three children in Plateau, while herders attacks in Benue left ten civilians dead and police confirmed seven fatalities. Boko Haram and ISWAP ambushed a military convoy in Borno, killing four soldiers, and a cross-border raid near the Nigerian border resulted in twelve Cameroonian soldiers killed. A Ukrainian pilot was among four people killed when a plane crashed near a Nigerian airport, and an overloaded truck overturned in central Nigeria, killing at least 41 people. Security forces rescued dozens of abducted commuters and villagers in Borno and Kaduna, and launched a manhunt for an Afrobeats star after three died in concert unrest. The UCDP recorded 1,486 battle-related deaths in 2024, according to UCDP.",
@@ -1365,16 +1365,62 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba reut.rs/4AWIcuf",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5yo2y3jhf2h",
-      "postedAt": "2026-12-31T21:50:09.000Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Tinubu, Nigeria",
+      "lat": 6.51667,
+      "lon": 3.36667,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_e9efcc51df508bbf",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.opinionnigeria.com/tinubu-governments-free-money-the-izala-clerics-the-thugs-and-the-prostitutes-by-abdulkadir-salaudeen/",
+          "publisher": "opinionnigeria.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Edo State, Nigeria",
+      "lat": 6.5,
+      "lon": 6,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b095bb952388e29d",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://thesun.ng/how-political-alignments-realignments-rhetorics-shaped-2026/",
+          "publisher": "thesun.ng"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Benue State, Nigeria",
+      "lat": 7.33333,
+      "lon": 8.75,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_1e3212cba1b1156f",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://thesun.ng/how-political-alignments-realignments-rhetorics-shaped-2026/",
+          "publisher": "thesun.ng"
+        }
+      ]
+    },
     {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_assault",
@@ -2056,50 +2102,6 @@
       ]
     },
     {
-      "at": "2026-12-29T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Abuja, Nigeria",
-      "lat": 9.08333,
-      "lon": 7.53333,
-      "intensity": 2,
-      "reports": 2,
-      "outlets": 2,
-      "id": "evt_fc3e1e3853ec92d7",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.latimes.com/world-nation/story/2026-12-28/attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-lawmaker-residents-say",
-          "publisher": "latimes.com"
-        },
-        {
-          "url": "https://thesun.ng/2026-consensus-arrangement-rainbow-coalition-others-dominated-issues-in-apc/",
-          "publisher": "thesun.ng"
-        },
-        {
-          "url": "https://punchng.com/photos-%E2%82%A668tn-budget-tight-security-as-tinubu-heads-to-national-assembly/",
-          "publisher": "The Punch"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-29T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Bukkuyum, Nigeria",
-      "lat": 12.1377,
-      "lon": 5.46649,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_a2b317d13c12ac20",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
-          "publisher": "Al Jazeera"
-        }
-      ]
-    },
-    {
       "at": "2026-12-26T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Lake Chad, Nigeria",
@@ -2124,35 +2126,9 @@
           "publisher": "newsday.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Niger State, Nigeria",
-      "lat": 10,
-      "lon": 6,
-      "intensity": 3,
-      "reports": 3,
-      "outlets": 3,
-      "id": "evt_eb32d1f6bcb389d0",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://punchng.com/army-kills-four-terrorists-rescues-25-abductees-in-niger/",
-          "publisher": "The Punch"
-        },
-        {
-          "url": "https://www.nigerianeye.com/2026/12/army-eliminates-four-terrorists-rescues.html",
-          "publisher": "nigerianeye.com"
-        },
-        {
-          "url": "https://nationalaccordnewspaper.com/25-kidnap-victims-regain-freedom-as-army-disrupts-terrorist-operations-in-niger-state/",
-          "publisher": "nationalaccordnewspaper.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 467,
+  "sourceCount": 466,
   "outlets": [
     {
       "name": "The Punch",
@@ -2160,7 +2136,7 @@
     },
     {
       "name": "thesun.ng",
-      "count": 67
+      "count": 68
     },
     {
       "name": "Premium Times",
@@ -2207,12 +2183,12 @@
       "count": 16
     },
     {
-      "name": "blueprint.ng",
-      "count": 15
-    },
-    {
       "name": "leadership.ng",
       "count": 14
+    },
+    {
+      "name": "blueprint.ng",
+      "count": 13
     },
     {
       "name": "christianpost.com",
@@ -2220,7 +2196,7 @@
     },
     {
       "name": "opinionnigeria.com",
-      "count": 9
+      "count": 10
     },
     {
       "name": "breitbart.com",

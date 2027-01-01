@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "YM",
@@ -24,21 +24,17 @@
     16.19
   ],
   "stats": {
-    "last24h": 5,
-    "last7d": 43,
-    "prev7d": 29,
-    "last30d": 124,
-    "change7dPct": 48.3,
-    "reported7d": 19,
+    "last24h": 1,
+    "last7d": 33,
+    "prev7d": 34,
+    "last30d": 123,
+    "change7dPct": -2.9,
+    "reported7d": 15,
     "outlets30d": 71,
     "corroborated7d": 6,
     "score": 26,
     "level": 4,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 2
-      },
       {
         "date": "2026-12-03",
         "count": 1
@@ -154,17 +150,20 @@
       {
         "date": "2026-12-31",
         "count": 5
+      },
+      {
+        "date": "2027-01-01",
+        "count": 1
       }
     ],
     "categories7d": {
       "aerial_strike": 9,
-      "armed_clash": 30,
-      "armed_assault": 3,
-      "siege_blockade": 1
+      "armed_clash": 21,
+      "armed_assault": 3
     },
     "categories30d": {
-      "aerial_strike": 19,
-      "armed_clash": 86,
+      "aerial_strike": 20,
+      "armed_clash": 84,
       "armed_assault": 17,
       "siege_blockade": 2
     },
@@ -173,7 +172,7 @@
         "name": "Sanaa, Yemen",
         "lat": 15.3547,
         "lon": 44.2067,
-        "count": 42
+        "count": 41
       },
       {
         "name": "Bani Al-Harith, Yemen",
@@ -191,7 +190,7 @@
         "name": "Lahij, Yemen",
         "lat": 13.0567,
         "lon": 44.8819,
-        "count": 4
+        "count": 3
       },
       {
         "name": "Hajjah, Yemen",
@@ -220,8 +219,8 @@
     ]
   },
   "status": {
-    "en": "43 armed incidents reported in the past seven days, 48% more than the week before, most of them in Sanaa, Bani Al-Harith and Lahj.",
-    "nb": "43 væpnede hendelser meldt de siste sju dagene, 48 prosent flere enn uken før, flest i Sana'a, Bani Al-Harith og Lahj."
+    "en": "33 armed incidents reported in the past seven days, most of them in Sanaa, Bani Al-Harith and Lahj.",
+    "nb": "33 væpnede hendelser meldt de siste sju dagene, flest i Sana'a, Bani Al-Harith og Lahj."
   },
   "summary": {
     "en": "Saudi airstrikes again hit the Yemeni Red Sea port city of Mocha, killing dozens of civilians, while Houthi forces launched missiles and drones at Saudi energy facilities, an airport, a power station and a commercial tower in Riyadh, and struck a tanker at a Saudi port. The Houthis warned all Saudi Red Sea ports to evacuate and claimed broader ambitions beyond Yemen, including possible Caribbean links. Oil prices fell as inventory builds outweighed Middle East risks. 918 battle-related deaths in 2024, according to UCDP.",
@@ -1274,6 +1273,24 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "aerial_strike",
+      "place": "Qaatabah, Yemen",
+      "lat": 13.9143,
+      "lon": 44.6277,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_b15d248efcf5be13",
+      "type": "air",
+      "sources": [
+        {
+          "url": "https://www.mangalorean.com/saudi-led-coalition-says-houthi-missile-drones-intercepted/",
+          "publisher": "mangalorean.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "aerial_strike",
       "place": "Sanaa, Yemen",
@@ -1924,153 +1941,9 @@
           "publisher": "aa.com.tr"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Sabir Al-Mawadim, Yemen",
-      "lat": 13.478,
-      "lon": 44.0806,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e3141189558b9e8c",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://sana.sy/en/middle-east/2371450/",
-          "publisher": "sana.sy"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Saddah, Yemen",
-      "lat": 16.2437,
-      "lon": 43.893,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_15bb1fdc1c9715cc",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-clash-near-mogadishu-airport-over-gaafow-home-demolition",
-          "publisher": "garoweonline.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Hadnan, Yemen",
-      "lat": 13.5293,
-      "lon": 44.0047,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_b99326752d937ffc",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://english.aawsat.com/arab-world/5356865-taiz-faces-major-houthi-offensive-battle-mount-sabr-swings-back-and-forth",
-          "publisher": "english.aawsat.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Kahlan, Yemen",
-      "lat": 15.9995,
-      "lon": 43.1983,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e5d4c9eb7e6c1dc5",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://english.aawsat.com/arab-world/5356865-taiz-faces-major-houthi-offensive-battle-mount-sabr-swings-back-and-forth",
-          "publisher": "english.aawsat.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Hajjah, Yemen",
-      "lat": 15.6942,
-      "lon": 43.6058,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_d3015070d3daabb9",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://english.aawsat.com/arab-world/5356865-taiz-faces-major-houthi-offensive-battle-mount-sabr-swings-back-and-forth",
-          "publisher": "english.aawsat.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Lahj, Yemen",
-      "lat": 13.0567,
-      "lon": 44.8819,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_6d4d3af1327c5680",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://english.aawsat.com/arab-world/5356865-taiz-faces-major-houthi-offensive-battle-mount-sabr-swings-back-and-forth",
-          "publisher": "english.aawsat.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "aerial_strike",
-      "place": "Al Jubail, Yemen",
-      "lat": 15.1833,
-      "lon": 48.3167,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e5f402c0a5fd99d4",
-      "type": "air",
-      "sources": [
-        {
-          "url": "https://www.jpost.com/middle-east/article-919365",
-          "publisher": "The Jerusalem Post"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Sanaa, Yemen",
-      "lat": 15.3547,
-      "lon": 44.2067,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_6d4ca21519225bc8",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-          "publisher": "Al Jazeera"
-        }
-      ]
     }
   ],
-  "sourceCount": 191,
+  "sourceCount": 190,
   "outlets": [
     {
       "name": "presstv.co.uk",
@@ -2101,10 +1974,6 @@
       "count": 5
     },
     {
-      "name": "Middle East Eye",
-      "count": 5
-    },
-    {
       "name": "almontasaf.net",
       "count": 5
     },
@@ -2118,6 +1987,10 @@
     },
     {
       "name": "prokerala.com",
+      "count": 4
+    },
+    {
+      "name": "Middle East Eye",
       "count": 4
     },
     {
@@ -2219,6 +2092,10 @@
     {
       "name": "PressTV",
       "count": 2
+    },
+    {
+      "name": "mangalorean.com",
+      "count": 1
     },
     {
       "name": "hngn.com",
@@ -2366,10 +2243,6 @@
     },
     {
       "name": "gulfnews.com",
-      "count": 1
-    },
-    {
-      "name": "eurasiareview.com",
       "count": 1
     },
     {

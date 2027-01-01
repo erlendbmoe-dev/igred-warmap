@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "SO",
@@ -14,7 +14,7 @@
     }
   ],
   "center": [
-    44.07,
+    44.08,
     3.11
   ],
   "bbox": [
@@ -24,21 +24,17 @@
     9
   ],
   "stats": {
-    "last24h": 1,
+    "last24h": 2,
     "last7d": 9,
-    "prev7d": 17,
-    "last30d": 52,
-    "change7dPct": -47.1,
+    "prev7d": 13,
+    "last30d": 54,
+    "change7dPct": -30.8,
     "reported7d": 0,
     "outlets30d": 20,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 0
-      },
       {
         "date": "2026-12-03",
         "count": 0
@@ -154,16 +150,20 @@
       {
         "date": "2026-12-31",
         "count": 1
+      },
+      {
+        "date": "2027-01-01",
+        "count": 2
       }
     ],
     "categories7d": {
-      "violent_repression": 1,
       "armed_clash": 7,
+      "violent_repression": 1,
       "violent_unrest": 1
     },
     "categories30d": {
+      "armed_clash": 44,
       "violent_repression": 1,
-      "armed_clash": 42,
       "violent_unrest": 2,
       "mass_violence": 1,
       "armed_assault": 2,
@@ -184,6 +184,12 @@
         "count": 12
       },
       {
+        "name": "Garowe, Somalia",
+        "lat": 8.40536,
+        "lon": 48.4845,
+        "count": 4
+      },
+      {
         "name": "Somaliland, Somalia",
         "lat": 9,
         "lon": 46,
@@ -194,12 +200,6 @@
         "lat": 2.19037,
         "lon": 42.8761,
         "count": 4
-      },
-      {
-        "name": "Garowe, Somalia",
-        "lat": 8.40536,
-        "lon": 48.4845,
-        "count": 3
       },
       {
         "name": "Wajid, Somalia",
@@ -214,18 +214,101 @@
         "count": 2
       },
       {
-        "name": "Puntland, Somalia",
-        "lat": 9,
-        "lon": 49,
+        "name": "Godey, Somalia",
+        "lat": 4.16165,
+        "lon": 44.2479,
         "count": 1
       }
     ]
   },
   "status": {
-    "en": "9 armed incidents reported in the past seven days, 47% fewer than the week before, most of them in Baidoa, Mogadishu and Somaliland.",
-    "nb": "9 væpnede hendelser meldt de siste sju dagene, 47 prosent færre enn uken før, flest i Baidoa, Mogadishu og Somaliland."
+    "en": "9 armed incidents reported in the past seven days, 31% fewer than the week before, most of them in Baidoa, Mogadishu and Garowe.",
+    "nb": "9 væpnede hendelser meldt de siste sju dagene, 31 prosent færre enn uken før, flest i Baidoa, Mogadishu og Garowe."
   },
-  "summary": null,
+  "summary": {
+    "en": "Federal troops and local militias are still battling around Baidoa against forces loyal to a former Southwest president, while heavy clan fighting in Adale district has caused deaths and destruction. Al-Shabaab logistics commander was killed in an airstrike in central Somalia and 40 al-Shabab militants have surrendered to government forces. Uganda is withdrawing its remaining bilateral aircrew after a helicopter crash near Baidoa that killed all aboard, and Turkey denied reports of withdrawing F-16 fighter jets from Somalia. The United Nations recorded 2,284 battle-related deaths in 2024, according to UCDP.",
+    "nb": "Føderale tropper og lokale milits er fortsatt i kamp rundt Baidoa mot styrker lojale mot en tidligere president i Sørvest, mens tung klankamp i Adale-distriktet har forårsaket dødsfall og ødeleggelser. Logistikksjefen for Al-Shabaab ble drept i et luftangrep i sentrale Somalia, og 40 al-Shabaab-militante har overgitt seg til regjeringsstyrkene. Uganda trekker tilbake sitt siste bilaterale mannskap etter en helikopterulykke nær Baidoa som drepte alle ombord, og Tyrkia avviste rapporter om at de skulle trekke tilbake F‑16‑jagerfly fra Somalia. FN registrerte 2 284 dødsfall knyttet til kamper i 2024, ifølge UCDP.",
+    "model": "groq/openai/gpt-oss-120b",
+    "writtenAt": "2027-01-01T02:58:27.834Z",
+    "sources": [
+      {
+        "title": "Somalia’s president rounds on critics and militants in fiery rebuke",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblhqTUp3OEV0NW1fX0d5RjFmWGRoWjFQa0s5T3RtcHM4T052TWRKOXNrNWhpV01tdjVyNG55QzBtTUd2cUYzRFdJQnNhZVNWa2FTTnJtZHBlaUhxTGR5SURjYmFNdXZRYWo1Y08tN3A0eXAtM0xNZ1M4ZHJ0bFQ4RS02MmZ3Ym1tWEpFUnhib19TRHRNMm5yNXpTX1czd2NHWUVSaXVoXzYyRDN5VG1Z?oc=5",
+        "publisher": "Somali Guardian"
+      },
+      {
+        "title": "Somali prime minister dismisses state minister over alleged gun controversy",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzFTYzBoZ1M0d0VaOXNhdEFQcE1BWGFpM1lwSVV5aWhkYUp1NUwxV0ZMMTR2RWN3aV9rLVhwVERzeGRUVmRyN2lEWTdNV0F6OFp0WHpUMXNPTUFjVmh4b1JidHE2ZkkzZlJoQlkwd0FVaHExY21LVkVlYnIycy1YNzBmUXFtWWllQTlPUDBDUDJMN0xwRjFvNTcyRlg2X3lTT3c5d01XYjFOOTJtQnVpY2xHR2tyZVFydWw0ZE5lYnAxZVBQ?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "Trump Signs Executive Order Banning Money Transfers to Somalia",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNnBGUEEyOXN2VUgxUEZ4N25fUUZqV0pmNWx6YWQ4MGZOQk1KcjIycjVXaVVyaWFvZEJrRHltU3hGWlI2dEk2RjRKMzlXWmZkdEtocWxZWkU2cEZlcEVHVEtwcmxheEhWeTVScmpLbVNWc0tOQmxDeXZrM3VtNG42a2RvWm9oanl3clhqcG1YX3hsVkR0NUNBdEpOc2xjYldINm4zVzlvWGdWZzNvekNCZFRYNWYwbU5Mc2phdmVxUGlNNlRvTmh0aVU1V0tPajVUUmJNODNoZ3d1RTR0ZVFlaTh2OWlzX3Ytc1RqQUNBa2lESGc?oc=5",
+        "publisher": "Breitbart"
+      },
+      {
+        "title": "Ethiopia says Sudan shelling killed scores of civilians in border town",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObmZpYV9SdDNjNVJ3d0c5MjdtSDJ4cm9ZRV9IXzRCQm0tZ2Uxd2lpYlUwN0hVS1ZvUXNDLTYxcDRoU3ZFTHhYbU5sbDZmejdkeWViU1hxUWpYWS1kbF9XaE82LVRFTHNRQkVuWHdMak5TUThFS0pIVTZDUU52a0ltS0wyVjJWa051MTFLS2thdVh0V3c2TkFWS0hVV2NJRzUzSFpsMg?oc=5",
+        "publisher": "CNBC Africa"
+      },
+      {
+        "title": "Türkiye denies reports of F-16 fighter jet withdrawal from Somalia",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmo1VFVSbm5WXzBZc3R6ZWFOVFJtNU5GR3R5MVViUDlENFhuQWc0Z3Q4M0pKbUdvdXE4UDhSY2JXSFVwOFJHNkFLQ08tM0hQV2M1aXN0UXlGc3ZjVXJIYzFZSENVZXRWb2ZTNXR4dVN4SVZFWDNXOHRTLWdYTGhCZmxLMFNtbzN4LThralluei1Uamx6dk1XeHI0eEZXV0NYeV9peXI3Y3JyWk4yQVZlcGZBc2NGWVJ1REpr?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGYtdjc5NEZadEZ6RTlRSGRDTVQwZVRXZHdXZUtfNUJyRHl5UVFiczZXc1cyMmZubXZiNV81amFWdThWOHdpTFNlU29SLU5MYngxQ1NnUld1TnZENVVmblF4WXlkRXBXTEdXX0dBeUdXVEZac2VmbXNOYkh0QTU0UUl1TkkxMVo3dnpSOE5TcTkzbnVLd20tR0FLM2ZCM3VjZkI2WjRLNzBhdERVUGZBa3FzdVU?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "Senior al-Shabab logistics commander among six killed in central Somalia airstrikes",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVFfc0pUNjFmMWFVRU9jM3Jrb3VuSjJwcUk4SGxsYXpaNUlISHpSY1Vyel9wMFZweTJQTG1mZnA4SGV2RzJHVUJ6Q2tlMWloSXNxYW9kbmNQUUQwVlJjbDZQYnNiOWhGS1B0UGMtb1dTN1RHSmZSREs2VFp3MkNCaVRvMGt2dXpnSFlndlJDdjlSeXZWNG84VkcwMXZ1emRXdUc0b3dnSkM2a1doRXFJaTVocjNGMTV4RzQ3azVPYTh0dmNWMXoweUY1eXFWUjBYaVBr?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "Somalia says 40 al-Shabab militants have surrendered to government forces",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemlQeVNSUGprS2tBaHFhUWZHWHJmVWE5MXJVTmZSak5oUy1BdVF0TU9xZnM4Z19hLXJMYWtDTzhFWDAtNWxSeWZLQUduZGxDQWZpSkJwRE1NazR0Z1JmWHpzczRXSThQTTJIOGJlTzB4YmJvVHZtTl9USEtvWnNFRExlaGxocWRiQ3pBcTR3OVhqV0tMS1l6YlY1Nm9DQ2FGd1RyVl9NMlRzejVNSG9OSFVST1p1Vms5Z3pBUm45Z2p3MzRkSXc?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "Heavy clan fighting erupts in Adale district, leaving deaths and widespread destruction",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUXZtejdYaGZVX01vM0l3Um14RnpIc29KMlFHSjBKbENCZXZ2dUlKWnJPclFZRWtCb2pHTFBuRWw1MGs5UEVadS0wbzBhajJLUElTNS0zaFVOS3RxSnlWY2YyVjMzUFl6M18wNG0xRFdfeHdNcHhBMlZwb3FrUmhqczVSdkQ3eVk4cjZhUDdyODNjcGNYT2praUVHZjVGRHBxektfTTJLdC1sN3ktWWJqYy1WNzYzdjFIWTF5aG5jNGhualRxLWNmVnpXcjZDMjN3SVlF?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "US maintained high tempo of airstrikes in Somalia in 2026",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0VHcHVDai1pb3puTmE3a1NOemMxanJ1VXdLa3N6UzJRMU5Memxndk51OFBIbEVtSHFPLWthamtBeC1vS2tGODcyWmo2WWJ2VTNEV0tQRVh0Q25kc0hBaE9QM2o2aDZLT2h6UWdQZ3A0SnI1Y3NNWVkxMU8xY0NBeXF2X0pjUEtKWnlNSmJTT1kwbnNlNV90ODdwRGlIbW55NVM3ZV9aTDhZQVZqRVE?oc=5",
+        "publisher": "FDD's Long War Journal"
+      },
+      {
+        "title": "Turkey condemns suicide attack in Somali capital",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVlZTejlPbjBCNzByVnpja2N3UG5CUU5ublpnT3BRRmZYcW5Od24ybzAwREw1VzIwZ1VuTHZiYW1nc1pHVkxMRHlSNHhSUl9yVEM2WkpKbVVtcVJna3E3SmVpN1ZJdG9nWUwzck9SUjVta1pSd0REbEUzQTk5WGlFd3FXOXMxUDNTVldETHhxSlA?oc=5",
+        "publisher": "Yeni Safak English"
+      },
+      {
+        "title": "Uganda to withdraw remaining bilateral aircrew from Somalia after deadly helicopter crash",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUGt1MnFCekZ4bWFFdmVnRWZ0YlpwTGF0SnppNlVEeWdxaHRKWWdEV2tqZWJjOWllV1pLb2dVOW1QNnBzd2pTTmJ4YUpobWRUckpIcDBFYWNYcmoxTndlWlo1ZElFYk9EMVpJVnlLNGxpLThXX1RPUkswemZORldjMmExOUhFd1VKXzNGZEZrNHczR040X1otZmJhZHRwQ0xuQ0JtdDktVlVkUTk5c3plenhLZ2dFTDFodVlkSGlfcURhWFFteGNKVUlZVldFQUdUOFlrLVVMQ0dkdTh3?oc=5",
+        "publisher": "Hiiraan Online"
+      },
+      {
+        "title": "Ethiopia Says Sudanese Shelling Killed Scores of Civilians in Metema",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDVNNVB2MXRKaWhRVVh2Q25wUF9BbFVrRUZZTWxkVUFZeGRKUE9wNTNwQWFNR2tuWHR6b3dYZEN3elRzZzNrN1hmZ0dXVzN1RndfWTBWWUp0ZFBYSkJzYTN2OEhYSlpXR0poSDFpUFVrSEdtcjQ4ci1vT3A1bkNfSUdCVXN1MktpX0EtZ2xvS25BYkhrZC1xaWVTRWUxNGpBNDBmdnVXWDNYZXJ3aDFDQkd0WQ?oc=5",
+        "publisher": "Garowe Online"
+      },
+      {
+        "title": "Somalis fear humanitarian fallout from Trump’s remittance ban",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDRkeHJEclVFaF9FQUx4Qm1BdDhCU2UwMmhjVkVIT2VFUHRjYkoxMlJZaFpzZmw1a2pGVTlxSDd1NGEyU1JjZ2VPNXRMQkgwTDk2Ymw0ME9nTEgtV01La2ItU0kzeXFFazBpV0dBRVNkZ0Njd2FGZVpPZmdXTmFiMWhuQW11U3htQU9hakx6VFA?oc=5",
+        "publisher": "Shabelle Media Network"
+      },
+      {
+        "title": "Trump bans money transfers from U.S. to Somalia, threatening vital lifeline",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVB4UXM5aUoyRmE4WXpFMUVNOGJiS1JPQldYWG1SRmgtUzhJTFc5NTh4TU9Dd2xORFdpZldQOG1Lem5TQkZ6bjZmUE9ocE5jUkpCeWVsQXdpZ3BCeElsQXgteDBabWZhR1FlX0F3a1BTYUZFMmRsNXB1VU12OHRQU1A3WFNrcm5K?oc=5",
+        "publisher": "MPR News"
+      }
+    ],
+    "promptVersion": 6
+  },
   "nearestRoute": {
     "id": "bab-el-mandeb",
     "distanceKm": 1056
@@ -1184,16 +1267,44 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "The Washington Post",
-      "handle": "washingtonpost.com",
-      "text": "President Trump is ramping up his campaign against Somali refugees, pushing the legal limits on discrimination based on nationality and race.",
-      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5ycvbnuyz2r",
-      "postedAt": "2026-12-31T18:30:07.376Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Godey, Somalia",
+      "lat": 4.16165,
+      "lon": 44.2479,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_431b31e155f4ec68",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://wardheernews.com/ali-hussein-abdi-soldier-strategist-and-brother-in-arms/",
+          "publisher": "wardheernews.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Garowe, Somalia",
+      "lat": 8.40536,
+      "lon": 48.4845,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_f3758696d4e32117",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://wardheernews.com/ali-hussein-abdi-soldier-strategist-and-brother-in-arms/",
+          "publisher": "wardheernews.com"
+        }
+      ]
+    },
     {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "violent_repression",
@@ -1323,42 +1434,6 @@
           "publisher": "garoweonline.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Baidoa, Somalia",
-      "lat": 3.11383,
-      "lon": 43.6498,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_a45a6c7a5538f2f2",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.globalissues.org/news/2026/12/24/44929",
-          "publisher": "globalissues.org"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Mogadishu, Somalia",
-      "lat": 2.06667,
-      "lon": 45.3667,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_4c907aabed6e8d18",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.garoweonline.com/en/news/somalia/somalia-morning-brief-clash-near-mogadishu-airport-over-gaafow-home-demolition",
-          "publisher": "garoweonline.com"
-        }
-      ]
     }
   ],
   "sourceCount": 105,
@@ -1373,7 +1448,7 @@
     },
     {
       "name": "wardheernews.com",
-      "count": 5
+      "count": 7
     },
     {
       "name": "allafrica.com",

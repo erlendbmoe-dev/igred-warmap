@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "CG",
@@ -27,26 +27,22 @@
   ],
   "bbox": [
     15.32,
-    -7.12,
+    -4.69,
     30.27,
     1.56
   ],
   "stats": {
-    "last24h": 6,
-    "last7d": 8,
+    "last24h": 0,
+    "last7d": 7,
     "prev7d": 20,
-    "last30d": 44,
-    "change7dPct": -60,
+    "last30d": 43,
+    "change7dPct": -65,
     "reported7d": 1,
-    "outlets30d": 24,
+    "outlets30d": 23,
     "corroborated7d": 1,
     "score": 4,
     "level": 2,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 1
-      },
       {
         "date": "2026-12-03",
         "count": 1
@@ -162,17 +158,20 @@
       {
         "date": "2026-12-31",
         "count": 6
+      },
+      {
+        "date": "2027-01-01",
+        "count": 0
       }
     ],
     "categories7d": {
-      "armed_clash": 7,
+      "armed_clash": 6,
       "armed_assault": 1
     },
     "categories30d": {
       "armed_clash": 41,
       "armed_assault": 1,
-      "violent_unrest": 1,
-      "violent_repression": 1
+      "violent_unrest": 1
     },
     "hotspots": [
       {
@@ -212,24 +211,107 @@
         "count": 2
       },
       {
-        "name": "Lubumbashi, Democratic Republic Of The Congo",
-        "lat": -11.6667,
-        "lon": 27.4667,
-        "count": 2
-      },
-      {
         "name": "Nyanza District, Rwanda",
         "lat": -2.33692,
         "lon": 29.7945,
+        "count": 1
+      },
+      {
+        "name": "Masaka, Burundi",
+        "lat": -2.7662,
+        "lon": 30.2731,
         "count": 1
       }
     ]
   },
   "status": {
-    "en": "8 armed incidents reported in the past seven days, 60% fewer than the week before, most of them in Kivu, Kivu and Kinshasa.",
-    "nb": "8 væpnede hendelser meldt de siste sju dagene, 60 prosent færre enn uken før, flest i Kivu, Kivu og Kinshasa."
+    "en": "7 armed incidents reported in the past seven days, 65% fewer than the week before, most of them in Kivu, Kivu and Kinshasa.",
+    "nb": "7 væpnede hendelser meldt de siste sju dagene, 65 prosent færre enn uken før, flest i Kivu, Kivu og Kinshasa."
   },
-  "summary": null,
+  "summary": {
+    "en": "M23 rebels continue attacks on health facilities in eastern DR Congo, contributing to a severe Ebola outbreak. Rwanda has deployed additional troops and reinforced its presence in the east despite a peace agreement, while both the DRC government and the FRN rebels have agreed to a one-month humanitarian pause to allow aid delivery. Drone use by M23 is reported to extend its operational reach. The conflict caused 1,158 battle-related deaths in 2024, according to UCDP.",
+    "nb": "M23‑opprørerne fortsetter angrep på helseinstitusjoner i Øst-DR Kongo, noe som bidrar til et alvorlig ebolautbrudd. Rwanda har sendt inn flere tropper og forsterket sin tilstedeværelse i øst til tross for en fredsavtale, mens både DRC-regjeringen og FRN-opprørerne har blitt enige om en ett-måneders humanitær pause for å muliggjøre leveranse av hjelp. Bruk av droner av M23 rapporteres å utvide deres operasjonelle rekkevidde. Konflikten forårsaket 1 158 dødsfall i kamper i 2024, ifølge UCDP.",
+    "model": "groq/openai/gpt-oss-120b",
+    "writtenAt": "2027-01-01T02:58:27.834Z",
+    "sources": [
+      {
+        "title": "Congo Ceasefire",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVNEMFA0bE9icFlZRVVSZUVsUVEyVlZWeVE3WllBM0dISHU3cjVZQko1RmsyRmxPc0NtZDdMSmI1M0tpT3p6Nml0QXg0TkRKc2ZIVXV1a0p3OEhSY1FaR1lPV0hrbXA1Q09tX2FKOTRGSzRjWVQ3U2dPdEFhUVlMYmE1dXctYmZHd3hadlJpNm9DM3ROWVllazAxenc?oc=5",
+        "publisher": "TelegraphHerald.com"
+      },
+      {
+        "title": "Congo and Kabila's Rebels Agree to a One-Month Humanitarian Pause That Starts Tonight",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HaWFZdHA4MjZSd0Rha0N2X2hBVHJhejhnY0ttSTE2Yk1JVElKelp6blB4OE5tTDc3VFIw?oc=5",
+        "publisher": "Howl.Link"
+      },
+      {
+        "title": "DRC Government, FRN Agree to Halt Fighting During Humanitarian Pause",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnk5OEdBOHRoamc4cXlSMkx2eTZSXzE5V2FKMVNQLUxwU25Ra2NHVDJZZm5NT2NTQnczOWhNNko3VDY5TzRaaXpHSlhKa29aOXVjM0FUUjNGdjRkd21pVnE4XzU2aVREdTB6YVRrRy1OSHpXdXQxS1dnaEJKcFE2bFhNRHQtNFY2UFNVR0hjT0x0Q0ZHTXVKcERQN2pLUVk?oc=5",
+        "publisher": "Taarifa Rwanda"
+      },
+      {
+        "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSTNHR0V2eGVGWFVOanB1OUdBaHhQTzlCcVVWc0M1MW5IVU5CSVdPZmFqTUdoVVJNTWJVTFR3UDBPR3dmZVNRYXRjbjdGMHpjWnBHeU0xdTJnZzJ1d05RbXM2Z0VIS25YcUNwUk5pbl9FcTItWEt5bUh2UUsweXRmUlFEcGJIR2ZiVHpOVS11QXljblBfcWVCMWFHS3lTNnFNeXVreDNxYjdJclVOd2I5VmVQQjBQQ2Zib21YaFZxaUFZU1E0VkhoXzNVY3lGQ0tYR1FOcC1zS1F2UDYyM1VlMnRTY2lEV25kcWhFTFpGRXMtLXhfdzEtMkh2LXJFREhvd1NrbnEzVVViQQ?oc=5",
+        "publisher": "The Batesville Daily Guard"
+      },
+      {
+        "title": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmFhbnFYZ01kYVViejA0SWo5bVFjZlByaWtqRjlOUEZvdTktYmRCN3pTLXRHeE5SX2dqVU9UTm5xQzZsQ2NVRzREblFuX0RfTzV5MmxJQjhoQV9fS0dTOWphTzRMQUdRakVUVXIxZmRsVUFzNE1sNnFHZV81c3g1Qk02Tllhdnl2dFJHSEpZZlQteWJtUEVPQTJaaFU?oc=5",
+        "publisher": "SRN News"
+      },
+      {
+        "title": "Rwanda defies Trump peace deal by sending 2,700 troops into Congo, UN says",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmZqOVJWQmNxajRQY1d1bFpxRVpFMXpiaTFNQWRXUXc1VThjcFNiZWdJOHB6VnhESU1yWjZ4ZTNLbC1yek56ZXhrNjRYcWh6NUN1elFEWkRTaVpKNlIzS1VDR0FaUEF3d1dxc2ZtVDFMSU5KSDE2cTVUMzNCd2xMR1lrSlZhQllRZG53?oc=5",
+        "publisher": "The Globe and Mail"
+      },
+      {
+        "title": "Congo and rebel groups agree to one-month ceasefire for delivery of humanitarian aid",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdF8zRU51VVhzQU4tWUpqVVY2elpKMDZaVGlwWUVkTzNJWTgzbmUwQ1ZVaUlVZXVMUkk3bHZMb3BTdUFaRl9tcnFPZmxySmYxNUwxdExXaGhsVmNPNGMzOEJ0RUNPcFNnMV9LY0ZmREs1LW53emROVXlKTTdDLWR1YlFhU09XWTRFOWZ5NzdJSWZ0MGhQV1VKSzg3OUlfVXFBZS00R3BNZDBWMDZ6Um80UnBwZW0zQ01wRDl2WmhPVQ?oc=5",
+        "publisher": "CTV News"
+      },
+      {
+        "title": "The Government of the DRC and a rebel alliance agree on a month of humanitarian ceasefire",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb1FmS3VkRDBBYUx2ajVJRnFId2I2YldNZEloSVRjRktSTkNJcE05akhwSldMR0plaXh3M2dfekRfUm1KUW42RENvZWhLSlFUcVJ0bVZqeGNYWjNYUHBndjN4REFNQmtmcnRzcS1DakVpWi1wdU5WaXhsYk84SDNJUDhNQW1pczlhckh2MzdvaEw2TEVOQkxaZnEzRHV1dl9PcTNGaXhYcUJXVlp2OHpnUWxuWVVoVHhTVjJmQzBGbC0xUWpuRmlpSW1zcWnSAdIBQVVfeXFMT25yV1ZSM3BESFh0c0FxdHZiRndtRDBlQ240bDV4TkY5M1gxbmZHd2VGNWZNUXhpZEpDRWZqS0F1MTRyYXJLaXEtVFQxVEpqMlZORHB6dWstbDJYQ1pHRkJLWFZWSVBJN09IMEpYaHFhc19ZM0d6eHVoaUI4TEVpX09aMV9vbWJ3Y2FqbWVFLUNWTU84OEdsdU1xRGlQeWswYUl1SlF0eGU1UHhUYy1leWVKY1RjS1Bzd1g1aWlyeXlhSzFDVTZzMlNrOTJtTVVIR0Zn?oc=5",
+        "publisher": "Demócrata"
+      },
+      {
+        "title": "Rwanda deepens role in Congo conflict despite peace push, UN report says",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOU1zeTdOZmFQODQ5bEQyU1JEd3RPTzRiVWlqMHhDZTBxeDZvdktxMHpQckJISTJkcWI2Mm8wMm5VcE5rU1JJNmdvQzZPTHNXbVItT0M3V21IY08tUEJvTUtCTzNsMzc2Q1drczlKaGdueDlNb3Q4a2hOWFdYZ2FYMllWOEFFSzJXRGpwd1pSbHlXTkpPMzJ5UUM0OFZmRGk5RUQ0clBrM2Z4bGdFekE?oc=5",
+        "publisher": "Arab News PK"
+      },
+      {
+        "title": "Rwanda-backed Rebels Renew Push Towards City In Eastern Congo",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT04wYjZLaG9LT2RWTlhzbGRPY3RlM09xNWIwdnd1WlBIS0h2ZDRhRUhhMmlOel85dFJKdktGLWNCY3RvQ3puMmRBNE5OdWlMUFl4MHJtX3c3d0NLQUZUVjB5bjgyTEJqNm1ZTXJhM18wb0pJb01sZjhZNllXSG4tYi0wdkNmbW9yOEtEZw?oc=5",
+        "publisher": "LEADERSHIP Newspapers"
+      },
+      {
+        "title": "DR Congo government, FRN rebels agree to month-long humanitarian truce",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GM1k1RnNzMjlhT3VlbTItemdyV1JvWW1aYWdndUVrc3lJdlRrQzQzamZheElacUZ5X1dqZm11Y3VUbEl5elRHbzVqaw?oc=5",
+        "publisher": "www.nampa.org"
+      },
+      {
+        "title": "Rwanda Reinforced Troops in Eastern Congo Despite Peace Deal, UN Experts Say",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkVjaUJ5aW1TZXoxWVU5MDg2a2p2OWhSQzdjeVZjMVYwcGJyR1hlRkthalEydGpVbms0WHdnMTQ5NkgxbkRmNnh6bW9KUTVVczlKUE1VM3pvTVBSbDM3b2lzZXdmUENBVnlTWGFha3ViR0hOZkYtUU1UNkdLdndZZXV0c1VUS1BUZnRtWjNJYUdtUEt0dnQzREFDUjJaRG9icmRieWZUNjIzX3Njd0YycHBkY2g?oc=5",
+        "publisher": "The Defense Post"
+      },
+      {
+        "title": "Residents of eastern DR Congo's Uvira recount panic as gunfire heard overnight",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3YtZ0FFUU54VUZXanVwV1dMR2c5OWxUQVhSV01FQldJc3hzaFY5RHQtcDVMcGN4RFNBLTFkOVh1dGRNTkhsUnduRGh6N2ctNElicjlLSlpZNHpWX095WkdNSksxak5xckJIeE03a2NHU0dFc0Q3WnFHLWdSRTZSTTVFZ25vbUp2dG1DUnJHb3c1WFJzelQ0d1pNcjU5S01MMFljeWdKSzFVVGl5V3NKcjBDSmdvTE3SAbwBQVVfeXFMTzE3T05QNzlBblVrQzhBWU1VOUM5U0lkWGFjd0loaHVmblFkbUctZTktMXlESGtOQnV0ME1ISkljdjFaeVRvZGdKUTB6U0F1d0VXYTZ3T0hRTE1EMUQxbkdtV0s1SjZEWk9qU0VDSVNpNThhbm1vSDVLR1Z2SFIyVFQyTldjOXlvclo2YkJfNjJuUzgwU1FaTXhvNjAwbEdTZGR3MlF0RlFFMnBOaFlRa3p3R0NrOXNHc2g1TVE?oc=5",
+        "publisher": "Africanews"
+      },
+      {
+        "title": "Rwanda has sent more troops into DR Congo despite peace deal, UN experts say",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRThLMTVvdVl0VEh1a1VQM1lMN1ZDVUJ4MUlrUERlQXVFQmc3U3NsTHZQaEZIaHNQNFhEQ2syT1VObmM3bE55YUlqbFQtOE9tRXVZOW1ZX1dVdWFuVkZZMXJkaXhjamRBanFWWWU5ZU1QejZCaGdNREttNXVTVWFLYVhKdFRpTjdFTFY3aXZ2aDVYUQ?oc=5",
+        "publisher": "Antigua News"
+      },
+      {
+        "title": "Have drones given M23 a regular army’s reach in eastern DRC?",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0dkWEpkNUNFN05sZVdzdUFhQWJUaGpueXVVc2JKZEYxZ3UxX2RtNTluMVVkcURQMXFDTklkZEljYVd2NHEtRlNXT0RNV3EyY2Q3MGhMS0tWek1yVnJITUlDVVh4a3BsTE1TZk5UUnd3OGduaVA5OHc5Ynk5TnJvUjRENFZqeWQ4a1YyMWlzemctUkU?oc=5",
+        "publisher": "DefenceWeb"
+      }
+    ],
+    "promptVersion": 6
+  },
   "nearestRoute": null,
   "ucdpFatalities": {
     "battle": {
@@ -1038,15 +1120,7 @@
     }
   ],
   "videos": [],
-  "posts": [
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Congo and Rwanda-backed rebels announce one-month pause in fighting in east reut.rs/4uqzyCn",
-      "url": "https://bsky.app/profile/reuters.com/post/3n5yhehzonr23",
-      "postedAt": "2026-12-31T19:50:12.000Z"
-    }
-  ],
+  "posts": [],
   "incidents": [
     {
       "at": "2026-12-31T00:00:00.000Z",
@@ -1177,27 +1251,9 @@
           "publisher": "allafrica.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Uvira, Democratic Republic Of The Congo",
-      "lat": -3.40667,
-      "lon": 29.1458,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_fc838cef0728a1ba",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.africanews.com/2026/12/25/drc-fear-of-renewed-fighting-overshadows-christmas-in-uvira/",
-          "publisher": "africanews.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 68,
+  "sourceCount": 66,
   "outlets": [
     {
       "name": "allafrica.com",
@@ -1305,10 +1361,6 @@
     },
     {
       "name": "chimpreports.com",
-      "count": 1
-    },
-    {
-      "name": "catholicregister.org",
       "count": 1
     },
     {

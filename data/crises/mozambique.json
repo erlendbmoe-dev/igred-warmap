@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "MZ",
@@ -24,21 +24,17 @@
     -10.71
   ],
   "stats": {
-    "last24h": 12,
-    "last7d": 48,
-    "prev7d": 7,
-    "last30d": 61,
-    "change7dPct": 585.7,
+    "last24h": 1,
+    "last7d": 49,
+    "prev7d": 6,
+    "last30d": 62,
+    "change7dPct": 716.7,
     "reported7d": 11,
-    "outlets30d": 40,
+    "outlets30d": 41,
     "corroborated7d": 9,
     "score": 36,
     "level": 4,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 0
-      },
       {
         "date": "2026-12-03",
         "count": 0
@@ -154,17 +150,21 @@
       {
         "date": "2026-12-31",
         "count": 12
+      },
+      {
+        "date": "2027-01-01",
+        "count": 1
       }
     ],
     "categories7d": {
+      "armed_assault": 22,
       "armed_clash": 25,
-      "armed_assault": 21,
       "violent_unrest": 1,
       "aerial_strike": 1
     },
     "categories30d": {
+      "armed_assault": 28,
       "armed_clash": 31,
-      "armed_assault": 27,
       "violent_unrest": 1,
       "aerial_strike": 1,
       "siege_blockade": 1
@@ -192,7 +192,7 @@
         "name": "Juliasse, Mozambique",
         "lat": -17.1864,
         "lon": 37.3331,
-        "count": 5
+        "count": 6
       },
       {
         "name": "Maputo, Mozambique",
@@ -221,8 +221,8 @@
     ]
   },
   "status": {
-    "en": "48 armed incidents reported in the past seven days, 586% more than the week before, most of them in Cabo Delgado, Niassa and Manlia.",
-    "nb": "48 væpnede hendelser meldt de siste sju dagene, 586 prosent flere enn uken før, flest i Cabo Delgado, Niassa og Manlia."
+    "en": "49 armed incidents reported in the past seven days, 717% more than the week before, most of them in Cabo Delgado, Niassa and Manlia.",
+    "nb": "49 væpnede hendelser meldt de siste sju dagene, 717 prosent flere enn uken før, flest i Cabo Delgado, Niassa og Manlia."
   },
   "summary": {
     "en": "Jihadist gunmen linked to ISIS have beheaded at least 34 worshippers in a Catholic church in northern Mozambique, prompting the army to target village defenders as jihadist threats to the gas boom intensify. A government commission is now probing clashes between troops and the Naparama militia, while the navy has received its first frigate, a retired Chinese Type 053H3. The insurgency remains deadly, with 151 battle-related deaths recorded in 2024, according to UCDP.",
@@ -1060,6 +1060,24 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Juliasse, Mozambique",
+      "lat": -17.1864,
+      "lon": 37.3331,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_dc43cd05b15995ba",
+      "type": "killings",
+      "sources": [
+        {
+          "url": "https://www.ecumenicalnews.com/article/world-churches-head-outraged-at-jihadists-killing-of-34-mozambican-christians/61451.htm",
+          "publisher": "ecumenicalnews.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Maputo, Mozambique",
@@ -1884,27 +1902,9 @@
           "publisher": "newsweek.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-29T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Lichinga, Mozambique",
-      "lat": -13.3128,
-      "lon": 35.2406,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_42b23fce4b03769a",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.americamagazine.org/from-our-archives/2026/12/29/mozambique-islamic-militants-behead-kidnap-christians-christmas/",
-          "publisher": "americamagazine.org"
-        }
-      ]
     }
   ],
-  "sourceCount": 104,
+  "sourceCount": 105,
   "outlets": [
     {
       "name": "bnonews.com",
@@ -2029,6 +2029,10 @@
     {
       "name": "Arise News",
       "count": 2
+    },
+    {
+      "name": "ecumenicalnews.com",
+      "count": 1
     },
     {
       "name": "businessghana.com",

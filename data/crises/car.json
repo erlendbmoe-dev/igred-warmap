@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "CT",
@@ -18,7 +18,7 @@
     }
   ],
   "center": [
-    16.67,
+    16.78,
     12.11
   ],
   "bbox": [
@@ -29,20 +29,16 @@
   ],
   "stats": {
     "last24h": 1,
-    "last7d": 7,
-    "prev7d": 7,
-    "last30d": 15,
-    "change7dPct": 0,
+    "last7d": 8,
+    "prev7d": 3,
+    "last30d": 16,
+    "change7dPct": 166.7,
     "reported7d": 2,
-    "outlets30d": 15,
+    "outlets30d": 16,
     "corroborated7d": 2,
     "score": 8,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 0
-      },
       {
         "date": "2026-12-03",
         "count": 0
@@ -158,14 +154,18 @@
       {
         "date": "2026-12-31",
         "count": 1
+      },
+      {
+        "date": "2027-01-01",
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_clash": 5,
+      "armed_clash": 6,
       "armed_assault": 2
     },
     "categories30d": {
-      "armed_clash": 11,
+      "armed_clash": 12,
       "armed_assault": 4
     },
     "hotspots": [
@@ -186,6 +186,12 @@
         "lat": 20.3333,
         "lon": 16.6667,
         "count": 2
+      },
+      {
+        "name": "Abeche, Chad",
+        "lat": 13.8167,
+        "lon": 20.8167,
+        "count": 1
       },
       {
         "name": "Vakaga, Central African Republic",
@@ -210,18 +216,12 @@
         "lat": 13.4667,
         "lon": 22.2,
         "count": 1
-      },
-      {
-        "name": "Dabanga, Chad",
-        "lat": 12.7833,
-        "lon": 21.3,
-        "count": 1
       }
     ]
   },
   "status": {
-    "en": "7 armed incidents reported in the past seven days, most of them in Ndjamena, Balaka and Tibesti.",
-    "nb": "7 væpnede hendelser meldt de siste sju dagene, flest i N'Djamena, Balaka og Tibesti."
+    "en": "8 armed incidents reported in the past seven days, most of them in Ndjamena, Balaka and Tibesti.",
+    "nb": "8 væpnede hendelser meldt de siste sju dagene, flest i N'Djamena, Balaka og Tibesti."
   },
   "summary": {
     "en": "Militant groups Boko Haram and ISWAP ambushed Cameroonian forces on the Lake Chad border, killing 12 soldiers. In the Central African Republic, the national army engaged gunmen near the Chad border, killing 15 attackers. A fake news campaign has targeted the French army after a Boko Haram deadly attack in Chad, indicating a broader information war. Gold from Chad is reported to help fund the ongoing conflict. The conflict produced 246 battle-related deaths in 2024, according to UCDP.",
@@ -1229,6 +1229,24 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Abeche, Chad",
+      "lat": 13.8167,
+      "lon": 20.8167,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_c164a25ba3132368",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.opinionnigeria.com/niger-gives-expelled-mahamid-arab-community-seven-more-days-to-leave/",
+          "publisher": "opinionnigeria.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Vakaga, Central African Republic",
@@ -1367,7 +1385,7 @@
       ]
     }
   ],
-  "sourceCount": 65,
+  "sourceCount": 66,
   "outlets": [
     {
       "name": "Middle East Eye",
@@ -1388,6 +1406,10 @@
     {
       "name": "The Nation Newspaper",
       "count": 2
+    },
+    {
+      "name": "opinionnigeria.com",
+      "count": 1
     },
     {
       "name": "ghanamma.com",

@@ -6,7 +6,7 @@
   "region": "Americas",
   "regionNb": "Amerika",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "CO",
@@ -15,30 +15,26 @@
   ],
   "center": [
     -75.77,
-    4.48
+    3.75
   ],
   "bbox": [
     -78.64,
     1.43,
     -72.64,
-    10.41
+    10.03
   ],
   "stats": {
-    "last24h": 3,
-    "last7d": 10,
-    "prev7d": 10,
+    "last24h": 1,
+    "last7d": 7,
+    "prev7d": 13,
     "last30d": 41,
-    "change7dPct": 0,
+    "change7dPct": -46.2,
     "reported7d": 0,
     "outlets30d": 23,
     "corroborated7d": 0,
     "score": 0,
     "level": 0,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 1
-      },
       {
         "date": "2026-12-03",
         "count": 0
@@ -154,11 +150,14 @@
       {
         "date": "2026-12-31",
         "count": 3
+      },
+      {
+        "date": "2027-01-01",
+        "count": 1
       }
     ],
     "categories7d": {
-      "armed_clash": 9,
-      "armed_assault": 1
+      "armed_clash": 7
     },
     "categories30d": {
       "armed_clash": 29,
@@ -203,27 +202,27 @@
         "count": 2
       },
       {
-        "name": "Putumayo, Colombia",
-        "lat": 10.0343,
-        "lon": -74.1567,
+        "name": "Ataco, Colombia",
+        "lat": 3.59147,
+        "lon": -75.3818,
         "count": 1
       },
       {
-        "name": "La Esmeralda, Colombia",
-        "lat": 8.79611,
-        "lon": -72.7606,
+        "name": "Putumayo, Colombia",
+        "lat": 10.0343,
+        "lon": -74.1567,
         "count": 1
       }
     ]
   },
   "status": {
-    "en": "10 armed incidents reported in the past seven days, most of them in La Espriella, Espriella and Huila.",
-    "nb": "10 væpnede hendelser meldt de siste sju dagene, flest i La Espriella, Espriella og Huila."
+    "en": "7 armed incidents reported in the past seven days, 46% fewer than the week before, most of them in La Espriella, Espriella and Huila.",
+    "nb": "7 væpnede hendelser meldt de siste sju dagene, 46 prosent færre enn uken før, flest i La Espriella, Espriella og Huila."
   },
   "summary": null,
   "nearestRoute": {
     "id": "panama",
-    "distanceKm": 669
+    "distanceKm": 734
   },
   "ucdpFatalities": {
     "battle": {
@@ -1067,6 +1066,24 @@
   "posts": [],
   "incidents": [
     {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Ataco, Colombia",
+      "lat": 3.59147,
+      "lon": -75.3818,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_35b4817f232513bd",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "http://www.brazilsun.com/news/279536196/two-soldiers-killed-several-injured-in-attacks-across-colombia",
+          "publisher": "brazilsun.com"
+        }
+      ]
+    },
+    {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_clash",
       "place": "Putumayo, Colombia",
@@ -1173,78 +1190,6 @@
           "publisher": "spotlightnepal.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "El Vaquero, Colombia",
-      "lat": 9.75933,
-      "lon": -74.1649,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_8704b20004ad1675",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.riotimesonline.com/ano-nuevo-en-el-mar-2027-valparaiso-fireworks-guide-2026/",
-          "publisher": "riotimesonline.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "La Espriella, Colombia",
-      "lat": 1.46889,
-      "lon": -78.6432,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_e794c3149848cd2b",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.indiatimes.com/trending/colombian-officers-ingrid-daza-and-sebastin-espitia-killed-in-christmas-el-tambo-ambush-outside-police-station-they-went-out-to-protect-others/articleshow/137032187.html",
-          "publisher": "indiatimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "El Tambo, Colombia",
-      "lat": 7.35361,
-      "lon": -75.7239,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_f77a05ab8111ea4b",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.indiatimes.com/trending/colombian-officers-ingrid-daza-and-sebastin-espitia-killed-in-christmas-el-tambo-ambush-outside-police-station-they-went-out-to-protect-others/articleshow/137032187.html",
-          "publisher": "indiatimes.com"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "El Tambo, Colombia",
-      "lat": 7.35361,
-      "lon": -75.7239,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9e8b2a24a49814b2",
-      "type": "other",
-      "sources": [
-        {
-          "url": "https://www.indiatimes.com/trending/colombian-officers-ingrid-daza-and-sebastin-espitia-killed-in-christmas-el-tambo-ambush-outside-police-station-they-went-out-to-protect-others/articleshow/137032187.html",
-          "publisher": "indiatimes.com"
-        }
-      ]
     }
   ],
   "sourceCount": 87,
@@ -1304,6 +1249,10 @@
     {
       "name": "CiberCuba",
       "count": 2
+    },
+    {
+      "name": "brazilsun.com",
+      "count": 1
     },
     {
       "name": "spotlightnepal.com",
@@ -1367,10 +1316,6 @@
     },
     {
       "name": "The Express Tribune",
-      "count": 1
-    },
-    {
-      "name": "thepeninsulaqatar.com",
       "count": 1
     },
     {

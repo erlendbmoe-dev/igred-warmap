@@ -6,7 +6,7 @@
   "region": "Asia",
   "regionNb": "Asia",
   "auto": false,
-  "generatedAt": "2026-12-31T22:01:08.327Z",
+  "generatedAt": "2027-01-01T02:58:27.834Z",
   "countries": [
     {
       "fips": "IN",
@@ -24,21 +24,17 @@
     31.92
   ],
   "stats": {
-    "last24h": 31,
-    "last7d": 246,
-    "prev7d": 245,
+    "last24h": 3,
+    "last7d": 210,
+    "prev7d": 219,
     "last30d": 836,
-    "change7dPct": 0.4,
-    "reported7d": 49,
+    "change7dPct": -4.1,
+    "reported7d": 43,
     "outlets30d": 159,
-    "corroborated7d": 22,
-    "score": 88,
+    "corroborated7d": 17,
+    "score": 68,
     "level": 5,
     "daily": [
-      {
-        "date": "2026-12-02",
-        "count": 4
-      },
       {
         "date": "2026-12-03",
         "count": 6
@@ -154,18 +150,22 @@
       {
         "date": "2026-12-31",
         "count": 31
+      },
+      {
+        "date": "2027-01-01",
+        "count": 3
       }
     ],
     "categories7d": {
-      "armed_assault": 57,
-      "armed_clash": 173,
-      "siege_blockade": 9,
-      "violent_repression": 5,
+      "armed_clash": 150,
+      "armed_assault": 46,
+      "siege_blockade": 8,
+      "violent_repression": 4,
       "violent_unrest": 2
     },
     "categories30d": {
-      "armed_assault": 209,
-      "armed_clash": 562,
+      "armed_clash": 561,
+      "armed_assault": 210,
       "siege_blockade": 30,
       "violent_repression": 16,
       "violent_unrest": 16,
@@ -223,8 +223,8 @@
     ]
   },
   "status": {
-    "en": "246 armed incidents reported in the past seven days, most of them in Delhi, Mumbai and Bengaluru.",
-    "nb": "246 væpnede hendelser meldt de siste sju dagene, flest i Delhi, Mumbai og Bengaluru."
+    "en": "210 armed incidents reported in the past seven days, most of them in Delhi, Mumbai and Bengaluru.",
+    "nb": "210 væpnede hendelser meldt de siste sju dagene, flest i Delhi, Mumbai og Bengaluru."
   },
   "summary": {
     "en": "Avalanches in Indian-administered Kashmir have buried villages, killing dozens of residents and injuring soldiers, including four soldiers killed in one slide. In Manipur, shooters killed seven Naga men near the Myanmar border, prompting mourning gatherings in Ukhrul. The Maoist-affected regions have not seen new large-scale attacks, but the conflict remains severe, reflected by 437 battle-related deaths in 2024, according to UCDP. These avalanche fatalities and the Manipur shooting are new acute incidents compared with earlier reports of snowfall deaths and broader conflict trends.",
@@ -1500,14 +1500,68 @@
   "videos": [],
   "posts": [
     {
-      "author": "The New York Times",
-      "handle": "nytimes.com",
-      "text": "At least 34 people were killed and dozens more feared trapped after a massive avalanche buried a remote Himalayan village in the Indian-controlled part of Kashmir, officials said Thursday. www.nytimes.com/2026/12/31/w...",
-      "url": "https://bsky.app/profile/nytimes.com/post/3n5xtuwe7em2b",
-      "postedAt": "2026-12-31T14:01:25.540Z"
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "At least 60 people died or remain missing after an avalanche hurtled into a village in Indian-administered Kashmir, local officials said. \n\nThe mammoth avalanche enveloped GG Sheikh village in the Gurez Valley after days of heavy snowfall isolated the area.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n5z36x4eoq24",
+      "postedAt": "2027-01-01T01:45:01.662Z"
     }
   ],
   "incidents": [
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Delhi, India",
+      "lat": 28.6667,
+      "lon": 77.2167,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_5864d51e2af1ed75",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/india-news-scores-dead-after-avalanche-buries-kashmir-village/live-80323748",
+          "publisher": "Deutsche Welle"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Ladakh, India",
+      "lat": 34.5,
+      "lon": 77.5,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_2cf92cc0c41a0697",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.dw.com/en/india-news-scores-dead-after-avalanche-buries-kashmir-village/live-80323748",
+          "publisher": "Deutsche Welle"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "category": "armed_assault",
+      "place": "Bhopal, India",
+      "lat": 23.2667,
+      "lon": 77.4,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_2a72757d88d61e22",
+      "type": "other",
+      "sources": [
+        {
+          "url": "https://www.freepressjournal.in/bhopal/bhopal-observation-home-escape-three-juveniles-apprehended-from-jhansi-hotel-four-still-at-large",
+          "publisher": "freepressjournal.in"
+        }
+      ]
+    },
     {
       "at": "2026-12-31T00:00:00.000Z",
       "category": "armed_assault",
@@ -2183,42 +2237,6 @@
       ]
     },
     {
-      "at": "2026-12-30T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Chennai, India",
-      "lat": 13.0833,
-      "lon": 80.2833,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_ce9342476bf2721c",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/from-recce-to-plan-b-investigation-unravels-sequence-of-events-leading-to-coimbatore-techies-murder/article71869455.ece",
-          "publisher": "The Hindu"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-30T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Patna City, India",
-      "lat": 25.5833,
-      "lon": 85.25,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_9443585d516e4e9e",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://avenuemail.in/patna-man-stabbed-dead-after-clash-police-launch-raids/",
-          "publisher": "avenuemail.in"
-        }
-      ]
-    },
-    {
       "at": "2026-12-29T00:00:00.000Z",
       "category": "armed_clash",
       "place": "New Delhi, India",
@@ -2405,79 +2423,13 @@
           "publisher": "indiagazette.com"
         }
       ]
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "New Delhi, India",
-      "lat": 28.6,
-      "lon": 77.2,
-      "intensity": 4,
-      "reports": 6,
-      "outlets": 6,
-      "id": "evt_0e5b1f66f02cf6a5",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.theyeshivaworld.com/news/israel-news/2641217/heros-welcome-modi-honors-pilot-credited-with-foiling-hijacking-of-israel-bound-flydubai-flight.html",
-          "publisher": "theyeshivaworld.com"
-        },
-        {
-          "url": "https://www.tribuneindia.com/news/delhi/man-killed-8-injured-in-separate-road-mishaps-in-delhi/",
-          "publisher": "tribuneindia.com"
-        },
-        {
-          "url": "https://www.thehindu.com/news/cities/Delhi/17-year-old-boy-found-shot-dead-inside-rented-thar-in-east-delhis-madhu-vihar/article71856009.ece",
-          "publisher": "The Hindu"
-        },
-        {
-          "url": "http://www.cambodiantimes.com/news/279524428/symbol-of-valor-self-respect-and-indomitable-courage-ms-sirsa-pays-tribute-to-jat-ulysses-maharaja-surajmal",
-          "publisher": "cambodiantimes.com"
-        },
-        {
-          "url": "https://www.newslaundry.com/2026/12/25/2026-offered-journalism-a-pointed-lesson-state-can-confer-status-but-public-trust-has-to-be-earned",
-          "publisher": "newslaundry.com"
-        },
-        {
-          "url": "https://www.moneycontrol.com/city/air-india-employee-kills-wife-over-rs-10-diaper-he-wanted-a-son-and-dowry-alleges-woman-s-father-article-14111358.html",
-          "publisher": "moneycontrol.com"
-        },
-        {
-          "url": "https://www.oneindia.com/new-delhi/17-year-old-student-beaten-to-death-shot-in-forehead-at-point-blank-range-in-delhi-madhu-vihar-8299875.html",
-          "publisher": "oneindia.com"
-        },
-        {
-          "url": "https://www.rediff.com/news/report/17-year-old-boy-shot-dead-in-rented-thar-in-east-delhi/20261225.htm",
-          "publisher": "rediff.com"
-        },
-        {
-          "url": "https://www.pakistantoday.com.pk/2026/12/25/an-unholy-alliance",
-          "publisher": "pakistantoday.com.pk"
-        },
-        {
-          "url": "https://www.rediff.com/news/report/drone-falls-at-delhis-uttam-nagar-bus-terminal/20261225.htm",
-          "publisher": "rediff.com"
-        },
-        {
-          "url": "https://www.newsx.com/offbeat/caught-on-cam-two-bulls-enter-school-during-function-clash-on-stage-students-and-teachers-run-for-their-lives-what-happened-next-301150/",
-          "publisher": "newsx.com"
-        },
-        {
-          "url": "https://www.newsx.com/regionals/on-camera-delhi-youth-goes-out-with-friends-dies-after-attempting-a-dangerous-stunt-while-making-reel-in-madhu-vihar-what-happened-301146/",
-          "publisher": "newsx.com"
-        },
-        {
-          "url": "http://www.indiagazette.com/news/279524761/chirag-paswan-writes-to-bihar-cm-over-vaishali-triple-murder-seeks-government-job-for-victim-daughter",
-          "publisher": "indiagazette.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 891,
+  "sourceCount": 888,
   "outlets": [
     {
       "name": "freepressjournal.in",
-      "count": 88
+      "count": 89
     },
     {
       "name": "prokerala.com",
@@ -2493,11 +2445,11 @@
     },
     {
       "name": "rediff.com",
-      "count": 63
+      "count": 62
     },
     {
       "name": "hindustantimes.com",
-      "count": 61
+      "count": 60
     },
     {
       "name": "moneycontrol.com",
@@ -2584,10 +2536,6 @@
       "count": 9
     },
     {
-      "name": "eurasiareview.com",
-      "count": 9
-    },
-    {
       "name": "idrw.org",
       "count": 8
     },
@@ -2601,6 +2549,10 @@
     },
     {
       "name": "theshillongtimes.com",
+      "count": 8
+    },
+    {
+      "name": "eurasiareview.com",
       "count": 8
     },
     {
@@ -2644,6 +2596,10 @@
       "count": 6
     },
     {
+      "name": "Deutsche Welle",
+      "count": 5
+    },
+    {
       "name": "The Express Tribune",
       "count": 5
     },
@@ -2672,14 +2628,6 @@
       "count": 4
     },
     {
-      "name": "tv.rediff.com",
-      "count": 4
-    },
-    {
-      "name": "Deutsche Welle",
-      "count": 3
-    },
-    {
       "name": "theindianawaaz.com",
       "count": 3
     },
@@ -2704,11 +2652,11 @@
       "count": 3
     },
     {
-      "name": "nagalandpost.com",
+      "name": "tv.rediff.com",
       "count": 3
     },
     {
-      "name": "thedailystar.net",
+      "name": "nagalandpost.com",
       "count": 3
     },
     {
@@ -2809,6 +2757,10 @@
     },
     {
       "name": "bnionline.net",
+      "count": 2
+    },
+    {
+      "name": "thedailystar.net",
       "count": 2
     },
     {
