@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2027-01-02T08:11:49.074Z",
+  "generatedAt": "2027-01-02T15:36:13.569Z",
   "countries": [
     {
       "fips": "IR",
@@ -15,7 +15,7 @@
   ],
   "center": [
     51.51,
-    34.76
+    33.93
   ],
   "bbox": [
     46.99,
@@ -24,15 +24,15 @@
     37.26
   ],
   "stats": {
-    "last24h": 42,
-    "last7d": 102,
+    "last24h": 58,
+    "last7d": 118,
     "prev7d": 83,
-    "last30d": 272,
-    "change7dPct": 22.9,
-    "reported7d": 47,
-    "outlets30d": 240,
-    "corroborated7d": 34,
-    "score": 139,
+    "last30d": 288,
+    "change7dPct": 42.2,
+    "reported7d": 54,
+    "outlets30d": 259,
+    "corroborated7d": 40,
+    "score": 163,
     "level": 5,
     "daily": [
       {
@@ -153,21 +153,21 @@
       },
       {
         "date": "2027-01-02",
-        "count": 42
+        "count": 58
       }
     ],
     "categories7d": {
-      "aerial_strike": 10,
-      "armed_clash": 62,
-      "armed_assault": 25,
+      "aerial_strike": 13,
+      "armed_clash": 72,
+      "armed_assault": 28,
       "siege_blockade": 3,
       "violent_repression": 1,
       "violent_unrest": 1
     },
     "categories30d": {
-      "aerial_strike": 24,
-      "armed_clash": 164,
-      "armed_assault": 60,
+      "aerial_strike": 27,
+      "armed_clash": 174,
+      "armed_assault": 63,
       "siege_blockade": 15,
       "violent_repression": 3,
       "violent_unrest": 4,
@@ -190,7 +190,7 @@
         "name": "Gulf Of Oman, Iran",
         "lat": 25.4489,
         "lon": 57.7939,
-        "count": 12
+        "count": 13
       },
       {
         "name": "Hezbollah, Iran",
@@ -225,34 +225,24 @@
     ]
   },
   "status": {
-    "en": "102 armed incidents reported in the past seven days, 23% more than the week before, most of them in Tehran, Minab and Gulf Of Oman.",
-    "nb": "102 væpnede hendelser meldt de siste sju dagene, 23 prosent flere enn uken før, flest i Teheran, Minab og Omanbukta."
+    "en": "118 armed incidents reported in the past seven days, 42% more than the week before, most of them in Tehran, Minab and Gulf Of Oman.",
+    "nb": "118 væpnede hendelser meldt de siste sju dagene, 42 prosent flere enn uken før, flest i Teheran, Minab og Omanbukta."
   },
   "summary": {
     "en": "US and Israel have launched fresh air strikes against Iran, hitting Tehran and other sites, while Iran has closed its airspace and imposed an internet blackout. Iran’s foreign minister says the country is primed for more war in 2027 and Iranian forces have fired missile volleys that caused minor injuries among civilians. President Trump publicly denied imminent action but is reported to be weighing additional strikes and announced that US forces conducted major strikes on Iran. 123 battle-related deaths occurred in 2024, according to UCDP.",
-    "nb": "USA og Israel har igangsatt nye luftangrep mot Iran, som rammer Teheran og andre steder, mens Iran har stengt luftrommet og innført internettnedstengning. Irans utenriksminister sier landet er klar for mer krig i 2027, og iranske styrker har avfyrt missilvolleyer som forårsaket mindre skader blant sivile. President Trump avviste offentlig umiddelbar handling, men skal etter opplysninger vurdere ytterligere angrep og kunngjorde at amerikanske styrker gjennomførte store angrep mot Iran. 123 kamprelaterte dødsfall skjedde i 2024, ifølge UCDP.",
+    "nb": "USA og Israel har igangsatt nye luftangrep mot Iran, som rammer Teheran og andre steder, mens Iran har stengt sitt luftrom og innført en internettblokkade. Irans utenriksminister sier landet er klar for mer krig i 2027, og iranske styrker har avfyrt missilvolleyer som forårsaket mindre skader blant sivile. President Trump avviste offentlig umiddelbar handling, men skal etter opplysninger vurdere ytterligere angrep og kunngjorde at amerikanske styrker gjennomførte store angrep mot Iran. 123 kamprelaterte dødsfall skjedde i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2027-01-02T08:11:49.074Z",
+    "writtenAt": "2027-01-02T15:36:13.569Z",
     "sources": [
-      {
-        "title": "US and Israel launch strikes on Iran as Middle East war reignites",
-        "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-        "publisher": "Financial Times"
-      },
-      {
-        "title": "Blasts are heard in cities around Iran.",
-        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-        "publisher": "The New York Times"
-      },
       {
         "title": "What we know about US and Israel's latest strikes on Iran",
         "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
         "publisher": "BBC News"
       },
       {
-        "title": "Khanna calls for impeachment articles against Trump.",
-        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-        "publisher": "The New York Times"
+        "title": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+        "url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+        "publisher": "France 24"
       },
       {
         "title": "Trump pins legacy on revival of Iran war",
@@ -260,61 +250,71 @@
         "publisher": "Financial Times"
       },
       {
-        "title": "Iran is under a nearly total internet blackout.",
-        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
-        "publisher": "The New York Times"
+        "title": "Iran war reignited with new strikes from US and Israel",
+        "url": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+        "publisher": "France 24"
       },
       {
-        "title": "Iran has closed its airspace.",
-        "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-        "publisher": "The New York Times"
-      },
-      {
-        "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-        "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-        "publisher": "The Guardian"
-      },
-      {
-        "title": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
-        "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
-        "publisher": "The Washington Post"
-      },
-      {
-        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-        "publisher": "The Guardian"
-      },
-      {
-        "title": "Iran’s foreign minister says country is primed for more war in 2027",
-        "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
-        "publisher": "The Washington Post"
-      },
-      {
-        "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-        "publisher": "Reuters"
-      },
-      {
-        "title": "US and Israel attack Iran again: What we know so far",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
-        "publisher": "Al Jazeera"
-      },
-      {
-        "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+        "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
         "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
         "publisher": "The Guardian"
       },
       {
-        "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
-        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+        "title": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+        "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
+        "publisher": "France 24"
+      },
+      {
+        "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
         "publisher": "The New York Times"
+      },
+      {
+        "title": "Trump says US will keep fighting Iran until “total victory,” as Iran war widens",
+        "url": "https://www.euronews.com/2027/01/02/tehran-vows-crushing-response-as-us-and-israel-relaunch-war-now-engulfing-the-region",
+        "publisher": "Euronews"
+      },
+      {
+        "title": "US and Israel target Iran's leadership in overnight strikes relaunching war",
+        "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
+        "publisher": "France 24"
+      },
+      {
+        "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+        "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+        "publisher": "The Guardian"
+      },
+      {
+        "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+        "url": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+        "publisher": "France 24"
+      },
+      {
+        "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+        "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
+        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+        "publisher": "The New York Times"
+      },
+      {
+        "title": "Iran war reignited with major Israeli-US strikes across the country",
+        "url": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+        "publisher": "France 24"
       }
     ],
     "promptVersion": 6
   },
   "nearestRoute": {
     "id": "hormuz",
-    "distanceKm": 1017
+    "distanceKm": 936
   },
   "ucdpFatalities": {
     "battle": {
@@ -505,52 +505,24 @@
   ],
   "headlines": [
     {
-      "storyId": "story_e9fc06b788846eb8",
-      "headline": "US and Israel launch strikes on Iran as Middle East war reignites",
-      "publisher": "Financial Times",
-      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-      "lastSeenAt": "2027-01-02T07:52:26.000Z",
-      "articleCount": 13,
+      "storyId": "story_2ddba383f4448eed",
+      "edition": "2027-01-02",
+      "headline": "What we know about US and Israel's latest strikes on Iran",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "lastSeenAt": "2027-01-02T15:25:03.000Z",
+      "articleCount": 23,
       "outlets": [
-        "Financial Times",
-        "Al Jazeera",
-        "Euronews",
         "The New York Times",
-        "France 24",
         "The Guardian",
-        "South China Morning Post"
+        "France 24",
+        "Financial Times",
+        "Euronews",
+        "South China Morning Post",
+        "Al Jazeera",
+        "BBC News"
       ],
       "articles": [
-        {
-          "title": "US and Israel launch strikes on Iran as Middle East war reignites",
-          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-          "publisher": "Financial Times",
-          "publishedAt": "2027-01-01T23:14:46.000Z"
-        },
-        {
-          "title": "Trump says US and Israel have resumed strikes on Iran",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2027-01-01T23:42:40.000Z"
-        },
-        {
-          "title": "US, Israel launch new major combat operations against Iran as war spreads across region",
-          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
-          "publisher": "Euronews",
-          "publishedAt": "2027-01-01T23:43:42.000Z"
-        },
-        {
-          "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2027-01-02T00:00:00.000Z"
-        },
-        {
-          "title": "Early strikes appear to have targeted Iran’s supreme leader.",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T00:04:17.000Z"
-        },
         {
           "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
           "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
@@ -558,10 +530,10 @@
           "publishedAt": "2027-01-02T01:10:45.000Z"
         },
         {
-          "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-          "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-          "publisher": "France 24",
-          "publishedAt": "2027-01-02T02:04:40.000Z"
+          "title": "Saudi Arabia urges de-escalation.",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T01:50:24.000Z"
         },
         {
           "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
@@ -570,195 +542,167 @@
           "publishedAt": "2027-01-02T02:14:50.000Z"
         },
         {
-          "title": "US and Israel launch strikes on Iran",
-          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-          "publisher": "France 24",
-          "publishedAt": "2027-01-02T02:29:23.000Z"
-        },
-        {
-          "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2027-01-02T03:52:07.000Z"
-        },
-        {
-          "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-          "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-          "publisher": "The Guardian",
-          "publishedAt": "2027-01-02T06:48:47.000Z"
-        },
-        {
-          "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-          "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2027-01-02T07:00:26.000Z"
-        },
-        {
-          "title": "Why fresh US-Israel strikes on Iran risk a forever war under an unreined Trump",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2027-01-02T07:52:26.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_07f25cd275a84afc",
-      "headline": "Blasts are heard in cities around Iran.",
-      "publisher": "The New York Times",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-      "lastSeenAt": "2027-01-02T03:22:28.000Z",
-      "articleCount": 8,
-      "outlets": [
-        "Euronews",
-        "Financial Times",
-        "The New York Times",
-        "Al Jazeera"
-      ],
-      "articles": [
-        {
-          "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
-          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
-          "publisher": "Euronews",
-          "publishedAt": "2027-01-01T12:12:48.000Z"
-        },
-        {
-          "title": "Explosions rock Tehran and other Iranian cities",
-          "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
-          "publisher": "Financial Times",
-          "publishedAt": "2027-01-01T23:02:04.000Z"
-        },
-        {
-          "title": "Video shows the aftermath of blasts in Mashhad.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-01T23:52:30.000Z"
-        },
-        {
-          "title": "Explosions reported in Tel Aviv and Jerusalem",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-          "publisher": "Al Jazeera",
-          "publishedAt": "2027-01-02T00:24:43.000Z"
-        },
-        {
-          "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T00:34:37.000Z"
-        },
-        {
-          "title": "Blasts are heard in cities around Iran.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T00:41:32.000Z"
-        },
-        {
-          "title": "Explosions are heard in Tehran.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T00:41:56.000Z"
-        },
-        {
-          "title": "Blasts are reported across Iran.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T03:22:28.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_2ddba383f4448eed",
-      "headline": "What we know about US and Israel's latest strikes on Iran",
-      "publisher": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "lastSeenAt": "2027-01-02T07:48:16.000Z",
-      "articleCount": 3,
-      "outlets": [
-        "The New York Times",
-        "The Guardian",
-        "BBC News"
-      ],
-      "articles": [
-        {
           "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
           "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
           "publisher": "The New York Times",
           "publishedAt": "2027-01-02T07:26:00.000Z"
         },
         {
-          "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
-          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-          "publisher": "The Guardian",
-          "publishedAt": "2027-01-02T07:41:02.000Z"
+          "title": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
+          "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T08:06:55.000Z"
+        },
+        {
+          "title": "Middle East conflict as it happened: US and Israel launch strikes against Iran",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2027-01-02T09:38:19.000Z"
+        },
+        {
+          "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+          "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T11:05:05.000Z"
+        },
+        {
+          "title": "US releases footage of 'mother of all bombs' strike on Iranian island",
+          "url": "https://www.euronews.com/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island",
+          "publisher": "Euronews",
+          "publishedAt": "2027-01-02T11:22:35.000Z"
+        },
+        {
+          "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+          "url": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2027-01-02T12:08:19.000Z"
+        },
+        {
+          "title": "What to know about some of Iran’s nuclear sites.",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T12:15:47.000Z"
+        },
+        {
+          "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+          "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T12:34:56.000Z"
+        },
+        {
+          "title": "Iran: US and Israel escalate war with major new strikes",
+          "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T12:57:10.000Z"
+        },
+        {
+          "title": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+          "url": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+          "publisher": "Euronews",
+          "publishedAt": "2027-01-02T13:12:51.000Z"
+        },
+        {
+          "title": "What is the ‘Mother of all bombs’?",
+          "url": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2027-01-02T13:51:36.000Z"
+        },
+        {
+          "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-02T14:03:11.000Z"
         },
         {
           "title": "What we know about US and Israel's latest strikes on Iran",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "publisher": "BBC News",
-          "publishedAt": "2027-01-02T07:48:16.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_d3ddb449f43b6bc7",
-      "headline": "Khanna calls for impeachment articles against Trump.",
-      "publisher": "The New York Times",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-      "lastSeenAt": "2027-01-02T06:01:19.000Z",
-      "articleCount": 2,
-      "outlets": [
-        "The New York Times",
-        "Al Jazeera"
-      ],
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      },
-      "articles": [
-        {
-          "title": "Khanna calls for impeachment articles against Trump.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T01:54:29.000Z"
+          "publishedAt": "2027-01-02T14:05:09.000Z"
         },
         {
-          "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+          "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
           "publisher": "Al Jazeera",
-          "publishedAt": "2027-01-02T06:01:19.000Z"
+          "publishedAt": "2027-01-02T14:35:18.000Z"
+        },
+        {
+          "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-02T14:43:40.000Z"
+        },
+        {
+          "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+          "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-02T14:56:23.000Z"
+        },
+        {
+          "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war",
+          "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+          "publisher": "Financial Times",
+          "publishedAt": "2027-01-02T15:01:40.000Z"
+        },
+        {
+          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+          "publisher": "BBC News",
+          "publishedAt": "2027-01-02T15:20:32.000Z"
+        },
+        {
+          "title": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T15:24:08.000Z"
+        },
+        {
+          "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+          "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T15:25:03.000Z"
         }
       ]
     },
     {
-      "storyId": "story_cd89f8e66fef8f05",
-      "headline": "What we know so far about US and Israel’s fresh strikes on Iran",
-      "publisher": "South China Morning Post",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
-      "lastSeenAt": "2027-01-02T05:36:03.000Z",
-      "articleCount": 1,
+      "storyId": "story_2d7c4e6b2954f9a3",
+      "headline": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+      "lastSeenAt": "2027-01-02T14:11:47.000Z",
+      "articleCount": 3,
       "outlets": [
-        "South China Morning Post"
+        "The New York Times",
+        "Euronews",
+        "France 24"
       ],
       "articles": [
         {
-          "title": "What we know so far about US and Israel’s fresh strikes on Iran",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
-          "publisher": "South China Morning Post",
-          "publishedAt": "2027-01-02T05:36:03.000Z"
+          "title": "Iran has closed its airspace.",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T01:01:31.000Z"
+        },
+        {
+          "title": "Middle East flight cancellations and airspace closures: What travellers need to know",
+          "url": "https://www.euronews.com/2027/01/02/middle-east-airspace-closures-and-flight-cancellations-what-travellers-need-to-know",
+          "publisher": "Euronews",
+          "publishedAt": "2027-01-02T11:58:21.000Z"
+        },
+        {
+          "title": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+          "url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T14:11:47.000Z"
         }
       ]
     },
     {
       "storyId": "story_8f07328f119d52b2",
+      "edition": "2027-01-02",
       "headline": "Trump pins legacy on revival of Iran war",
       "publisher": "Financial Times",
       "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
-      "lastSeenAt": "2027-01-02T04:08:13.000Z",
+      "lastSeenAt": "2027-01-02T15:34:22.000Z",
       "articleCount": 1,
       "outlets": [
         "Financial Times"
@@ -778,106 +722,41 @@
           "title": "Trump pins legacy on revival of Iran war",
           "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
           "publisher": "Financial Times",
-          "publishedAt": "2027-01-02T04:08:13.000Z"
+          "publishedAt": "2027-01-02T15:34:22.000Z"
         }
       ]
     },
     {
-      "storyId": "story_54bc93627b9dacb5",
-      "headline": "Iran is under a nearly total internet blackout.",
-      "publisher": "The New York Times",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
-      "lastSeenAt": "2027-01-02T01:40:31.000Z",
-      "articleCount": 1,
+      "storyId": "story_67719de219b02178",
+      "headline": "Iran war reignited with new strikes from US and Israel",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+      "lastSeenAt": "2027-01-02T15:23:45.000Z",
+      "articleCount": 2,
       "outlets": [
-        "The New York Times"
+        "France 24"
       ],
       "articles": [
         {
-          "title": "Iran is under a nearly total internet blackout.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T01:40:31.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_41eb0e4d92ec41fe",
-      "headline": "Iran has closed its airspace.",
-      "publisher": "The New York Times",
-      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-      "lastSeenAt": "2027-01-02T01:01:31.000Z",
-      "articleCount": 3,
-      "outlets": [
-        "The New York Times"
-      ],
-      "articles": [
-        {
-          "title": "Israel closes its airspace to civilian flights.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-01T23:37:23.000Z"
+          "title": "Iran war reignited with new strikes from US and Israel",
+          "url": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T10:19:49.000Z"
         },
         {
-          "title": "Iran has closed its airspace.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T00:40:59.000Z"
-        },
-        {
-          "title": "Iran has closed its airspace.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
-          "publisher": "The New York Times",
-          "publishedAt": "2027-01-02T01:01:31.000Z"
+          "title": "Iran war reignited with major Israeli-US strikes across the country",
+          "url": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T15:23:45.000Z"
         }
       ]
     },
     {
-      "storyId": "story_d7f364073d77d32e",
-      "headline": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "storyId": "story_f247b8fef8561205",
+      "headline": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
       "publisher": "The Guardian",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-      "lastSeenAt": "2027-01-02T00:30:16.000Z",
-      "articleCount": 1,
-      "outlets": [
-        "The Guardian"
-      ],
-      "articles": [
-        {
-          "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-          "publisher": "The Guardian",
-          "publishedAt": "2027-01-02T00:30:16.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_de974be23f5226e6",
-      "edition": "2027-01-01",
-      "headline": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
-      "publisher": "The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
-      "lastSeenAt": "2026-12-31T19:00:00.000Z",
-      "articleCount": 1,
-      "outlets": [
-        "The Washington Post"
-      ],
-      "articles": [
-        {
-          "title": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
-          "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
-          "publisher": "The Washington Post",
-          "publishedAt": "2026-12-31T19:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "storyId": "story_c2b0ad074917bc69",
-      "edition": "2027-01-01",
-      "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "publisher": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "lastSeenAt": "2026-12-31T17:05:15.000Z",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "lastSeenAt": "2027-01-02T15:19:29.000Z",
       "articleCount": 1,
       "outlets": [
         "The Guardian"
@@ -894,81 +773,227 @@
       },
       "articles": [
         {
-          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
           "publisher": "The Guardian",
-          "publishedAt": "2026-12-31T17:05:15.000Z"
+          "publishedAt": "2027-01-02T15:19:29.000Z"
         }
       ]
     },
     {
-      "storyId": "story_f8db7003e25be29f",
-      "headline": "Iran’s foreign minister says country is primed for more war in 2027",
-      "publisher": "The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
-      "lastSeenAt": "2026-12-31T15:30:00.000Z",
+      "storyId": "story_d06fa73d6d914822",
+      "headline": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
+      "lastSeenAt": "2027-01-02T15:09:47.000Z",
       "articleCount": 1,
       "outlets": [
-        "The Washington Post"
+        "France 24"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+          "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T15:09:47.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_1aca1ff0b75957c6",
+      "headline": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "publisher": "The New York Times",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "lastSeenAt": "2027-01-02T14:03:39.000Z",
+      "articleCount": 1,
+      "outlets": [
+        "The New York Times"
       ],
       "articles": [
         {
-          "title": "Iran’s foreign minister says country is primed for more war in 2027",
-          "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
-          "publisher": "The Washington Post",
-          "publishedAt": "2026-12-31T15:30:00.000Z"
+          "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T14:03:39.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_a12c0c15ad1d555c",
+      "headline": "Trump says US will keep fighting Iran until “total victory,” as Iran war widens",
+      "publisher": "Euronews",
+      "url": "https://www.euronews.com/2027/01/02/tehran-vows-crushing-response-as-us-and-israel-relaunch-war-now-engulfing-the-region",
+      "lastSeenAt": "2027-01-02T12:07:58.000Z",
+      "articleCount": 1,
+      "outlets": [
+        "Euronews"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "Trump says US will keep fighting Iran until “total victory,” as Iran war widens",
+          "url": "https://www.euronews.com/2027/01/02/tehran-vows-crushing-response-as-us-and-israel-relaunch-war-now-engulfing-the-region",
+          "publisher": "Euronews",
+          "publishedAt": "2027-01-02T12:07:58.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_d318ff880aced880",
+      "headline": "US and Israel target Iran's leadership in overnight strikes relaunching war",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
+      "lastSeenAt": "2027-01-02T10:32:58.000Z",
+      "articleCount": 2,
+      "outlets": [
+        "France 24"
+      ],
+      "articles": [
+        {
+          "title": "US and Israel target Iran's leadership in overnight strikes relaunching war",
+          "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T10:16:56.000Z"
+        },
+        {
+          "title": "Middle East: US and Israel target Iran's leadership in overnight strikes",
+          "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T10:32:58.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_847f2a777e6c87a1",
+      "headline": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "lastSeenAt": "2027-01-02T09:01:35.000Z",
+      "articleCount": 1,
+      "outlets": [
+        "The Guardian"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-02T09:01:35.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_ae8a81e0dc33048b",
+      "headline": "China slams fresh strikes on Iran as analysts warn of forever war under ‘reckless’ Trump",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
+      "lastSeenAt": "2027-01-02T07:52:26.000Z",
+      "articleCount": 1,
+      "outlets": [
+        "South China Morning Post"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "China slams fresh strikes on Iran as analysts warn of forever war under ‘reckless’ Trump",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2027-01-02T07:52:26.000Z"
+        }
+      ]
+    },
+    {
+      "storyId": "story_5869c52c0b3a2454",
+      "headline": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+      "publisher": "France 24",
+      "url": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+      "lastSeenAt": "2027-01-02T07:48:09.000Z",
+      "articleCount": 1,
+      "outlets": [
+        "France 24"
+      ],
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      },
+      "articles": [
+        {
+          "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+          "url": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+          "publisher": "France 24",
+          "publishedAt": "2027-01-02T07:48:09.000Z"
         }
       ]
     }
   ],
   "news": [
     {
-      "title": "CENTCOM releases footage of US strikes on Iranian military targets [VIDEO]",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kdFk5S1MtX3RBQkJ4bXZucGh3eGZGMGJzUnM3Ull4eXNBOW5JdFREY0lqbHl0ZUwtMTVIY2NNNW1iOXBoWDI5RHZEbnBVdzg2RmVPWA?oc=5",
-      "publisher": "AzerNews",
-      "domain": "azernews.az",
-      "publishedAt": "2027-01-02T08:05:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Asia-Pacific countries call for de-escalation after fresh US-Israeli attacks on Iran",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT013ZUZsd1pVTHd4TWJaM0xCLW5jVnZDY2ZPUVJPNVRRT05ORmVpRloyaS1tZG9tR3d4b1o5RFFzSHBQSEY0Z21WZXFEYlV3MU9LMXp3NVZNSkJyNUU0Q0hZNlNxX0dnSlR0TEVvdnJfMTVHbncydzQ0c0RqVXhZZ2xTMzA4VjJIMkdnUXUyZ2tLeDdBOEwyeWplNHUtaUZDajIxWVNCSUZLWFhmVzV0MmdTc0ZwX3N5NVBEYndoeTQtWkhuTmlYVw?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2027-01-02T07:59:12.000Z",
+      "title": "Trump holds news conference on renewed attacks on Iran",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONUEzT1dqSVVHaW9sQXhWTGdvSXctUmZwNXE1Ny1ZNXRvSElWbWZhYnpxdjhSOVczajVHV05RODREZHhOUHV3dUtHUFJlV2RVUDdwQXpWbHM2TUJOLXBxWU93ZXJHX2lIT0lCUlNFb1BFTUYwWGptT01rOEFfUjVsdTFhUWNtRzdDVzM4?oc=5",
+      "publisher": "Oregon Public Broadcasting - OPB",
+      "domain": "opb.org",
+      "publishedAt": "2027-01-02T15:34:27.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Asia_and_the_Pacific.png/960px-Asia_and_the_Pacific.png",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Asia_and_the_Pacific.png/330px-Asia_and_the_Pacific.png",
-        "url": "https://commons.wikimedia.org/wiki/File:Asia_and_the_Pacific.png",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
         "credit": "Wikimedia Commons",
-        "author": "Radom1967",
-        "license": "CC BY-SA 4.0",
-        "subject": "Asia-Pacific",
-        "kind": "place"
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
       }
     },
     {
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2027-01-02T07:58:41.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli Military Leaders Monitor First Strikes on Iran",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTNiNWVQOEgyQjNFS2Z5VC1DQWVjZG1FYnFvUWw3UDR0aExGMl90VndreV9RYU1SUDNvRldUcnNod3gzcVM0QTJYRjk3alhVdVduSVFIOW81cGtRUkxJc3N1R2x0OF95NEV4bnlGSTQ2c2FRdy01aFN6RlZmelp3aUxaUlJOT2d2ZGliNC1HYUVpWFhSbnEzd2ZJaDFGYThrTGpNWHBNMmQ0bFHSAbABQVVfeXFMTWtMSkhmX0ZTVlVVTEdsSlZWc1VFN09mVHZkUGhra3dVdm1yYUlIV1hFZTdlaG9INlVvSzJKaGVyYndiZEpyMmNXUlZRNUhBNGg5S2UyMklZOVQ3bnJfTGJkX0xYX2JCV0E3X0lYUi1EdzEzYzEyUThoX2JiUXdIRFd4LTNhajVEZ0psZWNQTXJSaVg4N25hWHl0LVZPZnMxWUc5MzNjUFVnRjlQcEV4eTk?oc=5",
-      "publisher": "Al Arabiya English",
-      "domain": "english.alarabiya.net",
-      "publishedAt": "2027-01-02T07:55:09.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Why fresh US-Israel strikes on Iran risk a forever war under an unreined Trump",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
-      "publisher": "South China Morning Post",
-      "publishedAt": "2027-01-02T07:52:26.000Z",
+      "title": "Trump pins legacy on revival of Iran war",
+      "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "publishedAt": "2027-01-02T15:34:22.000Z",
       "via": "feed",
       "tier": 2,
       "picture": {
@@ -983,223 +1008,451 @@
       }
     },
     {
-      "title": "IRGC claims strikes destroyed Israeli, US military infrastructure",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0JvTWN4eUxMS3ZJMElrMHNFbktaM0NjcW1ubmZ3MkdEb2NwaUFsOHcyRmNzekNjMWxQWDZZZHJIV1Z5ZkhKcVRueTFYbDFHb2QxbTVrRFFtZW5CRkh0Q0FfY0RjNHRBNXpfMDNUeFFiMEthaVdSQVVVX01iblk2bEVyZG9GZkRSTUVGMHcxMDRZZ2p5RFczRFowUlkzMi1iSW04Tk1FSmp4d9IBrwFBVV95cUxNZkxGNm9fWGlBRGs0THB6SlFhbWhyWDg1MVNNbk80SzNXUjZJS2dEMTFENmVaT19hQ2w0ZndYRGxmckxMTUpZV2lfaTJxQTlSTFFFRnBGcW8wYzhjbWIyTnd1aVV1Yk5kaUhCVWtmTFlWMnlISnFqZkpYdVpsdFdUNjVHclFyMVBXTEl5clBfYzI0bjRiaUNlX25qaTl5RVc4Wk9iTXRXQTUtb1M3dk9z?oc=5",
-      "publisher": "Free Press Kashmir",
-      "domain": "freepresskashmir.news",
-      "publishedAt": "2027-01-02T07:51:00.000Z",
+      "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+      "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T15:25:03.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Trump vows to continue strikes until Iran can never obtain nuclear weapon",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUGJnenRjbGt1d3lRZkJWQWFkMGdOVHQxc09wYWFZd1RPUnpxVk0zRVJIQzZvdlRJWWNfX1VwaHJOZFFORmotYVZjd3BjbmFfMDNSWlM1Zk1IazdsTlVOMXRwc3NmLWRMZVpBalRGT3l5eFY5S200a3dnNHNwYzd5NXlpWE5zckZZaGtscGJNMDBGeU5qUUdWLTRjdFFoeWtnemo4bmh4cm5nS2pUT012VFlWa29CU2xqSy1KUDV3ZWJWY2l6emVV?oc=5",
+      "publisher": "Rudaw",
+      "domain": "rudaw.net",
+      "publishedAt": "2027-01-02T15:24:24.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "From nuclear complexes to embassies, here’s a look at the sites targeted by the U.S., Israel and Iran.",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T15:24:08.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+      "publisher": "The New York Times",
+      "domain": "nytimes.com",
+      "publishedAt": "2027-01-02T15:24:08.000Z",
       "via": "gnews"
     },
     {
-      "title": "US and Israel attack Iran again: What we know so far",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+      "title": "Iran war reignited with major Israeli-US strikes across the country",
+      "url": "https://www.france24.com/en/iran-war-reignited-with-major-israeli-us-strikes-across-the-country",
+      "publisher": "France 24",
+      "publishedAt": "2027-01-02T15:23:45.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC News",
+      "publishedAt": "2027-01-02T15:20:32.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Trump rails against Tehran, Democrats and former presidents after US-Israel strikes on Iran – live",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "publisher": "The Guardian",
+      "publishedAt": "2027-01-02T15:19:29.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Oil prices soar as Iranian retaliation halts tanker traffic while U.S. military pauses guiding ships",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUTkxNDlhR1VDbWEyODZ4czVyVkdwQmdYbXktLUVBSWNBY3d5bWV1ZFBIZFJyQThSMVlhU0JIWmZPbjlteGFEVHRJbFA2dmw3ZF8wb2Etamg5ZXdDSmRTODZzcEViaE5OMWdnNU5mSzhMVTJmRmZBTzVLUnRqTThwZzdMT2k0TVhKLUJjMFgwVmVibjBlOE5sNXU0MFRZS2NyaUlReG04aUtfVG94aG0tUk1uMkVzS2JCdHExWFJoMA?oc=5",
+      "publisher": "Fortune",
+      "domain": "fortune.com",
+      "publishedAt": "2027-01-02T15:14:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+      "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine",
+      "publisher": "France 24",
+      "publishedAt": "2027-01-02T15:09:47.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Falling Iranian missile debris kills several across the Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWJmbERnQ0prYTVIM19GanROU01ybFdOZ2dRUW1MZEpuSWZ0bGYzTi1XWGctOE4wSUNnMWRqNU9PaTFfNVJaVE5sZVVqWmFXT2duYnlLVkxWV1ZnT3ZYTUdPeXN4YU5nUWQ1dk5pM284MG1NeC1IUzFlVFRLenZxTzcwSFlIa3dCNnVFWUZMWlJBamJPRmJ0S014R2JzOFdmWWx5WGtqOERzYjZQTGJGUnpsV3A0YTdC0gG-AUFVX3lxTFBjU1lwYVZfcnl0T2VzRmt0WmZnUGxRaUp2UDNaem5fYU1va1RScEQ3b2lYazhWNUYySktNS0tZU1hjeUxzdXdUOEk5NUVVcUxYWVRsUnZQekFxZ1k4RGFZM0FjMkduaHBxSlA1NFNuZ1p2Mlc1QUhYSy1DNGFyb3NudWtfbzFDNTJpbHR4bEpMYllfaEp4R1RXd0lDY2lwSHJVbUFIZFVjeFhkUnFVblpHZ0lGV0xNaWU3SkVqclE?oc=5",
       "publisher": "Al Jazeera",
       "domain": "aljazeera.com",
-      "publishedAt": "2027-01-02T07:50:13.000Z",
+      "publishedAt": "2027-01-02T15:09:19.000Z",
       "via": "gnews"
+    },
+    {
+      "title": "Tehran retaliates: which countries have been targeted by Iran after US-Israel strikes?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWHJNQ2VGdVNnVGJla0xoZU5PWHNOQURlYXBLUjZNRGgzWjY5UUUyelhJU2tjRnhQTi1ZT3puOTJfTTNSLTNiLWRseVRzVmlkVmRPMF9uZVg4TDllb3hVSk1mRjFEQVFYd2xQcGdYLUZCTnVES0pZY083UGdFOHJGbHlNRFJsby1fUGZWYUZWbnVVUUhWYms3TFIwdjBOUQ?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2027-01-02T15:08:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Photos; See the aftermath of U.S.-Israel strikes : The Picture Show",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdHRMbHZWdEY4anRiVTVyb1YxZlNKUlZ1VHQ4cUxkNU1vNkU4WHlKeDBoODB5aDNUd1B1R1RjSlBkaHAwd3g5V1QzQld0aXg0SWxTbFFlMTBEXzdZeGh2a0lwWk9qTmhfUjNzWmxjQWJUQzJWeW9uMEJtMzc5Ui1aZ1pXOFBsTnQ1U3c3NWlwQlptY3p0ZzVzQ2Y1T0JKODdrQXhKVHdaU1Z2aEVRUkZYMG1GVVVZdzhw?oc=5",
+      "publisher": "NPR",
+      "domain": "npr.org",
+      "publishedAt": "2027-01-02T15:07:59.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war",
+      "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "publisher": "Financial Times",
+      "publishedAt": "2027-01-02T15:01:40.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWtFX0c5Ync5THN1VlpiXzRoVXprQjdxYXJuLUhTbUN5dS1TaUE0RGF1WEFFOTR4aEllQnlFLTF3Q2xLbWZrVG5xYlU0Qy1TeElLRF9tQjdpLS1VdERUd29ETUdsdmFid3JEXzZzUHlKZUtYdFBGZnRpZExmbXp5Vlo5OEtvYkYtb29wcEVVLXZUR0tFbFdDcVQyc2lnbDVhX0RxcVZVbktJSWw00gGyAUFVX3lxTE5Uc3pzYW40RmhDNy13RF9pSGxUZVhJTkRiWml4LUIzNmxsQ01mM2dWN18ybHB2SUhlUlZEQ3BNeGNHbUxJT0hiVDNhc3JjNm9DSGU1a1RfOVN2YXdVN3RJVWNJQk5wbmZxWFJnWlRMM1dNSVhlNUdmQldlZlg2SmxiQTg4TllkUmZJTjdIY1BTUFRQZjlEY2c5SVVQWm9zaWc4Z0pVZ0NLYlBta0Uwem1ESkE?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T15:00:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "US and Israel Resume Strikes on Iran as Tehran Fires Missiles and Drones",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhSlRlWEFjaVRQY0pDMzVyUG9rdEFMOS1LU0NpaHdtRmdTb1NLbUw0S2xUNzZpWjQ0cTM4WXhfVTdYeXpGNlJFclRFbE8tYjZkMWhmQklvaThpY0J6WlVpeWVUSGlfUzNWNVdtSVhzbkVXcHE0N0lSd3U4eElkQQ?oc=5",
+      "publisher": "fish4news.co.uk",
+      "domain": "fish4news.co.uk",
+      "publishedAt": "2027-01-02T14:53:15.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkFyQ1pYY2NNd1NsMUNMb2lOTTZvamxRZ0RwQlo3aDdVUE9nWXFlVHVJNlRLYnFMT19zN1BJQlpPbExEWXUtSmh0bTFZcUswSnlYR2c4THdBX3NCeFhfemhheUtOcFEtdGdUNnI1OXZNSE1GdkdvMG5TNkQ3dGtJaXh1SlA3TlptT3UtY0szb1dnT3hr0gGaAUFVX3lxTFBELVRRN1pqbVM3SDY4VnlQdDVVOXVRQ2lZX1g0Z2t5UXB3ai1jWERDaDctWFh1Nm5PY2U2S2FfTDBaSk5DU0llOGdwTE9ZRnMzRVhMbEIzNnNCTlR1ejZqZXFKSlBBbldUaG9XXzlTSE85OGdfVlVuVllLVlRFczFyMVNsMkliYnNiQTlUV0psajZtaGlQVjYxb3c?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T14:48:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Houthis Voice Solidarity With Iran Without Signaling Military Support",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb0diVFNGbDN0bVNGVEhUUnMtYVM3M2NTYkhSTzBPQ0EwVmdWaDZtdVg3eEhWM0dLaGFzZWFwN0dZNmpINng0TzZYSnZ6SFJyOXB5WnBZMHNGVjlBVGxKMEo3N1Ytek1UWjVQWUZLR0I0Z045Z2tfQWVTM1RDYjdocWVJa2lmQ1c4aGh2ZlFabDcweC1yQWRTQVVjbTlzcVg4eW5nMVBHRnc1bHRXVk5V?oc=5",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "domain": "english.aawsat.com",
+      "publishedAt": "2027-01-02T14:48:45.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "🔴 Live: Trump claims that if Iran had nuclear weapons, it would use them within 24 hours",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSEozSUcySVN2VjRaTnZhMjJiM0lLX2NUZFU3ZlNkTnl2MEUtUVVFSzZWejBTaTBZQTliNXlrT3R3ZXlBVUhjOGw2UjVyem9qZ0UxMTRMY2dEeVdCX3BVbjc3WWZQQ0ExMDMtOUlnSUtKNERUaDl2ZnR5VWQ0N0tXZHB6Sm4xbzAzSFVCSV9DMjBPTVBab1BsRUNpdThJS1YyMXI2bi1DVmVvLWlZaGU0YzljMzE2RnlPQ3lkeGRzaG1iXzF0QzV5NGhhZnhUODRjN0Z1NXc0X2pRTnlx?oc=5",
+      "publisher": "France 24",
+      "domain": "france24.com",
+      "publishedAt": "2027-01-02T14:47:24.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "publishedAt": "2027-01-02T14:44:54.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2027-01-02T14:43:40.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Factbox-How many people have been killed in the renewed Iran war?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnBXcHpXWU5nbldBQUpvZXVwQ0NBa1kxdXJwajh2SE5NVnkzQTEzSDBsTXJ2Tk5yRzJ5ajlfeVY0MnJEcXAxdTBBbVh3OGE2QWZuUVVaZmkxOXBkQ1ljSU9qOWF0MGd2MjdUb2EwMnJOT1A2ckhxN0s3N01iZjE3T3ZaclN0SjU4dm9mZ0dydHFOTlF3WTVtMnd0TXgxakRtWXo3YQ?oc=5",
+      "publisher": "Al-Monitor",
+      "domain": "al-monitor.com",
+      "publishedAt": "2027-01-02T14:41:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Tehran retaliates with strikes across Middle East after US, Israel launch new strikes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0FueTBZSHJkRmkzOTNXQ1BYRDVhck1PNzJWRU93OGFEWFhNWnlheF9jS3RIVmIwYy1pYnJJR0ZVeDFyUnNEQl9LTGo4RnpHRW1wWEliVDVZR2xnMzk3OW1PYVJ3WnlWQXA3Y0hnTko0WFVrMnVwbm5VbmQ4MTlCMUNNWkdyUnhpcXAtQXBNMA?oc=5",
+      "publisher": "DW.com",
+      "domain": "dw.com",
+      "publishedAt": "2027-01-02T14:38:43.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Live - Trump says Iran hit harder than before as Tehran fires back",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2NBSEhYQ0l2NzQxZmZsTUo5TXFIVVdxMWxaV2pTb1NVWnNocGZTTlB2SDhGNlh6S3JhRHNocVY1NUNtZXB6WVN5ODQ3eTJDeFpxMUhuY281UVBiOHc?oc=5",
+      "publisher": "Iran International",
+      "domain": "iranintl.com",
+      "publishedAt": "2027-01-02T14:36:36.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2027-01-02T14:35:18.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG1rcEp3WndtVTIwRmRyVjEyLVotcmRsSUxMSWdrTmxjSlJ1T3Z1dUR2bm5XdkktX1QzWEROVWxodUs0NTdReldfS19uYU4yVF90TDNPbXp6UGhPSUx1cjJ3WkJiTjB3R2laVlc1UHk5TS1hZk4yN3dQMXNUQm5OQWNmOUxPMFpWczUwZ2hwaWRLcVpNejdyYg?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2027-01-02T14:28:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "LIVE: Trump, military officials speak following U.S.-Israel joint air strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaVRmSTI5UExWTnNZQ05wcHpzc3E2aldnRUVYTzhKeWowXzZDcnZTYnZMdS04UGVhVW9OZHBDbnduYjFQU2FGb1Ztb0lERWxYTmZ4VG13Si1YLXA4NDd4eEY3YmZhTk1tOGkzY3FrVXdBSm1EZ0RLUGFrRFpqRzFRX096d2Zab3I5Tkw1YmhoSjVyanRrZGVPMzM5UEtLUkhCbHRwN3g3X2twVUltZTVpZnl3bW9XTjltTmN0QXJhejZuYU1fdk9aYUxCbw?oc=5",
+      "publisher": "WBAL-TV",
+      "domain": "wbaltv.com",
+      "publishedAt": "2027-01-02T14:27:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "A new phase in the Iran War. US-Israeli strikes trigger retaliation across the Gulf",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORWN1VTgxaUwzcVh1Ty11a0FLVW1MZHhSdkk4TGRRUHNqbGFUUTRQcms4VC1xaURGRW8zOUV5OVBzcjNsc1ZuZ3h0alczQy1TYy1qNHlEX2ctS0RmNThZMzlVNEdTWVhSLUdnYzAyUmo1cmtxS0RNdG1ldDhrZ3djU3BKU0paVDQwelBCRjVTbDJLVEhKbUljVDRmZ2tGRUM1REtraWNLcDRnWHl5dDFoN0Fhbm5tWXc?oc=5",
+      "publisher": "Defence24.com",
+      "domain": "defence24.com",
+      "publishedAt": "2027-01-02T14:22:22.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Israeli Military Announces New Wave of Strikes on Iran’s Air Defenses",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjFQTXVYSDRQc0NtQzl3OHhwdm1JTDRPMUhMd0F0Z1p6V2dsX204dTB1WTY0bnVDMzRlaGRmV2VrY043bVJtTU9xUzVGLWtIaUx2YUdoWk82bEFIR0E3b0pidXV1Tl9vVENSNXZaQS1ETDhoUzBENDlRNDhFTGN1WF8xMm53SVg3YzF2WUt1RjZ1cGhvR2pWUEdXVl9rNWo5M3otamRRalA?oc=5",
+      "publisher": "IranWire",
+      "domain": "iranwire.com",
+      "publishedAt": "2027-01-02T14:19:54.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3gxZGNkWDJzY1FsMDRuR25VcjRSM191OGg3a09ia01naFFoME1oclVPUGpFV1Vxcno0SVRWV3Q2elo0QzJ3ZndaY1lHd282ZE1DZEdOZEs1WnlEMUNBODRQRDUwQl9JYW9XckJMUjg3dDVSUl9SUmVKN2lCdU16X1NiTnFLYWhWZlhHdzUzRU52QjYwZG1iZk81SXo4Qm9fTG02RU5GYlc1WTY3QkMwZWkzQVFLUEo3VmZfNFV3MEtCaGNWVkpV?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2027-01-02T14:16:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Saudi Arabia Says Iranian Missile Debris Killed 12 in Riyadh",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHRQTDdkblVTMTNrODJiY21udzNhRVlBQmd6d2NCNGJ6UHdXbGR4LWU3R1Z4WnZmNlI2em10eTN1Y1lnQnFMOG9kdDZETTlJNE1FSndlZXdZOGc3YThqQmtqRXd1TmV0cUlXb3FIUmdVQ2luNnphTlVXVWJxQnhqNGo0LVNwSzcxNGtvR3piaUVCS0x4ZGJlbU9tT0VPcVVV?oc=5",
+      "publisher": "The Defense Post",
+      "domain": "thedefensepost.com",
+      "publishedAt": "2027-01-02T14:15:02.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/960px-Riyadh_Skyline.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "B.alotaby",
+        "license": "CC BY-SA 4.0",
+        "subject": "Riyadh",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Israeli sources say Mojtaba Khamenei, IRGC chief killed in overnight strike; Iran denies it",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWS1LM3ZnUjNuX1RsUHZCREFOTVpCUlRWNG91QWxGM29xaFMzLU84UHZRdl9TR0tmLXh2M2V3ekd0NmJ3cFdIUkY1ZkM3cmd6ZE9ja3J1NDRKS1BMSTAtaFFKMHNheHAtZlNKWjVmaDE1dEpVdTR6aVFMRFZzeFY4OUpqajE4WEpSclZwMkQ4Z0Q1ZlMwbW03aGhwSnJWM2U4YUJSa3pYbkJEX1VVa2pWMTZtRjZWRUFwNXFoa9IBwgFBVV95cUxPYXNRalhmMEduYTNaUFZLTWFtc2hOT09lMThOZ2JVaGRKc2xFdWtSem5vTklSZlBneWpuZ0poRkZoekU2cm52VldLSkRMTEk1TEpDNTBSYWZwaTV6bGJPTVFnQ1VvS2prU2dPY1lrUmJoRkVscWQ2NnZrX3E0dU55anhZOWlMdjFDckR6Skg4NGRpZ2hmaG9RNjhjV2RpTU5DYXFXZDQyR3JUeDJ2YUk0RURaVmR3enhfTWlSaXlwelgwUQ?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-02T14:15:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "khamenei.ir",
+        "license": "CC BY 4.0",
+        "subject": "Ali Khamenei",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+      "url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+      "publisher": "France 24",
+      "publishedAt": "2027-01-02T14:11:47.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "IRGC says it struck Saudi, UAE oil sites in 'initial response' to attack on Iran's Shazand refinery",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zd1FUcHo5amFTdF8zbmJMc2ltNVNZNUV1aWV3cm1acHhYMTFQbmlnUjNCcGNHQy1tQmw3MjdnNTdaQlV6bmJVY2Nxa29JdzJmcjNwQ0NPOXJ3alAtQ1BsUjBIV0pCTG9qSGc?oc=5",
+      "publisher": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "publishedAt": "2027-01-02T14:09:02.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US and Israel launch wave of strikes on Iran as Trump warns they’re not finished | ITV News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzdMNjRSTVRMZjdmZHVuUWwwVnpYNXgyS2ZMOTRFdUFTUENtZERiUzlzaGd3NFl0aXRRc25kYVJfcG9PZzhaZlhUcnlSbzlFZVpzU1hsTUE0OTVNNXBQbXEwY3VwMF9LQmQwbktXd2thZ1k1QXhCVFNxeVU5Q0tsbk8xZm9CX2dYeXFSdG1IWTA0Ukx3WWVycndORlI?oc=5",
+      "publisher": "ITVX",
+      "domain": "itv.com",
+      "publishedAt": "2027-01-02T14:08:07.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
     },
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "publisher": "BBC News",
-      "publishedAt": "2027-01-02T07:48:16.000Z",
+      "publishedAt": "2027-01-02T14:05:09.000Z",
       "via": "feed",
       "tier": 1
     },
     {
-      "title": "The US and Israel strike Iran again. The entire Middle East will suffer",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEltTS1lTGFxbGpEMDRnUklhWVlzVF9VN1RxS2hiS2Z1SnU2ZS1SNjltT21qVUVIbnpjN0dIX2Rxdm8yLU1aNmY2aXFfQ0hCbXdQU1ByNF9XYzlQTnBCUUNUYkVPTGNfbHRBYUhodHRteTNnZkwwd3A2ejhCOUFQLUlTMnN0VjFBWV9Id0ZPaXVubDRkOHlOb2ttSFBzNV9JT3NIUTZPYw?oc=5",
-      "publisher": "Defence24.com",
-      "domain": "defence24.com",
-      "publishedAt": "2027-01-02T07:42:42.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
-      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "publisher": "The Guardian",
-      "publishedAt": "2027-01-02T07:41:02.000Z",
-      "via": "feed",
-      "tier": 2,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Israel and US launch ‘Operation True Alliance’ targeting Iran’s nuclear and military capabilities",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GWXZhVEFtM3FyM0ptZjVmQ0lmQ1hBWm9paGUyME14aFdYOTg0N3RZMUVpN0ZUYWstOHItZWh6bnhQYVhsYmUtLUViR2FEQk5tU0VMZWRDa3ZmX0owWGRB?oc=5",
-      "publisher": "Nation Thailand",
-      "domain": "nationthailand.com",
-      "publishedAt": "2027-01-02T07:41:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "America’s Most Powerful Non-Nuclear Bomb Dropped on Iranian Island Fortress Via MC-130J Special Ops Gunship",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXNpUGtlS0ZTR2VGTjk3SFU1dWVNSFM0UWZ6STNvX0toSFl5SlUzMWczOTRqNFlVaURZUHE3NFJ5X3BfOTM3Mk5WWXE1SWVZQm5ka01YeVh0R1Bad0stRld5ektzeTIyUVkzMktrUzgzXy1yMmhCQ0NrZU9GSjNYTUdmRk5mWTJUQ2ljc2d2ZDlHZy1L?oc=5",
-      "publisher": "Military Watch Magazine",
-      "domain": "militarywatchmagazine.com",
-      "publishedAt": "2027-01-02T07:35:54.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iranian missile attack triggers alert at British base in Cyprus, report says",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONDRtOHd1LVhBOEFqZUdvZkRVd1ljUzlzdmtPZ19PZF9sTVB6aGN4UFVRYWZnRTFoVnV2anJoRGpkZUN2NXptbDR3MGs4QVhPV0RFUTlYTDZVWjdEMUJJajVITzVmSkN1WXJOc01ZM0dXMWZ4OWVQU0Q5anNTTlVlbE1mNE81SnBQc3QtQ2VXa3ZSQnJZbHVxLTlOTGRLbGQyZk9GakExV256Y1BCaHdwMVI0U29paUs2S2ZCT0Y5YUhlWlVx?oc=5",
-      "publisher": "Middle East Eye",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2027-01-02T07:31:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
-      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
-      "publisher": "The New York Times",
-      "publishedAt": "2027-01-02T07:26:00.000Z",
-      "via": "feed",
-      "tier": 2,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Strikes kill 10 in Iraq as Lebanon fears being dragged into Iran war",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ekpxdjVCeGlZcEZ0bmZWTThjYnJNX0czcG1BQUJjVGRUT2JPNThkMGZPVVMtaGNMMVdWZVNoRTNJeTRVcG5HUUlEc3hsZFFRU2c?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2027-01-02T07:21:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-      "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publishedAt": "2027-01-02T07:00:26.000Z",
-      "via": "feed",
-      "tier": 1,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "khamenei.ir",
-        "license": "CC BY 4.0",
-        "subject": "Ali Khamenei",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Trump, Israeli PM secretly agreed on Iran strikes at Mar-a-Lago - Axios",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kYlVDa0g1S1hPUzNnbXV5TFhDWE5mcHdnejV3WF9hSTBmX01XUG8wMDd3S0xydTk0YllPTVBvRmwtZkZiVHNZWG96YXZwelZUMFE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2027-01-02T06:58:32.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzTW1FUUtLVzRwS0xtTmJpWk9qd0FMc21jaVRkcC1ZVl9XXzdxRFFFMEFSR2gwT1hTRThEWnpwU3dOd2hSVmJHRUdKcjdhYjNDaHZqb3JydWY?oc=5",
-      "publisher": "BBC",
-      "domain": "bbc.com",
-      "publishedAt": "2027-01-02T06:53:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
-      "publisher": "The Guardian",
-      "publishedAt": "2027-01-02T06:48:47.000Z",
-      "via": "feed",
-      "tier": 2,
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "The road back to war: Inside Trump's decision to strike Iran again",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QblZ3d3Q0SHJCb0xGN09LZi1oNjhQTUU4azcybnZRdUpXM1RYLWVFVUJKbUcyMktYWGpaczB2YW5IczgzdUkwYmE3enMtbkpLNkQ3YUVpc3hVZTVLQTB2RWpyaUo2d2cyRnEtbHlVTXU1R1FzdXdPUDVQTm0?oc=5",
-      "publisher": "Axios",
-      "domain": "axios.com",
-      "publishedAt": "2027-01-02T06:44:11.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "‘The future belongs to the people’: Mossad urges Iranians to act as strikes intensify",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTlVDWUw2TWd6QWdSYTJyOHBxYVpwbHFLdHRiMEYzRG0zT0RGMkUtOHpKLU5SU2c1YWR0NHRYZlc4bUJVMjMxV2VzRWN2amU3Q0s0Q013?oc=5",
-      "publisher": "Ynetnews",
-      "domain": "ynetnews.com",
-      "publishedAt": "2027-01-02T06:40:50.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel on high alert after waves of Iranian missile attacks",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVdaSGFPc3hGYmx0VnBNcFEzcXVkampfZVlBdU5hemJpQ0dWY2tjVWNyVWNVQVJzd2FsLXpxNmpYc0tna1BZdnItSjNxajNLNUhILXBqV0dVcVZOal82UEJUdDRZYkYxMnBxVDE2aDBjd20zVVhYdjBlTlhyWmEtTktFVHFQQlh5SDRXZTgwX2hMOEszZFBwR0lCZGlyQUZHZnZrS0QxVkhkSVFBSDNWQW5VdlJKWkI3R0ZEV2VFaDFLUzRsdXJJUw?oc=5",
+      "title": "Analysis: Trump’s military might doesn’t mean power in Iran war",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU05PMXhfRGhFWnB0RHMzMlZVdkMzb05HODRubm9aZnVVcmxtanNOeGh4emV5ZnBpVklReTk1NkxNYldtUTRCeVJSUTluMkpUZlMwMEVxWVNYb1ZlMGhSYXhuREp2Yk9oaVExandtRFg2LUNRWmw2cWFqTFpLQjBXb09iTi1GM0NKVmxkb2s1dWlNaldYRm54RDFidjB4cjNsT084bmt1QkpmRWN0WFhHN21nb2RPZw?oc=5",
       "publisher": "CNN",
       "domain": "cnn.com",
-      "publishedAt": "2027-01-02T06:40:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israeli military reports new Iranian missile attacks",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWxzRGxEYkZFTWt6NVU4blhGd1RBakx3SUdLODVrU0FNdzgzMUlSWS1waTNYMWYtVk9aZExlRHd6UVU0SC1hUWhNMFd2OWEyQUNESEFyRG8tWEc5Yjl1SktUaDRGSFNIVVZwcGtmUHFSdGxrQWNiSnU3cFFBT2FoakJoS2F1MEJPQXB0MzZOM3lZN0RsTDRfX1BJSjY4NXNxT1RveEZGb2sxY0lWR3JTTEJxUVhkTHA1RFE?oc=5",
-      "publisher": "Belga Share",
-      "domain": "belganewsagency.eu",
-      "publishedAt": "2027-01-02T06:38:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Ali Bagheri Kani: Slain negotiator who fought the deal he was sent to save",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYaW1PUHV4SUpmbmVfYllnOVo2SkJIWmpLMWVzQmVDQjk3elVQdTUyTGdJVDFNd0ZrbEQySms3M2VsTHBlVzdCSDFEaGdNb0dLR3c?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2027-01-02T06:27:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Donald Trump gambles with new offensive against a hardened Iran",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWhtWDlDUGpfQTI2SjFiNURxbFpVeWVoMXRxT2EyNlNRRV9CMjNYSGl4M3IxZ0t3YzRXTVFscG9VTjB0aWU3cHUzcFU3aDlLY2R1by1BLW9URHFLLWllc1Z1azNOVTZxeWhBUVFNbGUtYnhGZ2VOMUswdG5TOHUybFFKQ2Y?oc=5",
-      "publisher": "Financial Times",
-      "domain": "ft.com",
-      "publishedAt": "2027-01-02T06:20:41.000Z",
+      "publishedAt": "2027-01-02T14:05:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -1213,35 +1466,11 @@
       }
     },
     {
-      "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
-      "publisher": "Reuters",
-      "domain": "reuters.com",
-      "publishedAt": "2027-01-02T06:16:43.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "U.S. and Israel launch major strikes against Iran",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-      "publisher": "Axios",
-      "domain": "axios.com",
-      "publishedAt": "2027-01-02T06:12:13.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Israel PM cites Iran's nuclear capabilities as reason for renewed strikes",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm9vaEh6RXVoNVdfZExLM1NGNHpTQm9sR1JhM3lCWkJQQzJ6UGYySG1iR1g5c1p3UTRLMXJxc1RnY3FMUXlhMVUzMHl3R0dwbTBscHF0LUY3cVJ1UnB6b3J0d0lLSk9vdHNSV1NJdEM1UHVwOExGSktFR185ay1sdThvLWM5VzdJUHNOWWFxbWU5Y2s3SF9KRWczdGRTTjFTTk5GX0hRVWJYREpO?oc=5",
-      "publisher": "Sky News",
-      "domain": "news.sky.com",
-      "publishedAt": "2027-01-02T06:09:58.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump announces joint US-Israel strikes on Iran, explosions reported across the country",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NNEpDc3B2TGRXcjhVOVVrRENMUm14VjBKQnd4YS1YdGhEMm42RlhSdWQ1U3hvOXVFamlQUU1jOTlPZnJFLXpRbW50SmFaSmxfMXBMMmJZN0drWjdwZTJpTzhLb2haUEZKZVFXM0R5Z3dwcjJGTUZva1didkE?oc=5",
-      "publisher": "DW.com",
-      "domain": "dw.com",
-      "publishedAt": "2027-01-02T06:05:34.000Z",
+      "title": "Trump launches new attacks on Iran: Early analysis from Chatham House",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWMzOXc2dXVSRm1SMExQcDhpSW5vZHE5SVlDQUtsQlNfMGhKWV9QdWQ2NndyWEszOXJMWVhCdU4tSGRSbUxpV0lMY01DRS1vbVJOTVhUQkp1eEZaS1RDME5TVGl2NGlLZHd4c21TanctdU9MWGx3WkhhT3JvZmxveDZWcVJOOExud0pBSkRlcUQzMlpWRFk3Mi1LVmNqUQ?oc=5",
+      "publisher": "Chatham House",
+      "domain": "chathamhouse.org",
+      "publishedAt": "2027-01-02T14:03:45.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -1255,289 +1484,129 @@
       }
     },
     {
-      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-      "publisher": "Al Jazeera",
-      "publishedAt": "2027-01-02T06:01:19.000Z",
-      "via": "feed",
-      "tier": 1
-    },
-    {
-      "title": "\"World War III,\" strike by the most powerful bomb and the possible elimination of Khamenei — what is known about the resumption of the war in Iran as of now",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQLUJSenN5bk9SMl9VWWR2ZHpyLTg5d1pYRGprTnhMSU1ERTlaY1lTRHRfM1JVXzhFQktwaFV6c0tTaWtHanRXOHhMbURRT0Z1ZXM2bGRzdmx6Mko2TTFCVkQ1YkpsOTNVR0s3Um1GS0k5LUNRcDdsalE1bGY3QWRldVdOWVpTVXRDWmpHWWpSNnE0QTRyV2VLTXB4M2x5MG5HZmNCZGtNdlZJM0d1T2pzMnYxZmVGUk16MWNJMURTQVNvNEd0TW15d1VTajlxN3J2bU5EYVVQZXYzNkdyOUNvTFJsODJJb2VOcmpxbERLdlpYdUpZYndlcWZDeW9nUzQ0dy14dtIBgwJBVV95cUxPWWdTc21obFdOcjNoNFloOHhNWnEyZGJhNmNOZWZiVnEwVFR2NE1RdGs3cXlVZENlenc4LVhXeDU2OGNiUnB3N0hlcXJEdEF6Vi1IeUhkRXBFbXg1dEcyTS1GcDVjbkZjNlFJUE1Yc21NRGFtZlZLNWxQWV9PNnl0LVNvTzNCYmFxakZMbDRqcEFnbE1ILVZDcHJGUVVIX3JBUmJ5OUxwQk5qdHVjQklkNG9KdWlnZENYbVVsb28zY0JNZmdONS1mRENpdkZIUTBDc3kyUjNNX1lvTlpNYWstSXVKU3lHOUl6MWVYN0Jrdmp0aDBoUjBTcVlLTkVMSHlQQzlj?oc=5",
-      "publisher": "Українські Національні Новини (УНН)",
-      "domain": "unn.ua",
-      "publishedAt": "2027-01-02T05:58:26.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "khamenei.ir",
-        "license": "CC BY 4.0",
-        "subject": "Ali Khamenei",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Why did Trump attack Iran now?",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSm1Yb2VSZE9UQy1EZ3NKeEdyeGI3ZllZcWx2azdhOFowaVdzbkNBMWNQTjFJeDRCdUpXSVhJMFVQQ1NsSFdmOV9XV2plWHdEemxmWjZhUUdGeElqdl85bG5HR2w0N3pVbzVXN0pxVHBROWhmWUZWbHRqNTFLOVJGemFIMURkZ9IBiwFBVV95cUxNbXdFLVhzV0wtMEZuTjdmdEQ0UUc4Vk5RVzhldGwyS3pKdWxWZkhMbWJlQnlPR0lZYWN0TDFkZjNuYlpVR0FOb2dyZl80ZDBzdWpfT2ZKc2wzeF9aN2dlZ3ZEVXZSTkUzekdoaXYyaEVCNzh5M015SFh0dERUQk8zY3lQVFFwTFVUeDRV?oc=5",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVozaS1CYk1iZmh1cE5OSWxmb3gyd0hOd2pwbHNKX2x0VHg3V2RXU0xkaHU0TEd0ZHowcGpMWVhUem1RSElpLU9YenNLQWRoX2lXSUpqYnBpekIxWWl4bVNfR25MaGotMFphZUs4V0xWekRYemstZnhxOHZtUkQ2Tkh2SmFNZGNPOGQ4UzA1eW1ScTJ6U0twWlo1cEV5QXNuZ2VVUERGV3dhX3dDRWtNdEwwUUfSAboBQVVfeXFMT1NKWU5KX3FKaDNvQnNZX0VSV2dHbERGcjZkTnFpaVpkMVVLMEpUUnh4T21tT0ZnNGQwQk42OGxQaDlVa3V0YWxOaWRXSTJNRkUzZDhhWXQ1aDJwanRRM3Q1eVhlTVRUeWlzYUpPNlJackduQkFGdlJmQ1VrS0h5aEctSkM4UU9pT0NYbGk2b202aGJDd0pWNVRWYUtXeGtVc3R1R3QzdTJ5NWpNZDVlNlQzbjNXS2V0SXB3?oc=5",
       "publisher": "Al Jazeera",
       "domain": "aljazeera.com",
-      "publishedAt": "2027-01-02T05:52:32.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Foreign Office issues Middle East travel alerts as Iran war resumes",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMDh4ME15MlNlYXFqbGJXallhQWh0S2NMZWtsZ3dtbnZSZGh5S0dnejlzenRicWN1ZE9yTjJlUTF3b01OeW9lSmxGRkFwS2U3MXBrc3hzclg1ZEVGc1hDMENBb2puZWotV043SlBLVm82dkk5eEFuNXBfVEYwNjJCanZjdmZFd2pXdl8ybk95dTZfSGlHVE9pY2tEc2VLTl9D?oc=5",
-      "publisher": "Travel Weekly - Home",
-      "domain": "travelweekly.co.uk",
-      "publishedAt": "2027-01-02T05:46:00.000Z",
+      "publishedAt": "2027-01-02T14:03:45.000Z",
       "via": "gnews"
     },
     {
-      "title": "US and Israel attack Iran, which immediately retaliates",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVC13V0toSHhCSDVqbWwzYktxQlVIclFncVJ4MDBCVE1oc1ItQ1kzT0g3d3pvbGsyNG9CWWxuUXB6NURSWlpremZoTkZocVZrMnRmOWVXT0NDb005TU1yazEyR2pUakVFRG91b1YxMTloZVJYQjJuYjVmU2F4V1Vla3VUTkE3UUtyc0NGZkZCVkJtLVRBdllXNGVHUU0yYTBETWx0TDBfb21Jelk?oc=5",
-      "publisher": "Belga Share",
-      "domain": "belganewsagency.eu",
-      "publishedAt": "2027-01-02T05:44:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "What we know so far about US and Israel’s fresh strikes on Iran",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
-      "publisher": "South China Morning Post",
-      "publishedAt": "2027-01-02T05:36:03.000Z",
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T14:03:39.000Z",
       "via": "feed",
       "tier": 2
     },
     {
-      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYk4xU0hqRUloNnhvcW5VSjhfYzFmcGlsZ2pKUVFuYXJUbXNqTjBwTS1jbExwbXVWa0VXTzdFS09VdWNGNkc5bU54eVY4U0JKT2VfMG1XeWhWNlBMNXVMUE8taWt2bHFtdG81b0dIclM0bE5hbDNITjRocWZWQlVrWGZlNXIzVlA4eDJnbjR0WElLTm9ueGtMaG9TSEdFalF0VDVSYVNuRXg?oc=5",
-      "publisher": "Geo News",
-      "domain": "geo.tv",
-      "publishedAt": "2027-01-02T05:32:18.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Live - US drops ‘mother of all bombs’, Iran claims hits across region",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ2NBSEhYQ0l2NzQxZmZsTUo5TXFIVVdxMWxaV2pTb1NVWnNocGZTTlB2SDhGNlh6S3JhRHNocVY1NUNtZXB6WVN5ODQ3eTJDeFpxMUhuY281UVBiOHc?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2027-01-02T05:29:11.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Analysis: Why have the US and Israel renewed military strikes against Iran?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSy1JNmdLUW1DT0QtS255V3ZvMDUtMU1rbGktcW9OQlNSLWlXdHQ4dzJrd0JHVEhxZlV5N29BUDcwUFcyZHFlaFFFOVlWQmk1ZmlRQjRFaFZ2eWVUb0JZb3haMG9hUWRkM0Jkc3FZZDNLSUtSMDBNOUNLbGJ6OWJnUU9ULTJVZGZqdmVaOEpKcmJET2RqaC1hSkRkLWoxeENCUkRudzAxQll1dmcwNUE4SVlMbWlka2tuVnB6cWFSMW0?oc=5",
-      "publisher": "CGTN",
-      "domain": "news.cgtn.com",
-      "publishedAt": "2027-01-02T05:25:53.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IRGC Lists Enemy Targets Destroyed in Counterattacks",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWlFN1Jla3QydXVBMzc2SUk1RjRQdGM0eGVEblNHM3liMU1aR0hTUklldGVtMTdGcmdtbmJ3aXBwQ2RpNjZPVW9TRUxjZC1nTkVtdFZFcmlCVWkyY19Gckt4bG9Gd05nZlhEaFpiWHN2WWdhWmhna0h2aW5qTVNwMkFhekcyMmU5eEZUbFNNVzJsdjk3X1hUWnpRQ1h4YXpoMXNWaXlUX1rSAa4BQVVfeXFMT0ZMSmhIaUFWQjBQdm9nbmM1Mm1NeHlxQnJNQkVaeFpFemNfXzIyQjBWbVZnVUFPZnRwRno5U1ZscVBiSktoTW96VXJDZzhQX3dRTDVnSnVkOTlzbHBfVl9IVmFvbWVlZnpUT3RnN2RWTkhGVGtUVWFrSzFRSVZnSUg5aVM0MFlJc3BYNTZXclZ2VnU3Y25Wb3ZkcFRSRmJoeUY0ZlRVTV9BR0ZudEln?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-02T05:25:36.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IRGC Conducts Fourth Wave of Counterattacks, Targets US-Israeli Military Facilities",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdEx1X0FUSlpwNUNzampULXNYaG5PU0dLMl8xbnl0T2hFMHBjQVRsN0JtcFlJN0JKVmNmRUt4Uzh3YUVneE1EWjJKOUhQOGtXQ1dJTXB2NVd5YTdRdHZyd1JTbzA4Tkt1c2JiU2d2SFN6OGNXcmwyQUtXaGxNdnJReDRaZDZsV3ZmZHItV3c2em42SG56WFJ2RHc0ZzVaVUhERW9YREQ5QjRYaVJOa00yclFBSXRLOHVEZFcxWXBnWTJQbnR4WUxabE41WFA1Uzcw0gHWAUFVX3lxTFB1VlR2cURJY1dPM2Jfbzc1b3FZNW5xQW5VdXVjZkJLZWJ6Q3Ruand3dkhBR0xsZkFGTVdOU09uQjFEcTJrdGwxMFJXdEo3a0ZDV2ItQ1k4bS1hTWR6c3lNTDVRVl9TbUtITUhfOTg4LUhlclZPdUs3YmkyMmFEM0F4XzZ5N0hSMTFaX0YwUllqcEJRQTRGSjV1eFE3ZV9UMlhhNEdtdExUMUYzSVFJaFJxdmI1UkVETXc3bEFOM0dhVVNfb0lsaWNvUjhWOE8wdjJOZ3ktWmc?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-02T05:23:11.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY04zUDVZVnlyTmhSdklQZGhzSWd6VVd3dE9qZGdJbU9EdGhoeXlDWERuRk5iTHgyWlB6ZWtpc0NpdVRwaDdXS2ozSTI0SU5DVkdpUURTZC1wVXJfQ3BJNFNKdU1jVlBYSDF6QnlHUXFHMXZLYUVDMGZyT2hMVEhZSzE3a2h4alcyVWl3dA?oc=5",
-      "publisher": "The New York Times",
-      "domain": "nytimes.com",
-      "publishedAt": "2027-01-02T05:22:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Sick of Iran’s ‘brazen conduct’, Trump comes for Khamenei in the dead of night",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbW9KT2I1THRjMjJOdTBLUjBVak82bU1GSVM3T1JlME8yT3paandhRVRpUkR6OVJaS3ZnVWR5amExajlMWmtUTXg0STNsS1poM0tOWHpXTzJtYnp0TVBVSFdXdDZSa3l1VU8zQjQ4YV9kQWJaM1NYZjFtQnBRVzIxS0NSSDJITmZ1TS1ZY0s2aDNkMW5lSnhzUVoydFVkVlhyXzRqbkpndw?oc=5",
-      "publisher": "The Telegraph",
-      "domain": "telegraph.co.uk",
-      "publishedAt": "2027-01-02T05:17:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Video: US releases footage of renewed strikes on Iranian military targets",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BREFwMUE1U3h6dkNkM2ZHanFBZEZieU5UeXdJYnNWZnpSY1VNWkU2dU1lOTFId3JaT3c5OV9xTUFWNEdIRWZGNXJKc3hhS3RxbFE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2027-01-02T05:14:17.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US and Israel relaunch campaign against Iran and target key leaders | ITV News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaHotcjkxSTA4TFNjenpWUFZ1dXdiSEUzalBydWlaOFlIdlJPTHhTZEQ0NHZqYWxyaG1lakJ2bmRNRjc0SU5RenNlZVJKREZpYXB5TmFlUjRxT2lrdHczdHBjY19YSE9pcjZWT1hJd3ZYVXBCZ0RoT09FVkJ1a2NxTWNPU1Z2QWxFZHh5aWtuUjMxNU5OUVZkRWhXOEY2bmh5aG51RmF3?oc=5",
-      "publisher": "ITVX",
-      "domain": "itv.com",
-      "publishedAt": "2027-01-02T05:12:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran protests erupt as US-Israel strikes target Mojtaba Khamenei; Tehran vows retaliation",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMTltNF90QkFMekR2R3QweEhwOGxqaE4tMW9xWWNxVzhka0FlTi1HM0dhSkhmNXBmU2FhaGdGZV96UTlydVhxb0dBbjdKOHFFZjFIbEpELXNNeW9Qc0d0MkZCbk5UQlNOUXlOS2tsYVFXaDZnSWFadGJ5SnBaX1lYZ1lZS3RIV1JpaEtNS3BIcHVHTE51Z1hPYWVDTVp3Y3JBaUswYk1RVWtTTlU1YTh4ZG14N0JKSktqVmNmYVItUQ?oc=5",
-      "publisher": "Open Magazine",
-      "domain": "openthemagazine.com",
-      "publishedAt": "2027-01-02T05:10:12.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/960px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg/330px-Ali_Khamenei_Nowruz_message_official_portrait_1397_02_%283_x_4_cropped%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_Nowruz_message_official_portrait_1397_02_(3_x_4_cropped).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "khamenei.ir",
-        "license": "CC BY 4.0",
-        "subject": "Ali Khamenei",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NVU5OW5uU2hOb0RMQmxkQmtIQWU3LUx2OFc0c3cxVVRaejlJZUdJSGhsbGlNdkVVSjRFWEJnMF9oMXlJalJxMG5wVGtueVJEMXpaaXZSRFBEZERLNFFPZG1UdGxTSlJNS3lWbHpyODFydThJemtlajBhT25EeFE?oc=5",
-      "publisher": "The Japan Times",
-      "domain": "japantimes.co.jp",
-      "publishedAt": "2027-01-02T05:03:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran fires missiles after new joint US-Israeli attack",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
       "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-02T05:01:23.000Z",
-      "via": "gnews"
+      "publishedAt": "2027-01-02T14:03:11.000Z",
+      "via": "feed",
+      "tier": 1
     },
     {
-      "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
-      "publisher": "CNN",
-      "domain": "cnn.com",
-      "publishedAt": "2027-01-02T04:59:35.000Z",
+      "title": "🔴Andy Burnham has called for \"restaint on all sides\" as Donald Trump warned renewed military action against Iran was \"not finished by a long shot\".#NewsForYou",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWmNPeU1GYzZlaHNrcTFKWXZTdTZhM3luajBWUTFaaU5FS0VxSFVIUEZBWUJuVFVyb2l0aG1INi1rc2hDN2hGMzRfa1RtcV84SkNBTnVzZlAtZE1VdVdBUU1HeDRkNjZQUElhWHh2TERNaDRMQW1tbkliV1Y0TTJHTWV3YXhBbGE0RnlvbDJKWlo0ZUtvcENUYklWMEhaR2R2VjVqVEVUMXh6ZUY2dGdNMzNlMGszbU1YYW1NNkRlMDBlUG1Jd0h6ZURTRXZ1WXJBQXRfUkJfVXR0VmVyRjdQU2R2bkI2QQ?oc=5",
+      "publisher": "Facebook",
+      "domain": "facebook.com",
+      "publishedAt": "2027-01-02T14:01:18.000Z",
       "via": "gnews",
       "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/960px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/330px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
         "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
+        "author": "Prime Minister's Office",
+        "license": "OGL 3",
+        "subject": "Andy Burnham",
         "kind": "person"
       }
     },
     {
-      "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
+      "title": "Reaction to renewed US and Israeli strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
       "publisher": "Reuters",
       "domain": "reuters.com",
-      "publishedAt": "2027-01-02T04:59:34.000Z",
+      "publishedAt": "2027-01-02T14:01:11.000Z",
       "via": "gnews"
     },
     {
-      "title": "US and Israel launch attacks across Iran, Trump and Israeli military say",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdi1BWlUwT05TLTY1aVlmcDNQUlVUOFZiai1EajhDT2tGQ3JIUTFfMUgwTkdtQ1YzMEI4azZYektmTW5KYVJ0bjA4R3BqTHV1S2dMa0dELXNHbkkzQ1MwVlI2RWNLOU8tVGd6bVJwdWl3Z1BzcG9UZVM5Mmo5bTRYTk1uNEhheEZHT1l4ZHN4Q2JFYmY4X0JiWTJuS2TSAZwBQVVfeXFMTWJmeGNMTU90ek9WSlZRT3YtSzREakNmSE1IUW9SVkhxOGJfOFM2YUFQWHJxZlBacEZRbmV3NnZzb0NtMEpvb0pVbmNjS2IxamZpamVweEVTb2NaeThfUWVXWmFDX0wxaUVwVFFoUkVJSTNTN2hWNFNFX1VNX1NSTXY0MXZfRlJjbjE1N2o0Ry1ELThaNjk4ZWdnTTBh?oc=5",
-      "publisher": "DW.com",
-      "domain": "dw.com",
-      "publishedAt": "2027-01-02T04:59:26.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Moab bomb: US, Israel launch fresh attack on Iran - Wetin we know and wetin be GBU-43 Massive Ordnance Air Blast",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KVzBia2xDdHcwVEVUbTVHRHA2eFVTS3RmeVkxT0tZU3lvMWFHSS1iOWU4bUVPa0d4NGJDLWgxNEluXzN2aXg1X0lSMEIzUUVJTXZUQVpBaWM2ZUVyUmfSAWNBVV95cUxOTzduUE5fYnJrdG1JVjlSR0U4ZmpZbXFOU2FGS0FQcHlNRnlSZWltXzBPZUtrM0V0dnl6V3RsbW1yQUNTWThqa3BsNDFIdmV6V0IxVFZpaFFKUkUyLXNST1JFWmc?oc=5",
-      "publisher": "BBC",
-      "domain": "bbc.com",
-      "publishedAt": "2027-01-02T04:45:44.000Z",
+      "title": "Aftermath of Israeli-US Strike in Iran’s Mashhad",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXpWdWxVak9JRGF3a2Z2Nzd5M2lwVTV3MWZtNEJsWC0tQWZ3eHB5bThZQkdIZ0Z5YlM4TUxsZnhkSUd1UnhqY1hycFlrSk54Wk5HQXZtR1A1c28wWUxwcE9Iemg0YUlUalZoWmF6S1ZTZ2xvTFJkOXVBTU5UdDJ0ZS04NDN1ZjJMX1BzSGtlWGZiOEVhV0xaZFU1RnhVVndxSlHSAacBQVVfeXFMTjZjVzFabmRpWF9HV24xUWZwSDY3Q0NZV0FvNmhOQWR6bnBnYnpwZldpQTM5MDVLVThEaV9MYWF3azBWdmFFdGctTUpWTGI1bWJ3YV8tM3F5VjFyWS04MlN1NXhDX19MUVdkY2dRSnZVanZRaGc4SGlyTW9oZTFZVzRjRmUyTmdUZ0VjWVVHX0dCSFRIMlpFeVF3c01UeGEzVUJWUkVWN1E?oc=5",
+      "publisher": "Al Arabiya English",
+      "domain": "english.alarabiya.net",
+      "publishedAt": "2027-01-02T13:53:17.000Z",
       "via": "gnews"
     },
     {
-      "title": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTFiZkhtMmZ2eVF2Y283bjh0OExZYlZWUFpKbll5VVFkdFdnRXZwZm9CTF9KTlJ3UGFfX2FnVnVNNGRBWHE5RmJJWThLdWhJZ2dWVTVBM19oNG43SnNtMVlNTFJWR01BY0puWG5MVW41b2VYRzVVZF9sTUllRUc4cE5abmRwdmhhT20tYm41N0Z5RnNZVDhYQVRrYkV2azNLenVkSDZYXy1aOWppMzRJYjhxcHZTTFNkNDZIQ3JB?oc=5",
-      "publisher": "Middle East Eye",
-      "domain": "middleeasteye.net",
-      "publishedAt": "2027-01-02T04:38:00.000Z",
-      "via": "gnews"
+      "title": "What is the ‘Mother of all bombs’?",
+      "url": "https://www.ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "publishedAt": "2027-01-02T13:51:36.000Z",
+      "via": "feed",
+      "tier": 2
     },
     {
-      "title": "Video - U.S. Forces Aggressively Strike Iranian Military Targets",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnViUzdXRnVDVGg2LUpkSlA4SXphZ3lYQ3NlbFFYX0NxNlZnRExSNWRfZWtoYzl5cG9UeS0wdWo1alBOOXdqTjlGaUUxRm80c096dGdfajNxSGlFYXZJNDEtUGFEaWZyQ2FnS0w3RE9QWUhEeDhUb2RuS2d5V2xxTTljZmlQSmxTR1ZVTmFqbWFmcVY4Wk5ydg?oc=5",
-      "publisher": "DVIDS",
-      "domain": "dvidshub.net",
-      "publishedAt": "2027-01-02T04:34:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IRGC Targets US and Israeli Military Sites in Fourth Wave of “Fath al-Mobin” Operation",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObjZ5U29PUTJUOWtxSTAwYUpYR2hVSy11TUhob3RwcG5Bb2FhbTFlWFpSd2ZCV2YzQWtFUXhtcUR3a1JvbjkzeUk0b1JFU1UwUU51Q0xLNGpUd3Y0VDRWUF9haWJpb1pvcFBQR1BNTnBvQzlDYVJ3WVNjbFdZenFKWlBVdEF6R1Z6TjdqTGdScGVmcV95X1lFalF1UzlQS2RBZUswd1RyQQ?oc=5",
-      "publisher": "WANA News Agency",
-      "domain": "wanaen.com",
-      "publishedAt": "2027-01-02T04:28:50.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Eyewitness captures moment US-Israel strike hits Iran",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXQyaDNFb2wtd190RjBfSTByc0J3bFNZNDFZXzJGMmVRelhiWk80UHBIZ2tjSjNFbEM0emdvOHdrUnVLYVRsWEllOEVqVkVoVnVzc29hejY4QWdSOTd6UUcyOG1tUjFkbklSMGtWY0g1ZkhkMUVpc0dNNWZtUnZVV0JVaUZibF96dHMwMk9NYTgzQXpYcElMQnVYRDBEeDhfX0phSHZB0gGrAUFVX3lxTFBKNk5BOEV4c2UyUFZxaVFkRmVfY2NNanhsWVk5bnhQTldOUi14ZHUxZzByZGdwQnhxZmdrQW5NVm9CZTNYXzhNclZ5eVVjM3VBQ0RUdGpwNnF1RVpuZmxaTVI0MTU2TnkzczRKQThwclhFb2RHLS1VTEpWMG55ZW55cEtBenBaYTYwOGpMTldVLTNGRmxiWUMxZktMbzRSM0xUVmk1emRjamVlaw?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2027-01-02T04:27:57.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump says possible link between Iran’s alleged chemical weapons plans and Washington plot",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ueFUzd2NkY3NOSU5kaTdaODYtR0czcGFVbXB0bjhrc21ZTDFYMWtCQTFqM082dU9rTVZfOWhGNzVuNE5HYTdfYk5qTGdBS25VZ3c?oc=5",
+      "title": "Majid Ebnolreza, Iran's wartime acting defense chief, killed in strikes",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BYTNITXhzY0hUUXZtcUVhandFdEU5bHhfSzctRHBPcU9wWXY3OGRwS3VVekJ6SWppZGlnTFFhN0ViSC1XRzZwUzFPSFh0Vnd3T0E?oc=5",
       "publisher": "Iran International",
       "domain": "iranintl.com",
-      "publishedAt": "2027-01-02T04:25:06.000Z",
+      "publishedAt": "2027-01-02T13:38:17.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82Tlo2eEF0Q2k2M3RiR2ljTmJoM3hqUnBpbVloWnNzWVdlT0hLY1lVZXJfTGw3b19aV1pFeFFpZ2dCeEN0S1lRNFI3YnNlSmVsVDU4UzFBTFliWEk?oc=5",
+      "publisher": "BBC",
+      "domain": "bbc.com",
+      "publishedAt": "2027-01-02T13:33:15.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jeremy_Bowel.jpg/960px-Jeremy_Bowel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Jeremy_Bowel.jpg/330px-Jeremy_Bowel.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Jeremy_Bowel.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Nick from Bristol, UK",
+        "license": "CC BY 2.0",
+        "subject": "Jeremy Bowen",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Fresh strikes against Iran will achieve little",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVBlczFfeTIzVGl5SUg4bUZpdjBMbi1KREhaNHA4ZExZajBaMWRCcU5YOGtEVXdlU185WjRwM1UtYnBhaHdCN0hOLWNqN3FFMXVlMDVaVjl2V3M5Q2tEOGVaYjBOelYxbk9FdDYzeElVeUxuaFNTNldtZzJKRTNwaUp6b21KdWkyZ0ZBOVdKVVIzMkR6NG1sOWZHZlhoc1ZsNUJFV3dnLW1QZw?oc=5",
+      "publisher": "The Economist",
+      "domain": "economist.com",
+      "publishedAt": "2027-01-02T13:29:38.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+      "publisher": "AP News",
+      "domain": "apnews.com",
+      "publishedAt": "2027-01-02T13:23:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkZvVTRyaTBPUExRZjBJTzI5dWo4LXVtREI0eVhjTzdXSk1WWVB3Y1JOOC0yanJrcm92ejU0NGZKbU5iY3NpVmNKTGNub010UnY4ajNabmttUFJjR3NrMlFJMDVGcjROZGZYQ3BqcXZSc20xRmtKc1dzM0lDa3JzdnFQbkFwRUdTWmlNQ3dnSU5LQmZhTFlzU3pHenhsUTU2S244cXVoY1RIeElVbVhnWjNJQdIBuAFBVV95cUxQNmJ6X19DLUw4TGR3T09DUkROS2UyZ2d0QTdNSW1FaHhSTGNlWW53blJOZkFObUJVY3lPaF9taGJDT3NqaXppMzhnZV93TC1senJWOVVDQjV6bTdIQmNPZHFTcE5sb1pZaEJiUnhCaWxwU0tiRWpialFsTjc5emV0cVEzUmFYMkJGOW5MWGQ5MUZzbVd0YS1sRnpVbFVvaHN2ZzFCMERnZldOZElpbVdjT19aRnUzTXJ5?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-02T13:19:45.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -1551,27 +1620,11 @@
       }
     },
     {
-      "title": "IRGC: Israeli War Ministry, US Military Facilities Detonated in Retaliatory Strikes",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSnVGRFI0NGZIT0FGcmVXeU5oSHJEX0cxTDFSUEY0VHNFN1BoUnhqUzA1MHI4TngxYURuMG5YdGRfY1dESU1sMWQzcGxkSVdRWHU0cGhWRjVQbU5YYnVyWHhfZjlWVmZGQ1prX0FZTll2MXpzaTB3SHdzWk1JQk96QXp3ZDduVXJkUWNQZXE5aTlUN0FVUVhic3hBbXcxbTFUMWp5X2REeGJwUU1xX1B1RG9PaWYwZnZNR3N0akFaNXZSZzRCNDU5ZThvT1BiRUHSAdQBQVVfeXFMTTdlYVZmNG10WEVVNjNXeGFlMXg0dGtQWjNSYVE0QmVQbUR2X1IzS1pPdE12dGtuM0N5NnVqaEJwWm1JVGFHMXFuVGc3bDJvVTJmc2xrZExSQ0V0eWpRM0Q3ZnV3WkZZbC1FdG5hanZiNU9hNTNTd05ZX1IzaDdYMm5ROFBfY0s2Y2ZkQjZvejF0bTVXbmpFT3lTdTZZQWp1N0ptTjRkNjBiemE5dkRmcFVJdHdPZmtjVnUteWNqM2tCXzRMR3BETDlsMkQ5WkdRY29Zb0Q?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-02T04:23:03.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "IRGC Conducts Heavy Retaliatory Strikes on US-Israeli Targets in First Wave of Operation ‘Fath ul-Mobin’",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdXFXTDBnQVZGQWJDaldWc0tnbUctS2EyOGF5TkhpVFRSSXhHa0NsQkZ3YXVhRk54dzNGSnZmVG53UkpEQTZjWXhIQWZFaXB4eHlYNWg5UlpiblRPZExPeDhyazFzQ0VxRlRhTnlTZ2VzeGFOV3BvV21nbURPU05IQm9ZX0plbGhWaXJwdHRDVUliWDRYRTE4Q0lRblNyZnBLX1ZIRXNtMy1kZFg3eGRrTUpCUE9vTTAzcG4xNVlENTZYRnNnN2VxZ2JLbTdXV0p4NmFNa0xxS0dCT3JwcDZPb0EwY0czVW5SNDZj0gHwAUFVX3lxTE5pUXNfdXdhU0lXTi1XMEdGOEpoX0xEWkVja3dvU09oR3JveU1tV1dTQlNUQlI3cmhwQ3pmUHl1eXZ4OEdZRUMyMTRmRTBQdTNMODZKaEUyQnB3eUpsVmRpLVVaRlJxUUtPUFNTMXBiZDNiNVB2TXpWS25nRjN5RDBObFBHRGxENDZsWHFSMFpwUG94cEVBVmg0QkhMM0lWWThpOTN5ZlJxOVVtQV9NZjRSOWRuYVgwOHJaT0tKaXBKbXpnZlk5bEI0LWotLXFHZzNGUFdxbTdtaGRTODhFOVhYdkRRMkNLYXdUYTlQNXhBcw?oc=5",
-      "publisher": "Tasnim",
-      "domain": "tasnimnews.ir",
-      "publishedAt": "2027-01-02T04:22:59.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump drops ‘mother of all bombs’ in major attack on Iran",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaGU0NUN4cHI0U3dUT2xnNkM3ellVQ2ZrdlNTdmY2dkxFWVhNUmZ5ZC1EYlA4SlcxU0RfOUNRMERsQTRHMml5OUxTcVdzM1lPeHRvVWhXd05aV3VKTE9hbEJkMXhuQnc4Y1FQVFRKY1JWMkJTbEFnd25iUTd1VXlpYmJEdGo0RVk2YVRINVFVX01ZRnMzNExpdmdWa244RVBybDhxbQ?oc=5",
-      "publisher": "The Telegraph",
-      "domain": "telegraph.co.uk",
-      "publishedAt": "2027-01-02T04:21:00.000Z",
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmdtSnhhM0xmbXpzSjFMT241bnU4a1RMTXBMZmtDdjd3NjFabGRadWVFWEtFN3VaTEEyVjlweVVpMHAzYzNkbmduaHA1aG9mNVRDMFBkbmt0ODhmUk00V0I0MWhKTW5ZRHRBM2VxMFByeTFLcmVXRDVnQzlJT0daTU9RZDRsN2VhQTlmc3g2aUgwY1lCX0l6ZHd0YUI5Ymc?oc=5",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "publishedAt": "2027-01-02T13:15:00.000Z",
       "via": "gnews",
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -1585,11 +1638,77 @@
       }
     },
     {
-      "title": "US and Israel strike Iran as war reignites. See photos",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjFrZUpEQ254Ni0yWjE1b2F2Y1U0T1pTbXNVZEtncF95QXlKTmhQRm1pWG9LdE1XZFoxQXBJWHhVcFRseXliRHNaUHBNNWJmUmN0YUpCdS1LRGEydlVaZmNxdVc3amllNTRvOFJLSGNxclpVOFNQdThvWkVEejBBYkNUdVFwV3JHeVg4VHR1d1NQaHFqX3l2bGhrZFhOeElNcmdjRUZLMThRZE9hX3FhM1JNZjFTZ2JtRUh1N1BReU5Ldnc?oc=5",
-      "publisher": "USA Today",
-      "domain": "usatoday.com",
-      "publishedAt": "2027-01-02T04:21:00.000Z",
+      "title": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+      "url": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+      "publisher": "Euronews",
+      "publishedAt": "2027-01-02T13:12:51.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Iran: US and Israel escalate war with major new strikes",
+      "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+      "publisher": "France 24",
+      "publishedAt": "2027-01-02T12:57:10.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Statement by President Costa and President von der Leyen on the situation in the Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelF4VTNJeUczVDg0TG5ySGVIZFhsV0J5YV90d2tyVTM3UGNBZVl0QWtnX1dMbnhGN0tMWG40MG1vNDBHbENrTDBPTzZBdTc5ZjJ3VUtSYzZwQU14VW5fU2Y5bzdmVV96R1Nfc3dLUWVXclNMYXIyQVV4aDZYMTVCNExQNjNVTldqSHlfQ0J5Y2dITkllVkpzeGVzTU1NVnFPS2ZpbUlSMFRXb0pqWThTTXAzUXlFdktjd1haVTZhYlhka1c5SnAyYmMyUjBiWlA5MjRURi1kazZHY1F3MVZ4LXNRSS1hNko1c3YyTjgwWG5NQQ?oc=5",
+      "publisher": "Council, European Union",
+      "domain": "consilium.europa.eu",
+      "publishedAt": "2027-01-02T12:56:40.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Death toll from Iranian strikes mounts as Tehran hits US embassies",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M3FuWTVCTFk0RmFGR1VJQTVBdldmSWtidW9aY2drU3hqQlVzdEs4SDdDOTBWc0VTSkVrV0xFQ0J5bjVia3Z6QzNpdDFlTGZLX2Z5b2psWkI?oc=5",
+      "publisher": "TRT World",
+      "domain": "trtworld.com",
+      "publishedAt": "2027-01-02T12:45:59.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Hezbollah breaks silence on Iran war, offers support without military commitment",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uNEdfaWJ1cElfMmpLVmZNUjFmejhqZW1LenU3MXotbFhsam15c2pKRXB3blhha3JpQ0pOWGJvWFowVXJKeWdvMUVUNERvQ0RzelphRVhB?oc=5",
+      "publisher": "Ynetnews",
+      "domain": "ynetnews.com",
+      "publishedAt": "2027-01-02T12:45:30.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US Iran War Video: US Releases Footage Of Airstrikes On Iranian Military Sites",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUW1MOGF2WFVGX1RRTjNhYXpnazctanZRUVpHVTZpdEVpWC1kRkNOaHoyVkFJMUUyRG9LZlp2RmxDLXNMOUQxaVJuVjE0X2FEalY0V0cyMXNWYWdJMDFPVWRZNVRrZmtvSnhCT3FTWDNxRGtyU1dTUEktQk5WQXd6eHRhRmIyVW5OTk9lalZwaGNLYVYtMWptc1oxVjNuYndRZm1VQVFGZHl6TVk4ekpOTElGODJPNkxhLXc?oc=5",
+      "publisher": "NDTV",
+      "domain": "ndtv.com",
+      "publishedAt": "2027-01-02T12:43:29.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+      "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+      "publisher": "France 24",
+      "publishedAt": "2027-01-02T12:34:56.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Iranian Missile Debris Falls in West Bank",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3czUnppWVJmWlk3Z1pINDJ1OTJodW1QSFpFdWtDY25BX0c1N3ZLREY4Sk1rdTA1QS03MExGeVphMlc3d0F6VS1aNW1pLTVTR2JYX3A1VnRCMzZjbFhMZ19SdnAzcUtvb0xSNFRhQ2NiYVNsT3FhYnBOTldfWG5PWW5HZC16Z1V1OWFYSFU5MXRKSnVHakZqdFB30gGfAUFVX3lxTFBnYTZEb191RDJXcFFmd1ZUTWJHbklYN3l1d1RGZW83QWJVNTJvLVFjZGg0MW94eXY0UkE5NWZEWGZpUUdBREVpOUtLTDctNkJwMm8yRFN6MjVERFh2Z05fN3cwZjc4NlJRTlh4bEZLQUpCR0ZMRzNVOUVtV2pqMXV4SHktUGQyc3VkSjhVaGE5WlpWbUlxWnVtMHUtV3pBYw?oc=5",
+      "publisher": "Al Arabiya English",
+      "domain": "english.alarabiya.net",
+      "publishedAt": "2027-01-02T12:31:54.000Z",
       "via": "gnews"
     }
   ],
@@ -1606,25 +1725,46 @@
   ],
   "videos": [
     {
-      "title": "Escalating Strikes on Iran Open New Fronts and Threaten Regional Security: Analysis",
+      "title": "At least 97 killed in renewed US-Israeli strikes on Iran as Tehran vows continued retaliation",
       "channel": "Al Jazeera English",
-      "videoId": "GvJ99pZc9q8",
-      "url": "https://www.youtube.com/watch?v=GvJ99pZc9q8",
-      "publishedAt": "2027-01-02T07:48:02.000Z"
+      "videoId": "HfkdjSF65OY",
+      "url": "https://www.youtube.com/watch?v=HfkdjSF65OY",
+      "publishedAt": "2027-01-02T14:30:38.000Z"
+    },
+    {
+      "title": "LIVE: Trump, other US officials discuss latest military action against Iran | DW News",
+      "channel": "DW News",
+      "videoId": "xerESP7EOq8",
+      "url": "https://www.youtube.com/watch?v=xerESP7EOq8",
+      "publishedAt": "2027-01-02T13:21:59.000Z"
+    },
+    {
+      "title": "LIVE: Iran war escalates: How far will the fighting spread? | DW News",
+      "channel": "DW News",
+      "videoId": "SqtGb6LqhC8",
+      "url": "https://www.youtube.com/watch?v=SqtGb6LqhC8",
+      "publishedAt": "2027-01-02T12:47:15.000Z"
+    },
+    {
+      "title": "Israel Reassesses Its Role in the Ongoing War on Iran",
+      "channel": "Al Jazeera English",
+      "videoId": "JVp-SwbVqBw",
+      "url": "https://www.youtube.com/watch?v=JVp-SwbVqBw",
+      "publishedAt": "2027-01-02T11:53:00.000Z"
+    },
+    {
+      "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News",
+      "channel": "BBC News",
+      "videoId": "-6bC0coOePI",
+      "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
+      "publishedAt": "2027-01-02T10:45:26.000Z"
     },
     {
       "title": "LIVE: Iran retaliates as US-Israeli strikes target senior leaders | DW News",
       "channel": "DW News",
       "videoId": "WmU72dTUnTA",
       "url": "https://www.youtube.com/watch?v=WmU72dTUnTA",
-      "publishedAt": "2027-01-02T07:27:30.000Z"
-    },
-    {
-      "title": "Rising US Pressure on Iran Fuels Fears of Wider Regional Conflict",
-      "channel": "Al Jazeera English",
-      "videoId": "23PzfOBu7Yw",
-      "url": "https://www.youtube.com/watch?v=23PzfOBu7Yw",
-      "publishedAt": "2027-01-02T06:15:02.000Z"
+      "publishedAt": "2027-01-02T09:29:39.000Z"
     },
     {
       "title": "US dropped 'Mother of All Bombs' on Iran in joint attack with Israel | BBC News",
@@ -1634,118 +1774,97 @@
       "publishedAt": "2027-01-02T05:22:34.000Z"
     },
     {
-      "title": "Trump says Iran attacks 'not over by a long shot' as Iran retaliates against US bases and Israel",
-      "channel": "Al Jazeera English",
-      "videoId": "pmLnjTbsjYs",
-      "url": "https://www.youtube.com/watch?v=pmLnjTbsjYs",
-      "publishedAt": "2027-01-02T04:55:18.000Z"
-    },
-    {
-      "title": "LIVE: US and Israel strike Iran - how far will this go? | DW News",
-      "channel": "DW News",
-      "videoId": "B17rqHdRpdM",
-      "url": "https://www.youtube.com/watch?v=B17rqHdRpdM",
-      "publishedAt": "2027-01-02T03:32:36.000Z"
-    },
-    {
       "title": "US and Israel launch strikes on Iran | BBC News",
       "channel": "BBC News",
       "videoId": "udgug5qRCf0",
       "url": "https://www.youtube.com/watch?v=udgug5qRCf0",
       "publishedAt": "2027-01-02T01:41:08.000Z"
-    },
-    {
-      "title": "LIVE: US and Israel launch joint campaign against Iran | DW News",
-      "channel": "DW News",
-      "videoId": "8xwcO22AsLM",
-      "url": "https://www.youtube.com/watch?v=8xwcO22AsLM",
-      "publishedAt": "2027-01-02T01:33:24.000Z"
     }
   ],
   "posts": [
     {
-      "author": "FRANCE 24",
-      "handle": "france24.com",
-      "text": "🔴 URGENT - Arabie saoudite, Bahreïn, Irak, Oman… L'Iran riposte aux frappes américano-israéliennes. Suivez notre direct",
-      "url": "https://bsky.app/profile/france24.com/post/3n64ayvcj4z2k",
-      "postedAt": "2027-01-02T08:07:00.000Z"
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "A new fast-tracked war powers resolution to end the Iran war will be led in the House by incoming Virginia representative Nancy Lacore, a female Navy vice admiral who was fired by Defense Secretary Hegseth without cause and went on to win elected office.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n64z5nfna32g",
+      "postedAt": "2027-01-02T15:19:09.393Z"
     },
     {
-      "author": "Al Jazeera English",
-      "handle": "aljazeera.com",
-      "text": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n64amisy4v2s",
-      "postedAt": "2027-01-02T08:00:04.321Z"
-    },
-    {
-      "author": "The New York Times",
-      "handle": "nytimes.com",
-      "text": "The U.S. dropped the most powerful nonnuclear weapon in its arsenal, known as “the mother of all bombs,” during its attack on Iran on Saturday, President Trump said.",
-      "url": "https://bsky.app/profile/nytimes.com/post/3n646tqptbc2o",
-      "postedAt": "2027-01-02T07:28:20.128Z"
-    },
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "South Korea expects limited immediate energy supply impact from Iran war reut.rs/4upwTsN",
-      "url": "https://bsky.app/profile/reuters.com/post/3n646nwxqqy2q",
-      "postedAt": "2027-01-02T07:25:05.000Z"
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "Shortly before he became prime minister of Israel, Gadi Eisenkot told his politically divided country that he saw no urgent need to strike Iran.\n\nOn Friday, 22 days after his swearing-in ceremony, Eisenkot joined President Trump to do just that.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n64ywdgoaa2s",
+      "postedAt": "2027-01-02T15:15:04.062Z"
     },
     {
       "author": "The Guardian",
       "handle": "theguardian.com",
-      "text": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-      "url": "https://bsky.app/profile/theguardian.com/post/3n645qpcg4h2j",
-      "postedAt": "2027-01-02T07:08:43.988Z"
+      "text": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "url": "https://bsky.app/profile/theguardian.com/post/3n64yf2y4l22f",
+      "postedAt": "2027-01-02T15:05:24.702Z"
     },
     {
       "author": "Reuters",
       "handle": "reuters.com",
-      "text": "With strikes on Cuba and Iran Trump looks past risks to his legacy reut.rs/49Q9Td6",
-      "url": "https://bsky.app/profile/reuters.com/post/3n645bqyvps24",
-      "postedAt": "2027-01-02T07:00:22.000Z"
-    },
-    {
-      "author": "The New York Times",
-      "handle": "nytimes.com",
-      "text": "The U.S. and Israel launched widespread strikes on Iran early Saturday, prompting retaliatory attacks from Iranian forces against U.S. military targets in the Middle East. Across Iran, ordinary people spent the night terrified as explosions rocked their homes. Follow live updates. nyti.ms/4ASs4K8",
-      "url": "https://bsky.app/profile/nytimes.com/post/3n64574e4as25",
-      "postedAt": "2027-01-02T06:58:53.942Z"
-    },
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "US Intelligence chiefs say Iran accelerating chemical-weapons development reut.rs/4C3OuJt",
-      "url": "https://bsky.app/profile/reuters.com/post/3n6445l7zsl2p",
-      "postedAt": "2027-01-02T06:40:08.000Z"
+      "text": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base reut.rs/4ats88g",
+      "url": "https://bsky.app/profile/reuters.com/post/3n64y4i3ecu2h",
+      "postedAt": "2027-01-02T15:00:36.000Z"
     },
     {
       "author": "Al Jazeera English",
       "handle": "aljazeera.com",
-      "text": "Democrats pledge congressional push against new US-Israeli attacks on Iran https://aje.news/d99wyc",
-      "url": "https://bsky.app/profile/aljazeera.com/post/3n643lljdj42h",
-      "postedAt": "2027-01-02T06:30:04.904Z"
+      "text": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks https://aje.news/wszl77",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n64y3klcx72e",
+      "postedAt": "2027-01-02T15:00:05.263Z"
+    },
+    {
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "President Trump said that Friday night’s strikes on Iran were “a much easier operation” after attacks in February 2026 took out Iran’s navy and some offensive capabilities. \n\nDespite the president’s claim, Iran still has much of its arsenal.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n64xuclkte2l",
+      "postedAt": "2027-01-02T14:56:02.320Z"
+    },
+    {
+      "author": "FRANCE 24",
+      "handle": "france24.com",
+      "text": "🔴 URGENT - En direct : Donald Trump affirme que \"si l'Iran avait l'arme nucléaire, il l'utiliserait en 24 heures\"",
+      "url": "https://bsky.app/profile/france24.com/post/3n64xc2drps2h",
+      "postedAt": "2027-01-02T14:45:49.000Z"
+    },
+    {
+      "author": "FRANCE 24",
+      "handle": "france24.com",
+      "text": "Vers un nouveau choc énergétique après les frappes israélo-américaines en Iran ?",
+      "url": "https://bsky.app/profile/france24.com/post/3n64xbabghk2g",
+      "postedAt": "2027-01-02T14:45:22.000Z"
+    },
+    {
+      "author": "The Washington Post",
+      "handle": "washingtonpost.com",
+      "text": "Twelve people were killed in Saudi Arabia as Iran retaliated for U.S.-Israeli strikes, Saudi authorities said, marking the biggest single loss of life in an attack since the Houthis struck the airport in Riyadh in October.",
+      "url": "https://bsky.app/profile/washingtonpost.com/post/3n64x572xp42t",
+      "postedAt": "2027-01-02T14:43:06.880Z"
+    },
+    {
+      "author": "Al Jazeera English",
+      "handle": "aljazeera.com",
+      "text": "An old enemy and new war: Israel returns to its decades old fight with Iran https://aje.news/a4tnx4",
+      "url": "https://bsky.app/profile/aljazeera.com/post/3n64wfw4vmf2n",
+      "postedAt": "2027-01-02T14:30:05.738Z"
+    },
+    {
+      "author": "The Economist",
+      "handle": "economist.com",
+      "text": "It is the third time since June 2025 that America and Israel have attacked Iran in tandem. But the aims of this operation are less clear and less obviously aligned",
+      "url": "https://bsky.app/profile/economist.com/post/3n64w76jevo2u",
+      "postedAt": "2027-01-02T14:26:19.000Z"
     },
     {
       "author": "Reuters",
       "handle": "reuters.com",
-      "text": "UN watchdog IAEA seeks nuclear safety information from Iran reut.rs/4usI6Zx",
-      "url": "https://bsky.app/profile/reuters.com/post/3n643co2mzz23",
-      "postedAt": "2027-01-02T06:25:05.000Z"
-    },
-    {
-      "author": "The New York Times",
-      "handle": "nytimes.com",
-      "text": "News Analysis: President Trump took the U.S. back to war against Iran without explaining how this round will achieve what previous bombing did not.",
-      "url": "https://bsky.app/profile/nytimes.com/post/3n63yhfbpl22o",
-      "postedAt": "2027-01-02T05:34:03.027Z"
-    },
-    {
-      "author": "Reuters",
-      "handle": "reuters.com",
-      "text": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say reut.rs/49Po6qE",
-      "url": "https://bsky.app/profile/reuters.com/post/3n63x4mm4ez2f",
-      "postedAt": "2027-01-02T05:10:07.000Z"
+      "text": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield reut.rs/49UBfP9",
+      "url": "https://bsky.app/profile/reuters.com/post/3n64w4y23ur2s",
+      "postedAt": "2027-01-02T14:25:05.000Z"
     }
   ],
   "incidents": [
@@ -1985,7 +2104,7 @@
       "lon": 51.5148,
       "intensity": 4,
       "reports": 7,
-      "outlets": 6,
+      "outlets": 7,
       "id": "evt_4b32da622aa03621",
       "type": "air",
       "sources": [
@@ -2020,6 +2139,34 @@
         {
           "url": "https://www.businesstoday.in/world/middle-east/story/choose-diplomacy-over-war-saudi-crown-prince-mohammed-bin-salman-urged-trump-to-not-attack-tehran-says-report-576808-2027-01-02",
           "publisher": "businesstoday.in"
+        },
+        {
+          "url": "https://english.elpais.com/usa/2027-01-02/us-and-israel-launch-new-wave-of-attacks-on-iran.html",
+          "publisher": "El País"
+        },
+        {
+          "url": "https://www.wpbf.com/article/us-military-drops-mother-of-all-bombs-on-iran-amid-new-escalation/74829474",
+          "publisher": "wpbf.com"
+        },
+        {
+          "url": "https://www.latimes.com/politics/story/2027-01-02/u-s-israel-launch-wave-of-deadly-strikes-targeting-iran-leaders-key-nuclear-site",
+          "publisher": "latimes.com"
+        },
+        {
+          "url": "https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+          "publisher": "wtop.com"
+        },
+        {
+          "url": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+          "publisher": "euronews.com"
+        },
+        {
+          "url": "https://www.cjme.com/2027/01/02/iran-launches-retaliatory-strikes-across-gulf-after-u-s-israeli-attacks/",
+          "publisher": "cjme.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/mojtaba-khamenei-targeted-us-israeli-strikes-1842406",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -2106,6 +2253,26 @@
         {
           "url": "https://www.dailymail.com/news/article-16406681/US-dropped-mother-bombs-Iran-time.html",
           "publisher": "dailymail.com"
+        },
+        {
+          "url": "https://www.oneindia.com/international/donald-trump-melania-jd-vance-and-marco-rubio-who-is-on-irans-alleged-assassination-list-8306571.html",
+          "publisher": "oneindia.com"
+        },
+        {
+          "url": "https://www.orissapost.com/west-asia-conflict-indian-killed-in-dubai-death-toll-among-indians-rises-to-26/",
+          "publisher": "orissapost.com"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/middle-east-war-reignites-as-iran-retaliates-against-us-israel",
+          "publisher": "freemalaysiatoday.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.in/israel-claims-mojtaba-khamenei-could-have-been-killed-building-it-flattened-report-909704",
+          "publisher": "ibtimes.co.in"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/trump-iran-nuclear-weapon-fordow-strike-1842414",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -2119,7 +2286,7 @@
       "reports": 13,
       "outlets": 12,
       "id": "evt_13f77d41e24cb2a7",
-      "type": "other",
+      "type": "killings",
       "sources": [
         {
           "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
@@ -2180,6 +2347,14 @@
         {
           "url": "https://www.dailystar.co.uk/news/world-news/drops-mother-bombs-iran-trump-38031228",
           "publisher": "dailystar.co.uk"
+        },
+        {
+          "url": "https://yalibnan.com/2027/01/02/israeli-officials-believe-irans-supreme-leader-killed-in-strike/",
+          "publisher": "yalibnan.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/trump-iran-nuclear-weapon-fordow-strike-1842414",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -2234,6 +2409,26 @@
         {
           "url": "https://dunyanews.tv/en/Event-Reporting/284",
           "publisher": "dunyanews.tv"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2027/01/trump-restarts-iran-war-massive-strikes-says-leader-may-have-been-killed",
+          "publisher": "Al-Monitor"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784648/us-israeli-aggression-against-iran-triggers-regional-escalation-as-tehran-launches-retaliatory-opera%20class=column-beyond-headlines-h-p",
+          "publisher": "presstv.co.uk"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
+          "publisher": "channelnewsasia.com"
+        },
+        {
+          "url": "https://www.perthnow.com.au/news/conflict/trump-restarts-iran-war-says-leader-may-have-died-c-23361649",
+          "publisher": "perthnow.com.au"
+        },
+        {
+          "url": "https://bdnews24.com/world/middle-east/7kb3vesz3f",
+          "publisher": "bdnews24.com"
         }
       ]
     },
@@ -2280,6 +2475,72 @@
         {
           "url": "https://www.dailyexcelsior.com/us-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
           "publisher": "dailyexcelsior.com"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2027/01/trump-restarts-iran-war-massive-strikes-says-leader-may-have-been-killed",
+          "publisher": "Al-Monitor"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye"
+        },
+        {
+          "url": "https://www.moneycontrol.com/world/supreme-leader-mojtaba-khamenei-s-fate-unknown-us-israel-agreed-on-iran-strikes-in-florida-says-israel-article-14115421.html",
+          "publisher": "moneycontrol.com"
+        },
+        {
+          "url": "https://dailyprogress.com/news/nation-world/government-politics/article_e4f3e54a-379e-517c-bcc9-e50442f89cb4.html",
+          "publisher": "dailyprogress.com"
+        },
+        {
+          "url": "https://www.chicoer.com/2027/01/02/us-iran-strikes/",
+          "publisher": "chicoer.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Natanz, Iran",
+      "lat": 33.4964,
+      "lon": 51.9266,
+      "intensity": 4,
+      "reports": 8,
+      "outlets": 8,
+      "id": "evt_c8b63bf3db51fc29",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://legalinsurrection.com/2027/01/us-israeli-strikes-target-irans-supreme-leader-nuclear-sites-as-operation-epic-fury-resumes/",
+          "publisher": "legalinsurrection.com"
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/saudi-qatar-news-live-updates-us-iran-israel-aistrikes-middle-east-conflict-kuwait-riyadh-flights-west-asia-latest-101798895849690.html",
+          "publisher": "hindustantimes.com"
+        },
+        {
+          "url": "https://www.oneindia.com/international/who-was-kamran-daneshjoo-former-iranian-science-minister-killed-along-with-family-in-airstrikes-8306771.html",
+          "publisher": "oneindia.com"
+        },
+        {
+          "url": "https://www.kake.com/home/live-updates-us-and-israel-launch-fresh-strikes-against-iran-as-unpopular-war-intensifies/article_94e291d3-edc5-490a-a723-6b3002b877ca.html",
+          "publisher": "kake.com"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/middle-east-war-reignites-as-iran-retaliates-against-us-israel",
+          "publisher": "freemalaysiatoday.com"
+        },
+        {
+          "url": "https://www.prokerala.com/news/articles/a1856595.html",
+          "publisher": "prokerala.com"
+        },
+        {
+          "url": "https://www.citizen.co.za/news/news-world/middle-east-erupts-iran-retaliates-us-israeli-attacks/",
+          "publisher": "citizen.co.za"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/saeed-jalili-killed-us-israeli-strikes-1842445",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -2302,6 +2563,10 @@
         {
           "url": "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted/",
           "publisher": "dailycaller.com"
+        },
+        {
+          "url": "https://www.wcvb.com/article/us-military-drops-mother-of-all-bombs-on-iran-amid-new-escalation/74829474",
+          "publisher": "wcvb.com"
         }
       ]
     },
@@ -2336,6 +2601,18 @@
         {
           "url": "https://www.ummid.com/news/2027/1/2/mojtaba-khamenei-likely-dead-trump-after-renewed-strikes-on-iran.html",
           "publisher": "ummid.com"
+        },
+        {
+          "url": "https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+          "publisher": "wtop.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/riyadh-missile-debris-deaths-us-israel-iran-strikes-1842419",
+          "publisher": "ibtimes.co.uk"
+        },
+        {
+          "url": "https://indiapost.com/at-least-97-killed-389-injured-in-us-israeli-strikes-across-iran/",
+          "publisher": "indiapost.com"
         }
       ]
     },
@@ -2397,6 +2674,66 @@
     },
     {
       "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Anbar, Iran",
+      "lat": 26.7908,
+      "lon": 62.7736,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 3,
+      "id": "evt_6a26810af8c6360d",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.dailysabah.com/world/mid-east/us-israel-launch-fresh-strikes-on-iran-target-supreme-leader",
+          "publisher": "dailysabah.com"
+        },
+        {
+          "url": "https://krmg.com/2027/01/01/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/",
+          "publisher": "krmg.com"
+        },
+        {
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784646/3-soldiers-killed-14-others-wounded-in-airstrikes-targeting-army-base-in-western-iraq",
+          "publisher": "presstv.co.uk"
+        },
+        {
+          "url": "https://www.apr.org/news/2027-01-02/alabama-developed-bomb-part-of-latest-wave-of-trumps-unpopular-war",
+          "publisher": "apr.org"
+        },
+        {
+          "url": "https://sana.sy/en/middle-east/2373203/",
+          "publisher": "sana.sy"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Abadan, Iran",
+      "lat": 30.3392,
+      "lon": 48.3043,
+      "intensity": 3,
+      "reports": 3,
+      "outlets": 3,
+      "id": "evt_6193fb0d3a16f073",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-and-israel-strike-iran",
+          "publisher": "Al-Monitor"
+        },
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html",
+          "publisher": "oilprice.com"
+        },
+        {
+          "url": "https://www.dailymail.com/news/article-16406975/iran-oil-price-surge-16-percent-trump.html",
+          "publisher": "dailymail.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
       "category": "aerial_strike",
       "place": "Ilam, Iran",
       "lat": 33.6374,
@@ -2450,6 +2787,10 @@
         {
           "url": "https://www.fox5ny.com/news/trump-us-israel-launch-new-strikes-iran-2027",
           "publisher": "fox5ny.com"
+        },
+        {
+          "url": "https://www.ibtimes.co.uk/iran-accuses-us-israel-minab-school-ruins-bombing-1842448",
+          "publisher": "ibtimes.co.uk"
         }
       ]
     },
@@ -2463,7 +2804,7 @@
       "reports": 2,
       "outlets": 2,
       "id": "evt_365ca0f0c887778b",
-      "type": "artillery",
+      "type": "clash",
       "sources": [
         {
           "url": "https://www.foxla.com/news/trump-us-israel-launch-new-strikes-iran-2027",
@@ -2476,6 +2817,10 @@
         {
           "url": "https://dunyanews.tv/en/Event-Reporting/284",
           "publisher": "dunyanews.tv"
+        },
+        {
+          "url": "https://www.tribuneindia.com/liveblog/world/us-iran-war-live-updates-nearly-100-killed-389-injured-in-airstrikes-says-iranian-health-ministry/",
+          "publisher": "tribuneindia.com"
         }
       ]
     },
@@ -2543,7 +2888,7 @@
       "reports": 2,
       "outlets": 2,
       "id": "evt_0be5d0df6b91ea5e",
-      "type": "artillery",
+      "type": "clash",
       "sources": [
         {
           "url": "https://www.theepochtimes.com/world/trump-says-us-launched-missile-aerial-and-drone-attacks-on-iran-6143689",
@@ -2552,6 +2897,10 @@
         {
           "url": "https://yalibnan.com/2027/01/02/u-s-and-israel-launch-operation-true-alliance-strikes-against-iran/",
           "publisher": "yalibnan.com"
+        },
+        {
+          "url": "https://www.islamicinvitationturkey.com/workers-killed-as-attack-damages-mammut-factory-in-iran/",
+          "publisher": "islamicinvitationturkey.com"
         }
       ]
     },
@@ -2632,6 +2981,10 @@
         {
           "url": "https://therightscoop.com/big-breaking-trump-orders-new-strikes-on-iran/",
           "publisher": "therightscoop.com"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-and-israel-strike-iran",
+          "publisher": "Al-Monitor"
         }
       ]
     },
@@ -2717,7 +3070,7 @@
       "reports": 2,
       "outlets": 2,
       "id": "evt_d7c60b11738f912e",
-      "type": "artillery",
+      "type": "clash",
       "sources": [
         {
           "url": "https://www.samaa.tv/2087363244-iran-launches-retaliatory-attacks-on-us-israeli-bases-across-middle-east",
@@ -2726,6 +3079,10 @@
         {
           "url": "https://dunyanews.tv/en/Event-Reporting/284",
           "publisher": "dunyanews.tv"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2027/01/exclusive-irans-security-chiefs-poised-steer-war-khameneis-fate-unclear",
+          "publisher": "Al-Monitor"
         }
       ]
     },
@@ -2762,60 +3119,6 @@
         {
           "url": "http://www.austinglobe.com/news/279538534/27-provinces-targeted-in-strikes-says-iran-red-crescent-aragchi-calls-us-rogue-power",
           "publisher": "austinglobe.com"
-        }
-      ]
-    },
-    {
-      "at": "2027-01-02T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Urmia, Iran",
-      "lat": 37.5553,
-      "lon": 45.0724,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_b7c73b0f603ccddb",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://gulfnews.com/world/mena/iran-war-us-reportedly-strikes-pickaxe-mountain-nuclear-site-1.500802952",
-          "publisher": "gulfnews.com"
-        }
-      ]
-    },
-    {
-      "at": "2027-01-02T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Teheran, Iran",
-      "lat": 35.705,
-      "lon": 51.4216,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_f8455df06e15359c",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.businesstimes.com.sg/international/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-unpopular-war-escalates-anew",
-          "publisher": "businesstimes.com.sg"
-        }
-      ]
-    },
-    {
-      "at": "2027-01-02T00:00:00.000Z",
-      "category": "armed_assault",
-      "place": "Abu Musa, Iran",
-      "lat": 25.867,
-      "lon": 55.0236,
-      "intensity": 2,
-      "reports": 1,
-      "outlets": 1,
-      "id": "evt_33066d388c6e8d3b",
-      "type": "killings",
-      "sources": [
-        {
-          "url": "https://redstate.com/kyle-becker/2027/01/01/the-white-house-releases-declassified-intel-explaining-why-america-launched-new-strikes-against-iran-n2211161",
-          "publisher": "redstate.com"
         }
       ]
     },
@@ -3142,30 +3445,30 @@
       ]
     }
   ],
-  "sourceCount": 630,
+  "sourceCount": 677,
   "outlets": [
     {
       "name": "presstv.co.uk",
-      "count": 40
+      "count": 45
     },
     {
       "name": "Al Jazeera",
-      "count": 28
+      "count": 27
     },
     {
       "name": "The Jerusalem Post",
-      "count": 26
+      "count": 27
     },
     {
-      "name": "Middle East Eye",
-      "count": 15
+      "name": "France 24",
+      "count": 17
+    },
+    {
+      "name": "The Guardian",
+      "count": 16
     },
     {
       "name": "ncr-iran.org",
-      "count": 15
-    },
-    {
-      "name": "The New York Times",
       "count": 15
     },
     {
@@ -3173,7 +3476,7 @@
       "count": 14
     },
     {
-      "name": "The Guardian",
+      "name": "Middle East Eye",
       "count": 14
     },
     {
@@ -3181,11 +3484,27 @@
       "count": 13
     },
     {
+      "name": "Al-Monitor",
+      "count": 12
+    },
+    {
+      "name": "The New York Times",
+      "count": 12
+    },
+    {
       "name": "aa.com.tr",
       "count": 11
     },
     {
       "name": "dailymail.com",
+      "count": 10
+    },
+    {
+      "name": "moneycontrol.com",
+      "count": 10
+    },
+    {
+      "name": "ibtimes.co.uk",
       "count": 9
     },
     {
@@ -3198,10 +3517,6 @@
     },
     {
       "name": "samaa.tv",
-      "count": 8
-    },
-    {
-      "name": "moneycontrol.com",
       "count": 8
     },
     {
@@ -3229,7 +3544,15 @@
       "count": 7
     },
     {
+      "name": "Financial Times",
+      "count": 7
+    },
+    {
       "name": "foxnews.com",
+      "count": 6
+    },
+    {
+      "name": "yalibnan.com",
       "count": 6
     },
     {
@@ -3253,11 +3576,11 @@
       "count": 6
     },
     {
-      "name": "Iran International",
-      "count": 6
+      "name": "ghanamma.com",
+      "count": 5
     },
     {
-      "name": "ghanamma.com",
+      "name": "bdnews24.com",
       "count": 5
     },
     {
@@ -3273,7 +3596,7 @@
       "count": 5
     },
     {
-      "name": "Al-Monitor",
+      "name": "freemalaysiatoday.com",
       "count": 5
     },
     {
@@ -3297,7 +3620,11 @@
       "count": 5
     },
     {
-      "name": "bdnews24.com",
+      "name": "Euronews",
+      "count": 5
+    },
+    {
+      "name": "euronews.com",
       "count": 4
     },
     {
@@ -3313,7 +3640,7 @@
       "count": 4
     },
     {
-      "name": "yalibnan.com",
+      "name": "oneindia.com",
       "count": 4
     },
     {
@@ -3325,7 +3652,15 @@
       "count": 4
     },
     {
+      "name": "islamicinvitationturkey.com",
+      "count": 4
+    },
+    {
       "name": "gdnonline.com",
+      "count": 4
+    },
+    {
+      "name": "openthemagazine.com",
       "count": 4
     },
     {
@@ -3345,15 +3680,7 @@
       "count": 4
     },
     {
-      "name": "South China Morning Post",
-      "count": 4
-    },
-    {
-      "name": "Financial Times",
-      "count": 4
-    },
-    {
-      "name": "Tasnim",
+      "name": "BBC News",
       "count": 4
     },
     {
@@ -3362,6 +3689,10 @@
     },
     {
       "name": "aol.co.uk",
+      "count": 3
+    },
+    {
+      "name": "wtop.com",
       "count": 3
     },
     {
@@ -3385,6 +3716,10 @@
       "count": 3
     },
     {
+      "name": "tribuneindia.com",
+      "count": 3
+    },
+    {
       "name": "theepochtimes.com",
       "count": 3
     },
@@ -3394,6 +3729,22 @@
     },
     {
       "name": "hotair.com",
+      "count": 3
+    },
+    {
+      "name": "hindustantimes.com",
+      "count": 3
+    },
+    {
+      "name": "prokerala.com",
+      "count": 3
+    },
+    {
+      "name": "english.news.cn",
+      "count": 3
+    },
+    {
+      "name": "oilprice.com",
       "count": 3
     },
     {
@@ -3417,19 +3768,11 @@
       "count": 3
     },
     {
-      "name": "freemalaysiatoday.com",
-      "count": 3
-    },
-    {
       "name": "eaworldview.com",
       "count": 3
     },
     {
       "name": "i24news.tv",
-      "count": 3
-    },
-    {
-      "name": "euronews.com",
       "count": 3
     },
     {
@@ -3445,11 +3788,15 @@
       "count": 3
     },
     {
-      "name": "Reuters",
-      "count": 3
+      "name": "yeniasya.com",
+      "count": 2
     },
     {
-      "name": "yeniasya.com",
+      "name": "El País",
+      "count": 2
+    },
+    {
+      "name": "cjme.com",
       "count": 2
     },
     {
@@ -3466,6 +3813,10 @@
     },
     {
       "name": "irishmirror.ie",
+      "count": 2
+    },
+    {
+      "name": "orissapost.com",
       "count": 2
     },
     {
@@ -3525,7 +3876,7 @@
       "count": 2
     },
     {
-      "name": "ibtimes.co.uk",
+      "name": "legalinsurrection.com",
       "count": 2
     },
     {
@@ -3534,10 +3885,6 @@
     },
     {
       "name": "newsday.com",
-      "count": 2
-    },
-    {
-      "name": "tribuneindia.com",
       "count": 2
     },
     {
@@ -3557,19 +3904,11 @@
       "count": 2
     },
     {
-      "name": "oneindia.com",
-      "count": 2
-    },
-    {
       "name": "worthynews.com",
       "count": 2
     },
     {
       "name": "politicaldog101.com",
-      "count": 2
-    },
-    {
-      "name": "oilprice.com",
       "count": 2
     },
     {
@@ -3585,10 +3924,6 @@
       "count": 2
     },
     {
-      "name": "islamicinvitationturkey.com",
-      "count": 2
-    },
-    {
       "name": "irannewsupdate.com",
       "count": 2
     },
@@ -3598,10 +3933,6 @@
     },
     {
       "name": "justsecurity.org",
-      "count": 2
-    },
-    {
-      "name": "hindustantimes.com",
       "count": 2
     },
     {
@@ -3617,10 +3948,6 @@
       "count": 2
     },
     {
-      "name": "prokerala.com",
-      "count": 2
-    },
-    {
       "name": "pakobserver.net",
       "count": 2
     },
@@ -3633,44 +3960,24 @@
       "count": 2
     },
     {
-      "name": "BBC News",
+      "name": "Reuters",
       "count": 2
     },
     {
-      "name": "BBC",
+      "name": "Iran International",
       "count": 2
     },
     {
-      "name": "Axios",
+      "name": "Al Arabiya English",
       "count": 2
     },
     {
-      "name": "CNN",
+      "name": "South China Morning Post",
       "count": 2
     },
     {
-      "name": "Belga Share",
-      "count": 2
-    },
-    {
-      "name": "DW.com",
-      "count": 2
-    },
-    {
-      "name": "The Telegraph",
-      "count": 2
-    },
-    {
-      "name": "Euronews",
-      "count": 2
-    },
-    {
-      "name": "France 24",
-      "count": 2
-    },
-    {
-      "name": "The Washington Post",
-      "count": 2
+      "name": "wcvb.com",
+      "count": 1
     },
     {
       "name": "independent.co.ug",
@@ -3678,6 +3985,18 @@
     },
     {
       "name": "businesstoday.in",
+      "count": 1
+    },
+    {
+      "name": "wpbf.com",
+      "count": 1
+    },
+    {
+      "name": "latimes.com",
+      "count": 1
+    },
+    {
+      "name": "indiapost.com",
       "count": 1
     },
     {
@@ -3709,6 +4028,10 @@
       "count": 1
     },
     {
+      "name": "ibtimes.co.in",
+      "count": 1
+    },
+    {
       "name": "politicalwire.com",
       "count": 1
     },
@@ -3722,26 +4045,6 @@
     },
     {
       "name": "sbs.com.au",
-      "count": 1
-    },
-    {
-      "name": "wncw.org",
-      "count": 1
-    },
-    {
-      "name": "fox5ny.com",
-      "count": 1
-    },
-    {
-      "name": "ktvu.com",
-      "count": 1
-    },
-    {
-      "name": "siasat.com",
-      "count": 1
-    },
-    {
-      "name": "lauraingraham.com",
       "count": 1
     }
   ],
