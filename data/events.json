@@ -1,6 +1,6 @@
 {
   "artifactVersion": 1,
-  "generatedAt": "2027-01-02T08:11:12.979Z",
+  "generatedAt": "2027-01-02T15:35:36.282Z",
   "windowDays": 30,
   "earliestEvent": "2026-12-04T00:00:00.000Z",
   "latestEvent": "2027-01-02T07:00:00.000Z",
@@ -189,7 +189,7 @@
       "id": "evt_85d929b823eeda25",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:30:00.000Z",
+      "ingestedAt": "2027-01-02T14:45:00.000Z",
       "category": "aerial_strike",
       "label": "Aerial or missile strike — Mashhad, (IR30), Iran",
       "cameoCode": "195",
@@ -203,19 +203,9 @@
       },
       "actors": [
         {
-          "name": "IRAN",
+          "name": "MILITARY",
           "role": "initiator",
-          "code": "IRN"
-        },
-        {
-          "name": "ISRAEL",
-          "role": "target",
-          "code": "ISR"
-        },
-        {
-          "name": "ISRAEL",
-          "role": "initiator",
-          "code": "ISR"
+          "code": "MIL"
         },
         {
           "name": "IRAN",
@@ -246,6 +236,15 @@
           "publisher": "dailycaller.com",
           "publishedAt": "2027-01-02T01:30:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.wcvb.com/article/us-military-drops-mother-of-all-bombs-on-iran-amid-new-escalation/74829474",
+          "publisher": "wcvb.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -253,7 +252,7 @@
       "id": "evt_ff5a298c4305ddc6",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:45:00.000Z",
       "category": "aerial_strike",
       "label": "Aerial or missile strike — Tel Aviv, Tel Aviv, Israel",
       "cameoCode": "195",
@@ -267,11 +266,6 @@
       },
       "actors": [
         {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRN"
-        },
-        {
           "name": "ISRAEL",
           "role": "initiator",
           "code": "ISR"
@@ -282,19 +276,14 @@
           "code": "IRN"
         },
         {
-          "name": "AMERICAN",
+          "name": "ISRAELI",
           "role": "initiator",
-          "code": "USA"
+          "code": "ISR"
         },
         {
-          "name": "ISLAMIC",
-          "role": "target",
-          "code": "MOS"
-        },
-        {
-          "name": "BRITISH",
+          "name": "RED CRESCENT",
           "role": "initiator",
-          "code": "GBR"
+          "code": "NGOHLHIRC"
         }
       ],
       "confidence": "reported",
@@ -347,6 +336,24 @@
           "publisher": "aol.co.uk",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+          "publisher": "wtop.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.latimes.com/politics/story/2027-01-02/u-s-israel-launch-wave-of-deadly-strikes-targeting-iran-leaders-key-nuclear-site",
+          "publisher": "latimes.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -462,7 +469,7 @@
       "id": "evt_4b32da622aa03621",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
       "category": "aerial_strike",
       "label": "Aerial or missile strike — Tehran, Tehran, Iran",
       "cameoCode": "195",
@@ -476,14 +483,24 @@
       },
       "actors": [
         {
-          "name": "ISLAMIC",
+          "name": "ADMINISTRATION",
           "role": "initiator",
-          "code": "MOS"
+          "code": "GOV"
         },
         {
-          "name": "UNITED STATES",
+          "name": "MILITARY",
           "role": "target",
-          "code": "USA"
+          "code": "MIL"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRNGOV"
+        },
+        {
+          "name": "IRAQ",
+          "role": "target",
+          "code": "IRQ"
         },
         {
           "name": "IRANIAN",
@@ -491,26 +508,16 @@
           "code": "IRN"
         },
         {
-          "name": "ISRAEL",
+          "name": "BAGHDAD",
           "role": "target",
-          "code": "ISR"
-        },
-        {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRNMOS"
-        },
-        {
-          "name": "UNITED ARAB EMIRATES",
-          "role": "target",
-          "code": "ARE"
+          "code": "IRQGOV"
         }
       ],
       "confidence": "reported",
       "severity": 5,
       "intensity": 4,
       "reportCount": 7,
-      "distinctPublishers": 6,
+      "distinctPublishers": 7,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -583,6 +590,69 @@
           "publisher": "businesstoday.in",
           "publishedAt": "2027-01-02T08:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.elpais.com/usa/2027-01-02/us-and-israel-launch-new-wave-of-attacks-on-iran.html",
+          "publisher": "El País",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.wpbf.com/article/us-military-drops-mother-of-all-bombs-on-iran-amid-new-escalation/74829474",
+          "publisher": "wpbf.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.latimes.com/politics/story/2027-01-02/u-s-israel-launch-wave-of-deadly-strikes-targeting-iran-leaders-key-nuclear-site",
+          "publisher": "latimes.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+          "publisher": "wtop.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+          "publisher": "euronews.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.cjme.com/2027/01/02/iran-launches-retaliatory-strikes-across-gulf-after-u-s-israeli-attacks/",
+          "publisher": "cjme.com",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/mojtaba-khamenei-targeted-us-israeli-strikes-1842406",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -790,7 +860,7 @@
       "id": "evt_e35e865a70eabbc2",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Moscow, Moskva, Russia",
       "cameoCode": "190",
@@ -804,41 +874,41 @@
       },
       "actors": [
         {
-          "name": "RUSSIA",
+          "name": "MEDIA",
           "role": "initiator",
+          "code": "MED"
+        },
+        {
+          "name": "CIVILIAN",
+          "role": "target",
+          "code": "CVL"
+        },
+        {
+          "name": "CIVILIAN",
+          "role": "initiator",
+          "code": "CVL"
+        },
+        {
+          "name": "RUSSIAN",
+          "role": "target",
           "code": "RUS"
         },
         {
-          "name": "UKRAINE",
-          "role": "target",
-          "code": "UKR"
+          "name": "UNITED KINGDOM",
+          "role": "initiator",
+          "code": "GBR"
         },
         {
           "name": "RUSSIAN",
           "role": "initiator",
           "code": "RUS"
-        },
-        {
-          "name": "UKRAINIAN",
-          "role": "initiator",
-          "code": "UKR"
-        },
-        {
-          "name": "MILITARY",
-          "role": "target",
-          "code": "MIL"
-        },
-        {
-          "name": "FINLAND",
-          "role": "target",
-          "code": "FIN"
         }
       ],
       "confidence": "reported",
       "severity": 4,
       "intensity": 4,
-      "reportCount": 6,
-      "distinctPublishers": 6,
+      "reportCount": 7,
+      "distinctPublishers": 7,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -929,6 +999,69 @@
           "publisher": "almontasaf.net",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rawstory.com/rs-exclusive/trump-cuba-2678897340/",
+          "publisher": "rawstory.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.opinionnigeria.com/ukraine-russia-trade-accusations-as-new-year-ceasefire-ends-16-civilians-reportedly-killed/",
+          "publisher": "opinionnigeria.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aol.co.uk/articles/putin-humiliated-500k-troops-wiped-140000000.html",
+          "publisher": "aol.co.uk",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.mirror.co.uk/news/world-news/boy-16-among-six-killed-38031886",
+          "publisher": "mirror.co.uk",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.newdelhitimes.com/russian-strike-sumy-flats-new-year-truce-ends-16-civilians-dead/",
+          "publisher": "newdelhitimes.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.citizen.co.za/news/news-world/russia-resumes-air-strikes-on-ukraine-after-fragile-truce-ends/",
+          "publisher": "citizen.co.za",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine",
+          "publisher": "euronews.com",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -936,7 +1069,7 @@
       "id": "evt_6a1298d14b0089e6",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:00:00.000Z",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Isfahan, Esfahan, Iran",
       "cameoCode": "190",
@@ -950,14 +1083,34 @@
       },
       "actors": [
         {
+          "name": "QATAR",
+          "role": "initiator",
+          "code": "QAT"
+        },
+        {
+          "name": "SCHOOL",
+          "role": "target",
+          "code": "EDU"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRNGOVHLH"
+        },
+        {
           "name": "ISRAEL",
           "role": "initiator",
-          "code": "ISR"
+          "code": "ISRMIL"
         },
         {
           "name": "IRAN",
           "role": "target",
           "code": "IRN"
+        },
+        {
+          "name": "REUTERS",
+          "role": "initiator",
+          "code": "USAMED"
         }
       ],
       "confidence": "reported",
@@ -1010,6 +1163,33 @@
           "publisher": "ummid.com",
           "publishedAt": "2027-01-02T07:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://wtop.com/world/2027/01/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+          "publisher": "wtop.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/riyadh-missile-debris-deaths-us-israel-iran-strikes-1842419",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://indiapost.com/at-least-97-killed-389-injured-in-us-israeli-strikes-across-iran/",
+          "publisher": "indiapost.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -1017,7 +1197,7 @@
       "id": "evt_5508f81a22c77cf9",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Tehran, Tehran, Iran",
       "cameoCode": "190",
@@ -1031,34 +1211,34 @@
       },
       "actors": [
         {
-          "name": "SEMI OFFICIAL",
+          "name": "ISRAEL",
           "role": "initiator",
-          "code": "GOV"
-        },
-        {
-          "name": "DEPUTY",
-          "role": "target",
-          "code": "COP"
-        },
-        {
-          "name": "PRESIDENT",
-          "role": "initiator",
-          "code": "GOV"
-        },
-        {
-          "name": "CONGRESS",
-          "role": "target",
-          "code": "LEG"
+          "code": "ISR"
         },
         {
           "name": "IRAN",
-          "role": "initiator",
+          "role": "target",
           "code": "IRN"
         },
         {
-          "name": "ISRAELI",
+          "name": "UNITED STATES",
+          "role": "initiator",
+          "code": "USA"
+        },
+        {
+          "name": "UNITED ARAB EMIRATES",
+          "role": "initiator",
+          "code": "ARE"
+        },
+        {
+          "name": "SAUDI ARABIA",
           "role": "target",
-          "code": "ISR"
+          "code": "SAU"
+        },
+        {
+          "name": "BAHRAIN",
+          "role": "initiator",
+          "code": "BHR"
         }
       ],
       "confidence": "reported",
@@ -1298,7 +1478,7 @@
       "id": "evt_9141b5e26fddcdb0",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Jammu, Jammu and Kashmir, India",
       "cameoCode": "190",
@@ -1312,9 +1492,14 @@
       },
       "actors": [
         {
-          "name": "JAMMU AND KASHMIR",
+          "name": "PAKISTANI",
           "role": "initiator",
-          "code": "INDLEG"
+          "code": "PAK"
+        },
+        {
+          "name": "SINDHI",
+          "role": "target",
+          "code": "snd"
         }
       ],
       "confidence": "unconfirmed",
@@ -1331,6 +1516,15 @@
           "publisher": "pjmedia.com",
           "publishedAt": "2027-01-02T00:00:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://scoopnews.in/indias-responsibilities-strategic-gains-independence-balochistan/",
+          "publisher": "scoopnews.in",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -1338,7 +1532,7 @@
       "id": "evt_780e1ecc6b7f4f78",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Tel Aviv, Tel Aviv, Israel",
       "cameoCode": "190",
@@ -1352,34 +1546,34 @@
       },
       "actors": [
         {
-          "name": "IRAN",
-          "role": "target",
-          "code": "IRN"
-        },
-        {
           "name": "ISRAEL",
           "role": "initiator",
           "code": "ISR"
         },
         {
-          "name": "ISRAELI",
-          "role": "initiator",
-          "code": "ISRMIL"
-        },
-        {
-          "name": "MILITARY",
+          "name": "IRAN",
           "role": "target",
-          "code": "MIL"
+          "code": "IRN"
         },
         {
-          "name": "MILITARY",
+          "name": "UNITED STATES",
           "role": "initiator",
-          "code": "MIL"
+          "code": "USA"
         },
         {
-          "name": "SEMI OFFICIAL",
+          "name": "POLICE",
+          "role": "target",
+          "code": "COP"
+        },
+        {
+          "name": "DUBAI",
           "role": "initiator",
-          "code": "GOV"
+          "code": "ARE"
+        },
+        {
+          "name": "CITIZEN",
+          "role": "target",
+          "code": "CVL"
         }
       ],
       "confidence": "reported",
@@ -1619,7 +1813,7 @@
       "id": "evt_24b46990843156f3",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Tehran, Tehran, Iran",
       "cameoCode": "186",
@@ -1633,34 +1827,34 @@
       },
       "actors": [
         {
-          "name": "TEHRAN",
-          "role": "initiator",
-          "code": "IRN"
-        },
-        {
           "name": "IRAN",
           "role": "initiator",
-          "code": "IRN"
+          "code": "IRNGOV"
         },
         {
-          "name": "ISRAEL",
+          "name": "US OFFICIAL",
           "role": "target",
-          "code": "ISR"
-        },
-        {
-          "name": "THE US",
-          "role": "initiator",
           "code": "USAGOV"
         },
         {
-          "name": "LAWMAKER",
-          "role": "target",
-          "code": "LEG"
+          "name": "IRANIAN",
+          "role": "initiator",
+          "code": "IRN"
         },
         {
-          "name": "PRESIDENT",
+          "name": "SAUDI ARABIA",
+          "role": "target",
+          "code": "SAU"
+        },
+        {
+          "name": "KUWAIT",
           "role": "initiator",
-          "code": "GOV"
+          "code": "KWT"
+        },
+        {
+          "name": "EGYPTIAN",
+          "role": "target",
+          "code": "EGY"
         }
       ],
       "confidence": "reported",
@@ -1830,6 +2024,51 @@
           "publisher": "dailymail.com",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.oneindia.com/international/donald-trump-melania-jd-vance-and-marco-rubio-who-is-on-irans-alleged-assassination-list-8306571.html",
+          "publisher": "oneindia.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.orissapost.com/west-asia-conflict-indian-killed-in-dubai-death-toll-among-indians-rises-to-26/",
+          "publisher": "orissapost.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/middle-east-war-reignites-as-iran-retaliates-against-us-israel",
+          "publisher": "freemalaysiatoday.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.in/israel-claims-mojtaba-khamenei-could-have-been-killed-building-it-flattened-report-909704",
+          "publisher": "ibtimes.co.in",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/trump-iran-nuclear-weapon-fordow-strike-1842414",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -1882,7 +2121,7 @@
       "id": "evt_56f5a80cdbf20e13",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Gaza, Israel (general), Israel",
       "cameoCode": "190",
@@ -1896,34 +2135,34 @@
       },
       "actors": [
         {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "GAZA",
+          "role": "target",
+          "code": "PSEGOVHLH"
+        },
+        {
           "name": "ISRAELI",
           "role": "initiator",
           "code": "ISR"
         },
         {
-          "name": "ISRAEL",
+          "name": "HAMAS",
           "role": "target",
-          "code": "ISRGOVHLH"
+          "code": "PSEREB"
         },
         {
           "name": "HAMAS",
           "role": "initiator",
           "code": "PSEREB"
-        },
-        {
-          "name": "ISRAEL",
-          "role": "initiator",
-          "code": "ISR"
-        },
-        {
-          "name": "GAZA",
-          "role": "target",
-          "code": "PSE"
-        },
-        {
-          "name": "GAZA",
-          "role": "initiator",
-          "code": "PSE"
         }
       ],
       "confidence": "reported",
@@ -2057,6 +2296,42 @@
           "publisher": "hngn.com",
           "publishedAt": "2027-01-02T07:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://middle-east-online.com/en/eisenkot%e2%80%99s-war-gaza-how-international-community-enabling-israel",
+          "publisher": "middle-east-online.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hawaiitribune-herald.com/2027/01/02/nation-world-news/israeli-strikes-kill-14-people-in-gaza-health-officials-say/",
+          "publisher": "hawaiitribune-herald.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://aleteia.org/2025/05/21/cardinal-pizzaballa-calls-for-christians-to-help-gaza/",
+          "publisher": "aleteia.org",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.armstrongeconomics.com/uncategorized/us-tries-again-to-assassinate-the-ayatollah/",
+          "publisher": "armstrongeconomics.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -2064,10 +2339,10 @@
       "id": "evt_13f77d41e24cb2a7",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:45:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Mashhad, (IR30), Iran",
-      "cameoCode": "180",
+      "cameoCode": "186",
       "location": {
         "lat": 36.297,
         "lon": 59.6062,
@@ -2078,29 +2353,24 @@
       },
       "actors": [
         {
-          "name": "MASHHAD",
+          "name": "SPOKESMAN",
           "role": "initiator",
-          "code": "IRN"
-        },
-        {
-          "name": "FARS NEWS",
-          "role": "target",
-          "code": "IRNMED"
-        },
-        {
-          "name": "PRESIDENT",
-          "role": "initiator",
-          "code": "GOV"
-        },
-        {
-          "name": "MILITARY",
-          "role": "target",
-          "code": "MIL"
+          "code": "MED"
         },
         {
           "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "A US",
           "role": "initiator",
-          "code": "IRNGOV"
+          "code": "USASPY"
+        },
+        {
+          "name": "PRESIDENT",
+          "role": "target",
+          "code": "GOV"
         }
       ],
       "confidence": "reported",
@@ -2243,6 +2513,24 @@
           "publisher": "dailystar.co.uk",
           "publishedAt": "2027-01-02T07:45:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://yalibnan.com/2027/01/02/israeli-officials-believe-irans-supreme-leader-killed-in-strike/",
+          "publisher": "yalibnan.com",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/trump-iran-nuclear-weapon-fordow-strike-1842414",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -2250,10 +2538,10 @@
       "id": "evt_b2b3727d948d4dbe",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Jerusalem, Israel (general), Israel",
-      "cameoCode": "190",
+      "cameoCode": "193",
       "location": {
         "lat": 31.7667,
         "lon": 35.2333,
@@ -2269,29 +2557,19 @@
           "code": "IRN"
         },
         {
-          "name": "ISRAEL",
-          "role": "target",
-          "code": "ISR"
-        },
-        {
           "name": "ISRAELI",
-          "role": "initiator",
+          "role": "target",
           "code": "ISR"
         },
         {
-          "name": "CANADA",
+          "name": "RIYADH",
           "role": "target",
-          "code": "CAN"
+          "code": "SAU"
         },
         {
           "name": "ISRAEL",
-          "role": "initiator",
-          "code": "ISR"
-        },
-        {
-          "name": "PALESTINIAN",
           "role": "target",
-          "code": "PSE"
+          "code": "ISR"
         }
       ],
       "confidence": "reported",
@@ -2531,7 +2809,7 @@
       "id": "evt_bf5f82b9d688ae04",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Mashhad, (IR30), Iran",
       "cameoCode": "190",
@@ -2545,34 +2823,34 @@
       },
       "actors": [
         {
-          "name": "SEMI OFFICIAL",
+          "name": "MASHHAD",
           "role": "initiator",
-          "code": "GOV"
+          "code": "IRN"
         },
         {
-          "name": "DEPUTY",
+          "name": "INTELLECTUAL",
           "role": "target",
-          "code": "COP"
+          "code": "EDU"
         },
         {
-          "name": "PRESIDENT",
+          "name": "UNITED KINGDOM",
           "role": "initiator",
-          "code": "GOV"
-        },
-        {
-          "name": "MILITARY",
-          "role": "target",
-          "code": "MIL"
-        },
-        {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRNGOV"
+          "code": "GBR"
         },
         {
           "name": "IRAN",
           "role": "target",
           "code": "IRN"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "UNITED STATES",
+          "role": "initiator",
+          "code": "USAGOV"
         }
       ],
       "confidence": "reported",
@@ -3081,7 +3359,7 @@
       "id": "evt_a20c389f49f77992",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:15:00.000Z",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Balochistan, Balochistan, Pakistan",
       "cameoCode": "190",
@@ -3095,34 +3373,24 @@
       },
       "actors": [
         {
-          "name": "SECURITY PERSONNEL",
-          "role": "target",
-          "code": "MIL"
-        },
-        {
-          "name": "CIVILIAN",
+          "name": "BANGLADESH",
           "role": "initiator",
-          "code": "CVL"
+          "code": "BGD"
         },
         {
-          "name": "MILITANT",
+          "name": "SINDHI",
           "role": "target",
-          "code": "UAF"
+          "code": "snd"
         },
         {
-          "name": "SECURITY PERSONNEL",
+          "name": "PAKISTANI",
           "role": "initiator",
-          "code": "MIL"
-        },
-        {
-          "name": "PAKISTAN",
-          "role": "target",
           "code": "PAK"
         },
         {
           "name": "PAKISTAN",
           "role": "initiator",
-          "code": "PAK"
+          "code": "PAKMIL"
         }
       ],
       "confidence": "unconfirmed",
@@ -3139,6 +3407,15 @@
           "publisher": "pakistantelegraph.com",
           "publishedAt": "2027-01-02T00:15:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://scoopnews.in/indias-responsibilities-strategic-gains-independence-balochistan/",
+          "publisher": "scoopnews.in",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3281,7 +3558,7 @@
       "id": "evt_aeb03f33d95bdad7",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:45:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Minab, Sistan va Baluchestan, Iran",
       "cameoCode": "190",
@@ -3295,7 +3572,17 @@
       },
       "actors": [
         {
-          "name": "IRANIAN",
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRNJUD"
+        },
+        {
+          "name": "PROSECUTOR",
+          "role": "target",
+          "code": "JUD"
+        },
+        {
+          "name": "IRAN",
           "role": "initiator",
           "code": "IRN"
         },
@@ -3303,16 +3590,6 @@
           "name": "SCHOOL",
           "role": "target",
           "code": "EDU"
-        },
-        {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRNGOV"
-        },
-        {
-          "name": "IRAN",
-          "role": "target",
-          "code": "IRN"
         }
       ],
       "confidence": "unconfirmed",
@@ -3338,6 +3615,15 @@
           "publisher": "fox5ny.com",
           "publishedAt": "2027-01-02T00:45:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/iran-accuses-us-israel-minab-school-ruins-bombing-1842448",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3345,10 +3631,10 @@
       "id": "evt_365ca0f0c887778b",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Hormozgan, Hormozgan, Iran",
-      "cameoCode": "194",
+      "cameoCode": "190",
       "location": {
         "lat": 27.75,
         "lon": 56.5,
@@ -3359,12 +3645,12 @@
       },
       "actors": [
         {
-          "name": "ARMED FORCES",
+          "name": "SAUDI ARABIA",
           "role": "initiator",
-          "code": "MIL"
+          "code": "SAU"
         },
         {
-          "name": "IRANIAN",
+          "name": "IRAN",
           "role": "target",
           "code": "IRN"
         }
@@ -3401,6 +3687,15 @@
           "publisher": "dunyanews.tv",
           "publishedAt": "2027-01-02T08:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.tribuneindia.com/liveblog/world/us-iran-war-live-updates-nearly-100-killed-389-injured-in-airstrikes-says-iranian-health-ministry/",
+          "publisher": "tribuneindia.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3498,10 +3793,10 @@
       "id": "evt_03c1d64cd6d6e083",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kyiv, Kyyiv, Misto, Ukraine",
-      "cameoCode": "196",
+      "cameoCode": "190",
       "location": {
         "lat": 50.4333,
         "lon": 30.5167,
@@ -3512,14 +3807,19 @@
       },
       "actors": [
         {
-          "name": "MOSCOW",
+          "name": "RUSSIA",
           "role": "initiator",
           "code": "RUS"
         },
         {
-          "name": "RUSSIA",
+          "name": "CIVILIAN",
           "role": "target",
-          "code": "RUS"
+          "code": "CVL"
+        },
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKRMIL"
         },
         {
           "name": "RUSSIAN",
@@ -3527,13 +3827,8 @@
           "code": "RUS"
         },
         {
-          "name": "KYIV",
+          "name": "UKRAINE",
           "role": "target",
-          "code": "UKR"
-        },
-        {
-          "name": "KYIV",
-          "role": "initiator",
           "code": "UKR"
         }
       ],
@@ -3614,6 +3909,42 @@
           "publisher": "hngn.com",
           "publishedAt": "2027-01-02T07:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.myjoyonline.com/russian-attacks-killed-six-in-ukraine-during-new-year-ceasefire-kyiv-says/",
+          "publisher": "myjoyonline.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.opinionnigeria.com/ukraine-russia-trade-accusations-as-new-year-ceasefire-ends-16-civilians-reportedly-killed/",
+          "publisher": "opinionnigeria.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.mirror.co.uk/news/world-news/boy-16-among-six-killed-38031886",
+          "publisher": "mirror.co.uk",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine",
+          "publisher": "euronews.com",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3666,10 +3997,10 @@
       "id": "evt_f2846b96fcf2e924",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:30:00.000Z",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Mumbai, Maharashtra, India",
-      "cameoCode": "190",
+      "cameoCode": "193",
       "location": {
         "lat": 18.975,
         "lon": 72.8258,
@@ -3680,9 +4011,14 @@
       },
       "actors": [
         {
-          "name": "MAHARASHTRA",
+          "name": "ASSAILANT",
           "role": "initiator",
-          "code": "INDLEG"
+          "code": "CRM"
+        },
+        {
+          "name": "PRODUCER",
+          "role": "target",
+          "code": "BUS"
         }
       ],
       "confidence": "unconfirmed",
@@ -3699,6 +4035,15 @@
           "publisher": "deccanchronicle.com",
           "publishedAt": "2027-01-02T00:30:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/balaji-telefilms-firing-case-main-shooter-sent-to-police-custody/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3801,10 +4146,10 @@
       "id": "evt_e423d603fb20ba73",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:30:00.000Z",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Jerusalem, Israel (general), Israel",
-      "cameoCode": "186",
+      "cameoCode": "182",
       "location": {
         "lat": 31.7667,
         "lon": 35.2333,
@@ -3815,6 +4160,21 @@
       },
       "actors": [
         {
+          "name": "ABU DHABI",
+          "role": "initiator",
+          "code": "ARE"
+        },
+        {
+          "name": "NEPAL",
+          "role": "target",
+          "code": "NPL"
+        },
+        {
+          "name": "JERUSALEM POST",
+          "role": "initiator",
+          "code": "ISRMED"
+        },
+        {
           "name": "MASHHAD",
           "role": "initiator",
           "code": "IRN"
@@ -3823,23 +4183,13 @@
           "name": "ISRAEL",
           "role": "target",
           "code": "ISR"
-        },
-        {
-          "name": "ISRAEL",
-          "role": "initiator",
-          "code": "ISR"
-        },
-        {
-          "name": "MASHHAD",
-          "role": "target",
-          "code": "IRN"
         }
       ],
       "confidence": "reported",
       "severity": 4,
-      "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "intensity": 3,
+      "reportCount": 3,
+      "distinctPublishers": 3,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -3849,6 +4199,33 @@
           "publisher": "Al Jazeera",
           "publishedAt": "2027-01-02T00:30:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kake.com/home/live-updates-us-and-israel-launch-fresh-strikes-against-iran-as-unpopular-war-intensifies/article_94e291d3-edc5-490a-a723-6b3002b877ca.html",
+          "publisher": "kake.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.cubaheadlines.com/articles/349959",
+          "publisher": "cubaheadlines.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3856,10 +4233,10 @@
       "id": "evt_0be5d0df6b91ea5e",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Karaj, Tehran, Iran",
-      "cameoCode": "194",
+      "cameoCode": "190",
       "location": {
         "lat": 35.8355,
         "lon": 51.0103,
@@ -3870,19 +4247,14 @@
       },
       "actors": [
         {
-          "name": "MILITARY",
-          "role": "initiator",
-          "code": "MIL"
-        },
-        {
-          "name": "PRESIDENT",
-          "role": "target",
-          "code": "GOV"
-        },
-        {
           "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "WORKER",
           "role": "target",
-          "code": "IRNGOV"
+          "code": "LAB"
         }
       ],
       "confidence": "unconfirmed",
@@ -3908,6 +4280,15 @@
           "publisher": "yalibnan.com",
           "publishedAt": "2027-01-02T01:00:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.islamicinvitationturkey.com/workers-killed-as-attack-damages-mammut-factory-in-iran/",
+          "publisher": "islamicinvitationturkey.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3915,10 +4296,10 @@
       "id": "evt_1016185328d9a763",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:30:00.000Z",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Moscow, Moskva, Russia",
-      "cameoCode": "182",
+      "cameoCode": "180",
       "location": {
         "lat": 55.7522,
         "lon": 37.6156,
@@ -3929,9 +4310,9 @@
       },
       "actors": [
         {
-          "name": "RUSSIAN",
+          "name": "MEDIA",
           "role": "initiator",
-          "code": "RUS"
+          "code": "MED"
         },
         {
           "name": "CIVILIAN",
@@ -3953,6 +4334,15 @@
           "publisher": "Al Jazeera",
           "publishedAt": "2027-01-02T00:30:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.mirror.co.uk/news/world-news/boy-16-among-six-killed-38031886",
+          "publisher": "mirror.co.uk",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -3960,7 +4350,7 @@
       "id": "evt_06a7a57309ec4996",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Kyiv, Kyyiv, Misto, Ukraine",
       "cameoCode": "180",
@@ -3974,9 +4364,14 @@
       },
       "actors": [
         {
-          "name": "KYIV",
+          "name": "MEDIA",
           "role": "initiator",
-          "code": "UKR"
+          "code": "MED"
+        },
+        {
+          "name": "CIVILIAN",
+          "role": "target",
+          "code": "CVL"
         }
       ],
       "confidence": "reported",
@@ -4002,6 +4397,15 @@
           "publisher": "hngn.com",
           "publishedAt": "2027-01-02T07:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.mirror.co.uk/news/world-news/boy-16-among-six-killed-38031886",
+          "publisher": "mirror.co.uk",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -4159,10 +4563,10 @@
       "id": "evt_424290ef26f6d46a",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T00:45:00.000Z",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
       "category": "armed_assault",
       "label": "Armed assault — Tel Aviv, Tel Aviv, Israel",
-      "cameoCode": "185",
+      "cameoCode": "186",
       "location": {
         "lat": 32.0667,
         "lon": 34.7667,
@@ -4173,13 +4577,8 @@
       },
       "actors": [
         {
-          "name": "ISRAELI",
-          "role": "initiator",
-          "code": "ISR"
-        },
-        {
           "name": "IRANIAN",
-          "role": "target",
+          "role": "initiator",
           "code": "IRN"
         }
       ],
@@ -4197,6 +4596,15 @@
           "publisher": "zerohedge.com",
           "publishedAt": "2027-01-02T00:45:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.moneycontrol.com/world/confident-mojtaba-khamenei-is-alive-says-abbas-araghchi-iran-confirms-former-acting-defence-minister-killed-in-us-israel-strikes-article-14115429.html",
+          "publisher": "moneycontrol.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -4366,10 +4774,10 @@
       "id": "evt_1397160ec663e965",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Gopalganj, Bihar, India",
-      "cameoCode": "190",
+      "cameoCode": "193",
       "location": {
         "lat": 26.4667,
         "lon": 84.4333,
@@ -4380,9 +4788,19 @@
       },
       "actors": [
         {
-          "name": "BANGLADESH",
+          "name": "SECURITY OFFICIAL",
           "role": "initiator",
-          "code": "BGD"
+          "code": "COP"
+        },
+        {
+          "name": "BANGLADESH",
+          "role": "target",
+          "code": "BGDGOV"
+        },
+        {
+          "name": "PRIME MINISTER",
+          "role": "target",
+          "code": "GOV"
         }
       ],
       "confidence": "unconfirmed",
@@ -4399,6 +4817,15 @@
           "publisher": "northerndailyleader.com.au",
           "publishedAt": "2027-01-02T01:00:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.wpbf.com/article/9-killed-25-hurt-violence-bangladeshr/74829467",
+          "publisher": "wpbf.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -4982,7 +5409,7 @@
       "id": "evt_95064c1e0efbe277",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:15:00.000Z",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Osun, Nigeria (general), Nigeria",
       "cameoCode": "190",
@@ -4996,24 +5423,14 @@
       },
       "actors": [
         {
-          "name": "LAWMAKER",
-          "role": "initiator",
-          "code": "LEG"
-        },
-        {
-          "name": "NIGERIA",
+          "name": "GOVERNMENT",
           "role": "target",
-          "code": "NGA"
+          "code": "GOV"
         },
         {
-          "name": "NIGERIA",
+          "name": "GOVERNMENT",
           "role": "initiator",
-          "code": "NGA"
-        },
-        {
-          "name": "LAWMAKER",
-          "role": "target",
-          "code": "LEG"
+          "code": "GOV"
         }
       ],
       "confidence": "reported",
@@ -5030,6 +5447,15 @@
           "publisher": "The Punch",
           "publishedAt": "2027-01-02T01:15:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.nigerianeye.com/2027/01/adeleke-announces-breakthrough-in-osun.html",
+          "publisher": "nigerianeye.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -5037,7 +5463,7 @@
       "id": "evt_f5d110f58daed320",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:15:00.000Z",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Osun State, Osun, Nigeria",
       "cameoCode": "190",
@@ -5051,24 +5477,14 @@
       },
       "actors": [
         {
-          "name": "LAWMAKER",
-          "role": "initiator",
-          "code": "LEG"
-        },
-        {
-          "name": "NIGERIA",
+          "name": "GOVERNMENT",
           "role": "target",
-          "code": "NGA"
+          "code": "GOV"
         },
         {
-          "name": "NIGERIA",
+          "name": "GOVERNMENT",
           "role": "initiator",
-          "code": "NGA"
-        },
-        {
-          "name": "LAWMAKER",
-          "role": "target",
-          "code": "LEG"
+          "code": "GOV"
         }
       ],
       "confidence": "reported",
@@ -5085,6 +5501,15 @@
           "publisher": "The Punch",
           "publishedAt": "2027-01-02T01:15:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.nigerianeye.com/2027/01/adeleke-announces-breakthrough-in-osun.html",
+          "publisher": "nigerianeye.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -5182,7 +5607,7 @@
       "id": "evt_ab83c05bc37ce9f2",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:15:00.000Z",
+      "ingestedAt": "2027-01-02T14:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kharkiv, Kharkivs'ka Oblast', Ukraine",
       "cameoCode": "190",
@@ -5196,14 +5621,19 @@
       },
       "actors": [
         {
-          "name": "UKRAINE",
+          "name": "RUSSIAN",
           "role": "initiator",
-          "code": "UKRMIL"
+          "code": "RUS"
         },
         {
-          "name": "CIVILIAN",
+          "name": "RUSSIA",
+          "role": "initiator",
+          "code": "RUS"
+        },
+        {
+          "name": "UKRAINE",
           "role": "target",
-          "code": "CVL"
+          "code": "UKR"
         }
       ],
       "confidence": "unconfirmed",
@@ -5247,6 +5677,24 @@
           "publisher": "hngn.com",
           "publishedAt": "2027-01-02T07:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://en.interfax.com.ua/news/general/1261059.html",
+          "publisher": "en.interfax.com.ua",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.opinionnigeria.com/ukraine-russia-trade-accusations-as-new-year-ceasefire-ends-16-civilians-reportedly-killed/",
+          "publisher": "opinionnigeria.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -5304,7 +5752,7 @@
       "id": "evt_87d6de535200a420",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:30:00.000Z",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Ilam, Ilam, Iran",
       "cameoCode": "190",
@@ -5318,27 +5766,17 @@
       },
       "actors": [
         {
-          "name": "IRANIAN",
+          "name": "NEWS AGENCY",
           "role": "initiator",
-          "code": "IRN"
+          "code": "MED"
         },
         {
           "name": "IRAN",
-          "role": "initiator",
-          "code": "IRN"
-        },
-        {
-          "name": "UNITED STATES",
           "role": "target",
-          "code": "USA"
-        },
-        {
-          "name": "MILITARY",
-          "role": "initiator",
-          "code": "MIL"
+          "code": "IRN"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
       "intensity": 2,
       "reportCount": 1,
@@ -5352,6 +5790,15 @@
           "publisher": "therightscoop.com",
           "publishedAt": "2027-01-02T01:30:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-and-israel-strike-iran",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -5414,7 +5861,7 @@
       "id": "evt_d9dcdd448deb34c8",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T01:30:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Karbala, Karbala', Iraq",
       "cameoCode": "190",
@@ -5428,21 +5875,41 @@
       },
       "actors": [
         {
+          "name": "FIGHTER",
+          "role": "initiator",
+          "code": "UAF"
+        },
+        {
+          "name": "IRAQ",
+          "role": "target",
+          "code": "IRQ"
+        },
+        {
           "name": "IRAN",
           "role": "initiator",
           "code": "IRN"
         },
         {
-          "name": "MILITARY",
+          "name": "ISRAEL",
           "role": "target",
-          "code": "MIL"
+          "code": "ISR"
+        },
+        {
+          "name": "KARBALA",
+          "role": "initiator",
+          "code": "IRQ"
+        },
+        {
+          "name": "IRAQI",
+          "role": "target",
+          "code": "IRQMED"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
-      "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "intensity": 3,
+      "reportCount": 5,
+      "distinctPublishers": 5,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -5452,6 +5919,51 @@
           "publisher": "wgauradio.com",
           "publishedAt": "2027-01-02T01:30:00.000Z",
           "retrievedAt": "2027-01-02T01:22:56.841Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
+          "publisher": "El País",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://punchng.com/hezbollah-condemns-us-israeli-strikes-as-iraq-reports-42-killed/",
+          "publisher": "The Punch",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784646/3-soldiers-killed-14-others-wounded-in-airstrikes-targeting-army-base-in-western-iraq",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kake.com/home/live-updates-us-and-israel-launch-fresh-strikes-against-iran-as-unpopular-war-intensifies/article_94e291d3-edc5-490a-a723-6b3002b877ca.html",
+          "publisher": "kake.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -5504,7 +6016,7 @@
       "id": "evt_29542b9f0e1b560b",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Baghdad, Baghdad, Iraq",
       "cameoCode": "190",
@@ -5518,21 +6030,41 @@
       },
       "actors": [
         {
-          "name": "MILITARY",
+          "name": "IRANIAN",
           "role": "initiator",
-          "code": "MIL"
+          "code": "IRN"
         },
         {
-          "name": "SHIITE",
+          "name": "IRAQI",
           "role": "target",
-          "code": "MOSSHIUAF"
+          "code": "IRQ"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "ARABIAN SEA",
+          "role": "target",
+          "code": "MEA"
+        },
+        {
+          "name": "PRESIDENT",
+          "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
-      "intensity": 2,
-      "reportCount": 1,
-      "distinctPublishers": 1,
+      "intensity": 4,
+      "reportCount": 14,
+      "distinctPublishers": 14,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -5551,6 +6083,132 @@
           "publisher": "krmg.com",
           "publishedAt": "2027-01-02T08:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.arabnews.com/saudi-arabia/us-embassies-in-riyadh-doha-and-baghdad-targeted-in-iranian-drone-attacks-3018571",
+          "publisher": "Arab News",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-and-israel-strike-iran",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://punchng.com/hezbollah-condemns-us-israeli-strikes-as-iraq-reports-42-killed/",
+          "publisher": "The Punch",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784648/us-israeli-aggression-against-iran-triggers-regional-escalation-as-tehran-launches-retaliatory-opera%20class=column-beyond-headlines-h-p",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.apr.org/news/2027-01-02/alabama-developed-bomb-part-of-latest-wave-of-trumps-unpopular-war",
+          "publisher": "apr.org",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.oneindia.com/international/who-was-kamran-daneshjoo-former-iranian-science-minister-killed-along-with-family-in-airstrikes-8306771.html",
+          "publisher": "oneindia.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kake.com/home/live-updates-us-and-israel-launch-fresh-strikes-against-iran-as-unpopular-war-intensifies/article_94e291d3-edc5-490a-a723-6b3002b877ca.html",
+          "publisher": "kake.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.zerohedge.com/geopolitical/trump-address-nation-after-us-israeli-strike-blitz-across-iran-mother-all-bombs",
+          "publisher": "zerohedge.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.weny.com/wires/us-and-israel-target-iran-s-leaders-as-tehrans-retaliation-kills-at-least-16-across/article_64edac39-8991-5247-88cf-11d84b8b475c.html",
+          "publisher": "weny.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.latintimes.com/iraq-reports-deadly-attacks-across-10-provinces-603834",
+          "publisher": "latintimes.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.whec.com/ap-top-news/ap-top-news-political/us-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf/",
+          "publisher": "whec.com",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -5816,7 +6474,7 @@
       "id": "evt_9e38257fa61ba63a",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Bandar Abbas, Hormozgan, Iran",
       "cameoCode": "190",
@@ -5830,9 +6488,24 @@
       },
       "actors": [
         {
-          "name": "CIVILIAN",
+          "name": "IRANIAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "IRAQI",
           "role": "target",
-          "code": "CVL"
+          "code": "IRQ"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "ARABIAN SEA",
+          "role": "target",
+          "code": "MEA"
         },
         {
           "name": "IRAN",
@@ -5840,24 +6513,9 @@
           "code": "IRN"
         },
         {
-          "name": "DEPUTY",
+          "name": "ISRAEL",
           "role": "initiator",
-          "code": "COP"
-        },
-        {
-          "name": "NATIONAL SECURITY COUNCIL",
-          "role": "target",
-          "code": "GOVMIL"
-        },
-        {
-          "name": "SEMI OFFICIAL",
-          "role": "initiator",
-          "code": "GOV"
-        },
-        {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRN"
+          "code": "ISRMIL"
         }
       ],
       "confidence": "reported",
@@ -5955,6 +6613,51 @@
           "publisher": "dunyanews.tv",
           "publishedAt": "2027-01-02T08:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/trump-restarts-iran-war-massive-strikes-says-leader-may-have-been-killed",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784648/us-israeli-aggression-against-iran-triggers-regional-escalation-as-tehran-launches-retaliatory-opera%20class=column-beyond-headlines-h-p",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
+          "publisher": "channelnewsasia.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.perthnow.com.au/news/conflict/trump-restarts-iran-war-says-leader-may-have-died-c-23361649",
+          "publisher": "perthnow.com.au",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://bdnews24.com/world/middle-east/7kb3vesz3f",
+          "publisher": "bdnews24.com",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -6002,10 +6705,10 @@
       "id": "evt_d7c60b11738f912e",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Qalibaf, Semnan, Iran",
-      "cameoCode": "194",
+      "cameoCode": "190",
       "location": {
         "lat": 35.396,
         "lon": 52.7315,
@@ -6016,37 +6719,17 @@
       },
       "actors": [
         {
-          "name": "DUBAI",
-          "role": "initiator",
-          "code": "ARE"
-        },
-        {
-          "name": "IRAN",
-          "role": "target",
-          "code": "IRN"
-        },
-        {
-          "name": "UNITED ARAB EMIRATES",
-          "role": "initiator",
-          "code": "AREMED"
-        },
-        {
-          "name": "IRANIAN",
-          "role": "target",
-          "code": "IRN"
-        },
-        {
           "name": "IRAN",
           "role": "initiator",
           "code": "IRN"
         },
         {
-          "name": "ISRAEL",
+          "name": "IRAN",
           "role": "target",
-          "code": "ISR"
+          "code": "IRNGOV"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
       "intensity": 2,
       "reportCount": 2,
@@ -6069,6 +6752,15 @@
           "publisher": "dunyanews.tv",
           "publishedAt": "2027-01-02T08:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/exclusive-irans-security-chiefs-poised-steer-war-khameneis-fate-unclear",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -6466,7 +7158,7 @@
       "id": "evt_5ec7ed411e7c78df",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Gulf Of Oman, Iran (general), Iran",
       "cameoCode": "190",
@@ -6480,34 +7172,34 @@
       },
       "actors": [
         {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRN"
-        },
-        {
-          "name": "OIL TANKER",
-          "role": "target",
-          "code": "BUS"
-        },
-        {
-          "name": "KUWAIT",
-          "role": "target",
-          "code": "KWT"
-        },
-        {
-          "name": "QATAR",
-          "role": "target",
-          "code": "QAT"
-        },
-        {
-          "name": "SAUDI ARABIA",
-          "role": "target",
-          "code": "SAU"
-        },
-        {
           "name": "IRANIAN",
           "role": "initiator",
           "code": "IRN"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRNMED"
+        },
+        {
+          "name": "IRAQ",
+          "role": "initiator",
+          "code": "IRQ"
+        },
+        {
+          "name": "CIVILIAN",
+          "role": "target",
+          "code": "CVL"
+        },
+        {
+          "name": "AHMAD VAHIDI",
+          "role": "target",
+          "code": "IRNGOVMIL"
+        },
+        {
+          "name": "TELEVISION",
+          "role": "target",
+          "code": "MED"
         }
       ],
       "confidence": "reported",
@@ -6587,6 +7279,51 @@
           "publisher": "dailyexcelsior.com",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/trump-restarts-iran-war-massive-strikes-says-leader-may-have-been-killed",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.moneycontrol.com/world/supreme-leader-mojtaba-khamenei-s-fate-unknown-us-israel-agreed-on-iran-strikes-in-florida-says-israel-article-14115421.html",
+          "publisher": "moneycontrol.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://dailyprogress.com/news/nation-world/government-politics/article_e4f3e54a-379e-517c-bcc9-e50442f89cb4.html",
+          "publisher": "dailyprogress.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.chicoer.com/2027/01/02/us-iran-strikes/",
+          "publisher": "chicoer.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -6804,7 +7541,7 @@
       "id": "evt_3041094e8a28ae4f",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Kolkata, West Bengal, India",
       "cameoCode": "190",
@@ -6818,9 +7555,9 @@
       },
       "actors": [
         {
-          "name": "BANGLADESH",
-          "role": "target",
-          "code": "BGD"
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
         }
       ],
       "confidence": "unconfirmed",
@@ -6837,6 +7574,15 @@
           "publisher": "bangladeshsun.com",
           "publishedAt": "2027-01-02T07:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/man-arrested-with-cocaine-in-kolkata-ahead-of-new-year/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -6844,10 +7590,10 @@
       "id": "evt_dfb450abb8d6f030",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T07:00:00.000Z",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Patna, Bihar, India",
-      "cameoCode": "190",
+      "cameoCode": "192",
       "location": {
         "lat": 25.6,
         "lon": 85.1167,
@@ -6858,19 +7604,19 @@
       },
       "actors": [
         {
-          "name": "PRINCE",
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        },
+        {
+          "name": "VILLAGE",
           "role": "target",
-          "code": "GOV"
+          "code": "CVL"
         },
         {
           "name": "PATNA",
           "role": "initiator",
           "code": "IND"
-        },
-        {
-          "name": "POLICE",
-          "role": "target",
-          "code": "COP"
         }
       ],
       "confidence": "unconfirmed",
@@ -6887,6 +7633,15 @@
           "publisher": "prokerala.com",
           "publishedAt": "2027-01-02T07:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1856584.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -7358,7 +8113,7 @@
       "id": "evt_1bb38f55da24802c",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Islamabad, Islamabad, Pakistan",
       "cameoCode": "190",
@@ -7372,34 +8127,9 @@
       },
       "actors": [
         {
-          "name": "IRAN",
-          "role": "initiator",
-          "code": "IRN"
-        },
-        {
-          "name": "PAKISTAN",
+          "name": "JAMMU AND KASHMIR",
           "role": "target",
-          "code": "PAK"
-        },
-        {
-          "name": "UNITED STATES",
-          "role": "initiator",
-          "code": "USA"
-        },
-        {
-          "name": "SECURITY FORCE",
-          "role": "initiator",
-          "code": "COP"
-        },
-        {
-          "name": "TERRORIST",
-          "role": "target",
-          "code": "UAF"
-        },
-        {
-          "name": "INTELLIGENCE",
-          "role": "initiator",
-          "code": "SPY"
+          "code": "IND"
         }
       ],
       "confidence": "reported",
@@ -7443,6 +8173,15 @@
           "publisher": "orissapost.com",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1856579.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -7959,10 +8698,10 @@
       "id": "evt_6a26810af8c6360d",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:15:00.000Z",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
       "category": "armed_clash",
       "label": "Armed clash — Anbar, Sistan va Baluchestan, Iran",
-      "cameoCode": "194",
+      "cameoCode": "190",
       "location": {
         "lat": 26.7908,
         "lon": 62.7736,
@@ -7973,14 +8712,19 @@
       },
       "actors": [
         {
-          "name": "LIEUTENANT",
-          "role": "target",
-          "code": "MIL"
+          "name": "DEFENSE MINIST",
+          "role": "initiator",
+          "code": "GOVMIL"
         },
         {
-          "name": "ISRAEL",
+          "name": "COMPANY",
+          "role": "target",
+          "code": "BUS"
+        },
+        {
+          "name": "PRESIDENT",
           "role": "initiator",
-          "code": "ISRMIL"
+          "code": "GOV"
         },
         {
           "name": "IRAN",
@@ -7988,26 +8732,21 @@
           "code": "IRN"
         },
         {
-          "name": "SAUDI ARABIA",
-          "role": "initiator",
-          "code": "SAU"
-        },
-        {
-          "name": "PRINCE",
-          "role": "target",
-          "code": "GOV"
-        },
-        {
           "name": "UNITED STATES",
           "role": "initiator",
           "code": "USA"
+        },
+        {
+          "name": "IRAQ",
+          "role": "initiator",
+          "code": "IRQ"
         }
       ],
-      "confidence": "unconfirmed",
+      "confidence": "reported",
       "severity": 4,
-      "intensity": 2,
-      "reportCount": 2,
-      "distinctPublishers": 2,
+      "intensity": 3,
+      "reportCount": 3,
+      "distinctPublishers": 3,
       "provenance": [
         {
           "sourceId": "gdelt",
@@ -8026,6 +8765,33 @@
           "publisher": "krmg.com",
           "publishedAt": "2027-01-02T08:15:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784646/3-soldiers-killed-14-others-wounded-in-airstrikes-targeting-army-base-in-western-iraq",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.apr.org/news/2027-01-02/alabama-developed-bomb-part-of-latest-wave-of-trumps-unpopular-war",
+          "publisher": "apr.org",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://sana.sy/en/middle-east/2373203/",
+          "publisher": "sana.sy",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -8548,33 +9314,28 @@
       "id": "evt_d97f9896715c7e29",
       "occurredAt": "2027-01-02T00:00:00.000Z",
       "dateBasis": "event_date",
-      "ingestedAt": "2027-01-02T08:00:00.000Z",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
       "category": "armed_clash",
-      "label": "Armed clash — Mehrabad, Kerman, Iran",
+      "label": "Armed clash — Shahr-E Babak, Kerman, Iran",
       "cameoCode": "190",
       "location": {
-        "lat": 30.064,
-        "lon": 55.1322,
-        "name": "Mehrabad, Kerman, Iran",
+        "lat": 30.1165,
+        "lon": 55.1186,
+        "name": "Shahr-E Babak, Kerman, Iran",
         "countryFips": "IR",
         "adm1": "IR29",
         "precision": "city"
       },
       "actors": [
         {
-          "name": "PRESIDENT",
+          "name": "ISRAELI",
           "role": "initiator",
-          "code": "GOV"
+          "code": "ISR"
         },
         {
           "name": "IRAN",
-          "role": "initiator",
+          "role": "target",
           "code": "IRN"
-        },
-        {
-          "name": "NAVY",
-          "role": "initiator",
-          "code": "MILMIL"
         }
       ],
       "confidence": "unconfirmed",
@@ -8591,6 +9352,15 @@
           "publisher": "hotair.com",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784657/us-israeli-strikes-target-iran-natanz-uranium-enrichment-facility-renewed-aggression",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
@@ -9241,6 +10011,2885 @@
           "publisher": "The National",
           "publishedAt": "2027-01-02T08:00:00.000Z",
           "retrievedAt": "2027-01-02T08:11:12.979Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_d1a10b6e72bf55cb",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Natanz, Esfahan, Iran",
+      "cameoCode": "195",
+      "location": {
+        "lat": 33.4964,
+        "lon": 51.9266,
+        "name": "Natanz, Esfahan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR28",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRANIAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRNGOV"
+        },
+        {
+          "name": "MILITARY",
+          "role": "target",
+          "code": "MIL"
+        },
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://legalinsurrection.com/2027/01/us-israeli-strikes-target-irans-supreme-leader-nuclear-sites-as-operation-epic-fury-resumes/",
+          "publisher": "legalinsurrection.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_3f5df5a53e14c7ad",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Khuzestan, Khuzestan, Iran",
+      "cameoCode": "195",
+      "location": {
+        "lat": 31.5,
+        "lon": 49,
+        "name": "Khuzestan, Khuzestan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR15",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://openthemagazine.com/world/trump-shares-map-claiming-us-israeli-strikes-hit-159-sites-across-27-iranian-provinces",
+          "publisher": "openthemagazine.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_28123bf600dc4739",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Baghdad, Baghdad, Iraq",
+      "cameoCode": "195",
+      "location": {
+        "lat": 33.3386,
+        "lon": 44.3939,
+        "name": "Baghdad, Baghdad, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRANIAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "BAGHDAD",
+          "role": "target",
+          "code": "IRQGOV"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAQ",
+          "role": "initiator",
+          "code": "IRQMIL"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 5,
+      "intensity": 3,
+      "reportCount": 4,
+      "distinctPublishers": 3,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.latimes.com/politics/story/2027-01-02/u-s-israel-launch-wave-of-deadly-strikes-targeting-iran-leaders-key-nuclear-site",
+          "publisher": "latimes.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.weny.com/wires/us-and-israel-target-iran-s-leaders-as-tehrans-retaliation-kills-at-least-16-across/article_64edac39-8991-5247-88cf-11d84b8b475c.html",
+          "publisher": "weny.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/mojtaba-khamenei-targeted-us-israeli-strikes-1842406",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/us-embassies-doha-riyadh-baghdad-attacks-1842435",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_a9eb1992b361096d",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:45:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Karbala, Karbala', Iraq",
+      "cameoCode": "195",
+      "location": {
+        "lat": 32.5979,
+        "lon": 44.0165,
+        "name": "Karbala, Karbala', Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ12",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAEL",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kake.com/home/live-updates-us-and-israel-launch-fresh-strikes-against-iran-as-unpopular-war-intensifies/article_94e291d3-edc5-490a-a723-6b3002b877ca.html",
+          "publisher": "kake.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_a02f3b43a25e25a8",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Gulf Of Oman, Iran (general), Iran",
+      "cameoCode": "195",
+      "location": {
+        "lat": 25.4489,
+        "lon": 57.7939,
+        "name": "Gulf Of Oman, Iran (general), Iran",
+        "countryFips": "IR",
+        "adm1": "IR00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.weny.com/wires/us-and-israel-target-iran-s-leaders-as-tehrans-retaliation-kills-at-least-16-across/article_64edac39-8991-5247-88cf-11d84b8b475c.html",
+          "publisher": "weny.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_1adc169623d8f98d",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Luhansk, Luhans'ka Oblast', Ukraine",
+      "cameoCode": "195",
+      "location": {
+        "lat": 48.567,
+        "lon": 39.3171,
+        "name": "Luhansk, Luhans'ka Oblast', Ukraine",
+        "countryFips": "UP",
+        "adm1": "UP14",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKR"
+        },
+        {
+          "name": "MOSCOW",
+          "role": "target",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.mirror.co.uk/news/world-news/boy-16-among-six-killed-38031886",
+          "publisher": "mirror.co.uk",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_9ef3b157e59105d6",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Moscow, Moskva, Russia",
+      "cameoCode": "195",
+      "location": {
+        "lat": 55.7522,
+        "lon": 37.6156,
+        "name": "Moscow, Moskva, Russia",
+        "countryFips": "RS",
+        "adm1": "RS48",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKR"
+        },
+        {
+          "name": "MOSCOW",
+          "role": "target",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.mirror.co.uk/news/world-news/boy-16-among-six-killed-38031886",
+          "publisher": "mirror.co.uk",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_9dd5d85c261fa158",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Erbil, Liwa' Irbil, Iraq",
+      "cameoCode": "195",
+      "location": {
+        "lat": 36.1926,
+        "lon": 44.0106,
+        "name": "Erbil, Liwa' Irbil, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ11",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAQ",
+          "role": "initiator",
+          "code": "IRQMIL"
+        },
+        {
+          "name": "COMMANDER",
+          "role": "target",
+          "code": "MILMIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://cedarnews.net/newstasks/1394899/what-we-know-us-embassy-baghdad-erbil/",
+          "publisher": "cedarnews.net",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_e6405f8f561def72",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "aerial_strike",
+      "label": "Aerial or missile strike — Nangarhar, Nangarhar, Afghanistan",
+      "cameoCode": "195",
+      "location": {
+        "lat": 34.3333,
+        "lon": 70.4167,
+        "name": "Nangarhar, Nangarhar, Afghanistan",
+        "countryFips": "AF",
+        "adm1": "AF18",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "AIR FORCE",
+          "role": "initiator",
+          "code": "MIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 5,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://nypost.com/2027/01/02/world-news/what-is-the-moab-the-21600-pound-bomb-the-us-dropped-on-iran/",
+          "publisher": "nypost.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_4d7eebda1e207068",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Ladakh, Jammu and Kashmir, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 34.5,
+        "lon": 77.5,
+        "name": "Ladakh, Jammu and Kashmir, India",
+        "countryFips": "IN",
+        "adm1": "IN12",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "CHINA",
+          "role": "initiator",
+          "code": "CHN"
+        },
+        {
+          "name": "MILITARY",
+          "role": "target",
+          "code": "MIL"
+        },
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "CHINA",
+          "role": "target",
+          "code": "CHN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.thehindubusinessline.com/news/national/former-foreign-secretary-vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883511.ece",
+          "publisher": "thehindubusinessline.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_633aef353d2cc643",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Rutba, Al Anbar, Iraq",
+      "cameoCode": "190",
+      "location": {
+        "lat": 33.0372,
+        "lon": 40.2859,
+        "name": "Rutba, Al Anbar, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ01",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "DEFENSE MINIST",
+          "role": "initiator",
+          "code": "GOVMIL"
+        },
+        {
+          "name": "COMPANY",
+          "role": "target",
+          "code": "BUS"
+        },
+        {
+          "name": "IRAQI",
+          "role": "target",
+          "code": "IRQ"
+        },
+        {
+          "name": "TELEVISION",
+          "role": "target",
+          "code": "MED"
+        },
+        {
+          "name": "ARMY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "IRAQ",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
+          "publisher": "El País",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784646/3-soldiers-killed-14-others-wounded-in-airstrikes-targeting-army-base-in-western-iraq",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_fb9a09385d13de7b",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Shiraz, Fars, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 29.6036,
+        "lon": 52.5388,
+        "name": "Shiraz, Fars, Iran",
+        "countryFips": "IR",
+        "adm1": "IR07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "SHIRAZ",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "STUDENT",
+          "role": "target",
+          "code": "EDU"
+        },
+        {
+          "name": "THE US",
+          "role": "initiator",
+          "code": "USA"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.islamicinvitationturkey.com/two-civilians-martyred-in-us-and-zionist-attack-on/",
+          "publisher": "islamicinvitationturkey.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784640/irans-response-to-us-israeli-aggression-will-be-unexpected-judiciary-chief",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_c8b63bf3db51fc29",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Natanz, Esfahan, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 33.4964,
+        "lon": 51.9266,
+        "name": "Natanz, Esfahan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR28",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "ISRAELI",
+          "role": "target",
+          "code": "ISR"
+        },
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRANIAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 4,
+      "reportCount": 8,
+      "distinctPublishers": 8,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://legalinsurrection.com/2027/01/us-israeli-strikes-target-irans-supreme-leader-nuclear-sites-as-operation-epic-fury-resumes/",
+          "publisher": "legalinsurrection.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hindustantimes.com/world-news/saudi-qatar-news-live-updates-us-iran-israel-aistrikes-middle-east-conflict-kuwait-riyadh-flights-west-asia-latest-101798895849690.html",
+          "publisher": "hindustantimes.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.oneindia.com/international/who-was-kamran-daneshjoo-former-iranian-science-minister-killed-along-with-family-in-airstrikes-8306771.html",
+          "publisher": "oneindia.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.kake.com/home/live-updates-us-and-israel-launch-fresh-strikes-against-iran-as-unpopular-war-intensifies/article_94e291d3-edc5-490a-a723-6b3002b877ca.html",
+          "publisher": "kake.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/middle-east-war-reignites-as-iran-retaliates-against-us-israel",
+          "publisher": "freemalaysiatoday.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1856595.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.citizen.co.za/news/news-world/middle-east-erupts-iran-retaliates-us-israeli-attacks/",
+          "publisher": "citizen.co.za",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/saeed-jalili-killed-us-israeli-strikes-1842445",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_54cf68ec749b9c6f",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Shazand, Markazi, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 33.9276,
+        "lon": 49.4116,
+        "name": "Shazand, Markazi, Iran",
+        "countryFips": "IR",
+        "adm1": "IR34",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "TEHRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRNMOS"
+        },
+        {
+          "name": "SAUDI ARABIA",
+          "role": "target",
+          "code": "SAU"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.news.cn/20270102/c0fda8da0c7a4962b1de3787dde00dbe/c.html",
+          "publisher": "english.news.cn",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.moneycontrol.com/world/limited-in-scope-but-it-may-evolve-israel-pm-gadi-eisenkot-on-iran-campaign-as-uk-says-it-does-not-support-strikes-article-14115432.html",
+          "publisher": "moneycontrol.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_d8e08a67c5672acd",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Karun, Khorasan-e Ra?avi, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 33.9196,
+        "lon": 57.1589,
+        "name": "Karun, Khorasan-e Ra?avi, Iran",
+        "countryFips": "IR",
+        "adm1": "IR42",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAELI",
+          "role": "initiator",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.news.cn/20270102/c0fda8da0c7a4962b1de3787dde00dbe/c.html",
+          "publisher": "english.news.cn",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_cb3f34746526a0df",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Sumy, Sums'ka Oblast', Ukraine",
+      "cameoCode": "182",
+      "location": {
+        "lat": 50.9216,
+        "lon": 34.8003,
+        "name": "Sumy, Sums'ka Oblast', Ukraine",
+        "countryFips": "UP",
+        "adm1": "UP21",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "KHARKIV",
+          "role": "initiator",
+          "code": "UKR"
+        },
+        {
+          "name": "RUSSIAN",
+          "role": "target",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://londonlovesbusiness.com/some-ceasefire-putins-holiday-truce-ends-in-devastation-as-sumy-apartment-block-is-hit/",
+          "publisher": "londonlovesbusiness.com",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_10fab3cfed8885fe",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:00:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Hormozgan, Hormozgan, Iran",
+      "cameoCode": "180",
+      "location": {
+        "lat": 27.75,
+        "lon": 56.5,
+        "name": "Hormozgan, Hormozgan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR11",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "THE US",
+          "role": "initiator",
+          "code": "USA"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "ISRAELI",
+          "role": "target",
+          "code": "ISRMIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.presstv.co.uk/Detail/2027/01/02/784639/one-year-old-girl-becomes-youngest-martyr-of-latest-us-israeli-aggression",
+          "publisher": "presstv.co.uk",
+          "publishedAt": "2027-01-02T14:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_9864bd8e92ce30a5",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Ankara, Ankara, Turkey",
+      "cameoCode": "190",
+      "location": {
+        "lat": 39.9272,
+        "lon": 32.8644,
+        "name": "Ankara, Ankara, Turkey",
+        "countryFips": "TU",
+        "adm1": "TU68",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ISRAEL",
+          "role": "target",
+          "code": "ISR"
+        },
+        {
+          "name": "REUTERS",
+          "role": "initiator",
+          "code": "USAMED"
+        },
+        {
+          "name": "TURKIYE",
+          "role": "target",
+          "code": "TUR"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/exclusive-irans-security-chiefs-poised-steer-war-khameneis-fate-unclear",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_85a7091759bf3128",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Juhu, Maharashtra, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 19.1,
+        "lon": 72.8167,
+        "name": "Juhu, Maharashtra, India",
+        "countryFips": "IN",
+        "adm1": "IN16",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "CHAMBER",
+          "role": "target",
+          "code": "LEG"
+        },
+        {
+          "name": "ASSAILANT",
+          "role": "initiator",
+          "code": "CRM"
+        },
+        {
+          "name": "PRODUCER",
+          "role": "target",
+          "code": "BUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-court-remands-23-year-old-shooter-to-police-custody-till-jan-11-101798891970909.html",
+          "publisher": "hindustantimes.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/balaji-telefilms-firing-case-main-shooter-sent-to-police-custody/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_536958526cc18b02",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Bengaluru, Karnataka, India",
+      "cameoCode": "1823",
+      "location": {
+        "lat": 12.9833,
+        "lon": 77.5833,
+        "name": "Bengaluru, Karnataka, India",
+        "countryFips": "IN",
+        "adm1": "IN19",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        },
+        {
+          "name": "ACTIVIST",
+          "role": "target",
+          "code": "OPP"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/rti-activist-hacked-to-death-in-bengaluru-over-land-dispute/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_1819112e0902ad20",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Tumakuru, Karnataka, India",
+      "cameoCode": "1823",
+      "location": {
+        "lat": 13.3422,
+        "lon": 77.1017,
+        "name": "Tumakuru, Karnataka, India",
+        "countryFips": "IN",
+        "adm1": "IN19",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "POLICE",
+          "role": "initiator",
+          "code": "COP"
+        },
+        {
+          "name": "ACTIVIST",
+          "role": "target",
+          "code": "OPP"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/rti-activist-hacked-to-death-in-bengaluru-over-land-dispute/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_1b7c72a4a0f15572",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Mumbai, Maharashtra, India",
+      "cameoCode": "180",
+      "location": {
+        "lat": 18.975,
+        "lon": 72.8258,
+        "name": "Mumbai, Maharashtra, India",
+        "countryFips": "IN",
+        "adm1": "IN16",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "DELHI",
+          "role": "initiator",
+          "code": "IND"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/man-arrested-for-child-sexual-assault-in-delhis-ranjit-nagar/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_8f155ce58e1ac5dc",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Delhi, Delhi, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 28.6667,
+        "lon": 77.2167,
+        "name": "Delhi, Delhi, India",
+        "countryFips": "IN",
+        "adm1": "IN07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "JUDGE",
+          "role": "initiator",
+          "code": "JUD"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rediff.com/news/report/delhi-court-acquits-eight-in-2016-murder-case-evidence-lacking/20270102.htm",
+          "publisher": "rediff.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_f8bc1bea3ceb4abe",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Kogi State, Kogi, Nigeria",
+      "cameoCode": "190",
+      "location": {
+        "lat": 7.75,
+        "lon": 6.75,
+        "name": "Kogi State, Kogi, Nigeria",
+        "countryFips": "NI",
+        "adm1": "NI41",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "NIGERIAN",
+          "role": "initiator",
+          "code": "NGA"
+        },
+        {
+          "name": "TURKEY",
+          "role": "target",
+          "code": "TUR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.nigerianeye.com/2027/01/army-takes-delivery-of-six-advanced.html",
+          "publisher": "nigerianeye.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_9951386da7751785",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Yalta, Tul'skaya Oblast', Russia",
+      "cameoCode": "193",
+      "location": {
+        "lat": 53.4771,
+        "lon": 38.0354,
+        "name": "Yalta, Tul'skaya Oblast', Russia",
+        "countryFips": "RS",
+        "adm1": "RS76",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "RUSSIA",
+          "role": "initiator",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.rawstory.com/rs-exclusive/trump-cuba-2678897340/",
+          "publisher": "rawstory.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_bac2246bc029a487",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Bayraktar, Erzurum, Turkey",
+      "cameoCode": "190",
+      "location": {
+        "lat": 39.7028,
+        "lon": 42.1456,
+        "name": "Bayraktar, Erzurum, Turkey",
+        "countryFips": "TU",
+        "adm1": "TU25",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "TURKEY",
+          "role": "initiator",
+          "code": "TUR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.nigerianeye.com/2027/01/army-takes-delivery-of-six-advanced.html",
+          "publisher": "nigerianeye.com",
+          "publishedAt": "2027-01-02T14:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_298a185a969940d1",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Gaza, Israel (general), Israel",
+      "cameoCode": "186",
+      "location": {
+        "lat": 31.4167,
+        "lon": 34.3333,
+        "name": "Gaza, Israel (general), Israel",
+        "countryFips": "IS",
+        "adm1": "IS00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "GAZA",
+          "role": "initiator",
+          "code": "PSE"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "target",
+          "code": "ISR"
+        },
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hawaiitribune-herald.com/2027/01/02/nation-world-news/israeli-strikes-kill-14-people-in-gaza-health-officials-say/",
+          "publisher": "hawaiitribune-herald.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.armstrongeconomics.com/uncategorized/us-tries-again-to-assassinate-the-ayatollah/",
+          "publisher": "armstrongeconomics.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_ca5f0a8adca75750",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Tiruttani, Tamil Nadu, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 13.1833,
+        "lon": 79.6333,
+        "name": "Tiruttani, Tamil Nadu, India",
+        "countryFips": "IN",
+        "adm1": "IN25",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "EMPLOYEE",
+          "role": "target",
+          "code": "LAB"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.thehindu.com/news/cities/chennai/three-killed-two-injured-in-road-accidents-in-tiruvallur-kancheepuram/article71883549.ece",
+          "publisher": "The Hindu",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_8b5558f8db009612",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Khuzestan, Khuzestan, Iran",
+      "cameoCode": "193",
+      "location": {
+        "lat": 31.5,
+        "lon": 49,
+        "name": "Khuzestan, Khuzestan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR15",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "MILITARY",
+          "role": "target",
+          "code": "MIL"
+        },
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "PRESIDENTIAL CANDIDATE",
+          "role": "initiator",
+          "code": "PTY"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-and-israel-strike-iran",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://openthemagazine.com/world/trump-shares-map-claiming-us-israeli-strikes-hit-159-sites-across-27-iranian-provinces",
+          "publisher": "openthemagazine.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_9f7eabfbd10c2dc8",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Tamil Nadu, Tamil Nadu, India",
+      "cameoCode": "193",
+      "location": {
+        "lat": 11,
+        "lon": 78,
+        "name": "Tamil Nadu, Tamil Nadu, India",
+        "countryFips": "IN",
+        "adm1": "IN25",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "COLLEGE",
+          "role": "initiator",
+          "code": "EDU"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/expo-brings-diverse-art-forms-under-one-roof/article71883671.ece",
+          "publisher": "The Hindu",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_0e75fa57733e805a",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Tiruchi, Tamil Nadu, India",
+      "cameoCode": "193",
+      "location": {
+        "lat": 10.805,
+        "lon": 78.6856,
+        "name": "Tiruchi, Tamil Nadu, India",
+        "countryFips": "IN",
+        "adm1": "IN25",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "COLLEGE",
+          "role": "initiator",
+          "code": "EDU"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/expo-brings-diverse-art-forms-under-one-roof/article71883671.ece",
+          "publisher": "The Hindu",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_a0662c61cbac5206",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Lorestan, Lorestan, Iran",
+      "cameoCode": "182",
+      "location": {
+        "lat": 33.5,
+        "lon": 48.5,
+        "name": "Lorestan, Lorestan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR23",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "AUTHORITIES",
+          "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://openthemagazine.com/world/trump-shares-map-claiming-us-israeli-strikes-hit-159-sites-across-27-iranian-provinces",
+          "publisher": "openthemagazine.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_5c5686cd91fbf5b8",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Lorestan, Lorestan, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 33.5,
+        "lon": 48.5,
+        "name": "Lorestan, Lorestan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR23",
+        "precision": "adm1"
+      },
+      "actors": [
+        {
+          "name": "AUTHORITIES",
+          "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://openthemagazine.com/world/trump-shares-map-claiming-us-israeli-strikes-hit-159-sites-across-27-iranian-provinces",
+          "publisher": "openthemagazine.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_6193fb0d3a16f073",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Abadan, Khuzestan, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 30.3392,
+        "lon": 48.3043,
+        "name": "Abadan, Khuzestan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR15",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRANIAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "THE US",
+          "role": "initiator",
+          "code": "USA"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "target",
+          "code": "ISR"
+        },
+        {
+          "name": "KUWAIT",
+          "role": "initiator",
+          "code": "KWT"
+        },
+        {
+          "name": "EGYPT",
+          "role": "target",
+          "code": "EGYCVL"
+        },
+        {
+          "name": "EGYPTIAN",
+          "role": "target",
+          "code": "EGYCVL"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 3,
+      "reportCount": 3,
+      "distinctPublishers": 3,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.al-monitor.com/originals/2027/01/latest-developments-us-and-israel-strike-iran",
+          "publisher": "Al-Monitor",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html",
+          "publisher": "oilprice.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.dailymail.com/news/article-16406975/iran-oil-price-surge-16-percent-trump.html",
+          "publisher": "dailymail.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_4661e7254dcdbfe5",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Hindustan, India (general), India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 28,
+        "lon": 76,
+        "name": "Hindustan, India (general), India",
+        "countryFips": "IN",
+        "adm1": "IN00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "target",
+          "code": "ISR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hindustantimes.com/world-news/usisrael-strike-toll-rises-across-west-asia-97-killed-in-iran-42-in-iraq-12-in-saudi-arabia-101798894585563.html",
+          "publisher": "hindustantimes.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_1ca37ab1aee231cd",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Mustafa Town, Punjab, Pakistan",
+      "cameoCode": "190",
+      "location": {
+        "lat": 31.4887,
+        "lon": 74.2771,
+        "name": "Mustafa Town, Punjab, Pakistan",
+        "countryFips": "PK",
+        "adm1": "PK04",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PAKISTAN",
+          "role": "initiator",
+          "code": "PAK"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.lhrtimes.com/2027/01/02/lahore-ferozepur-road-girl-harassed-rickshaw-motorcyclists-three-arrested-naseerabad-police/",
+          "publisher": "lhrtimes.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_f1d17e177211e6bf",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Bulandshahr, Uttar Pradesh, India",
+      "cameoCode": "190",
+      "location": {
+        "lat": 28.4,
+        "lon": 77.85,
+        "name": "Bulandshahr, Uttar Pradesh, India",
+        "countryFips": "IN",
+        "adm1": "IN36",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "SAINT",
+          "role": "initiator",
+          "code": "REL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.freepressjournal.in/india/up-assembly-elections-2027-akhilesh-yadav-targets-bjp-over-alleged-killings-of-saints-reservation-and-ambedkar-statue-vandalism",
+          "publisher": "freepressjournal.in",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_8d958e02a239f2ad",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Donbas, Ukraine (general), Ukraine",
+      "cameoCode": "193",
+      "location": {
+        "lat": 48.5,
+        "lon": 38.5,
+        "name": "Donbas, Ukraine (general), Ukraine",
+        "countryFips": "UP",
+        "adm1": "UP00",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "UKRAINIAN",
+          "role": "initiator",
+          "code": "UKR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.hawaiitribune-herald.com/2027/01/02/opinion/the-fight-for-ukraine-runs-through-congress/",
+          "publisher": "hawaiitribune-herald.com",
+          "publishedAt": "2027-01-02T14:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_3d2b564503016c1e",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Petersburg, Sankt-Peterburg, Russia",
+      "cameoCode": "193",
+      "location": {
+        "lat": 59.8944,
+        "lon": 30.2642,
+        "name": "Petersburg, Sankt-Peterburg, Russia",
+        "countryFips": "RS",
+        "adm1": "RS66",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ACTOR",
+          "role": "initiator",
+          "code": "ELI"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://hyperallergic.com/the-painting-is-fine/",
+          "publisher": "hyperallergic.com",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_7de9746b76ba00fa",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T14:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Al-Musaymir, Taizz, Yemen",
+      "cameoCode": "194",
+      "location": {
+        "lat": 13.4377,
+        "lon": 44.3116,
+        "name": "Al-Musaymir, Taizz, Yemen",
+        "countryFips": "YM",
+        "adm1": "YM25",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "MILITARY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "ABDULLAH",
+          "role": "target",
+          "code": "SAUGOV"
+        },
+        {
+          "name": "YEMEN",
+          "role": "target",
+          "code": "YEM"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-planting-mines-in-villages-says-829-militia-killed-in-latest-fighting-3018582",
+          "publisher": "Arab News",
+          "publishedAt": "2027-01-02T14:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_3c7342ef736f9ccd",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Kurdistan, Khuzestan, Iran",
+      "cameoCode": "194",
+      "location": {
+        "lat": 30.6693,
+        "lon": 50.2055,
+        "name": "Kurdistan, Khuzestan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR15",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRN"
+        },
+        {
+          "name": "ZAIDI",
+          "role": "initiator",
+          "code": "MOSSHI200"
+        },
+        {
+          "name": "JORDAN",
+          "role": "initiator",
+          "code": "JORMIL"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "SHIITE",
+          "role": "initiator",
+          "code": "MOSSHI"
+        },
+        {
+          "name": "IRAQ",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
+          "publisher": "El País",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.latintimes.com/iraq-reports-deadly-attacks-across-10-provinces-603834",
+          "publisher": "latintimes.com",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_d7d54a62ef57656d",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:00:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Samawah, Al MuthannáZ, Iraq",
+      "cameoCode": "190",
+      "location": {
+        "lat": 31.3059,
+        "lon": 45.2799,
+        "name": "Samawah, Al MuthannáZ, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ03",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "FIGHTER",
+          "role": "initiator",
+          "code": "UAF"
+        },
+        {
+          "name": "BAGHDAD",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye",
+          "publishedAt": "2027-01-02T15:00:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_04b0d2c094184490",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Manlia, Niassa, Mozambique",
+      "cameoCode": "181",
+      "location": {
+        "lat": -13.8061,
+        "lon": 37.915,
+        "name": "Manlia, Niassa, Mozambique",
+        "countryFips": "MZ",
+        "adm1": "MZ07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "CHRISTIAN",
+          "role": "initiator",
+          "code": "CHR"
+        },
+        {
+          "name": "MOZAMBIQUE",
+          "role": "target",
+          "code": "MOZ"
+        },
+        {
+          "name": "MOZAMBIQUE",
+          "role": "initiator",
+          "code": "MOZ"
+        },
+        {
+          "name": "CHRISTIAN",
+          "role": "target",
+          "code": "CHR"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.catholicregister.org/item/4947-pope-leo-xiv-appeals-for-release-of-kidnapped-christians-in-mozambique-after-34-christians-beheaded",
+          "publisher": "catholicregister.org",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_bdc27af5e39fd8e3",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Arak, Markazi, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 34.0917,
+        "lon": 49.6892,
+        "name": "Arak, Markazi, Iran",
+        "countryFips": "IR",
+        "adm1": "IR34",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAN",
+          "role": "initiator",
+          "code": "IRNGOVMED"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://albeu.com/english/attack-on-petrochemical-complex-in-iran-casualties-and-wounded-reported/1162750/",
+          "publisher": "albeu.com",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_309c6fab5156b8a1",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Erbil, Liwa' Irbil, Iraq",
+      "cameoCode": "190",
+      "location": {
+        "lat": 36.1926,
+        "lon": 44.0106,
+        "name": "Erbil, Liwa' Irbil, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ11",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAQ",
+          "role": "initiator",
+          "code": "IRQMIL"
+        },
+        {
+          "name": "IRAQ",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://cedarnews.net/newstasks/1394899/what-we-know-us-embassy-baghdad-erbil/",
+          "publisher": "cedarnews.net",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_aa7238ce77c60ba0",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Quelimane, Zambéa, Mozambique",
+      "cameoCode": "190",
+      "location": {
+        "lat": -17.8786,
+        "lon": 36.8883,
+        "name": "Quelimane, Zambéa, Mozambique",
+        "countryFips": "MZ",
+        "adm1": "MZ09",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "WORKER",
+          "role": "initiator",
+          "code": "LAB"
+        },
+        {
+          "name": "NEWS AGENCY",
+          "role": "target",
+          "code": "MED"
+        },
+        {
+          "name": "NEWS AGENCY",
+          "role": "initiator",
+          "code": "MED"
+        },
+        {
+          "name": "WORKER",
+          "role": "target",
+          "code": "LAB"
+        },
+        {
+          "name": "BISHOP",
+          "role": "initiator",
+          "code": "REL"
+        },
+        {
+          "name": "MOZAMBIQUE",
+          "role": "target",
+          "code": "MOZ"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71726",
+          "publisher": "catholicculture.org",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_8e723e3e917b4031",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:15:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Rutba, Al Anbar, Iraq",
+      "cameoCode": "182",
+      "location": {
+        "lat": 33.0372,
+        "lon": 40.2859,
+        "name": "Rutba, Al Anbar, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ01",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "ARMY",
+          "role": "initiator",
+          "code": "MIL"
+        },
+        {
+          "name": "IRAQ",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "reported",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://english.elpais.com/international/2027-01-02/dozens-killed-or-wounded-across-middle-east-as-us-israel-and-iran-exchange-fresh-strikes.html",
+          "publisher": "El País",
+          "publishedAt": "2027-01-02T15:15:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_f5fe7770f0ee84eb",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Baidoa, Bay, Somalia",
+      "cameoCode": "192",
+      "location": {
+        "lat": 3.11383,
+        "lon": 43.6498,
+        "name": "Baidoa, Bay, Somalia",
+        "countryFips": "SO",
+        "adm1": "SO04",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "SOMALIA",
+          "role": "target",
+          "code": "SOM"
+        },
+        {
+          "name": "SOMALI",
+          "role": "initiator",
+          "code": "SOM"
+        },
+        {
+          "name": "GOVERNMENT TROOPS",
+          "role": "target",
+          "code": "MIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ghanamma.com/2027/01/02/somali-anti-govt-forces-seize-another-strategic-town/",
+          "publisher": "ghanamma.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_3a79f4f688b5b354",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Delhi, Delhi, India",
+      "cameoCode": "180",
+      "location": {
+        "lat": 28.6667,
+        "lon": 77.2167,
+        "name": "Delhi, Delhi, India",
+        "countryFips": "IN",
+        "adm1": "IN07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "DUBAI",
+          "role": "initiator",
+          "code": "ARE"
+        },
+        {
+          "name": "CONGRESS",
+          "role": "target",
+          "code": "LEG"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.prokerala.com/news/articles/a1856594.html",
+          "publisher": "prokerala.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_0c3e047b5bd88ad3",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Hudur, Bakool, Somalia",
+      "cameoCode": "192",
+      "location": {
+        "lat": 4.12129,
+        "lon": 43.8895,
+        "name": "Hudur, Bakool, Somalia",
+        "countryFips": "SO",
+        "adm1": "SO01",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "HASSAN",
+          "role": "initiator",
+          "code": "JORELI"
+        },
+        {
+          "name": "SOMALIA",
+          "role": "target",
+          "code": "SOM"
+        },
+        {
+          "name": "SOMALI",
+          "role": "initiator",
+          "code": "SOM"
+        },
+        {
+          "name": "GOVERNMENT TROOPS",
+          "role": "target",
+          "code": "MIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ghanamma.com/2027/01/02/somali-anti-govt-forces-seize-another-strategic-town/",
+          "publisher": "ghanamma.com",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_4549e7e11e2be963",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Karbala, Hormozgan, Iran",
+      "cameoCode": "182",
+      "location": {
+        "lat": 25.7269,
+        "lon": 58.8531,
+        "name": "Karbala, Hormozgan, Iran",
+        "countryFips": "IR",
+        "adm1": "IR11",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "MEDIA",
+          "role": "initiator",
+          "code": "MED"
+        },
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/iraqi-cameraman-killed-second-karbala-strike-1842412",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_97c8fc0dd73d04e7",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_assault",
+      "label": "Armed assault — Shafaq, NinawáZ, Iraq",
+      "cameoCode": "182",
+      "location": {
+        "lat": 36.5933,
+        "lon": 42.1631,
+        "name": "Shafaq, NinawáZ, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ15",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "SHIA",
+          "role": "initiator",
+          "code": "MOSSHI"
+        },
+        {
+          "name": "IRAQI",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/iraqi-cameraman-killed-second-karbala-strike-1842412",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_b173b6d86f6ba6ab",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:30:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Shafaq, NinawáZ, Iraq",
+      "cameoCode": "190",
+      "location": {
+        "lat": 36.5933,
+        "lon": 42.1631,
+        "name": "Shafaq, NinawáZ, Iraq",
+        "countryFips": "IZ",
+        "adm1": "IZ15",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "SHIA",
+          "role": "initiator",
+          "code": "MOSSHI"
+        },
+        {
+          "name": "IRAQI",
+          "role": "target",
+          "code": "IRQ"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.ibtimes.co.uk/iraqi-cameraman-killed-second-karbala-strike-1842412",
+          "publisher": "ibtimes.co.uk",
+          "publishedAt": "2027-01-02T15:30:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_4244513740d4a430",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Pakdasht, Tehran, Iran",
+      "cameoCode": "190",
+      "location": {
+        "lat": 35.4816,
+        "lon": 51.6802,
+        "name": "Pakdasht, Tehran, Iran",
+        "countryFips": "IR",
+        "adm1": "IR26",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "IRAN",
+          "role": "target",
+          "code": "IRN"
+        },
+        {
+          "name": "PRESIDENT",
+          "role": "initiator",
+          "code": "GOV"
+        },
+        {
+          "name": "AHMAD VAHIDI",
+          "role": "target",
+          "code": "IRNGOVMIL"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://yalibnan.com/2027/01/02/four-senior-iranian-figures-killed-as-khameneis-fate-remains-a-mystery/",
+          "publisher": "yalibnan.com",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_e29e346f0b56281a",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
+      "category": "armed_clash",
+      "label": "Armed clash — Barvinkove, Kharkivs'ka Oblast', Ukraine",
+      "cameoCode": "190",
+      "location": {
+        "lat": 48.9097,
+        "lon": 37.0205,
+        "name": "Barvinkove, Kharkivs'ka Oblast', Ukraine",
+        "countryFips": "UP",
+        "adm1": "UP07",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "UKRAINE",
+          "role": "initiator",
+          "code": "UKR"
+        },
+        {
+          "name": "KHARKIV",
+          "role": "initiator",
+          "code": "UKR"
+        },
+        {
+          "name": "RUSSIA",
+          "role": "target",
+          "code": "RUS"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 4,
+      "intensity": 2,
+      "reportCount": 2,
+      "distinctPublishers": 2,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.citizen.co.za/news/news-world/russia-resumes-air-strikes-on-ukraine-after-fragile-truce-ends/",
+          "publisher": "citizen.co.za",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        },
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.euronews.com/2027/01/02/zelenskyy-warns-russia-preparing-massive-new-missile-strikes-on-ukraine",
+          "publisher": "euronews.com",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
+        }
+      ]
+    },
+    {
+      "id": "evt_1a4d1ca09b5fa609",
+      "occurredAt": "2027-01-02T00:00:00.000Z",
+      "dateBasis": "event_date",
+      "ingestedAt": "2027-01-02T15:45:00.000Z",
+      "category": "violent_unrest",
+      "label": "Violent unrest — Tel Aviv, Tel Aviv, Israel",
+      "cameoCode": "145",
+      "location": {
+        "lat": 32.0667,
+        "lon": 34.7667,
+        "name": "Tel Aviv, Tel Aviv, Israel",
+        "countryFips": "IS",
+        "adm1": "IS05",
+        "precision": "city"
+      },
+      "actors": [
+        {
+          "name": "PROTESTER",
+          "role": "initiator",
+          "code": "OPP"
+        },
+        {
+          "name": "ISRAEL",
+          "role": "target",
+          "code": "ISR"
+        },
+        {
+          "name": "THE US",
+          "role": "target",
+          "code": "USA"
+        }
+      ],
+      "confidence": "unconfirmed",
+      "severity": 2,
+      "intensity": 1,
+      "reportCount": 1,
+      "distinctPublishers": 1,
+      "provenance": [
+        {
+          "sourceId": "gdelt",
+          "sourceName": "GDELT 2.0 Event Database",
+          "sourceTier": 1,
+          "url": "https://www.aol.co.uk/articles/anti-war-protest-erupts-london-151500000.html",
+          "publisher": "aol.co.uk",
+          "publishedAt": "2027-01-02T15:45:00.000Z",
+          "retrievedAt": "2027-01-02T15:35:36.282Z"
         }
       ]
     },
