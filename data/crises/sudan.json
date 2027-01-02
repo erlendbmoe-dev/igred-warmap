@@ -6,7 +6,7 @@
   "region": "Africa",
   "regionNb": "Afrika",
   "auto": false,
-  "generatedAt": "2027-01-02T01:23:36.298Z",
+  "generatedAt": "2027-01-02T08:11:49.074Z",
   "countries": [
     {
       "fips": "SU",
@@ -24,11 +24,11 @@
     15.59
   ],
   "stats": {
-    "last24h": 2,
-    "last7d": 35,
+    "last24h": 5,
+    "last7d": 38,
     "prev7d": 32,
-    "last30d": 99,
-    "change7dPct": 9.4,
+    "last30d": 102,
+    "change7dPct": 18.8,
     "reported7d": 11,
     "outlets30d": 50,
     "corroborated7d": 6,
@@ -153,15 +153,15 @@
       },
       {
         "date": "2027-01-02",
-        "count": 2
+        "count": 5
       }
     ],
     "categories7d": {
-      "armed_clash": 31,
+      "armed_clash": 34,
       "armed_assault": 4
     },
     "categories30d": {
-      "armed_clash": 80,
+      "armed_clash": 83,
       "armed_assault": 15,
       "violent_unrest": 2,
       "aerial_strike": 2
@@ -171,7 +171,7 @@
         "name": "Khartoum, Sudan",
         "lat": 15.5881,
         "lon": 32.5342,
-        "count": 13
+        "count": 14
       },
       {
         "name": "Gedaref, Sudan",
@@ -204,28 +204,28 @@
         "count": 5
       },
       {
+        "name": "Blue Nile, Sudan",
+        "lat": 11.15,
+        "lon": 34.1,
+        "count": 5
+      },
+      {
         "name": "El Fasher, Sudan",
         "lat": 13.6333,
         "lon": 25.35,
         "count": 5
-      },
-      {
-        "name": "Gallabat, Sudan",
-        "lat": 12.9667,
-        "lon": 36.15,
-        "count": 4
       }
     ]
   },
   "status": {
-    "en": "35 armed incidents reported in the past seven days, most of them in Khartoum, Gedaref and Darfur.",
-    "nb": "35 væpnede hendelser meldt de siste sju dagene, flest i Khartoum, Gedaref og Darfur."
+    "en": "38 armed incidents reported in the past seven days, 19% more than the week before, most of them in Khartoum, Gedaref and Darfur.",
+    "nb": "38 væpnede hendelser meldt de siste sju dagene, 19 prosent flere enn uken før, flest i Khartoum, Gedaref og Darfur."
   },
   "summary": {
-    "en": "A drone launched from Ethiopian territory struck a hotel in Sudan, killing Al Jazeera cameraman Eltayib Hassan, while Sudanese forces accuse Ethiopia of allowing RSF and other rebels to operate from its soil. Ethiopia’s prime minister says unnamed external parties are exploiting the Sudan war, and Hemedti denies any RSF presence in Ethiopia. Sudan’s army chief urges Ethiopia to stop supporting the RSF and warns against broader conflict. Border towns see attacks and civilian displacement as Ethiopians flee after Sudan strikes. The war caused 4,680 battle-related deaths in 2024, according to UCDP.",
-    "nb": "En drone som ble lansert fra etiopisk territorium, traff et hotell i Sudan og drepte Al Jazeera-kameramann Eltayib Hassan, mens sudanske styrker anklager Etiopia for å tillate RSF-militsen og andre opprørere å operere fra deres jord. Etiopias statsminister sier at uidentifiserte eksterne parter utnytter Sudan-krigen, og Hemedti benekter enhver RSF-tilstedeværelse i Etiopia. Sudan-arméens sjef oppfordrer Etiopia til å slutte å støtte RSF og advarer mot en bredere konflikt. Grensebyer opplever angrep og sivile blir fordrevet mens etiopiere flykter etter sudanske angrep. Krigen forårsaket 4 680 dødsfall i kamp i 2024, ifølge UCDP.",
+    "en": "A drone launched from Ethiopian territory struck a hotel in Sudan, killing Al Jazeera cameraman Eltayib Hassan, while Sudanese forces accuse Ethiopia of allowing RSF and other rebels to operate from its soil. Ethiopia’s prime minister says unnamed external parties are exploiting the Sudan war, and RSF leader Hemedti denies any RSF presence in Ethiopia. Sudan’s army chief urges Ethiopia to stop supporting the RSF and warns against broader conflict, as border towns experience attacks and 960 people are displaced from Basunda locality in El Gedaref state. The war caused 4,680 battle-related deaths in 2024, according to UCDP.",
+    "nb": "En drone som ble lansert fra etiopisk territorium, traff et hotell i Sudan, og drepte Al Jazeera-kameramann Eltayib Hassan, mens sudanske styrker anklager Etiopia for å ha tillatt RSF-militsen og andre opprørere å operere fra deres jord. Etiopias statsminister sier at uidentifiserte utenlandske aktører utnytter Sudan-krigen, og RSF-leder Hemedti benekter enhver RSF-tilstedeværelse i Etiopia. Sudan-hærens sjef oppfordrer Etiopia til å slutte å støtte RSF og advarer mot en bredere konflikt, ettersom grensebyer opplever angrep og 960 personer er fordrevet fra Basunda-lokaliteten i El Gedaref-regionen. Krigen forårsaket 4 680 dødsfall i kamper i 2024, ifølge UCDP.",
     "model": "groq/openai/gpt-oss-120b",
-    "writtenAt": "2027-01-02T01:23:36.298Z",
+    "writtenAt": "2027-01-02T08:11:49.074Z",
     "sources": [
       {
         "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -243,6 +243,36 @@
         "publisher": "Al Jazeera"
       },
       {
+        "title": "Ethiopia’s elusive quest for regional hegemony",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTZjX1B6eC1JVlRwb3lqZVcxZEJKS01EVHNHTEF6OWh1Y1VjOHJPLS1PMWFMUkl4ZGdUaGVtUzFtQXFjZWJDTzFpbTExMkJGZl9HamtoNWN0cm4yR0Y1OHZBaFRWSFVOTkhuSi1FbTE4dlk5WUZhMVU1N05NbFBYNDJTcEJ1UTNEemNyMDk0aEJZYmvSAZgBQVVfeXFMTi1uV2xtU1dZUkJiU1B6NGZ6dEVsWFhPRGFNMEZ1VmF5Vm9BZE1RT21uU2F4MG1ORWhJNnpEajRGNjdGVVpoUDFpM2ZoWFZHaFotU2dYYWtWYm55N0VDWE9uX05qUUtQeDFjMHNWdEFTMVYzVG5BNTFBa0ZKRjFpaXVXVUd3SXJ4dFJDUkNpTV9TYkJmU3k3SGc?oc=5",
+        "publisher": "Al Jazeera"
+      },
+      {
+        "title": "36 journalists killed since Sudan war began",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGN3MVhMSjFSaWlBOVYteGtzQ09Bd1Ywb21sYmR2aGdralNuYUdpb1Y3VUxSV1FDWnNoT1VxdUI1SkJtNk5xVmZjcU9FWm82SjhUbGlLU2Y5Y05QS080NUdrNXBkLWYwek9ZUWI2UjZwUWNmOWVuMHdqTGZYLVk0eUhJblExZlUxTWNDcHZBTzhSSVVGemdF?oc=5",
+        "publisher": "Dabanga Radio TV Online"
+      },
+      {
+        "title": "960 more people displaced from Basunda locality in Sudan’s El Gedaref state",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3RVdFlFdnczUk92WlExQVRKb2c1WHJMcURfTHZLUXVHaGF3bExnSTN3bk02YTR5dUJpMG1nTDFfamNkUmpGR21yY3M5d2lRUnFueVRyZlg2cXpJZmFFdGhKSlNtdkhlSTdSOHdoSy1FOFRKSHVpQThjSG5GUWNKM0tJVno1c29PbjVxWHFhWG8wMVpPckVfeHA4NGt3TGFlZFRrM1NBc0J4NlM3X19oN3cxM0w1bGEtdnRKRE5DUTM?oc=5",
+        "publisher": "Dabanga Radio TV Online"
+      },
+      {
+        "title": "UN rights chief seek probe after Al Jazeera cameraman killed by RSF drone strike in eastern Sudan",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2lCSldNMXl0dHJLSXRhbVBkNlBvU0ktdXVkS3dtQUszeWVaUnNyNmlrTGM3bnBBSWN6bDBLVnVORnBDWUFGZjBWSkFXdU0yLUN1X0ZfR3dPWG1xUl9fRk1UdVl1ZnIycjZoYzhoVGgzbHg5N2xYZmRySXBNYm5pMVhlalFYSEVIaTdheG4wVU1HdjV0WEV3WXR1QjZqczBDT0FmMlJ4UkVfSVRlZmtLN3VSWS1DNllvd0pROUkxTDZfVDlUb3hKckVPem14TzlCN1BnZDJnX1F3UQ?oc=5",
+        "publisher": "Maktoob"
+      },
+      {
+        "title": "Mourners Bury Al Jazeera Cameraman Killed In Sudan Drone Strike",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2s4NG16MmJkeU1WcDh0T0d2U2txRTNveG0zVnRRTUpGT2lpSFQtXzQ2WDJzMU1LLVhabVNCV2dyMS1RbGNLc1NOQmE1MTBxVzRNaFlpMjJzRzhLRkxrUVhGZWZrbklKZkZmdHZuNmZvU052aXRuRl9YODc5WHVzTGpQUTFoMVVGdGp1dDFNT0Y?oc=5",
+        "publisher": "TVC News"
+      },
+      {
+        "title": "Deadly hotel strike brings Sudan’s war closer to Ethiopian border",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVVEdHdBUlVMMGFUOHJMWVk0a0FwaDZ3ajd6Y3ZCNEtJSk1NZ255T3ZtWHQ5ZnR4NGJaZk1wbHBaLTdfVzdmNGRXb0pUb25QYnpheFZPQlVYVDFGQ2wxc3RjckpzZ3NWcHI2YXlRY3ZLRk51MVlLNXhITzdvMFpRNWNtUVVvV0piYkphMG5lTUl0Wmkw?oc=5",
+        "publisher": "Goa Chronicle"
+      },
+      {
         "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
         "url": "https://www.ghanamma.com/2027/01/02/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-251/",
         "publisher": "ghanamma.com"
@@ -258,23 +288,8 @@
         "publisher": "The Defense Post"
       },
       {
-        "title": "Lithuania Clears Purchase of Magura Drone Boats That Ram, Shoot, and Launch FPVs",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlRiZ0ZxUzdYVUszaGNOejVfOVhBamVGRlVwZFhzTVFDY3JPRjZkSlE1MTZlSkFUaUVPX005WnNYdHExdjJkM1NNQkc5SjQ0UnZ6NUtuckdpalAzV2EtbGZaMDB2ODdlRTBVa09TSEE5d3czSDJ1YnZ3WkZFblJLejB1SnhPUVFzTV94ejROZ0RpSzRVS0NmTC1TcEY1blgyYmJ1Wm5RaGc4ekhIT3Q3SWJ2bGZSNzVO?oc=5",
-        "publisher": "The Defense Post"
-      },
-      {
-        "title": "Colombia Says Airstrike on Armed Group Camp Killed 31",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmc2MnU1eXd0amhiX0RsU0dHTlo5UG9aNDVKbnhlMndnN1RoWGsyWWtmb2FYTWNZckZlcDMxTm5za1lyTG0yOHc3UGpCdWxXVXZCYUtHQ3VKMUNpdEU4WVBvei04UnNJYWtwbU92VUhOWnJTRVdFbzVYTjZDeG5WbmhZUlhLLWs5YzBodjlaczdCN19yVjRZ?oc=5",
-        "publisher": "The Defense Post"
-      },
-      {
         "title": "US Special Operations Command in Europe Buys AI-Enabled Hornet, Bumblebee Drones",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFhCZEp2a0lmaUgxVFFxY2tKRFZqdDVDMmEzenFiNFlneTE4VzNWZzV0eURDN3NlQkZhQlNhcm1FSTd0c202Q2lVSEYzT0FmWTZNT2htbGpNQ3FVN25ZTktwVThJVFZYRDdERGJZVzhGdHNGSHFaUGRPVE9wMXZhc0V0STlmem0wR3QyZWlleElkMVA5a0toVGVBLXhuYUt6aHRGZjdGcTlIV1JQWHR1OUdBbXZjcEF1aEE?oc=5",
-        "publisher": "The Defense Post"
-      },
-      {
-        "title": "Cuba Acknowledges Drone Production at US-Bombed Plant, Says It Was Defensive",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEJpSVQ3MnlVLTZtYjZuYjZ3OU51QjUzOWdJZzdnZzlIMGxkT2Q0QkRiZ2Y1eV9BQWVLck81cUpMangxMmJsdW0xMmRoc05Na3ZjMml4Q2h2NHd1Y2xFanNxUDdvTGthajB4UkFFWkxCd0lkQlNqX1FraVVTTS01WEFoUEpNbXE3VUNDS0Y2NjhZY3J2VktkTFJMYTdISFQ0RFdEOFJvVFFlU01IUWNmWHFKZm8?oc=5",
         "publisher": "The Defense Post"
       },
       {
@@ -286,21 +301,6 @@
         "title": "Donald Trump caught in real - life Wag the Dog uproar over claim he using military action to distract from spectacle of Epstein files",
         "url": "https://www.dailymail.com/news/article-16404489/trump-military-strikes-cuba-epstein-files-diversion.html",
         "publisher": "dailymail.com"
-      },
-      {
-        "title": "Opinion : Next in 2027",
-        "url": "https://www.kyivpost.com/opinion/94138",
-        "publisher": "kyivpost.com"
-      },
-      {
-        "title": "Ethiopians flee border town after Sudan strikes",
-        "url": "https://tribune.com.pk/story/2648527/ethiopians-flee-border-town-after-sudan-strikes",
-        "publisher": "tribune.com.pk"
-      },
-      {
-        "title": "Sudanese forced to leave elderly behind as they flee",
-        "url": "https://www.omanobserver.om/article/1201936/world/sudanese-forced-to-leave-elderly-behind-as-they-flee",
-        "publisher": "omanobserver.om"
       }
     ],
     "promptVersion": 6
@@ -609,6 +609,46 @@
   ],
   "news": [
     {
+      "title": "36 journalists killed since Sudan war began",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTGN3MVhMSjFSaWlBOVYteGtzQ09Bd1Ywb21sYmR2aGdralNuYUdpb1Y3VUxSV1FDWnNoT1VxdUI1SkJtNk5xVmZjcU9FWm82SjhUbGlLU2Y5Y05QS080NUdrNXBkLWYwek9ZUWI2UjZwUWNmOWVuMHdqTGZYLVk0eUhJblExZlUxTWNDcHZBTzhSSVVGemdF?oc=5",
+      "publisher": "Dabanga Radio TV Online",
+      "domain": "dabangasudan.org",
+      "publishedAt": "2027-01-02T08:08:37.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "960 more people displaced from Basunda locality in Sudan’s El Gedaref state",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3RVdFlFdnczUk92WlExQVRKb2c1WHJMcURfTHZLUXVHaGF3bExnSTN3bk02YTR5dUJpMG1nTDFfamNkUmpGR21yY3M5d2lRUnFueVRyZlg2cXpJZmFFdGhKSlNtdkhlSTdSOHdoSy1FOFRKSHVpQThjSG5GUWNKM0tJVno1c29PbjVxWHFhWG8wMVpPckVfeHA4NGt3TGFlZFRrM1NBc0J4NlM3X19oN3cxM0w1bGEtdnRKRE5DUTM?oc=5",
+      "publisher": "Dabanga Radio TV Online",
+      "domain": "dabangasudan.org",
+      "publishedAt": "2027-01-02T08:04:09.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "UN rights chief seek probe after Al Jazeera cameraman killed by RSF drone strike in eastern Sudan",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2lCSldNMXl0dHJLSXRhbVBkNlBvU0ktdXVkS3dtQUszeWVaUnNyNmlrTGM3bnBBSWN6bDBLVnVORnBDWUFGZjBWSkFXdU0yLUN1X0ZfR3dPWG1xUl9fRk1UdVl1ZnIycjZoYzhoVGgzbHg5N2xYZmRySXBNYm5pMVhlalFYSEVIaTdheG4wVU1HdjV0WEV3WXR1QjZqczBDT0FmMlJ4UkVfSVRlZmtLN3VSWS1DNllvd0pROUkxTDZfVDlUb3hKckVPem14TzlCN1BnZDJnX1F3UQ?oc=5",
+      "publisher": "Maktoob",
+      "domain": "maktoobmedia.com",
+      "publishedAt": "2027-01-02T07:49:01.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Mourners Bury Al Jazeera Cameraman Killed In Sudan Drone Strike",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2s4NG16MmJkeU1WcDh0T0d2U2txRTNveG0zVnRRTUpGT2lpSFQtXzQ2WDJzMU1LLVhabVNCV2dyMS1RbGNLc1NOQmE1MTBxVzRNaFlpMjJzRzhLRkxrUVhGZWZrbklKZkZmdHZuNmZvU052aXRuRl9YODc5WHVzTGpQUTFoMVVGdGp1dDFNT0Y?oc=5",
+      "publisher": "TVC News",
+      "domain": "tvcnews.tv",
+      "publishedAt": "2027-01-02T07:48:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Deadly hotel strike brings Sudan’s war closer to Ethiopian border",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVVEdHdBUlVMMGFUOHJMWVk0a0FwaDZ3ajd6Y3ZCNEtJSk1NZ255T3ZtWHQ5ZnR4NGJaZk1wbHBaLTdfVzdmNGRXb0pUb25QYnpheFZPQlVYVDFGQ2wxc3RjckpzZ3NWcHI2YXlRY3ZLRk51MVlLNXhITzdvMFpRNWNtUVVvV0piYkphMG5lTUl0Wmkw?oc=5",
+      "publisher": "Goa Chronicle",
+      "domain": "goachronicle.com",
+      "publishedAt": "2027-01-02T04:23:45.000Z",
+      "via": "gnews"
+    },
+    {
       "title": "Sudan Raises Alarm Over Ethiopia Border Attacks , Seeks Ghana Support – Ghanamma . com",
       "url": "https://www.ghanamma.com/2027/01/02/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-251/",
       "publisher": "ghanamma.com",
@@ -633,32 +673,8 @@
       "via": "gnews"
     },
     {
-      "title": "Lithuania Clears Purchase of Magura Drone Boats That Ram, Shoot, and Launch FPVs",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlRiZ0ZxUzdYVUszaGNOejVfOVhBamVGRlVwZFhzTVFDY3JPRjZkSlE1MTZlSkFUaUVPX005WnNYdHExdjJkM1NNQkc5SjQ0UnZ6NUtuckdpalAzV2EtbGZaMDB2ODdlRTBVa09TSEE5d3czSDJ1YnZ3WkZFblJLejB1SnhPUVFzTV94ejROZ0RpSzRVS0NmTC1TcEY1blgyYmJ1Wm5RaGc4ekhIT3Q3SWJ2bGZSNzVO?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2027-01-02T00:14:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Colombia Says Airstrike on Armed Group Camp Killed 31",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmc2MnU1eXd0amhiX0RsU0dHTlo5UG9aNDVKbnhlMndnN1RoWGsyWWtmb2FYTWNZckZlcDMxTm5za1lyTG0yOHc3UGpCdWxXVXZCYUtHQ3VKMUNpdEU4WVBvei04UnNJYWtwbU92VUhOWnJTRVdFbzVYTjZDeG5WbmhZUlhLLWs5YzBodjlaczdCN19yVjRZ?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2027-01-02T00:14:02.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "US Special Operations Command in Europe Buys AI-Enabled Hornet, Bumblebee Drones",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFhCZEp2a0lmaUgxVFFxY2tKRFZqdDVDMmEzenFiNFlneTE4VzNWZzV0eURDN3NlQkZhQlNhcm1FSTd0c202Q2lVSEYzT0FmWTZNT2htbGpNQ3FVN25ZTktwVThJVFZYRDdERGJZVzhGdHNGSHFaUGRPVE9wMXZhc0V0STlmem0wR3QyZWlleElkMVA5a0toVGVBLXhuYUt6aHRGZjdGcTlIV1JQWHR1OUdBbXZjcEF1aEE?oc=5",
-      "publisher": "The Defense Post",
-      "domain": "thedefensepost.com",
-      "publishedAt": "2027-01-02T00:14:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Cuba Acknowledges Drone Production at US-Bombed Plant, Says It Was Defensive",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEJpSVQ3MnlVLTZtYjZuYjZ3OU51QjUzOWdJZzdnZzlIMGxkT2Q0QkRiZ2Y1eV9BQWVLck81cUpMangxMmJsdW0xMmRoc05Na3ZjMml4Q2h2NHd1Y2xFanNxUDdvTGthajB4UkFFWkxCd0lkQlNqX1FraVVTTS01WEFoUEpNbXE3VUNDS0Y2NjhZY3J2VktkTFJMYTdISFQ0RFdEOFJvVFFlU01IUWNmWHFKZm8?oc=5",
       "publisher": "The Defense Post",
       "domain": "thedefensepost.com",
       "publishedAt": "2027-01-02T00:14:02.000Z",
@@ -923,14 +939,6 @@
       "via": "gdelt"
     },
     {
-      "title": "Sudan rejects Ethiopia’s accusation over deadly attack on Metema",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTFBGSk4wTElrRFpNTFBUVkJFaW90a3ZHeldHNkhLenVMNzF1N1JkZ2E2ZjlMSURwa1Z1TUh3RmRsRDFSYml4U3d3WmJNWUJiLXRuN1VjQzFBbTkxQW5EMGZmei1vekh2WWJLaVB6RS00RTJKbi1fNjRvYVR3dUpPMEEwSU9OZXlWTE81bTI5VlNBRkk?oc=5",
-      "publisher": "Goa Chronicle",
-      "domain": "goachronicle.com",
-      "publishedAt": "2027-01-01T16:51:44.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Has World War III already begun ?",
       "url": "https://www.philstar.com/opinion/2027/01/02/2580384/has-world-war-iii-already-begun",
       "publisher": "philstar.com",
@@ -1111,14 +1119,6 @@
       "via": "gnews"
     },
     {
-      "title": "Explainer: What's behind escalating tensions between Sudan, Ethiopia?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcU51ZGtIWjU4bHoyclJNQ2N3aTVIRHhCYXZZdGtnUUhIWDZ5MldjZGxlRzg4MjhWZmVHbzVKUkRscndFU2JSMHJTWm9ibFVQMlo3aWxJWnUxczRnQlZ2S29hWlpjNkV5T20yQm5vLU5Ib2JkUlQxaXVmSzQwVEx3ZndaM0VXLWE0VndJV3REY2dvbE5zeXJRajBqdF9HOXN2bmFHaklBVlFjMTVH?oc=5",
-      "publisher": "www.indiagazette.com",
-      "domain": "indiagazette.com",
-      "publishedAt": "2027-01-01T13:45:00.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "#Video_News :- he war in Sudan, which began in April 2023, continues to claim numerous lives and has displaced millions from their homeswatch",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV0RHLTVBR0Y5TGhIVzI2T1hwbG84alFNRU5tMEpBaDlWaTZZbFd6dnN5eG0zVkVSOGRWQ3RCbWYwOXdZTFZ4V0tHR05MVjJJeEJ6dFR3ZlhTZm1hWFg2NktXQ2pIQS1nYTMtOWV2Ti1ybnotb3V1d25YbkFhX1FpaGw3N0w4NXRuUERLblFSamU2M2ZSWXVLQmZPOWRLeXp3WG5Ba3doR012MzhlMHhYWHNod05XbjNYdlhfdUJPUnJFV2JlMm5VeDJESGc5MC1Rb2lRV3F1R1dtUHNhamN5Vg?oc=5",
       "publisher": "Facebook",
@@ -1145,14 +1145,6 @@
       }
     },
     {
-      "title": "Sudan's Burhan Promoted to Field Marshal on Independence Day",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1lybXhmODNWWmE2RXpEMU1KYm1JU0VfQVRUWFhSUzF1UDgtSmNMTDdqRUxFOVE4Y3FCOTBzUkh6YnU2MFN6c3lhWDB0X2J1OVlQdENpU1J4cjJ5XzR1Y2NybDBUTWtTZGllLXFTU2k5eEZtWDRXd1BQWmROWkstUmJ3?oc=5",
-      "publisher": "Sada Elbalad English",
-      "domain": "see.news",
-      "publishedAt": "2027-01-01T13:12:25.000Z",
-      "via": "gnews"
-    },
-    {
       "title": "Sudan’s Militia System and the Privatisation of Violence (Part 2)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2I2ZjJDZlNyMHdFN29ZSnJBRlA5aERjbVhTbUVrbzY5dWQ0WHNXeGFEZzBwSnlxb1BhNktaamk0ZlY2d1lsTjhnOEhSaWJrN3JtUXFWek9ERlBWTE5EaTBIVTBQNVV4Qi1NZVVham1EWDJaYXJfVU9UU2dybzlVYTBQZ2doR2V3dXdfRXB4dzZ1V3NqR1EwM2FsS3VmanlFaXc?oc=5",
       "publisher": "African Arguments",
@@ -1166,6 +1158,14 @@
       "publisher": "International Business Times UK",
       "domain": "ibtimes.co.uk",
       "publishedAt": "2027-01-01T12:56:04.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Ethiopia’s elusive quest for regional hegemony",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTZjX1B6eC1JVlRwb3lqZVcxZEJKS01EVHNHTEF6OWh1Y1VjOHJPLS1PMWFMUkl4ZGdUaGVtUzFtQXFjZWJDTzFpbTExMkJGZl9HamtoNWN0cm4yR0Y1OHZBaFRWSFVOTkhuSi1FbTE4dlk5WUZhMVU1N05NbFBYNDJTcEJ1UTNEemNyMDk0aEJZYmvSAZgBQVVfeXFMTi1uV2xtU1dZUkJiU1B6NGZ6dEVsWFhPRGFNMEZ1VmF5Vm9BZE1RT21uU2F4MG1ORWhJNnpEajRGNjdGVVpoUDFpM2ZoWFZHaFotU2dYYWtWYm55N0VDWE9uX05qUUtQeDFjMHNWdEFTMVYzVG5BNTFBa0ZKRjFpaXVXVUd3SXJ4dFJDUkNpTV9TYkJmU3k3SGc?oc=5",
+      "publisher": "Al Jazeera",
+      "domain": "aljazeera.com",
+      "publishedAt": "2027-01-01T12:16:04.000Z",
       "via": "gnews"
     }
   ],
@@ -1268,13 +1268,6 @@
       "text": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
       "url": "https://bsky.app/profile/aljazeera.com/post/3n6322nx3ws2k",
       "postedAt": "2027-01-01T20:30:03.359Z"
-    },
-    {
-      "author": "The Economist",
-      "handle": "economist.com",
-      "text": "Outsiders have enabled the plunder of South Sudan. Register for free to learn how",
-      "url": "https://bsky.app/profile/economist.com/post/3n62zix6n7n2h",
-      "postedAt": "2027-01-01T20:20:09.000Z"
     }
   ],
   "incidents": [
@@ -1311,6 +1304,60 @@
         {
           "url": "https://www.ghanamma.com/2027/01/01/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-248/",
           "publisher": "ghanamma.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Khartoum, Sudan",
+      "lat": 15.5881,
+      "lon": 32.5342,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_be30c2fd7ad8e814",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/sudan-burhan-field-marshal-independence-day/",
+          "publisher": "riotimesonline.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Blue Nile, Sudan",
+      "lat": 11.15,
+      "lon": 34.1,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_96afe7d5ce74a1e6",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/sudan-burhan-field-marshal-independence-day/",
+          "publisher": "riotimesonline.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Kabbashi, Sudan",
+      "lat": 15.8902,
+      "lon": 32.578,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_1ccf6f6917a606e6",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.riotimesonline.com/sudan-burhan-field-marshal-independence-day/",
+          "publisher": "riotimesonline.com"
         }
       ]
     },
@@ -2025,7 +2072,7 @@
   "outlets": [
     {
       "name": "riotimesonline.com",
-      "count": 21
+      "count": 24
     },
     {
       "name": "dabangasudan.org",
@@ -2036,12 +2083,12 @@
       "count": 9
     },
     {
-      "name": "kenya-today.com",
+      "name": "Al Jazeera",
       "count": 9
     },
     {
-      "name": "Al Jazeera",
-      "count": 8
+      "name": "kenya-today.com",
+      "count": 9
     },
     {
       "name": "allafrica.com",
@@ -2053,10 +2100,6 @@
     },
     {
       "name": "Arab News",
-      "count": 5
-    },
-    {
-      "name": "The Defense Post",
       "count": 5
     },
     {
@@ -2168,6 +2211,14 @@
       "count": 2
     },
     {
+      "name": "Dabanga Radio TV Online",
+      "count": 2
+    },
+    {
+      "name": "The Defense Post",
+      "count": 2
+    },
+    {
       "name": "Sudan Tribune",
       "count": 2
     },
@@ -2237,6 +2288,18 @@
     },
     {
       "name": "leadertelegram.com",
+      "count": 1
+    },
+    {
+      "name": "Maktoob",
+      "count": 1
+    },
+    {
+      "name": "TVC News",
+      "count": 1
+    },
+    {
+      "name": "Goa Chronicle",
       "count": 1
     },
     {
@@ -2312,10 +2375,6 @@
       "count": 1
     },
     {
-      "name": "Goa Chronicle",
-      "count": 1
-    },
-    {
       "name": "philstar.com",
       "count": 1
     },
@@ -2364,19 +2423,11 @@
       "count": 1
     },
     {
-      "name": "www.indiagazette.com",
-      "count": 1
-    },
-    {
       "name": "Facebook",
       "count": 1
     },
     {
       "name": "Anadolu Ajansı",
-      "count": 1
-    },
-    {
-      "name": "Sada Elbalad English",
       "count": 1
     },
     {
