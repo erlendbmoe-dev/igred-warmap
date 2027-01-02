@@ -6,7 +6,7 @@
   "region": "Middle East",
   "regionNb": "Midtøsten",
   "auto": false,
-  "generatedAt": "2027-01-01T20:11:52.187Z",
+  "generatedAt": "2027-01-02T01:23:36.298Z",
   "countries": [
     {
       "fips": "IZ",
@@ -25,20 +25,16 @@
   ],
   "stats": {
     "last24h": 2,
-    "last7d": 15,
+    "last7d": 16,
     "prev7d": 27,
     "last30d": 61,
-    "change7dPct": -44.4,
-    "reported7d": 10,
-    "outlets30d": 65,
-    "corroborated7d": 4,
-    "score": 16,
+    "change7dPct": -40.7,
+    "reported7d": 9,
+    "outlets30d": 66,
+    "corroborated7d": 3,
+    "score": 12,
     "level": 3,
     "daily": [
-      {
-        "date": "2026-12-03",
-        "count": 2
-      },
       {
         "date": "2026-12-04",
         "count": 1
@@ -154,17 +150,21 @@
       {
         "date": "2027-01-01",
         "count": 2
+      },
+      {
+        "date": "2027-01-02",
+        "count": 2
       }
     ],
     "categories7d": {
+      "armed_clash": 11,
       "armed_assault": 3,
-      "armed_clash": 10,
       "violent_repression": 1,
       "aerial_strike": 1
     },
     "categories30d": {
-      "armed_assault": 13,
       "armed_clash": 42,
+      "armed_assault": 13,
       "violent_repression": 1,
       "aerial_strike": 3,
       "mass_violence": 1,
@@ -181,7 +181,13 @@
         "name": "Erbil, Iraq",
         "lat": 36.1926,
         "lon": 44.0106,
-        "count": 5
+        "count": 4
+      },
+      {
+        "name": "Karbala, Iraq",
+        "lat": 32.5979,
+        "lon": 44.0165,
+        "count": 3
       },
       {
         "name": "Maysan, Iraq",
@@ -193,12 +199,6 @@
         "name": "Dawah, Iraq",
         "lat": 30.9583,
         "lon": 47.4939,
-        "count": 2
-      },
-      {
-        "name": "Karbala, Iraq",
-        "lat": 32.5979,
-        "lon": 44.0165,
         "count": 2
       },
       {
@@ -222,8 +222,8 @@
     ]
   },
   "status": {
-    "en": "15 armed incidents reported in the past seven days, 44% fewer than the week before, most of them in Baghdad, Erbil and Maysan.",
-    "nb": "15 væpnede hendelser meldt de siste sju dagene, 44 prosent færre enn uken før, flest i Baghdad, Erbil og Maysan."
+    "en": "16 armed incidents reported in the past seven days, 41% fewer than the week before, most of them in Baghdad, Erbil and Karbala.",
+    "nb": "16 væpnede hendelser meldt de siste sju dagene, 41 prosent færre enn uken før, flest i Baghdad, Erbil og Karbala."
   },
   "summary": {
     "en": "Iraqi forces have arrested three key ISIS leaders and captured three senior Daesh militants abroad, while a Kirkuk education employee was detained for bribery. The Iraqi government repatriated three senior Daesh militants and its community police handled over 3,000 abuse cases in 2026. Iranian Revolutionary Guard operatives used fake Iraqi passports to conduct operations in Algeria and Tindouf, and Kataib Hezbollah warned residents near the U.S. embassy to evacuate, threatening the diplomatic mission. 396 battle-related deaths were recorded in 2024, according to UCDP.",
@@ -500,8 +500,529 @@
       ]
     }
   ],
-  "headlines": [],
+  "headlines": [
+    {
+      "storyId": "story_b66063ef195ff620",
+      "headline": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "lastSeenAt": "2027-01-02T00:57:57.000Z",
+      "articleCount": 16,
+      "outlets": [
+        "Financial Times",
+        "Euronews",
+        "Al Jazeera",
+        "South China Morning Post",
+        "The New York Times",
+        "The Guardian"
+      ],
+      "articles": [
+        {
+          "title": "Trump says ‘nothing imminent’ on Iran",
+          "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+          "publisher": "Financial Times",
+          "publishedAt": "2027-01-01T02:55:23.000Z"
+        },
+        {
+          "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+          "publisher": "Euronews",
+          "publishedAt": "2027-01-01T12:12:48.000Z"
+        },
+        {
+          "title": "Explosions rock Tehran and other Iranian cities",
+          "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+          "publisher": "Financial Times",
+          "publishedAt": "2027-01-01T23:02:04.000Z"
+        },
+        {
+          "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+          "publisher": "Financial Times",
+          "publishedAt": "2027-01-01T23:14:46.000Z"
+        },
+        {
+          "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-01T23:14:56.000Z"
+        },
+        {
+          "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+          "publisher": "South China Morning Post",
+          "publishedAt": "2027-01-01T23:20:58.000Z"
+        },
+        {
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-01T23:42:40.000Z"
+        },
+        {
+          "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "title": "Blasts reported across Iran, according to state media.",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T00:01:58.000Z"
+        },
+        {
+          "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T00:04:17.000Z"
+        },
+        {
+          "title": "Explosions reported in Tel Aviv and Jerusalem",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "publisher": "Al Jazeera",
+          "publishedAt": "2027-01-02T00:24:43.000Z"
+        },
+        {
+          "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T00:34:37.000Z"
+        },
+        {
+          "title": "Blasts are heard in cities around Iran.",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T00:41:32.000Z"
+        },
+        {
+          "title": "Explosions are heard in Tehran.",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+          "publisher": "The New York Times",
+          "publishedAt": "2027-01-02T00:41:56.000Z"
+        },
+        {
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-02T00:48:25.000Z"
+        },
+        {
+          "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "publisher": "The Guardian",
+          "publishedAt": "2027-01-02T00:57:57.000Z"
+        }
+      ]
+    }
+  ],
   "news": [
+    {
+      "title": "3 Popular Mobilization Forces bases, place of worship targeted in attacks across Iraq",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQkxWWW9ZWmVyUDN2ZzByNkxRVE5IZ3lqZTQ5ajY1Qkg0d081OGd0TkUzSDhySHctOXdPWlc3ZDBHNzBfSW5UVHVqaU5tQ0xCM3Z2WDlNVTBpZ2x0a2VTVTlVaXRadTlCVERtSXVGRkRZUGRKNU1yNFFwYmQ3X2g0bkFwVTRMQmxjZ1VwYUJ5Skx0VmEwVnNTNnBkUVE1YjduVzFJTGU0b1dGQ3Y0dmFRQTBVQng2OHJvVlM4cGFnb0JrbXBBeC04WQ?oc=5",
+      "publisher": "Anadolu Ajansı",
+      "domain": "aa.com.tr",
+      "publishedAt": "2027-01-02T01:17:14.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "| Pipeline Online",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LWGt3RGN2bW5vYVVNaEhwT2JBbEdQTXgxOGJmcXZSbkpNV3pnUGstUDFIaFNXNEhHcTh5aC14ZW5jUFh0SUhTcmVB?oc=5",
+      "publisher": "Pipeline Online",
+      "domain": "pipelineonline.ca",
+      "publishedAt": "2027-01-02T01:12:14.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iraq says four sites, including PMF headquarters in Baghdad, targeted in attacks",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWE4TFJDSzJsZjU5TUZkTXdYZElWVzVRWEIxLUpPa3JYZmphTnBCc1VlRVFCZWtNdmkzSWlGN0tJNHgxNVJyaGNBMVZHWWlnMlhkd0VBRzBCTkVIMno1M2owa1dISjBPeEgzNGc2Y25CTTNrMG5jazQtZVFqWGdTYVhDb0ZVOGoxOFRuNU5sN1MtamRuRnVkTnBqY0ljWWRMUDJQazR6VzBPV29sRTFXT2tZUFFNTFB2M2s0MDlFRQ?oc=5",
+      "publisher": "Arab News PK",
+      "domain": "arabnews.pk",
+      "publishedAt": "2027-01-02T01:11:06.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/960px-5628442718_b10fc2c47f_o.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/330px-5628442718_b10fc2c47f_o.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "USACE HQ , JIM GORDAN, CIV, USACE",
+        "license": "Public domain",
+        "subject": "Baghdad",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Iran conflict spreads as UAE, Jordan report missile threats and Iraq attacks",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXV0eVB5OHhWRmpCaXVtY2NpazhySUpqX001bm9ETEhrUURHX21wYmJiZ0JSZFJiSUhMTVdxc3Nib2R0cmNfLUtYYnNsRVM1NGZXRmZHOEstVmYxUEJkekd6UXNBSEpPbWxXb2ZQekhzdF9fQ3UzR2JjZ3ctTDhrWGp3MnEzUkpjLWZsZUNBeDZ2RVgzNUV0R2xLT2pQSmloXzNNVF8xNDJHdw?oc=5",
+      "publisher": "Middle East Online",
+      "domain": "middle-east-online.com",
+      "publishedAt": "2027-01-02T01:02:16.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Explosions heard in UAE, Iraq, after US-Israeli strikes on Iran",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUc4SVN5RU9yc2IyQ1AxbDJCSzU0UnNVSENQTGxVZ3JYM2NyOUp1VlB2SUt1cWI1WndrVUZtRUdhWmFaY1dVYVl4VlVvdFVFMW1QY1dtbnBKTFBQeU1ONTZzbjJlS3h2UUNGcG5xWWkxQWwwck1Pc2g1SExNYmstQldHVlN0ZWUxWmY0UU5WRmc3ZVJNYzFUZ21scjJPZG9QMVlsMmlvTnpTQ1E?oc=5",
+      "publisher": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "publishedAt": "2027-01-02T01:01:39.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "publisher": "The Guardian",
+      "publishedAt": "2027-01-02T00:57:57.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "publisher": "The Guardian",
+      "publishedAt": "2027-01-02T00:48:25.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Explosions are heard in Tehran.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T00:41:56.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Iran says it began ‘crushing response’ after US-Israeli strikes",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZUlFEbFYwZ0V1RmhtT3YzUTJuWlloNVFYSy1UOGhzVG5DNTRha3lDYlVmdkZBY2gxRlJwWEU3SmI0Q1RLR1FfTjgwN24wNFp4bGJ1WElHQUxOODh2TlVrZmlybG5aVUFlWFE?oc=5",
+      "publisher": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "publishedAt": "2027-01-02T00:41:37.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Blasts are heard in cities around Iran.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T00:41:32.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T00:34:37.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sarona_CBD_01_%28cropped%29.jpg/960px-Sarona_CBD_01_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sarona_CBD_01_%28cropped%29.jpg/330px-Sarona_CBD_01_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Sarona_CBD_01_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ynhockey",
+        "license": "CC BY-SA 4.0",
+        "subject": "Tel Aviv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2027-01-02T00:24:43.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sarona_CBD_01_%28cropped%29.jpg/960px-Sarona_CBD_01_%28cropped%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sarona_CBD_01_%28cropped%29.jpg/330px-Sarona_CBD_01_%28cropped%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Sarona_CBD_01_(cropped).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ynhockey",
+        "license": "CC BY-SA 4.0",
+        "subject": "Tel Aviv",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Shafaq News..Strikes hit PMF in Baghdad's Green Zone and near Karbala shrines",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0gwWnh4N2UydHU5M05WbFpTM3lObURnUDZxbVhFb0lHN2Z5ZHJaS0lFaExFZEFqQmxZWG5FY2dOa3RVN3RFVWFNZmtNeXhYa2FHa1lCdC05cUxNTVl5Wm9wM0t5RDdxWUMzQnhqbUY3QzVDQjVrRjVvWmEzV0RobS1YT3VMWjEtblVnYVViSE5qZHJkclR5Z1Zlaw?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2027-01-02T00:23:07.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Karbala_City_3.jpg/960px-Karbala_City_3.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Karbala_City_3.jpg/330px-Karbala_City_3.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Karbala_City_3.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Karbobala Photos",
+        "license": "CC BY 4.0",
+        "subject": "Karbala",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Shafaq News..Explosions heard across Iraq as PMF sites reportedly targeted",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWxmZ3hRbE5xM3dFaXRwYlpRdTk1UmJmVkhuOUZLcXdEQ0NkaE5UUUhuZTRERlI2SHp2MW9jSDRsZ0M2dzRGRWpJZm01Z3dYNzVXZlBoT29CVThsV1N5V0tBN3g0UmRyU3g3REl2VUs1Y2l0UFhEM1dKOUFRTjdPRzBsekh4V1JjWmxrZU1PamFPN3VWOVRZZXNB?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2027-01-02T00:09:47.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T00:04:17.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Blasts reported across Iran, according to state media.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+      "publisher": "The New York Times",
+      "publishedAt": "2027-01-02T00:01:58.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "via": "feed",
+      "tier": 1
+    },
+    {
+      "title": "Trump announces new missile, drone strikes against Iran",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNHdIcWNTZjhheGhrU0dEV0FmYjA1V2NsVldFVExlN0U0Y2Y1TjB3cjFhcXFXZzl0NWJza29udG5ZZFZoV092YkVtbw?oc=5",
+      "publisher": "The New Region",
+      "domain": "thenewregion.com",
+      "publishedAt": "2027-01-01T23:59:45.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Baghdad Explosions Heard as Sirens Sound in Iraq’s Green Zone",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUtNNDg0VTRoVkw4MG1CRXRwbEJSVG9TTHFPUnU0UXhyYy1XZlFwOU5scHFLNlN5MDlaZzllZWR1Y2VWQzFuM2JNRXF3UFhxbWVPZmJDbEdoTmN6VExOVzgydVNHZEcwZ1ZRcVFmbWlMZVdLSHNjczJ3TWZ6UV8wd3JxbTBCR3pYd2FUcldhelI1eS11MFdhekxPRlU4RWhfcWZvb25tMU05TTZMRWQ1aXJBNm45Z3p0VWc?oc=5",
+      "publisher": "ClashReport",
+      "domain": "clashreport.com",
+      "publishedAt": "2027-01-01T23:53:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/960px-5628442718_b10fc2c47f_o.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/330px-5628442718_b10fc2c47f_o.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "USACE HQ , JIM GORDAN, CIV, USACE",
+        "license": "Public domain",
+        "subject": "Green Zone",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Shafaq News..Airstrike hits PMF checkpoints in Iraq",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ESnlzVTZ3QjhsSnBpWEtROVNHWm5JZE1MV3pCOW1uOTYwLTBBS3NQYmxRdzczajQ0Zlo2X0MwM08zZjRXNmJjamZDTHpoQ3dSTmhONTRab1V6TUlFdk90Yk4wSEdsN2lUWnJKSFVUbHdxOHZmcHVhcQ?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2027-01-01T23:47:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2027-01-01T23:42:40.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Shafaq News..Iraq's embassy on alert as strikes hit Iran",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mSTFBdlFCTmxTLWxzSjBJOVRZX2RXMXlHcWlxRXpRQVJ5MDBtckx5T0JFZEo5SGN0WjN6Xy1FVy1lUnliUHZVY3kzRXVSNVV3VGEwZHJXN2ctSS13N0NNYk03X2VuQzFtMGhLUm1pMWJBbk9ndGs3NmVkY0tNbGM?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2027-01-01T23:24:48.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+      "publisher": "South China Morning Post",
+      "publishedAt": "2027-01-01T23:20:58.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2027-01-01T23:14:56.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "publisher": "Financial Times",
+      "publishedAt": "2027-01-01T23:14:46.000Z",
+      "via": "feed",
+      "tier": 2
+    },
+    {
+      "title": "Explosions rock Tehran and other Iranian cities",
+      "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+      "publisher": "Financial Times",
+      "publishedAt": "2027-01-01T23:02:04.000Z",
+      "via": "feed",
+      "tier": 2,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Ninara from Helsinki, Finland",
+        "license": "CC BY-SA 3.0",
+        "subject": "Tehran",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Iran: signs of war. Israel on high alert: “US aircraft in Iraq”",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRThfcDRFR1Uzcm1oM3ZQV0RweDlmRWE4NUhlTjQzdzFScUR3TGdndHg4SXdLUXVHczcyaDRGMXJqUDhmdW9wWUFHdzMySEY4a0NGeTlTdnl5ZVRSLUVHWDJyQXZTdVlTSFdHRmJCUko3OGdJdWo0NzZmQ3dvNmhfclZfNk1zRVpRRF8wS2s1ZDgza2QyY1M4c2NTZE1sNjRSVkI4cXRZQmtZUXA0aTVKWGxPZFJfVlhPaVJNUQ?oc=5",
+      "publisher": "la Repubblica",
+      "domain": "repubblica.it",
+      "publishedAt": "2027-01-01T22:13:28.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Shafaq News..Kirkuk boy loses finger in stray dog attack",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aR2NTYzdHNmxZMEtQTzl3U1JxMTFJamdheWQ3V0g3MTdRRUZfbjFGZ3VSa2lrS3Y2TWFCQUFFXzAxLVBxWHBvdUMzZDVrZm0wbVhMYUdsdTVCWEl4eHpVMmdpNXZnSGNuZFZwbEZCSDhreU1HR1kxdE9kNUJLUQ?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2027-01-01T22:04:24.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Shafaq News..Fake Iraqi Colonel arrested in Kirkuk",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyNnRnVHROWW1hcVhiTzZZaDdhSW9NNzg3TEF1QnBCd2tMNVdtRjh5Q3Z1Zjg0X0ZYdk5pdU5zN3ZnOWNmYnJ0X2F3Q3NOeDlYTXozYVMyMXgxMm41YzZnUG9jV0JhM3RWMi1ZZmkwTG5DY0ZSbkRr?oc=5",
+      "publisher": "شفق نيوز",
+      "domain": "shafaq.com",
+      "publishedAt": "2027-01-01T21:39:34.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kirkuk_citadel.jpg/960px-Kirkuk_citadel.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kirkuk_citadel.jpg/330px-Kirkuk_citadel.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Kirkuk_citadel.jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Chad.r.hill at English Wikipedia",
+        "license": "Public domain",
+        "subject": "Kirkuk",
+        "kind": "place"
+      }
+    },
+    {
+      "title": "Israel and US strike Iran; Trump issues stark warning as Israel braces for missile attacks",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90bkNUT3dyRkhoWFBBYkpTZS1CQVRRWk9GcHM4bjg0NExVcDJNWlM4Q1dqOHlsSHdSSUtsTE5RV0JmS1QwcGdyWjZsRWFqQlJ5eXduSERR?oc=5",
+      "publisher": "Ynetnews",
+      "domain": "ynetnews.com",
+      "publishedAt": "2027-01-01T20:44:00.000Z",
+      "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Al-Amiri Says Soleimani’s Death Binds Iran And Iraq: 6 outlets compared",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYUxkU0gtMmU5YVNVN2xNYUI5SmRTU1FxNlBuQjFSZ1M0SDJ1Z1JnMzRSVVVfWVJYLU85blloaWU2eGZIaVFZdmJOUjBNUEZYeDNybHM2VkxFY0h6dVo0Vjg4M2gtQVdaVGg4bkxjUF9UOVh5am1keEZQZG5xV2NHeVhzdzh6MzdLZjZndUJZWE43NUFJUUFudkpGNmhNaWZPTTZhaHg0dnA3Rno4ZlNmNEZXTl9zVXdHdXpHdnhaSXdGZw?oc=5",
+      "publisher": "NewsCord",
+      "domain": "newscord.org",
+      "publishedAt": "2027-01-01T20:22:37.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iraq says arrested ISIS leader accused of overseeing execution of Peshmerga captives",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX3NKR0dTakI4T3NrWWdwQ1dYeDdTeDllN0EyLWNleXR5X04wN2RJV05kcjRNOTFDWDV0SDBoSDk3SVZXY3lMZndsczZpd3NWNWtHemRoN2ZRYThUQzJDdWZwTEEwX2ZCdG9SNGtUal9GeXgxQmdkbmtyNDI3bTdwRHdlUGx1OVJpbmNDb2xleXQzalRPYTUxVkpTMVhrWHNDbkpFVnZwUVpDa2M2WmRrajFsdnJXdTQwcnZhXy0wTTdDUHRFQm9ydUtHRDIxbF9wZVpkYQ?oc=5",
+      "publisher": "Rudaw",
+      "domain": "rudaw.net",
+      "publishedAt": "2027-01-01T20:21:37.000Z",
+      "via": "gnews"
+    },
     {
       "title": "Iraqi Commander: 2027 Must Be Year of Completing Iraq's National Sovereignty",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEt4eUdxVVotZV9WbUd5bzlsVFU4WENXQ2Z6Q0R0V3FNczd3SFF1MGlMUUlPWC1FYnJJTjA3eHFlZXNhWU9pTjI5ZHNWc3RzcktpT3pTYXNyNkI2V21jZTluMlVVRlF2U0kyVGNzR3B0bU1obU9QdTctUnphWXRWUFVaRFhuNDJ0bllhOG1CTGVYY3hYczVHSVdyTE8yM28?oc=5",
@@ -524,6 +1045,22 @@
       "publisher": "Mehr News Agency",
       "domain": "en.mehrnews.com",
       "publishedAt": "2027-01-01T19:07:00.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Peshmerga to join Iraqi Army Day parade for first time",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFQ5b2UzSEJPSXozcXJUbXhKb003akYwVWhMcnZXVFlNME1Vd0xpelFDOGlRZzVvdE5oeU1pSkY1Y0JVNmRWemtwSTBDX3ZBQVJ1R0JOWE8ydjBnVW1DQzdvY0xyQlBpSzdzMW5XRWk5OWxmQ0puNmxrbm9CUmRxZ2dKZk5xRHQzSllBdEFpS05zYXFO?oc=5",
+      "publisher": "IraqiNews",
+      "domain": "iraqinews.com",
+      "publishedAt": "2027-01-01T18:08:56.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Iraqi Intelligence Service Arrests Three Senior ISIS Leaders in International Operation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EYWJGZmViRHBaa3AxWHpwOEc1WXczWUxSNE1rVjVtOEF4RUlERDQyamVrMWV0YVMwMjliNWgycDl6bGg1SndpOUtKVFNJQXVvSmdj?oc=5",
+      "publisher": "PUKmedia",
+      "domain": "pukmedia.com",
+      "publishedAt": "2027-01-01T17:57:00.000Z",
       "via": "gnews"
     },
     {
@@ -553,15 +1090,7 @@
       }
     },
     {
-      "title": "Conflicting Understandings Between Iraqi Govt and Factions Over Weapons",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcWNRbFM0THhaZHNOV2NQbFhZdFNhYnpTUmxhbXdLYVFabWZpa2R3QXhDSHVHREU0N1NXajlhSVV1YzFSSE5hOVY1V0Zuc2JHMXJCSGlzcURsaERNTnJSakZwOXhKcTZBRlNWLVdNSW5ZSHNoVEJTRTJDQjRKYkVYbnhvZHg3bThGeV9mUjl6TllfUWhRWXV0TDRDMDVidVpHZjNLVkp0VGszYkt0UmtkVzlSY0lOYmJ5?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2027-01-01T16:53:05.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi intelligence arrests three ‘key’ ISIS leaders",
+      "title": "Iraqi intelligence brings three ‘key’ ISIS leaders into custody",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJUy1oU3g2OHVxQkE4OVcwRWpOdnVlalVHT2dMVVRDajM1WjBwOVJydm82b2xtcFJKcjYyX3VuRTZrRkVMWXZvUGEtbw?oc=5",
       "publisher": "The New Region",
       "domain": "thenewregion.com",
@@ -574,6 +1103,14 @@
       "publisher": "شفق نيوز",
       "domain": "shafaq.com",
       "publishedAt": "2027-01-01T16:24:52.000Z",
+      "via": "gnews"
+    },
+    {
+      "title": "Peshmerga forces to participate in Iraqi Army parade for first time",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV0tpZDhGa1BhUHJCQURxckZvYUQ5MUUybTR3Z2UxSFhvc3JNdy1TZVNZVDZHWXhpTUxUZWFDZFQ5bkNneWNmN3U0cDFLOU5SOEgxdl8xVUZWRkpTWHJxQmVLQ2JQR291QW12bzR6Q3Rwc20zQVdjb0cwX1d0dmpMSXhHVXJYNmN5VFZVVzN5aF9ObWU5RGo4SWhBTzNMYVZzdVU0aDRPMXFwTW5YRlVMOWQ1WW5wN2FUX2xnd3dR?oc=5",
+      "publisher": "Rudaw",
+      "domain": "rudaw.net",
+      "publishedAt": "2027-01-01T16:19:08.000Z",
       "via": "gnews"
     },
     {
@@ -593,14 +1130,6 @@
         "subject": "Mark Kimmitt",
         "kind": "person"
       }
-    },
-    {
-      "title": "Peshmerga forces to participate in Iraqi Army parade for first time",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV0tpZDhGa1BhUHJCQURxckZvYUQ5MUUybTR3Z2UxSFhvc3JNdy1TZVNZVDZHWXhpTUxUZWFDZFQ5bkNneWNmN3U0cDFLOU5SOEgxdl8xVUZWRkpTWHJxQmVLQ2JQR291QW12bzR6Q3Rwc20zQVdjb0cwX1d0dmpMSXhHVXJYNmN5VFZVVzN5aF9ObWU5RGo4SWhBTzNMYVZzdVU0aDRPMXFwTW5YRlVMOWQ1WW5wN2FUX2xnd3dR?oc=5",
-      "publisher": "Rudaw",
-      "domain": "rudaw.net",
-      "publishedAt": "2027-01-01T15:16:18.000Z",
-      "via": "gnews"
     },
     {
       "title": "China Says U.S. Strike on Cuba Replays Iraq War's 'Washing Powder' Incident, Expands Solar Aid, Saying 'Sunlight Cannot Be Blockaded' [U.S. Strike on Cuba]",
@@ -655,11 +1184,29 @@
       }
     },
     {
-      "title": "Peshmerga to join Iraqi Army Day parade for first time",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Pbml3QmZ3czZ0TEtYNkV5WEF0V2VWbko0cXJaa2x3T0RiU2Z5UmRMa2psNzhyRzVBNW50REdCbHk0MjJHRHVNM1BVTQ?oc=5",
-      "publisher": "The New Region",
-      "domain": "thenewregion.com",
-      "publishedAt": "2027-01-01T12:47:38.000Z",
+      "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+      "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+      "publisher": "Euronews",
+      "publishedAt": "2027-01-01T12:12:48.000Z",
+      "via": "feed",
+      "tier": 1,
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "credit": "Wikimedia Commons",
+        "author": "Daniel Torok",
+        "license": "Public domain",
+        "subject": "Donald Trump",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Iraqi Shiite Leader Reaffirms Coexistence after Meeting Pope",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JTHNaWDhRcUxvck5wbm5JMVI3VkJmeGNwSGFuVFNnaTFTSUFtRWJ0SXJ4N19OYVgwbkR1VnhEbEFHYlI5S1J4bmRtUVBfUQ?oc=5",
+      "publisher": "TOLOnews",
+      "domain": "tolonews.com",
+      "publishedAt": "2027-01-01T10:03:06.000Z",
       "via": "gnews"
     },
     {
@@ -687,12 +1234,30 @@
       "via": "gnews"
     },
     {
-      "title": "Iran live updates: Trump says 'nothing imminent' on Iran",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0FfQURhMVQyVVlucWpBY1I2MWJhUnJkYU9SWmJvTTJqeWpkQ2hrMkVWSUM0a1A3NnltTEVnVkNpYUZyajRsNkJmTXkzVGo3ekRzdTlkMFRVSkFpVENKMU5Bak9rUWkzUUZGQUl2d0hxX3pMdElLZjM4anhFN3ludl8xTTJ1OGVnYUl5QV9Xck0?oc=5",
-      "publisher": "Yahoo",
-      "domain": "yahoo.com",
-      "publishedAt": "2027-01-01T02:46:00.000Z",
+      "title": "20 years after Saddam Hussein’s Execution, Iraq is still Fighting the Militias that filled the Void",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UOHJRMmk2MU9uWHVJS1dVOFVLakRrUDNDNVY0VlNlM194Uzd6RTBkbDlnX0tGSklleFlpQTNRY1EzTVlOMU0xY0h1aERUTGFaM1NGY3hrNGpmUEJOal9PNXdBMWd6d1IwRDJ1WV9VdEFaTTg?oc=5",
+      "publisher": "Informed Comment",
+      "domain": "juancole.com",
+      "publishedAt": "2027-01-01T05:04:02.000Z",
       "via": "gnews",
+      "picture": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Saddam_Hussein_at_trial%2C_July_2004-edit1.JPEG/960px-Saddam_Hussein_at_trial%2C_July_2004-edit1.JPEG",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Saddam_Hussein_at_trial%2C_July_2004-edit1.JPEG/330px-Saddam_Hussein_at_trial%2C_July_2004-edit1.JPEG",
+        "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_at_trial%2C_July_2004-edit1.JPEG",
+        "credit": "Wikimedia Commons",
+        "author": "N/A. Edited by jjron",
+        "license": "Public domain",
+        "subject": "Execution of Saddam Hussein",
+        "kind": "person"
+      }
+    },
+    {
+      "title": "Trump says ‘nothing imminent’ on Iran",
+      "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "publisher": "Financial Times",
+      "publishedAt": "2027-01-01T02:55:23.000Z",
+      "via": "feed",
+      "tier": 2,
       "picture": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
         "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
@@ -747,24 +1312,6 @@
       "via": "gnews"
     },
     {
-      "title": "Restructuring instead of disarmament in Baghdad · Near East News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR09uQTNLUS1xODRIWTI2OXh4WHZqazdzRXB6dDJ2T0F3QWo4c1hfYUdBQVhNQm5TZnZyYUFjT2NNQXlnWTBDS2hFQzJNbmJUZlRlREZQLTltWGNZZC0wTWliSk5faTJsczBaM0haZklXM3lVeWZCSXZsNWFPZUNXcU9KWQ?oc=5",
-      "publisher": "Yakın Doğu Haber",
-      "domain": "ydh.com.tr",
-      "publishedAt": "2026-12-31T20:04:50.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/960px-5628442718_b10fc2c47f_o.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/330px-5628442718_b10fc2c47f_o.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "USACE HQ , JIM GORDAN, CIV, USACE",
-        "license": "Public domain",
-        "subject": "Baghdad",
-        "kind": "place"
-      }
-    },
-    {
       "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmNuSWNZR3RpdUY3MkpSV0tBVWlVeS1QQTU0UmROZnZuMW1qV2I4aGRrMGJ1amdsRnk4WjJNRlBKcUZrN281ZFVqQ1RlQVBORG1xNVlMYk5UQWZ2cTBnaDVzejZKcm1hUjNPc2tCV0NZUDhSWWJqRkJvRlYtX096NVJlc2RINlV2WHREaEE0MlBMMXdDTVpvZlZjWlJRd1h5am1kWWowUzcwUDloaWfSAbMBQVVfeXFMTWk5TTN5VUtJb2Nma3RzbEs0OTFFYzFrUzY3WDhBdnhhXzh5ZC1KZm5EWjhkam41d0t6OVNsNlBVNG15Q1BSZnpTVmRFSVVBc0QzZGY3N0JkRXdjQl9ldEItVm9tSWxOSmpWVThnN0JpSTJZdUZYaEF1R1lWVkZ5YVVOYjV4SlJFc1M5RXl5ZERhTDNJczVpQjc5bkZIQllwM1JKQThZSXEzTDBGRWcwaEhwYXM?oc=5",
       "publisher": "Al Jazeera",
@@ -779,348 +1326,6 @@
       "domain": "bloomberg.com",
       "publishedAt": "2026-12-31T17:22:39.000Z",
       "via": "gnews"
-    },
-    {
-      "title": "Kuwait envoy meets Iraq’s security advisor",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzB5Y1VrYXRzc0dxR0JvcElyX01ISzAtZEVKRnVYZHBqYVZHdjdxLUtVVlBBNTZCTTd2bFNmdC1KZUxtWHJKcDNjdnV0RzJTVE1KWmpLTkIxWURsM0t5U1pIU2RybVJxTVNpZVhmNU5vM0R5Z2RNWS1JVEpGcDZOTnJjZFN6NzZSb3duejJCazhGdTdvUFZWcW50bmZCVWPSAaMBQVVfeXFMUHFJQU4zdEZNSkpfTDNYVWZFQkR2VU05M04tQjZTWmRaYWVQQnRNa2M3S0x1blZfN05sLVQ1RXRPWER0RmtIM0FuSkxTSFhPSE16SExYRGJJSTY1Z1Y5Ml95aF93T1pUeHZCSEtTQzBSUWstOFZBWkh2Qy1Ta2NDcklBeVRrMXJUUFMwVnhuc2d2T2J2YUw4TEVNd3VrVFRmTndzOA?oc=5",
-      "publisher": "Kuwait Times",
-      "domain": "kuwaittimes.com",
-      "publishedAt": "2026-12-31T17:12:07.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Al-Zaidi: Four Iraqi armed groups pledge to put weapons under state control",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYWp5ajUzRVMyV3pWOUZhWDExMDF0MDJydGx1MEtFV1BUNUhNOE1BM1V0dkU3WlJCSE5aR0Q3el9JZ0NOTVVtSnBRT28xMlNhTF8zUFpkNHZoTmw5TC1VbU81MlI1RHpXOWoydUF0eWljaHhzYjJncDlISnY3eEdGeUM3TU5Hamh1cng4Z1FoTHY2RU01Vng2V0RwNkthaXdhZlBTajZpTlZkYWtqeURIb3RSOXA5VWhMNVHSAb8BQVVfeXFMUG1HNnNqNExHYUtSM09OTllCSm1qVHlLTDlSSTVjUkhJdDZwbm9fN2JMQlVWRFp1SnJKZGRRakw4elpUZlF3QmxjaWdNa1dESVRhNEpkRjNIQVZPQm1LS0g0cHJmaWZYN1oxOWJjODI5T09yemZJTTVpMVBFaFhVZDlaTFo5OEdZTGdGc2x6U0QyUzk2dXdaTC1nM0xlMHpzMmF3SkE5bmJkaG9vVFFrV2tRMm5WZnJ6V1QtN05wdjg?oc=5",
-      "publisher": "Middle East Monitor",
-      "domain": "middleeastmonitor.com",
-      "publishedAt": "2026-12-31T11:46:16.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq's Nujaba accepts PMF integration but vows loyalty to Iran",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXNyTFpwSGx0cnVlVnFLa2lzUzU3STZZc094MWhKeWpYR3BuT090X3lpNGNiRnVJZW1rbkpzcUVIUTZJN0lJM25FYUg0Si1iVkFoNUM0UnVoREFFNTI4WDNNSW4yeFpadVNvbHlQZEx2dk12V0xXeHBTMHRoZjlGMWhwcUtQR1YxSjFJ0gGQAUFVX3lxTE1xTmlVQlE0S29md0NJVWVMcGZYNTYzMkY5S05ZdmlTNnVzRUZZdjVSOXMxbmxUT0lNVWdZR1oxY0JVOVZ2SUtIckxyQXdhV2RZRktSV2JDMmZ5eFloWndOM1pxMW1XOE9HVVpyTDZSQV9ZdEhQajBuaUZlMTUzRzVfMkJaZmdTaFQ5bE01Sy1NSA?oc=5",
-      "publisher": "The New Arab",
-      "domain": "newarab.com",
-      "publishedAt": "2026-12-31T11:17:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq Says Progress Made at Prime Minister’s Crisis Talks with Kataib Hezbollah",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWtaSWdHQUFYVnFvaVBoSDhSTTFLeU94YWthSVlDTkZ3cXQwMzRaUHk1WS12U2x0TkxMNWxtVUJtXy1EMzlFazktRmU5OXBTaXBIYjRsc0p4akJ2WWtQbW1FOEcwaXZFRzIyVXllZmVxTmsxQW9VTjItdmt2SHZmc09ERmtmcVR0Z3J5Z1JZcE1NVC1VTmpRdVl5SGswU1ZmYkd4NVlSWElXLWJPYVh5WFozQkoyNFRqbE5EX19YdU8yZw?oc=5",
-      "publisher": "ASHARQ AL-AWSAT English",
-      "domain": "english.aawsat.com",
-      "publishedAt": "2026-12-31T10:44:37.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "How Iraq Moved From US Withdrawal To Turmoil In 2026",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVGtwY21JV24zdzdvUlNSNWV2T0FUMTMwQ3BtdFMxclZxaG9MNl9ZLUFlOXFWX3F5ZHNXbjhaMzVHckplUDN0Skl4VGRQMUJWeHpGcEd3?oc=5",
-      "publisher": "Kurdistan24",
-      "domain": "kurdistan24.net",
-      "publishedAt": "2026-12-31T10:36:42.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iranian Regime-Backed Kataib Hezbollah Faces Difficult Path in Iraq",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHRkN1pPSnNIV0xBTDhRZkNVQ1lINFlHR244bWJvc2RLSVBUdnVxSUxBT3NlOWRKREV4ZTdKS01Fdk9LRlVsMHZReFJGbUVWRjUxN01rV0wzdzZJTEI0UXFXMWQzdnUwVDhSTnBFVjJLd3JXMll4ODd3SUdZNGFTd3dOV3dmTXR2YmpJMGZQYThGWnZWTW5PN0NCak43WndzRkE40gGoAUFVX3lxTFB6ajA5WUZLLXhOWHpfNnB0WGRuTzZ5c2FOeWdLYzkxTzFUU0ZlU2ZBVGtNYV9tcXIzUGR3amd0VzJ6czVRekpUaktMZlZDSHUweHg0SWY2VkVNS1ktdmFhVl9nVTZ1Yk5kcWlGeklxUXpadTlSc3FCMFhyeC1iUzJUdTFycUlXUVNCX2VERG9LVnRndzJ5MTRPSlRXM0Utb0RKemo3MV8tRQ?oc=5",
-      "publisher": "Iran Focus",
-      "domain": "iranfocus.com",
-      "publishedAt": "2026-12-31T09:54:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi PM hails Iran-backed factions’ pledges as doubts persist over disarmament",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcDc5MXFBd0tNRzd2ZUlTRW9vVFlHNFE2Vm5LS25zRjQtRHRMSzNyVm8weTRCUkhpTV9zY2Z3YnZ3aHFZOVFHVHlIamFydHp3cWNsMUtsTUJhTXMzc0RSY3FBS2VuZDhLcWdxR05wV2NRNm9UdkhVSjFXdE1EMGxCWnJaREN0X1MtWHotZXRiWEpHWWlJZUJnbVc5UGQwVkRZb2I1WC1oNlRkWnBUdHpVYm9ySEh3V3NPeHA3Ykx2c2JRQzdLUmxoczVYZUduSk5jbkE?oc=5",
-      "publisher": "Rudaw",
-      "domain": "rudaw.net",
-      "publishedAt": "2026-12-31T08:09:28.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Kurdistan Welcomes 2027 With Lights As Baghdad Stays Quiet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObG5ucWpRQk9BdkpDTEZVQzlRUlBUS1pBdFljTC1EWVlqZTJqV3FOem0ySEV0akRHOENCR1hPM2E5MFVscGc4S3RXYXhZbl8wOTNsd0lzaXhjTmItNVpHVmU3Vm12cTJiVm5pTUVzcUM3RkpISm5DTUdJUkxsdmF6RnZ1MXZ1ektHcWRXRWRPZHBUZkFfSHJ1bk1jX1ZIcGE2TmV1WA?oc=5",
-      "publisher": "Kurdistan24",
-      "domain": "kurdistan24.net",
-      "publishedAt": "2026-12-31T08:06:04.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi PM arrives in Saudi Arabia to perform Umrah",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdHYyZmhSU2Z1MVVzaXA2M0VVcEswRU1TajgyX3EyWlhIQUtxaUhRZmRYSGZQdTJZWUFPd0ZIb016OVA3Y3FYM3M1NWtfQ1plUWsxQV9ReDVRbWxaUkJwT3BFQTVleHJZdUVUc3ZjQmh3NFhFUGxYRkxMcnUzR3FiUm5Hcw?oc=5",
-      "publisher": "Middle East Online",
-      "domain": "middle-east-online.com",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq tightens grip on armed factions as Al-Nujaba reaffirms Iran allegiance",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUw2ZV9sT1RYRHYzNnlTRVRYWVBhLTk2bVljOGMyZ1JTbE1zVlN2ZFYzeDZmTVpLWkQ1U3ZMLVBmSVZGMlRfeWV4d084UXR5YkR6ODNiOEc4S2tUVjRIYXVPMmJaZzZqLUhXZUlvNjNOdXIzR3liczM5bGp4TGxDamxfVUJzS3NJeWhUaXZfVE5uT196QzREMHR5aEUxMWpQdFg1WUg5LTFQcGc?oc=5",
-      "publisher": "IraqiNews",
-      "domain": "iraqinews.com",
-      "publishedAt": "2026-12-31T07:37:27.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi government and powerful Iran-backed militia ease tensions over weapons control",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0t6a2J3RWZEQ25aUjk0RFhxZlRMX2VpNEkxb0RhNVdEWTJWSEItTUNOLWZBVUlzRm8xT2VHOHpLdE5fWkszcDVPQ1JUZWV3S0VnTTFaMm9EMU11TzhuQVVtajRudGlNc19OWmFqZ2t2aTJRLWg3NnNfOW03bm5wTmlZN240VWszOUZGc293M1BoM1BKWkx3RzZvcGRHMEJKRVdN?oc=5",
-      "publisher": "TelegraphHerald.com",
-      "domain": "telegraphherald.com",
-      "publishedAt": "2026-12-31T06:30:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "domain": "abcnews.com",
-      "publishedAt": "2026-12-31T04:21:40.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LSTVHajFQb2M0Qm9oRzcxdXAyeVQxeDllQzl1R3NmMHZSc2xXTHNFa0k3SVNUUmtYRHpPYkl0MjNmU3ozTGJTMUtLVkM4OFo5RUE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-31T03:24:37.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Daniel Torok",
-        "license": "Public domain",
-        "subject": "Donald Trump",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Can Tehran help Iraqi Kurdish leaders counter Baghdad?",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzVWS2NxbjMtY1FYYVhhV3NTOE9DeUdYZHFzMUlOT2R5Q1pfSmUxWFpwdE5rNlZXTV8yazJjQWdSSXB4dTFteUFTa0FzWDN5Y1VidGNsQTFJNWJJdUVPbnJ5ZlFvbEtoNUtGN2FYU3EwYXlJUTQwZVdoU3BBRzRwcklJRXczWUNqc0NNYQ?oc=5",
-      "publisher": "Amwaj.media",
-      "domain": "amwaj.media",
-      "publishedAt": "2026-12-31T01:58:16.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Ninara from Helsinki, Finland",
-        "license": "CC BY-SA 3.0",
-        "subject": "Tehran",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Iran Arms Powerful Iraqi Militia Amid Crackdown By Baghdad's U.S.-Backed Government | Watch",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeW8zX3FuYTI4THNjcTF1STZjbXM5NDZzbW9VaHpHY1RxUldMd0Y2WWR3ZFZRVHRodGwzNnhCRUpVTEEyM0JPeFRWSWIySUtlTVFGQTVTRWt4MVRPZDYtdHdTUEZnN0N4NXk5N0pNWVdCWEp2cFN0d3FVTUtYWjNCeTk1c1ZMS2w2b2I5QUJkaE43NW1aMlkwb1NxX0JYcEJzNDBVeU5tR0ttMm5WY01hOVlXdUdBWEtNdTA1TGVMNV9jQmQ2TjJ1NE9aSmp4dEEyeWxZSVZZS2wzMEdaWEhLZ0lNY1dyeUM2TVVQdk5TVlrSAfYBQVVfeXFMTk5yUTI2UkttN1BvOHhYeXFqZEpyWjFybWdrNi1QazE0WmJVUUItUmJmNUJ2UDlSM05LRlBVSDgwaVE3YW52V25jTHZ4WENjMmZfeHowald4M3NjUHhmVXFYaTJ5aVloMFhlU3pOVWhrd3F2YUtzMXBUNHZJUzJhOExKNGJfVTcwTmZja1VJRVN5dEg0T25SVmJpVWZlQ2FkVW8zMkJ6eG8yRjNqN283dFJmcXN3blN0V1B4ZlUtLU5vMFlYMTQyaENRRVdPa1hJbXpJejAwLTFUS3dUSWxEdzFGTFUwenc3eXNpaXVfZ1V2WEhRZnZ3?oc=5",
-      "publisher": "The Times of India",
-      "domain": "timesofindia.indiatimes.com",
-      "publishedAt": "2026-12-31T01:00:00.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Kataib Hezbollah recommits to arms control plan after meeting Iraq's Al Zaidi",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMmtJUERTcjdHcVJjejNIYWpVWXdxcHJRXzV5OW5MMUhLWmt6QmZmaXlKelJkQThpQlBlT1p0M21BeUxrSjZkcmd5VWJWMUZ1REVJVGUzbzVBQ200aE9pUk5JeExNRXljNVQ4dGlRb2JPWjVZX2hEZHNwd1RwcHBqc3J6OXdFUzJGajYyd0R5dExTdTUtMmVLNDNKZEpwZWNlNDAwSVoyVTgxTnRGUWZFMGd2Vk5nVzNGQzRlUWtzM3F0Y2lPb24xZVV4a3o2NVE?oc=5",
-      "publisher": "The National",
-      "domain": "thenationalnews.com",
-      "publishedAt": "2026-12-31T00:57:34.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran boosts arms and cash to Iraqi militia ally facing govt pressure | Khaleej Times - newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVUxsVTJOV3g2SVMtdzFoWlUzOXpLbHdYMFJkbmFYbFl4Q21JSmEwY29UTGtJLUJUcUpuOEV6aXJieEVBd2otOUI0RFFuYW5ZR2JkOEpQUVk5MGxrNVVjQ3JXcFI1Q05qSFgwSERBOEZPM3N2QmZ6OV9SdGNodWNRRkc2Rkpka2VxamZScjUzNlJpVHVJNi1IcGJJRGNCbWNDZmEzOWJKbTV2aU1CVVNCazBXeHh6TElJTTFSekpRODlNUQ?oc=5",
-      "publisher": "Magzter",
-      "domain": "magzter.com",
-      "publishedAt": "2026-12-30T22:25:52.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq Seeks to Assert State Authority Over Armed Groups Amid Security Shifts in Jurf al-Nasr",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRk5xOWZ2Q0ljS1g2aVlWc0ZPZDRULXMtMk5OTEs2aHg2TDhCcFptWklxYlhCRTlMV2E5V0p0WUN0cEhweHYwMUVfTzJhc3RWUTh3TDYyZE1uOHV5X1FyTldzSzB1cknSAVxBVV95cUxNTnc2M1k0YmcyTGZLUUo2NnRaeGRzd3pHeW4xQmQwanRJSmVzTFhOaWFraDlMRlNKQllzZl9GYkRiSEhjZVJtNDNoWHBUT1ByX2p6Y00talJjRnI5Yg?oc=5",
-      "publisher": "Modern Ghana",
-      "domain": "modernghana.com",
-      "publishedAt": "2026-12-30T22:07:08.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq’s Long and Bloody Search for Sovereignty",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOalZOZlhXVUZMdE80a3J1N2pUVDRNRjlwWmlQTzVnSHFRWlV2R1NIOGV5OWQ5QkNmM1JkZnhQOVlzdER0ZjFpQXJJOWpULWYwRGlBcGZSaFVEcDg4eVJxcXhtNWlTYUh1cmVZZUVJdy1UNXRFcHZoSkgyT1g5WnNiODZ2Q3NFUXZEX0xQdk5EaDVKcXNHR2Z2dXlKZXk?oc=5",
-      "publisher": "The National Interest",
-      "domain": "nationalinterest.org",
-      "publishedAt": "2026-12-30T20:24:45.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/960px-Leviathan_frontispiece_cropped_British_Library.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/330px-Leviathan_frontispiece_cropped_British_Library.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Abraham Bosse",
-        "license": "CC0",
-        "subject": "Sovereignty",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Shafaq News..Brother of ISIS leader detained in Baghdad",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KZVpxNm05SkNIemdBQlBXQy1vX2pxLWFMcHZyX29tdUhzN0s2Z2ZqTjVUMzhaRlNVTXNiZTF2LWZlenlKclR0RUU5YVBRYzc5RlNWRHVCVGRIdmNRVjlhbXpBbUJSSXVSRzh4M1piZlFQRk5kNFlzb3R6QWRaUQ?oc=5",
-      "publisher": "شفق نيوز",
-      "domain": "shafaq.com",
-      "publishedAt": "2026-12-30T20:17:40.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/960px-5628442718_b10fc2c47f_o.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/330px-5628442718_b10fc2c47f_o.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "USACE HQ , JIM GORDAN, CIV, USACE",
-        "license": "Public domain",
-        "subject": "Baghdad",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Iraq reports dismantling 252 human trafficking, migrant smuggling networks in 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOekR4Z2t2TDRRcUFBM1JyZGlncGFldm9wZEVnVEpWT0hhaGdSZ0NDbUwtZGdxckdZWkdJbnRjRjhVaUY1ckJvbXVCWkltSFEtNnJuemxyRUt1TGhybU12c3ZDZzFvdzcxSGowVDJRalJxYW1lNmVjbTBxWS1sZnlWZzhBVEtTRXRMeTZ1OGlocUFUVXFnQXVqcGduUDZzWFFfcDFhTms4allfV3ZfajRnNHNfa0RQZEEyQnNLNlBEbmcxRVpxVlJKOUZCS3RCVVl2?oc=5",
-      "publisher": "Rudaw",
-      "domain": "rudaw.net",
-      "publishedAt": "2026-12-30T19:46:02.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Twenty years after Saddam Hussein’s execution, Iraq’s regional threat has changed, not disappeared - analysis",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmJkcXczZk9yc0JGSzF6MS1DRmViaFBObGR2aFFnTkhTWGYtQmMzMGxoc0c1QW93aFlYbDFOa0t0UFNROEJtWEhZLTlTS1prYTYwWlpEdkF4MjZMNTBWamp1U2tORFFDSGQwV0pfR2JlMzVWZUpMeGstcGFwT3NENFk3Q25TMVdOdjVKZlBFdXVWcjV0dEtCajVoMk14ckE0czZ5SWdmc00yRXlIdkxEYXQwSmJKeFB4NVBMRW5ZUEM2ZUlqalVGWW1HS0pKYW9WNzBmRDBqbEFNcUgwNHotRnVhSi1GRjVIdlJFWkFnYw?oc=5",
-      "publisher": "i24NEWS",
-      "domain": "i24news.tv",
-      "publishedAt": "2026-12-30T19:08:00.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Saddam_Hussein_1979.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Saddam_Hussein_1979.jpg/330px-Saddam_Hussein_1979.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_1979.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "INA (Iraqi News Agency)",
-        "license": "Public domain",
-        "subject": "Saddam Hussein",
-        "kind": "person"
-      }
-    },
-    {
-      "title": "Iraqi Militia Leader: Cuba Will Not Retaliate Against U.S.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1JqbDJIM2FJa29zZ2VVY0dEaTN1aEFxX1RxVk4tTnhRMjJvZ24tdHRiVXVoa01zQ1V4QjBzbmw3Wll2UzM1X3pfWE82RXEyOFFuUTdOa0dNN2VzTlVTQWlsb29KbTV0ckd1NTRkaW5SQ1pjU1k5MThRd2RhaTI0d0o1cXFPRG9aOVUtVjNra3JIZTFpck9GSUdfZnhjX1g3RXB5bF9zdS1UWnc1RjRwWmhRdGxWRnFTcWxmbkVB?oc=5",
-      "publisher": "MEMRI | Middle East Media Research Institute",
-      "domain": "memri.org",
-      "publishedAt": "2026-12-30T19:03:33.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi militia dispute spills into tribal politics as prominent sheikh arrested",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1d0MmZyMjhpVDgwQS1ValRSZkNfT0gxVnkyZXVYNWRlRWpZdTFyUTJydmZZZV96dmxtSnZoUU1jdU56MXBEYlZVWFJDV2dPMTh4Skd5YktqNFpXQUZuQk95NnpOMG5fWE5xMlBXblJJTmNVQ3VrbFB2V3NPTkFVRTNLVHZ3LWVEd1VBbUJZN0szdXNRY2JOczd3UWVDY21FZmlnWDVCODlhc3RMdXNvZmVNVUFxNG9MaUxKc01YbUhTWVoxMFVGMzJmMmo?oc=5",
-      "publisher": "Rudaw",
-      "domain": "rudaw.net",
-      "publishedAt": "2026-12-30T18:51:03.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Tehran Scrambles to Protect Its Iraqi Proxies as Militia Secrets Emerge",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2VvdU1CMTVSRExySEZlbHpMTnlUdDBleXYwUU5qSlR4RjhCQmJKOUZjZmNfU24yd0wzZTlKVVVoc1JUV1RyMU5Nd2toNVo1ZXdESHFvV3dMN0IyX0tnRzViX29NLUtwbFVYQXRPdXFSbFlZQ0ZROUR4d1RubE9kdDYyRktVTzFmZG50U2pPdVQwcDNROW1LRVdCalNSVzlaamFrcUsweUE3SHFRM0Jac1kxQXZVb2xzakJfb2NHdkJNaWhXZnFlLWt0Qjk?oc=5",
-      "publisher": "National Council of Resistance of Iran - NCRI",
-      "domain": "ncr-iran.org",
-      "publishedAt": "2026-12-30T16:30:30.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN1hFQzBfOUFwXzBhTm1xQUNvdllLQzM4eXZXMk02R05IejNTbFJmSGpXVGo5R2k1MTJkMFZOLVNSZ2xFTHV6dWhVVUlobVNuXzVYRmJ4al9iMXZHSXR1TlZoQjlOVWlONWlXZWxUNm80LUVGbDBjMURLcWJ3TGVWSEpWVDBnaUs4VnF0c2FVNXdFb3BWSDNHeU9lakhNMnVPRTByb3JxQkxNUHfSAbABQVVfeXFMT1lyb2d2eGZIeElKMF9WMVIzLVRxTjN1OFVPZ295azFweV9VeWx0d08yN1praWtzaUhaLWZka0xWUmxBNU5yNFA2UTZZYUpQZHkxQTRGLUFaQzYxSmE5SlE5NFB6QTBCRUowMm1lRWM5SGlDeWhkdWJQWEFubUdXRjBBSGJpWlNpckhoM2NUY25YZnVCcm9Nd0hBOHRVb2FpLXRlY0dLUUhma29keV9qR3g?oc=5",
-      "publisher": "Al Jazeera",
-      "domain": "aljazeera.com",
-      "publishedAt": "2026-12-30T15:58:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi Harakat al-Nujaba: Committed to the Axis of Resistance under the leadership of the Supreme Leader",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUkU2ZFRpcVJ6MEtvXzlBNGlGZHVGT3ZDajFWbGJ5RlcwZFVhUExWN0ZFYTIxNXFJYnZpUWdxX01TRU1xelFVU2Fvd3kzeVprS3Z5dUtmZTdDeGp4aTNWYW91SFBuTXlPVTU2QlVrUENkMFdEcEc2bDBsOTVMQ1RuRWY4QjFSdVU5RTExUE5pakNoSl9QVVVFWmZPNnYzXzdEbnNycVBnczQ2eVAzYml4cHh6d3V0UQ?oc=5",
-      "publisher": "جريدة القدس",
-      "domain": "alquds.com",
-      "publishedAt": "2026-12-30T15:21:39.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq turns to naval buildup as tanker attacks threaten oil export recovery",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHlmb241T09GODJDUzRvRmtJOTN2b1VhOWlZSGl6T2w3REhDOE5ETTliUnVoMWF0NnNsQXktV2xpVGdlVnNoOHJ0X2w3S2RoWm8xWmtUcmx6LXNOeXAzcTdOVWwybk4wUUhkX0d0UHhwTjhkamxYNmFwc0ItRW82clF1MnludWF2LTdOUlVjZHhuZU5BamZSYlFXVDVXU1JBRHFOR004Y3R4eDYzTzA0N0NCQTgxREpESWVvMEtyWWJKT3ZYY0lz?oc=5",
-      "publisher": "Rudaw",
-      "domain": "rudaw.net",
-      "publishedAt": "2026-12-30T15:10:45.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraqi Militia Media: New Arms Regulation Understandings",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTDNWS1g3dlZ4WUhRZ1RLVVktSUxCTGdVOVlaTFE0VVdSSVpWdHN0MjJ5SDdycFluM3RiUUVLUXRfT1ZGVHBZZXRvcndUY09SYmxKNDhIQ0ZQelVaVVBfeGN3QlJjWUF4WXp0NDgtSUVad2VxSG9PYnU4WnMwUVFkdXk2SHVyR2ZKMEV1UU45WnJxQ1dhTWRvNzBwYndPWmFIaGFLdWhYcndpT2hEQ0dlbDNub3lDZw?oc=5",
-      "publisher": "MEMRI | Middle East Media Research Institute",
-      "domain": "memri.org",
-      "publishedAt": "2026-12-30T14:25:32.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Inside Israel's strikes on two covert military cyber sites in Tehran",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdDM3ZklVeXE0NmU4U3hJOUl5dkNuNm1qZkkyRDRZRUZHcl91VkhvMnhtWWduY3ZZTnRVZ1owZk9zR0xZbFBOWnhkS1FWd3p0RWc?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T14:05:05.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/960px-North_of_Tehran_Skyline_view.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/North_of_Tehran_Skyline_view.jpg/330px-North_of_Tehran_Skyline_view.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:North_of_Tehran_Skyline_view.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "Ninara from Helsinki, Finland",
-        "license": "CC BY-SA 3.0",
-        "subject": "Tehran",
-        "kind": "place"
-      }
-    },
-    {
-      "title": "Saudi-led coalition says it intercepted two Houthi drones and missiles",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nQXkyX29XMDdMdmp5UnlIUzVyVlplREp5UjN2dVJlVkE1NndLV21DSVBPbzdkUmd2UWo3dFFpeTA0SHMyRW1HTUh6cHhFNzE2VkE?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T13:50:15.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iraq’s Kataib Hezbollah reaffirms commitment to government deal on PMF ties",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTBwYXdTZ0UzUGhaeEZmVS1WMktSeEJIdGJnajFmMF9mc0h1TVFJRmd5WC0wTF9kZjloOXFzVzRmc2l0ZmRpT2hjcTJmbG14T0k4Yk5CMHJHSDFlXzJXTVVJUkZPSXZBYzQtblVfSHQxMlUyU1M0ZXczZFo2bkZoMVRhR1I1c0VGXzBiRzJoNUx5aWZkeDJjSlhfbkFaMmgxdWd2dTViR2pjRThjMWI5WDN6RFNNb1pNbVcyNw?oc=5",
-      "publisher": "Anadolu Ajansı",
-      "domain": "aa.com.tr",
-      "publishedAt": "2026-12-30T13:44:48.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran-backed militia says Iraq no longer needs it to fight Islamic State",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnOWU1aUV3VUlMWFktdFpiWDcxcE82MUs1VjZWYTVDbWtET18wdEpITlRKYU5iMzJJaHVRZ0pBdUJaNEFpSHd3dmNsMDZuYjJmUnc?oc=5",
-      "publisher": "Iran International",
-      "domain": "iranintl.com",
-      "publishedAt": "2026-12-30T13:43:12.000Z",
-      "via": "gnews"
-    },
-    {
-      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQW5aekxENGFXUmNpVVkzSmpMaGtITlNsSzdQN01vYV9naHRlS1Fnd2pEWmU0LTJwaWg4WXhfOHVWZUJCUkZwX0xhd3NtS0U4dExKM0ZhUVkzcWFkLXlFclJCbEpoYk5DaE9feVRvOVNaVEtoaWUtRWxoRkNTcGdTMDRaZjdBVlphTHp3Zi1sX0t3YUtMc2x1NmtOdlpkUmVTWkh0MVZrV0NyZkNhQWVF?oc=5",
-      "publisher": "Qatar Tribune",
-      "domain": "qatar-tribune.com",
-      "publishedAt": "2026-12-30T13:41:58.000Z",
-      "via": "gnews",
-      "picture": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/960px-5628442718_b10fc2c47f_o.jpg",
-        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/330px-5628442718_b10fc2c47f_o.jpg",
-        "url": "https://commons.wikimedia.org/wiki/File:5628442718_b10fc2c47f_o.jpg",
-        "credit": "Wikimedia Commons",
-        "author": "USACE HQ , JIM GORDAN, CIV, USACE",
-        "license": "Public domain",
-        "subject": "Baghdad",
-        "kind": "place"
-      }
     }
   ],
   "images": [
@@ -1173,6 +1378,42 @@
   "videos": [],
   "posts": [],
   "incidents": [
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Karbala, Iraq",
+      "lat": 32.5979,
+      "lon": 44.0165,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_d9dcdd448deb34c8",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.wgauradio.com/news/world/latest-us-israel/JGKPYA64MQZMZAJVEPBGSG4AOA/",
+          "publisher": "wgauradio.com"
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T00:00:00.000Z",
+      "category": "armed_clash",
+      "place": "Baghdad, Iraq",
+      "lat": 33.3386,
+      "lon": 44.3939,
+      "intensity": 2,
+      "reports": 1,
+      "outlets": 1,
+      "id": "evt_29542b9f0e1b560b",
+      "type": "clash",
+      "sources": [
+        {
+          "url": "https://www.eurasiareview.com/02012027-lebanon-and-iraq-try-taming-their-hezbollahs-oped/",
+          "publisher": "eurasiareview.com"
+        }
+      ]
+    },
     {
       "at": "2027-01-01T00:00:00.000Z",
       "category": "armed_assault",
@@ -1468,86 +1709,44 @@
           "publisher": "The Jerusalem Post"
         }
       ]
-    },
-    {
-      "at": "2026-12-26T00:00:00.000Z",
-      "category": "armed_clash",
-      "place": "Baghdad, Iraq",
-      "lat": 33.3386,
-      "lon": 44.3939,
-      "intensity": 3,
-      "reports": 3,
-      "outlets": 3,
-      "id": "evt_8c2a45626c3652b3",
-      "type": "clash",
-      "sources": [
-        {
-          "url": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
-          "publisher": "Al-Monitor"
-        },
-        {
-          "url": "https://yalibnan.com/2026/12/26/iran-backed-iraqi-hezbollah-attacked-us-base-in-kuwait/",
-          "publisher": "yalibnan.com"
-        },
-        {
-          "url": "https://www.prokerala.com/news/articles/a1853666.html",
-          "publisher": "prokerala.com"
-        },
-        {
-          "url": "http://www.iraqsun.com/news/279525455/iraqi-armed-group-kataib-hezbollah-claims-attack-on-us-base-in-kuwait",
-          "publisher": "iraqsun.com"
-        },
-        {
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/pro-iran-group-warns-baghdad-residents-to-stay-away-from-us-embassy",
-          "publisher": "freemalaysiatoday.com"
-        },
-        {
-          "url": "https://whbl.com/2026/12/26/iraq-puts-security-forces-on-highest-alert-nationwide-after-kataib-hezbollah-threats/",
-          "publisher": "whbl.com"
-        },
-        {
-          "url": "https://wcbm.com/national-headline/iraqi-security-forces-have-reportedly-surrounded-the-iranian-embassy-heres-why/",
-          "publisher": "wcbm.com"
-        },
-        {
-          "url": "https://www.hindustantimes.com/world-news/us-news/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news-101798310807793.html",
-          "publisher": "hindustantimes.com"
-        }
-      ]
     }
   ],
-  "sourceCount": 151,
+  "sourceCount": 152,
   "outlets": [
     {
+      "name": "Al Jazeera",
+      "count": 12
+    },
+    {
+      "name": "شفق نيوز",
+      "count": 12
+    },
+    {
       "name": "The Jerusalem Post",
+      "count": 11
+    },
+    {
+      "name": "The New York Times",
       "count": 10
     },
     {
       "name": "The National",
-      "count": 8
-    },
-    {
-      "name": "شفق نيوز",
       "count": 7
     },
     {
-      "name": "Rudaw",
+      "name": "Financial Times",
       "count": 6
     },
     {
-      "name": "Al Jazeera",
-      "count": 5
-    },
-    {
-      "name": "Iran International",
-      "count": 5
-    },
-    {
-      "name": "english.aawsat.com",
+      "name": "eurasiareview.com",
       "count": 4
     },
     {
       "name": "hngn.com",
+      "count": 4
+    },
+    {
+      "name": "The Guardian",
       "count": 4
     },
     {
@@ -1567,10 +1766,6 @@
       "count": 3
     },
     {
-      "name": "eurasiareview.com",
-      "count": 3
-    },
-    {
       "name": "Middle East Eye",
       "count": 3
     },
@@ -1579,12 +1774,12 @@
       "count": 3
     },
     {
-      "name": "ASHARQ AL-AWSAT English",
+      "name": "Rudaw",
       "count": 3
     },
     {
-      "name": "Amwaj.media",
-      "count": 3
+      "name": "english.aawsat.com",
+      "count": 2
     },
     {
       "name": "islamicinvitationturkey.com",
@@ -1639,16 +1834,20 @@
       "count": 2
     },
     {
-      "name": "Middle East Monitor",
+      "name": "South China Morning Post",
       "count": 2
     },
     {
-      "name": "Kurdistan24",
+      "name": "Euronews",
       "count": 2
     },
     {
-      "name": "MEMRI | Middle East Media Research Institute",
+      "name": "Amwaj.media",
       "count": 2
+    },
+    {
+      "name": "wgauradio.com",
+      "count": 1
     },
     {
       "name": "BBC News",
@@ -1815,6 +2014,42 @@
       "count": 1
     },
     {
+      "name": "Anadolu Ajansı",
+      "count": 1
+    },
+    {
+      "name": "Pipeline Online",
+      "count": 1
+    },
+    {
+      "name": "Arab News PK",
+      "count": 1
+    },
+    {
+      "name": "Middle East Online",
+      "count": 1
+    },
+    {
+      "name": "The Times of Israel",
+      "count": 1
+    },
+    {
+      "name": "ClashReport",
+      "count": 1
+    },
+    {
+      "name": "la Repubblica",
+      "count": 1
+    },
+    {
+      "name": "Ynetnews",
+      "count": 1
+    },
+    {
+      "name": "NewsCord",
+      "count": 1
+    },
+    {
       "name": "ABNA English",
       "count": 1
     },
@@ -1823,7 +2058,19 @@
       "count": 1
     },
     {
+      "name": "IraqiNews",
+      "count": 1
+    },
+    {
+      "name": "PUKmedia",
+      "count": 1
+    },
+    {
       "name": "Atalayar",
+      "count": 1
+    },
+    {
+      "name": "Middle East Monitor",
       "count": 1
     },
     {
@@ -1835,79 +2082,23 @@
       "count": 1
     },
     {
-      "name": "Yahoo",
+      "name": "TOLOnews",
       "count": 1
     },
     {
-      "name": "Yakın Doğu Haber",
+      "name": "Informed Comment",
+      "count": 1
+    },
+    {
+      "name": "Iran International",
+      "count": 1
+    },
+    {
+      "name": "ASHARQ AL-AWSAT English",
       "count": 1
     },
     {
       "name": "Bloomberg",
-      "count": 1
-    },
-    {
-      "name": "Kuwait Times",
-      "count": 1
-    },
-    {
-      "name": "The New Arab",
-      "count": 1
-    },
-    {
-      "name": "Iran Focus",
-      "count": 1
-    },
-    {
-      "name": "Middle East Online",
-      "count": 1
-    },
-    {
-      "name": "IraqiNews",
-      "count": 1
-    },
-    {
-      "name": "TelegraphHerald.com",
-      "count": 1
-    },
-    {
-      "name": "ABC News - Breaking News, Latest News and Videos",
-      "count": 1
-    },
-    {
-      "name": "The Times of India",
-      "count": 1
-    },
-    {
-      "name": "Magzter",
-      "count": 1
-    },
-    {
-      "name": "Modern Ghana",
-      "count": 1
-    },
-    {
-      "name": "The National Interest",
-      "count": 1
-    },
-    {
-      "name": "i24NEWS",
-      "count": 1
-    },
-    {
-      "name": "National Council of Resistance of Iran - NCRI",
-      "count": 1
-    },
-    {
-      "name": "جريدة القدس",
-      "count": 1
-    },
-    {
-      "name": "Anadolu Ajansı",
-      "count": 1
-    },
-    {
-      "name": "Qatar Tribune",
       "count": 1
     }
   ],
